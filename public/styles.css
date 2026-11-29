@@ -923,3 +923,80 @@ body.tv .gwcard:focus-within { border-color: var(--gold); }
 .pwhy { margin: 0; font-size: 13.5px; color: var(--gold); line-height: 1.4; }
 .gpic .peps { margin-top: 2px; padding-top: 0; }
 .gpic .epchip { padding: 3px 8px; font-size: 12px; }
+/* Ghalib's world: section tabs, language switch */
+.stabs { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 26px 0 8px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.stabs > a { text-decoration: none; color: var(--soft, #cfc7de); font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; border: 1px solid transparent; }
+.stabs > a.on { color: var(--gold-ink, #2a1d00); background: var(--gold); }
+.stabs > a:not(.on):hover, .stabs > a:focus-visible { border-color: var(--gold); }
+.rlang { margin-left: auto; display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.rlang button { background: none; border: 0; color: var(--muted); font-weight: 700; font-size: 13px; padding: 6px 11px; cursor: pointer; }
+.rlang button.on { background: rgba(233,162,26,.18); color: var(--gold); }
+.ppage .stabs { margin-top: 6px; }
+/* people list cards are links now */
+a.gwcard { text-decoration: none; color: var(--fg); transition: border-color .2s, transform .2s; }
+a.gwcard:hover, a.gwcard:focus-visible { border-color: var(--gold); transform: translateY(-2px); outline: none; }
+.gwcard .pcimg, .gwcard .pcbody { display: flex; }
+.gwcard .pcimg { display: block; }
+.gwcard .pcbody { flex-direction: column; }
+.pname { font-family: var(--f-display); font-size: 18px; line-height: 1.25; }
+.gwcard .pintro { font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pcfoot { margin-top: auto; padding-top: 6px; font-size: 13px; font-weight: 700; color: var(--gold); }
+/* person page */
+.phero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 22px; align-items: end; margin: 14px 0 18px; }
+@media (max-width: 760px) { .phero { grid-template-columns: 1fr; } }
+.phimg { aspect-ratio: 16 / 10; border-radius: 16px; background: var(--ink-3) center / cover no-repeat; }
+.phbody { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.phbody .ptag { position: static; }
+.phbody h1 { font-family: var(--f-display); font-size: clamp(28px, 4.4vw, 42px); margin: 4px 0 0; line-height: 1.15; }
+.pcap2 { color: var(--muted); font-size: 12px; }
+.pcols { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+@media (max-width: 860px) { .pcols { grid-template-columns: 1fr; } }
+.pcols > div { display: flex; flex-direction: column; gap: 12px; }
+.pintro.big { font-size: 18px; line-height: 1.55; }
+.pcols .pmore { font-size: 16px; }
+.prows { display: flex; flex-direction: column; gap: 8px; }
+.prow { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--ink-2); border: 1px solid var(--line); color: var(--fg); border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+.prow:hover, .prow:focus-visible { border-color: var(--gold); outline: none; }
+.prn { flex: none; font-family: var(--f-mono); font-weight: 700; color: var(--gold); min-width: 4.2em; }
+.prow > span:nth-child(2) { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.prow small { color: var(--muted); }
+.prplay { color: var(--gold); }
+/* chapter page switch */
+.chsw { display: flex; align-items: center; gap: 6px; margin: 26px 0 4px; flex-wrap: wrap; }
+.chsw > button { background: rgba(255,255,255,.06); border: 1px solid var(--line); color: var(--fg); font-weight: 700; font-size: 15px; padding: 9px 16px; border-radius: 999px; cursor: pointer; }
+.chsw > button.on { background: var(--gold); color: var(--gold-ink, #2a1d00); border-color: var(--gold); }
+.chsw + .chread { margin-top: 14px; }
+/* faces on episode rows */
+.efaces { display: inline-flex; align-items: center; margin-top: 4px; }
+.efaces i { width: 22px; height: 22px; border-radius: 50%; background: var(--ink-3) center / cover; border: 1.5px solid var(--ink-2); margin-right: -6px; }
+.efaces em { font-style: normal; font-size: 11px; color: var(--muted); margin-left: 10px; }
+/* life page: you are here */
+.lfep.here { border-color: var(--gold); box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 35%, transparent); position: relative; }
+.lfyou { position: absolute; top: -9px; right: 12px; background: var(--gold); color: var(--gold-ink, #2a1d00); font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+.lfhere { color: var(--fg); background: rgba(233,162,26,.2); padding: 1px 8px; border-radius: 999px; font-size: 12px; }
+/* About this episode (player) */
+.pabt { display: block; }
+.abt { display: flex; flex-direction: column; gap: 10px; padding: 2px 2px 8px; color: #e7e1f2; }
+.abtch { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
+.abtch b { font-family: "Tiro Devanagari Hindi", var(--f-display); font-weight: 400; font-size: 22px; color: #fff; }
+.abti { margin: 0; font-size: 14px; line-height: 1.5; }
+.abt h4 { margin: 6px 0 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.abtppl { display: flex; flex-direction: column; gap: 6px; }
+.abtp { display: flex; align-items: center; gap: 10px; text-align: left; background: rgba(255,255,255,.05); border: 1px solid var(--line); color: #fff; border-radius: 12px; padding: 6px 10px; cursor: pointer; }
+.abtp:focus-visible, .abtp:hover { border-color: var(--gold); outline: none; }
+.abtp i { flex: none; width: 40px; height: 40px; border-radius: 50%; background: center / cover; }
+.abtp span { display: flex; flex-direction: column; }
+.abtp small { color: var(--muted); font-size: 12px; }
+.abtpics { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+.abtpics figure { margin: 0; }
+.abtpics img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.abtpics figcaption { font-size: 11px; color: var(--muted); line-height: 1.3; margin-top: 3px; }
+.abt .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+@media (max-width: 640px) {
+  .stabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 4px; margin-left: -4px; margin-right: -4px; padding-left: 4px; padding-right: 4px; }
+  .stabs::-webkit-scrollbar { display: none; }
+  .stabs > a { flex: none; padding: 7px 12px; font-size: 14px; }
+  .rlang { flex: none; }
+}
+.abtp b { font-size: 14px; line-height: 1.3; }
+.abtp small { line-height: 1.3; }

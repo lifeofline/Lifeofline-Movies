@@ -109,6 +109,7 @@ export async function openPlayer(opts) {
           <span class="pside l">
           <button class="pbtn psher" data-psher id="psherb" hidden aria-label="Repeat the last sher">↺<span class="pl"> Sher</span></button>
           <button class="pbtn plist" data-plist id="plist" hidden aria-label="List of shers">☰<span class="pl"> Shers</span></button>
+          <button class="pbtn pabout" data-pabout id="pabout" hidden aria-label="About this episode: people, year and pictures">ⓘ<span class="pl"> About</span></button>
           ${opts.trailer || !listen ? "" : `<button class="pbtn pmode" data-pmode aria-label="${listen ? "Watch the video" : "Listen with the screen off"}">${listen ? ICON_TV + "<span>Watch</span>" : ICON_HEAD + "<span>Listen</span><small>screen can be off</small>"}</button>`}
           </span>
           <div class="pmid" id="pmid" role="group" aria-label="Playback">
@@ -192,6 +193,7 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
     P.parts = parts ? all : []; P.shers = parts ? [] : all; P.sherI = -1; P.loopLeft = 0; }
   // Exact "↺ Sher" only when this episode has its sher timings; until then the button says what it really does.
   { const sb = $("#psherb", P.ov); sb.hidden = !P.poetry || trailer; sb.innerHTML = `↺<span class="pl"> ${P.shers.length ? "Sher" : FALLBACK_BACK + "s"}</span>`; sb.setAttribute("aria-label", P.shers.length ? "Repeat the last sher" : `Back ${FALLBACK_BACK} seconds`); } $("#ploop", P.ov).hidden = !P.shers.length; { const pl = $("#plist", P.ov); pl.hidden = !P.shers.length && !P.parts.length; pl.innerHTML = `☰<span class="pl"> ${P.parts.length ? "Parts" : "Shers"}</span>`; pl.setAttribute("aria-label", P.parts.length ? "Letters and stories in this episode" : "List of shers"); }
+  { const ab = $("#pabout", P.ov); if (ab) ab.hidden = trailer || typeof P.about !== "function"; }
   $("#ploop", P.ov).textContent = loopLabel(P.loopN); $("#ploop", P.ov).setAttribute("aria-pressed", P.loopN > 1);
   showSher(P, -1);
   const nx = nextEp(P); $("#pnext", P.ov).hidden = !nx; $("#pprev", P.ov).hidden = !prevEp(P); $("#pauto", P.ov).hidden = !(P.episodes?.length > 1) || trailer;
@@ -530,6 +532,8 @@ function wire(P) {
     if (b.hasAttribute("data-pvoice")) { const on = !P.voice; pref.voice = on; voiceOn(P, on); if (on) toast("Voice on. Just say “phir se”, “dobara”, “agla”, “pichla”, “ruko” or “chalao”", 4500); return; }
     if (b.hasAttribute("data-ploop")) { P.loopN = P.loopN >= 3 ? 1 : P.loopN + 1; P.loopLeft = P.loopN - 1; b.textContent = loopLabel(P.loopN); b.setAttribute("aria-pressed", P.loopN > 1); return toast(P.loopN > 1 ? `Each sher plays ${P.loopN} times` : "Each sher plays once", 2200); }
     if (b.hasAttribute("data-plist")) return sherList(P);
+    if (b.hasAttribute("data-pabout")) return aboutSheet(P);
+    if (b.dataset.pnav) { const to = b.dataset.pnav; closePlayer(); setTimeout(() => { location.hash = to; }, 300); return; }
     if (b.dataset.pscript) { try { localStorage.setItem("sherScript", b.dataset.pscript); } catch { /* ignore */ } sherList(P); if (P.listen) showSher(P, P.sherI); return; }
     if (b.dataset.pjump) { layer(P, ""); v.currentTime = Number(b.dataset.pjump); P.loopLeft = P.loopN - 1; if (v.paused) playSafe(P); return; }
     if (b.hasAttribute("data-pfs")) return toggleFullscreen(P);
@@ -764,6 +768,15 @@ function sherList(P) {
     <div class="shl">${list.map((x, i) => `<button class="shr ${i === cur ? "on" : ""}" data-pjump="${x.t}"><span class="tm">${fmt(x.t)}</span><span class="tx">${sherHtml(sherText(x, sc) || `Sher ${i + 1}`, sc)}${x.en ? `<small>${esc(x.en).replace(/\n/g, "<br>")}</small>` : ""}</span></button>`).join("")}</div>
   </div></div>`);
   $(".shr.on", P.ov)?.scrollIntoView({ block: "center" });
+}
+
+// "About this episode": the series supplies the content (chapter and year, people, pictures); shown like the shers list.
+async function aboutSheet(P) {
+  layer(P, `<div class="plsheet" role="dialog" aria-label="About this episode"><div class="plbox"><div class="plhead"><span class="eyebrow">About this episode</span><button class="pic plx" data-plclose aria-label="Close">${ICON_X}</button></div><div class="shl pabt"><span class="spin"></span></div></div></div>`);
+  let html = "";
+  try { html = await P.about(P.ep); } catch { html = ""; }
+  const box = $(".pabt", P.ov); if (box) box.innerHTML = html || `<p class="small">Nothing more about this episode yet.</p>`;
+  if (document.body.classList.contains("tv")) $(".pabt button", P.ov)?.focus();
 }
 
 // ---- Voice commands -----------------------------------------------------------------------------------

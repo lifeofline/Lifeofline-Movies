@@ -1,7 +1,7 @@
 // People in Ghalib's life and work, for the "Ghalib's world" page. Built from our episode scripts:
 // eps = [episode number, where the name comes up: g ghazal talk, K letter, Q anecdote, Z chapter opening].
 // Pictures are public-domain period art and photographs of places (not portraits of these people); credits in series/ghalib/people/CREDITS.txt.
-export const PEOPLE_GROUPS = [["family", "Family"], ["court", "Kings, courts & patrons"], ["friends", "Friends, pupils & letters"], ["rivals", "Rivals & poets of his time"], ["masters", "Poets before him"], ["legends", "Legends in his shers"]];
+export const PEOPLE_GROUPS = [["family", "Family & teachers", "घर-परिवार और उस्ताद"], ["court", "Kings, courts & patrons", "बादशाह, दरबार और सरपरस्त"], ["friends", "Friends, pupils & letters", "दोस्त, शागिर्द और ख़त"], ["rivals", "Rivals & poets of his time", "हरीफ़ और उस दौर के शायर"], ["masters", "Poets before him", "उनसे पहले के शायर"], ["legends", "Legends in his shers", "शेरों के किरदार"]];
 export const PEOPLE = [
 {
 "id": "father",
@@ -32,7 +32,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "वालिद",
+"intro_hi": "कई रियासतों में फ़ौजी रहे। ग़ालिब कोई पाँच बरस के थे जब अलवर की एक लड़ाई में मारे गए।",
+"more_hi": "उन्होंने लखनऊ में अवध के नवाब की, और बाद में अलवर के महाराजा की नौकरी की। अलवर के राजगढ़ में दफ़न हुए।"
 },
 {
 "id": "uncle",
@@ -64,7 +67,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "चचा, जिन्होंने पाला",
+"intro_hi": "यतीम बच्चे को आगरे में सहारा दिया। चार बरस बाद गुज़र गए, और उनकी जो पेंशन मिली वही ग़ालिब की उम्र भर की लड़ाई बन गई।",
+"more_hi": "1803 में मराठों की तरफ़ से आगरे के क़िले के क़िलेदार थे, फिर क़िला अंग्रेज़ जनरल लेक को सौंपा और चार सौ सवारों के रिसालदार बने। 1806 में हाथी से गिरकर मरे। उनके घरवालों, ग़ालिब समेत, को नवाब अहमद बख़्श ख़ाँ की रियासत से दस हज़ार सालाना पेंशन मिली, जो जल्द आधी कर दी गई।"
 },
 {
 "id": "umrao",
@@ -100,7 +106,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "बीवी",
+"intro_hi": "1810 में तेरह बरस के ग़ालिब से ब्याही गईं। सात बच्चे हुए, एक भी न बचा। ग़ालिब के एक बरस बाद गुज़रीं और उन्हीं के पास दफ़न हुईं।",
+"more_hi": "लोहारू के नवाब की भतीजी, शादी के वक़्त कोई ग्यारह बरस की। ग़ालिब शादी को उम्रक़ैद कहकर छेड़ते थे, फिर भी साथ उनसठ बरस का रहा। 1857 में घर का क़ीमती सामान हिफ़ाज़त के लिए काले साहब के घर भेजा, और वो लुट गया। 4 फ़रवरी 1870 को इंतक़ाल हुआ।"
 },
 {
 "id": "maroof",
@@ -136,7 +145,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "ससुर",
+"intro_hi": "लोहारू घराने के दिल्ली के रईस, शायर और सूफ़ी मिज़ाज। इसी रिश्ते ने ग़ालिब को आगरे से दिल्ली पहुँचाया।",
+"more_hi": "नवाब अहमद बख़्श ख़ाँ के छोटे भाई। 1826 में गुज़रे, उसी बरस जब ग़ालिब के भाई का दिमाग़ फिर गया।"
 },
 {
 "id": "yusuf_bro",
@@ -165,7 +177,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "छोटा भाई",
+"intro_hi": "जवानी में ही होश खो बैठे और ग़ालिब की देखरेख में रहे। 1857 की उथल-पुथल में गुज़रे।",
+"more_hi": "1799 में पैदा हुए, 1826 के आसपास दिमाग़ी हालत बिगड़ी। ग़ालिब ने लिखा कि 18 अक्टूबर 1857 को बुख़ार से मरे; कुछ लोगों का कहना है कि घर से बाहर निकले तो एक अंग्रेज़ सिपाही ने गोली मार दी।"
 },
 {
 "id": "arif",
@@ -205,7 +220,10 @@ export const PEOPLE = [
 "Zain-ul-Abideen Khan Arif, Rekhta",
 "https://rekhta.org/poets/zain-ul-abideen-khan-arif"
 ]
-]
+],
+"tag_hi": "मुँह-बोला बेटा",
+"intro_hi": "बेगम का भतीजा, जिसे ग़ालिब बेटे की तरह चाहते थे, ख़ुद भी शायर। उसकी जवान मौत पर मरसिया लिखा: “लाज़िम था कि देखो मिरा रस्ता कोई दिन और”।",
+"more_hi": "उमराव बेगम का भतीजा, ग़ालिब के घर बेटा बनकर रहा। उसकी बीवी ज़ैनब 1852 में उससे कुछ महीने पहले गुज़र गई। उसके कुछ शेर रेख़्ता पर मौजूद हैं।"
 },
 {
 "id": "arif_sons",
@@ -232,7 +250,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "पोते, जिन्हें पाला",
+"intro_hi": "आरिफ़ के दो बेटे। बाप के जाने के बाद ग़ालिब ने इन्हें अपने घर में पाला।",
+"more_hi": "बाक़र अली ख़ाँ और हुसैन अली ख़ाँ 1852 के बाद ग़ालिब के घर बड़े हुए। 1860 में इन्हीं के कहने पर ग़ालिब रामपुर से दिल्ली लौट आए।"
 },
 {
 "id": "ahmad_bakhsh",
@@ -260,7 +281,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "पेंशन जिनके हाथ",
+"intro_hi": "लोहारू और फ़ीरोज़पुर झिरका के नवाब, शादी से रिश्तेदार। ख़ानदानी पेंशन उन्हीं के हाथ में थी, और ग़ालिब दशकों उनके बँटवारे से लड़ते रहे।",
+"more_hi": "जून 1806 में चचा की पेंशन घटाकर पाँच हज़ार की और आधी ख़्वाजा हाजी नाम के शख़्स को दे दी। उसी को बहाल कराने के लिए ग़ालिब फ़ीरोज़पुर झिरका, भरतपुर और आख़िर कलकत्ते तक गए। 1826 में गद्दी छोड़ी, 1827 में गुज़रे।"
 },
 {
 "id": "ziauddin",
@@ -300,7 +324,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "रिश्तेदार, जिन्होंने शेर सँभाले",
+"intro_hi": "बेगम के घराने के लोहारू के रईस और आलिम। ग़ालिब जो कहते वो लिख लेते और नक़लें सँभाल कर रखते।",
+"more_hi": "लोहारू के नवाब के छोटे भाई। ग़ालिब के फ़ारसी दीवान (1834–35) की छपाई की देखरेख की, और 1841 के पहले उर्दू दीवान का आख़िरी नोट लिखा।"
 },
 {
 "id": "mother",
@@ -322,7 +349,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "वालिदा",
+"intro_hi": "आगरे के एक खाते-पीते कश्मीरी घराने से। शौहर के बाद बच्चों को आगरे में अपने मायके में पाला।"
 },
 {
 "id": "samad",
@@ -344,7 +373,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "फ़ारसी के उस्ताद",
+"intro_hi": "एक ईरानी मुसाफ़िर, पहले पारसी फिर मुसलमान, जिनके बारे में कहा जाता है कि 1811 में आगरे आए और दो बरस लड़के को फ़ारसी पढ़ाई।"
 },
 {
 "id": "muazzam",
@@ -366,7 +397,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "आगरे के पहले उस्ताद",
+"intro_hi": "आगरे के आलिम, जिनके मकतब में नन्हे असद ने पहले-पहल फ़ारसी पढ़ी।"
 },
 {
 "id": "fakhru",
@@ -393,7 +426,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "वली-अहद",
+"intro_hi": "ज़फ़र के वारिस, जो ग़ालिब को चार सौ सालाना देते थे और उनसे शेर की इस्लाह लेते थे। 1856 में हैज़े से गुज़र गए।"
 },
 {
 "id": "kale",
@@ -428,7 +463,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "जिन्होंने पनाह दी",
+"intro_hi": "एक बुज़ुर्ग (मौलाना नसीरुद्दीन), जिनके घर ग़ालिब 1847 में जेल से छूटकर रहे। 1857 में उमराव बेगम ने घर का क़ीमती सामान वहीं भेजा, और वो लुट गया।"
 },
 {
 "id": "mahmud",
@@ -457,7 +494,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "पड़ोसी और मकान-मालिक",
+"intro_hi": "वो हकीम जिनका मकान बल्लीमारान में ग़ालिब किराये पर रहते थे। 1857 में पटियाला के राजा के सिपाहियों ने हकीमों की गली की हिफ़ाज़त की, और ग़ालिब भी बचे रहे।"
 },
 {
 "id": "syed",
@@ -479,7 +518,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "नए ज़माने वाला दोस्त",
+"intro_hi": "1855 में उन्होंने आईन-ए-अकबरी के अपने एडिशन पर ग़ालिब से तारीफ़ माँगी; ग़ालिब ने नज़्म में कहा कि नए ज़माने को देखो। फिर भी ताल्लुक़ अच्छे रहे, और 1860 में मुरादाबाद में मेज़बानी की।"
 },
 {
 "id": "qateel",
@@ -499,7 +540,9 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "कलकत्ते का झगड़ा",
+"intro_hi": "फ़ारसी के हिंदुस्तानी आलिम। 1828 में कलकत्ते में उनके शागिर्दों ने ग़ालिब की फ़ारसी पर एतराज़ किए; ग़ालिब ने नज़्म में जवाब दिया कि हिंदुस्तान में पैदा हुए लोग फ़ारसी की सनद नहीं।"
 },
 {
 "id": "zafar",
@@ -568,7 +611,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "आख़िरी मुग़ल बादशाह",
+"intro_hi": "दिल्ली के शायर-बादशाह। 1850 में ग़ालिब को शाही मुअर्रिख़ बनाया, और ज़ौक़ के बाद अपना उस्ताद। 1857 के बाद रंगून भेज दिए गए।",
+"more_hi": "1837 में तख़्त पर बैठे। 4 जुलाई 1850 को ग़ालिब को तैमूरी तारीख़ लिखने पर रखा, छह सौ सालाना और तीन ख़िताबों के साथ। 1851–52 में एक सेहरे पर दरबार में ग़ालिब और ज़ौक़ की ठन गई। 1857 के बाद अंग्रेज़ों ने मुक़दमा चलाकर रंगून भेजा, जहाँ 1862 में इंतक़ाल हुआ।"
 },
 {
 "id": "zinat",
@@ -595,7 +641,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "बादशाह की मलिका",
+"intro_hi": "ज़फ़र की चहेती बेगम, और मुग़लिया दौर के आख़िरी बरसों में दरबार की ताक़त।",
+"more_hi": "उन्होंने 1852 में अपने बेटे, वली-अहद जवाँ बख़्त, की शादी का सेहरा लिखवाया: वही सेहरा जिससे ग़ालिब-ज़ौक़ का झगड़ा उठा।"
 },
 {
 "id": "ahsanullah",
@@ -621,7 +670,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "बादशाह के हकीम",
+"intro_hi": "ज़फ़र के शाही हकीम और ख़ास सलाहकार, और लाल क़िले में ग़ालिब का एक सहारा।"
 },
 {
 "id": "wajid",
@@ -646,7 +697,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "अवध के बादशाह",
+"intro_hi": "लखनऊ के बादशाह ग़ालिब को उनके क़सीदों के लिए सालाना इनाम देते थे, 1856 में अवध छिन जाने तक।",
+"more_hi": "1855 में ग़ालिब को नक़द और पेंशन दी। 7 फ़रवरी 1856 को अंग्रेज़ों ने गद्दी से उतारा, अवध हड़प लिया, और रक़म बंद हो गई।"
 },
 {
 "id": "rampur",
@@ -697,7 +751,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "शागिर्द और सरपरस्त",
+"intro_hi": "रामपुर के नवाब और ग़ालिब के शागिर्द। 1857 के बाद हर महीने सौ रुपये भेजते रहे, जिससे आख़िरी बरस कटे।",
+"more_hi": "‘नाज़िम’ तख़ल्लुस से शेर कहते थे, 5 फ़रवरी 1857 को ग़ालिब के शागिर्द बने। जुलाई 1859 से सौ रुपये महीना। ग़ालिब जनवरी 1860 में रामपुर गए। 1857 में दिल्ली की नक़लें लुट गईं तो रामपुर में ग़ालिब का कलाम बचा रहा। 21 अप्रैल 1865 को गुज़रे।"
 },
 {
 "id": "kalbeali",
@@ -724,7 +781,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "वज़ीफ़ा जारी रखा",
+"intro_hi": "यूसुफ़ अली ख़ाँ के बेटे और जानशीन, जिन्होंने माहाना वज़ीफ़ा जारी रखा।",
+"more_hi": "अक्टूबर 1865 में ग़ालिब इनकी ताजपोशी के लिए रामपुर गए, लौटते में मुरादाबाद में बीमार पड़े और जनवरी 1866 में दिल्ली पहुँचे।"
 },
 {
 "id": "majrooh",
@@ -807,7 +867,10 @@ export const PEOPLE = [
 "Meer Mehdi Majrooh, Rekhta",
 "https://www.rekhta.org/poets/meer-mehdi-majrooh/profile"
 ]
-]
+],
+"tag_hi": "शागिर्द, बेटे जैसा",
+"intro_hi": "दिल्ली का नौजवान शायर और ग़ालिब का सबसे ज़्यादा ख़त पाने वाला। उसके नाम के ख़त 1857 के बाद दिल्ली की बर्बादी का बयान हैं।",
+"more_hi": "असल नाम मीर मेहदी हसन, दिल्ली के, मीर हुसैन ‘निगार’ के बेटे। 1857 ने उन्हें पानीपत और अलवर भेज दिया। 15 मई 1903 तक जिए; उनका अपना दीवान 1898 में छपा।"
 },
 {
 "id": "sarfaraz",
@@ -869,7 +932,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "हर ख़त में दुआ",
+"intro_hi": "मजरूह के हलक़े का एक प्यारा नौजवान। ग़ालिब के ख़त अक्सर उसके लिए दुआ और प्यार पर ख़त्म होते हैं।"
 },
 {
 "id": "tafta",
@@ -920,7 +985,10 @@ export const PEOPLE = [
 "Hargopal Tafta, Rekhta",
 "https://rekhta.org/poets/hargopal-tufta"
 ]
-]
+],
+"tag_hi": "सबसे प्यारा शागिर्द",
+"intro_hi": "सिकंदराबाद के हिंदू शायर, जिन्हें ग़ालिब प्यार से “मिर्ज़ा तफ़्ता” कहते थे। दर्जनों ख़तों में उनके शेर सुधारे भी, छेड़ा भी।",
+"more_hi": "1799/1800 में पैदा, 1879 में गुज़रे; सिकंदराबाद के। उनके दीवानों में ‘दीवान-ए-तफ़्ता’ (1857) और ‘दीवान-ए-तिल्मीज़-ए-ग़ालिब’ (1869) हैं, यानी “ग़ालिब के शागिर्द का दीवान”।"
 },
 {
 "id": "umrao_singh",
@@ -942,7 +1010,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "तफ़्ता के रिश्तेदार",
+"intro_hi": "जब उनकी दूसरी बीवी गुज़री, तो ग़ालिब ने तफ़्ता को वो मशहूर बात लिखी: न फंदा टूटता है, न दम निकलता है।"
 },
 {
 "id": "haqir",
@@ -1005,7 +1075,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "आगरे का पुराना यार",
+"intro_hi": "आगरे के दिनों के दोस्त। उनके नाम के ख़तों में मुग़ल दिल्ली के आख़िरी रौशन बरस हैं।"
 },
 {
 "id": "aram",
@@ -1039,7 +1111,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "आगरे का नौजवान चाहने वाला",
+"intro_hi": "आगरे का एक नौजवान जिसने ग़ालिब की उर्दू ग़ज़लें छपवाने को जमा कीं; ग़ालिब उसे “बरख़ुरदार” कहते हैं।"
 },
 {
 "id": "mehr",
@@ -1078,7 +1152,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "आगरे के शायर, दोस्त",
+"intro_hi": "आगरे के शायर और तफ़्ता के दोस्त। उनके नाम ग़ालिब के ख़तों में तसल्ली भी है, मज़ाक़ भी।"
 },
 {
 "id": "suroor",
@@ -1106,7 +1182,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "मारहरे के दोस्त",
+"intro_hi": "मारहरे के एक शरीफ़ जो अक्सर लिखते। उन्हीं को ग़ालिब समझाते हैं कि मुर्दा शेर नहीं कह सकता।"
 },
 {
 "id": "bekhabar",
@@ -1138,7 +1216,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "अंग्रेज़ी दफ़्तर में दोस्त",
+"intro_hi": "लेफ़्टिनेंट गवर्नर के दफ़्तर के बड़े मुंशी, जिन्होंने ग़ालिब की पेंशन की अर्ज़ियों में मदद की।"
 },
 {
 "id": "najaf",
@@ -1166,7 +1246,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "हकीम और प्यारे शागिर्द",
+"intro_hi": "दिल्ली के हकीम, ग़ालिब के क़रीबी। उनके नाम के ख़तों में शादी को उम्रक़ैद कहने वाला मज़ाक़ है।"
 },
 {
 "id": "sayyah",
@@ -1199,7 +1281,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "घुमक्कड़ शागिर्द",
+"intro_hi": "एक शागिर्द जो दूर-दूर घूमता और ख़त लिखता। उसके नाम ख़त ग़ालिब के आख़िरी बरसों तक चलते हैं।",
+"more_hi": "क़ाते-ए-बुरहान के झगड़े में एक पर्चा, ‘लताइफ़-ए-ग़ैबी’ (1864), इनके नाम से छपा; माना जाता है कि वो ख़ुद ग़ालिब का लिखा था।"
 },
 {
 "id": "shafaq",
@@ -1231,7 +1316,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "कालपी के दोस्त",
+"intro_hi": "फ़ारसी के शायर-रईस। उन्हीं को ग़ालिब बताते हैं कि दिल्ली पर पाँच लश्कर टूटे।"
 },
 {
 "id": "husain_mirza",
@@ -1261,7 +1348,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "दोस्त, जो शेर लिख लेते",
+"intro_hi": "दिल्ली के दोस्त जो ज़ियाउद्दीन के साथ ग़ालिब का कहा हुआ लिख लेते। रमज़ान वाले पान के क़िस्से की जगह इन्हीं का घर।"
 },
 {
 "id": "azurda",
@@ -1299,7 +1388,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "क़ाज़ी और दोस्त",
+"intro_hi": "दिल्ली के सदरुस्सुदूर, आलिम और शायर, ग़ालिब के सबसे क़रीबी दोस्तों में। ग़ालिब ने मज़ाक़ किया कि ख़ुदा के दरबार में कोई मुफ़्ती नहीं बैठा।"
 },
 {
 "id": "shefta",
@@ -1334,7 +1425,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "दोस्त और नक़्क़ाद",
+"intro_hi": "शायर, नक़्क़ाद और रईस, जिनकी दाद ग़ालिब के लिए मायने रखती थी। 1857 के बाद क़ैद हुए; ग़ालिब उनके लिए मेरठ दौड़े।",
+"more_hi": "दोस्ती 1832 के आसपास शुरू हुई। 1847 में ग़ालिब जेल गए तो शेफ़्ता अकेले दोस्त थे जो साथ खड़े रहे; 1860 के दशक के क़ाते-ए-बुरहान झगड़े में सिर्फ़ वो और हाली ग़ालिब के साथ थे।"
 },
 {
 "id": "razi",
@@ -1358,7 +1452,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "आम न खाने वाले दोस्त",
+"intro_hi": "आम वाले क़िस्से के दोस्त, जिन्हें आम पसंद नहीं थे। 1857 के क़त्ल-ए-आम में गोली से मारे गए।"
 },
 {
 "id": "karamat",
@@ -1380,7 +1476,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "पूछा, ये शेर किसका",
+"intro_hi": "उन्हें लिखकर ग़ालिब ने छाँटा कि कौन से शेर सच में उनके हैं और कौन से लखनऊ के शायरों के।"
 },
 {
 "id": "aziz",
@@ -1404,7 +1502,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "दिल्ली से दूर दोस्त",
+"intro_hi": "उनके नाम ग़ालिब का ख़त 1858 की बिना चिराग़ की, सूनी दिल्ली की गलियों में घुमाता है।"
 },
 {
 "id": "baqar",
@@ -1426,7 +1526,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "अख़बार वाले, ज़ौक़ के मुरीद",
+"intro_hi": "‘देहली उर्दू अख़बार’ के एडिटर और ज़ौक़ के अक़ीदतमंद। 1857 में फाँसी दी गई।"
 },
 {
 "id": "zauq",
@@ -1463,7 +1565,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "शाही हरीफ़",
+"intro_hi": "मलिकुश्शुअरा और ज़फ़र के उस्ताद। अपने दौर में ग़ालिब से ज़्यादा मशहूर और आसान; ग़ालिब को उनकी जगह ज़ौक़ के जाने के बाद मिली।",
+"more_hi": "दिल्ली के एक ग़रीब सिपाही के घर पैदा हुए, और ज़फ़र को शहज़ादगी के दिनों से पढ़ाया, पहले चार रुपये महीने पर। ज़फ़र ने ‘ख़ाक़ानी-ए-हिंद’ का ख़िताब दिया। अपने वक़्त में वो ज़्यादा मक़बूल थे, रवानी में बढ़कर; ग़ालिब ज़्यादा गहरे सोचने वाले। उनका बहुत कलाम 1857 में खो गया। 16 नवंबर 1854 को गुज़रे; क़ब्र दिल्ली में है।"
 },
 {
 "id": "momin",
@@ -1485,7 +1590,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "जिन्हें ग़ालिब भी मानते",
+"intro_hi": "उस दौर के दिल्ली के तीसरे बड़े शायर। कहते हैं ग़ालिब ने मोमिन के एक शेर के बदले अपना पूरा दीवान देने की बात कही।",
+"more_hi": "कहा जाता है कि 1847 में ग़ालिब जेल गए तो मोमिन ने उनकी रिहाई के लिए अर्ज़ी दी।"
 },
 {
 "id": "nasikh",
@@ -1512,7 +1620,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "लखनऊ के उस्ताद",
+"intro_hi": "लखनऊ के बड़े शायर। ग़ालिब ने एक शेर में उन्हें अदब दिया, और अंदाज़ा लगाया कि उनके नाम से चल रहे कुछ शेर असल में नासिख़ के होंगे।"
 },
 {
 "id": "hali",
@@ -1532,7 +1642,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "शागिर्द और सवानेह-निगार",
+"intro_hi": "ग़ालिब के नौजवान शागिर्द, जिनकी ‘यादगार-ए-ग़ालिब’ (1897) शायर की पहली जीवनी है।",
+"more_hi": "क़ाते-ए-बुरहान के झगड़े में सिर्फ़ वो और शेफ़्ता ग़ालिब के साथ थे। ग़ालिब के बहुत से क़िस्सों का पहला ज़रिया उनकी ‘यादगार-ए-ग़ालिब’ ही है।"
 },
 {
 "id": "mir",
@@ -1568,7 +1681,10 @@ export const PEOPLE = [
 "The tale of Mir and Ghalib, Rekhta",
 "https://rekhta.org/scholar/the-tale-of-mir-and-ghalib-did-mir-really-make-a-prediction-during-ghalib-s-childhood/"
 ]
-]
+],
+"tag_hi": "उनसे पहले के उस्ताद",
+"intro_hi": "1700 के दशक के उर्दू के महान शायर। ग़ालिब: “रेख़्ते के तुम्हीं उस्ताद नहीं हो ‘ग़ालिब’, कहते हैं अगले ज़माने में कोई ‘मीर’ भी था।”",
+"more_hi": "मीर 1810 में गुज़रे, जिस बरस ग़ालिब की शादी हुई। ये क़िस्सा मशहूर है कि मीर ने लड़के के शेर सुनकर बड़ा शायर बनने की पेशीनगोई की, मगर इस पर शक है।"
 },
 {
 "id": "dard",
@@ -1590,7 +1706,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "दिल्ली के सूफ़ी शायर",
+"intro_hi": "दिल्ली के सूफ़ी उस्ताद-शायर। ग़ालिब एक ख़त में उनका शेर लिखते हैं।"
 },
 {
 "id": "bedil",
@@ -1643,7 +1761,10 @@ export const PEOPLE = [
 "Life of Ghalib, Wikipedia",
 "https://en.wikipedia.org/wiki/Life_of_Ghalib"
 ]
-]
+],
+"tag_hi": "जवानी का आदर्श",
+"intro_hi": "दिल्ली के फ़ारसी शायर, जिनकी पेचीदा तस्वीरों ने नौजवान ग़ालिब को गढ़ा। दूसरा अध्याय उन्हीं के साये के नाम है।",
+"more_hi": "साइब तबरेज़ी के साथ बेदिल ही ग़ालिब के शुरुआती दीवानों (1816–1825) के घने अंदाज़ का नमूना थे।"
 },
 {
 "id": "saadi",
@@ -1665,7 +1786,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "फ़ारसी का क्लासिक",
+"intro_hi": "‘बोस्ताँ’ और ‘गुलिस्ताँ’ के लेखक। ग़ालिब पूछते हैं कि शोहरत ने सादी को क्या दिया।"
 },
 {
 "id": "urfi",
@@ -1688,7 +1811,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "फ़ारसी के उस्ताद",
+"intro_hi": "अकबर के दरबार के फ़ारसी शायर, क़सीदों के लिए मशहूर। ग़ालिब शोहरत पर तंज़ में उनका नाम लेते हैं।"
 },
 {
 "id": "zahuri",
@@ -1714,7 +1839,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "फ़ारसी के उस्ताद",
+"intro_hi": "दकन के फ़ारसी शायर। ग़ालिब ख़ुद को उनके मुक़ाबले रखते हैं, और व्याकरण की एक बात में उनका हवाला देते हैं।"
 },
 {
 "id": "nizamuddin",
@@ -1741,7 +1868,10 @@ export const PEOPLE = [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
 "https://franpritchett.com/00ghalib/about/txt_timeline.html"
 ]
-]
+],
+"tag_hi": "जहाँ वो सोए हैं",
+"intro_hi": "दिल्ली के महान सूफ़ी बुज़ुर्ग। ग़ालिब उनकी दरगाह के पास दफ़न हैं, और उमराव बेगम उनके पास।",
+"more_hi": "15 फ़रवरी 1869 को ग़ालिब निज़ामुद्दीन में लोहारू ख़ानदान के क़ब्रिस्तान में दफ़न हुए। आज का मक़बरा 1955 में बना।"
 },
 {
 "id": "majnun",
@@ -1835,7 +1965,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "इश्क़ का जुनून",
+"intro_hi": "क़ैस लैला के इश्क़ में दीवाना होकर सहरा में भटका। ग़ालिब के यहाँ वो उस आशिक़ का नमूना है जो दुनिया से नाता तोड़ ले।"
 },
 {
 "id": "farhad",
@@ -1909,7 +2041,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "पहाड़ काटने वाला",
+"intro_hi": "फ़रहाद ने शीरीं के लिए पहाड़ काटा और उसके मरने के झूठ पर जान दे दी। ग़ालिब उसे कोहकन कहकर छेड़ते हैं।"
 },
 {
 "id": "khizr",
@@ -1953,7 +2087,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "हमेशा का रहनुमा",
+"intro_hi": "अमर रहनुमा ख़िज़्र, जो सिकंदर को आब-ए-हयात तक ले गए। ग़ालिब पूछते हैं, अनंत उम्र का क्या फ़ायदा।"
 },
 {
 "id": "yusuf",
@@ -2007,7 +2143,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "हुस्न ख़ुद",
+"intro_hi": "यूसुफ़, इतने हसीन कि बेचे गए, क़ैद हुए; और ज़ुलेख़ा जो उन पर फ़िदा थी। ग़ालिब ने अपने भाई के नाम पर भी इससे खेल किया।"
 },
 {
 "id": "jamshed",
@@ -2031,7 +2169,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "दुनिया दिखाने वाला प्याला",
+"intro_hi": "ईरान का बादशाह जिसका जाम पूरी दुनिया दिखाता था। ग़ालिब को मिट्टी का प्याला और शराब ज़्यादा प्यारी।"
 },
 {
 "id": "isa",
@@ -2067,7 +2207,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "साँस जो शिफ़ा दे",
+"intro_hi": "उनकी साँस मुर्दे जिला देती थी। ग़ालिब के लिए महबूब के होंठ मसीहा हैं, और फिर भी शिफ़ा नहीं देते।"
 },
 {
 "id": "musa",
@@ -2095,7 +2237,9 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "पहाड़ पर बिजली",
+"intro_hi": "मूसा ने ख़ुदा को देखना चाहा और तूर का पहाड़ जल गया। ग़ालिब चाहते हैं कि बिजली उन पर गिरती।"
 },
 {
 "id": "adam",
@@ -2115,6 +2259,8 @@ export const PEOPLE = [
 ]
 ],
 "more": "",
-"src": []
+"src": [],
+"tag_hi": "जन्नत से निकाले गए",
+"intro_hi": "“निकलना ख़ुल्द से आदम का सुनते आए हैं लेकिन, बहुत बे-आबरू होकर तेरे कूचे से हम निकले।”"
 }
 ];

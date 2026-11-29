@@ -55,7 +55,7 @@ const store = {
 const S = {
   user: null, profile: null, premium: false, sub: null, billing: DEMO ? "test" : "", admin: false,
   titles: [], progress: {}, list: [], ads: [],
-  lang: store.get("lang", "All"), kids: store.get("kids", null), tv: store.get("tv", isTV()), heroI: 0, ready: false,
+  lang: store.get("lang", "All"), rlang: store.get("rlang", "en"), kids: store.get("kids", null), tv: store.get("tv", isTV()), heroI: 0, ready: false,
   after: null, // where to go after signing in
 };
 // The concept-film showcase (posters + animated teasers) is off for viewers: the site now leads with Ghalib Zinda Hai.
@@ -185,6 +185,32 @@ async function fillGhalibEps() {
     <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div>`;
   host.hidden = false;
 }
+// Ghalib's world: one section nav shared by the series page, life story, people and pictures.
+const worldNav = (on) => `<nav class="stabs" aria-label="Ghalib Zinda Hai">${[["chapters", `#t/${GHALIB_HERO}`, tr("Chapters", "अध्याय")], ["life", "#life", tr("Life story", "जीवन कथा")], ["people", "#people", tr("People", "लोग")], ["pictures", "#pictures", tr("Pictures", "तस्वीरें")]].map(([k, h, l]) => `<a href="${h}" class="${on === k ? "on" : ""}" data-nav${on === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}${langSwitch()}</nav>`;
+// Reading language for the Ghalib pages (English or Hindi), remembered on this device.
+const tr = (en, hi) => (S.rlang === "hi" && hi ? hi : en);
+const pf = (p, k) => (S.rlang === "hi" && p[k + "_hi"]) || p[k];
+const langSwitch = () => `<span class="rlang" role="group" aria-label="Reading language"><button class="${S.rlang !== "hi" ? "on" : ""}" data-rlang="en" data-nav>EN</button><button class="${S.rlang === "hi" ? "on" : ""}" data-rlang="hi" data-nav>हिं</button></span>`;
+// Episode number → the people who come up in it.
+let PEP = null;
+const peopleIn = (n) => { if (!PEP) { PEP = new Map(); for (const p of PEOPLE) for (const [m] of p.eps) { const k = Number(m); if (!PEP.has(k)) PEP.set(k, []); PEP.get(k).push(p); } } return PEP.get(Number(n)) || []; };
+const faces = (n, max = 4) => { const ps = peopleIn(n); if (!ps.length) return "";
+  return `<span class="efaces" aria-label="People in this episode: ${esc(ps.map((p) => p.name).join(", "))}">${ps.slice(0, max).map((p) => `<i style="background-image:url('${esc(p.img)}')" title="${esc(p.name)}"></i>`).join("")}${ps.length > max ? `<em>+${ps.length - max}</em>` : ""}</span>`; };
+// "About this episode" in the player: chapter and year, what's in it, the people and the pictures.
+async function aboutEpisode(ep) {
+  if (!ep) return "";
+  const [L, Pc] = await Promise.all([import("./ghalib-life.js"), import("./ghalib-pictures.js")]);
+  const x = L.EPISODE_TIMES.find((y) => Number(y.n) === Number(ep.n)); const t = byId(GHALIB_HERO);
+  const m = x ? chapterMeta(t, x.ch) || {} : {};
+  const ps = peopleIn(ep.n), pics = Pc.PICTURES.filter((q) => q.eps.includes(Number(ep.n)));
+  const go = (h, l) => `<button class="btn ghost sm" data-pnav="${esc(h)}">${l}</button>`;
+  return `<div class="abt">
+    ${x ? `<p class="abtch"><span class="eyebrow">${tr("Chapter", "अध्याय")} ${esc(x.ch)}${x.y ? ` · ${esc(x.y)}` : ""}</span><b>${esc(m.dev || "")}</b> ${esc(m.en || "")}</p>` : ""}
+    ${x ? x.items.map((i) => i.k === "g" ? (i.t ? `<p class="abti">${tr("Ghazal", "ग़ज़ल")} · “${esc(i.t)}”</p>` : "") : `<p class="abti"><b>${i.k === "K" ? `${tr("Letter", "ख़त")}${i.to ? " · " + esc(i.to) : ""}` : tr("Story", "क़िस्सा")}: ${esc(i.t)}</b><br>${esc(i.s || "")}</p>`).join("") : ""}
+    ${ps.length ? `<h4>${tr("People in this episode", "इस एपिसोड के लोग")}</h4><div class="abtppl">${ps.map((p) => `<button class="abtp" data-pnav="#people/${esc(p.id)}"><i style="background-image:url('${esc(p.img)}')"></i><span><b>${esc(p.name)}</b><small>${esc(pf(p, "tag"))}</small></span></button>`).join("")}</div>` : ""}
+    ${pics.length ? `<h4>${tr("Pictures in this episode", "इस एपिसोड की तस्वीरें")}</h4><div class="abtpics">${pics.map((q) => `<figure><img src="series/ghalib/pics/${esc(q.id)}.jpg" alt="" loading="lazy"><figcaption>${esc(q.t)}</figcaption></figure>`).join("")}</div>` : ""}
+    <div class="row">${x ? go(`#t/${GHALIB_HERO}/c${x.ch}`, tr(`Read chapter ${x.ch}`, `अध्याय ${x.ch} पढ़ें`)) + go(`#life/${x.ch}`, tr("Life story", "जीवन कथा")) : ""}${go("#pictures", tr("All pictures", "सारी तस्वीरें"))}</div></div>`;
+}
 // "Ghalib's world": the people in his life and in his verse, each linked to the episodes where they come up.
 const KIND = { g: "ghazal", K: "letter", Q: "story", Z: "chapter opening" };
 const shortName = (p) => (p.name.match(/‘(.+)’/) || [])[1] || p.name.replace(/^(Nawab|Munshi|Hakim|Maulvi|Mufti|Mirza|Khwaja|Chaudhri|Shaikh) /, "");
@@ -193,37 +219,59 @@ function peopleRail() {
   const list = top.map((id) => PEOPLE.find((p) => p.id === id)).filter(Boolean);
   return `<section class="rail"><div class="rail-h"><h2>Ghalib's world · people in his life</h2><a href="#people" data-nav>See all ${PEOPLE.length}</a></div>
     <div class="rowwrap"><button class="rarr l" data-scroll="-1" aria-label="Scroll left" tabindex="-1">‹</button>
-    <div class="track ppl">${list.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav aria-label="${esc(p.name)}, ${esc(p.tag)}"><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(p.tag)}</small></a>`).join("")}
+    <div class="track ppl">${list.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav aria-label="${esc(p.name)}, ${esc(p.tag)}"><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(pf(p, "tag"))}</small></a>`).join("")}
     <a class="pface more" href="#people" data-nav><span class="pimg">→</span><b>Everyone</b><small>${PEOPLE.length} people</small></a></div>
     <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div></section>`;
 }
 async function vPeople(sel) {
-  const eps = await episodesOf(GHALIB_HERO).catch(() => []);
-  const byN = new Map(eps.map((e) => [Number(e.n), e]));
+  if (sel) return vPerson(sel);
   const g = S.pgroup || "all";
-  const shown = PEOPLE.filter((p) => g === "all" || p.g === g || (sel && p.id === sel));
-  const name = (id) => PEOPLE.find((p) => p.id === id)?.name.replace(/ ‘.*’$/, "") || id;
-  const card = (p) => {
-    const cs = chapOf(p, byN).sort((a, b) => a - b);
-    const chips = p.eps.map(([n, k]) => { const e = byN.get(Number(n));
-      return e ? `<button class="epchip k${k}" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav title="Episode ${n}${e.name ? ": " + esc(e.name) : ""} · ${KIND[k]}">Ep ${n}<small>${KIND[k]}</small></button>` : ""; }).join("");
-    return `<article class="gwcard${p.id === sel ? " sel" : ""}" id="p-${esc(p.id)}">
-      <div class="pcimg" style="background-image:url('${esc(p.img)}')"><span class="ptag">${esc(p.tag)}</span><small class="pcap">Picture: ${esc(p.pic)}</small></div>
-      <div class="pcbody"><h3>${esc(p.name)}</h3><p class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</p>
-        <p class="pintro">${esc(p.intro)}</p>
-        ${p.more ? `<p class="pmore">${esc(p.more)}</p>` : ""}
-        ${p.links.length ? `<p class="plinks"><span>Linked with</span>${p.links.map((l) => `<a href="#people/${esc(l)}" data-nav>${esc(name(l))}</a>`).join("")}</p>` : ""}
-        ${cs.length ? `<p class="plinks"><span>In the chapters</span>${cs.map((c) => `<a href="#t/${esc(GHALIB_HERO)}/c${esc(c)}" data-nav>${esc(c)}. ${esc((SERIES_CHAPTERS[GHALIB_HERO]?.[c] || {}).en || "")}</a>`).join("")}</p>` : ""}
-        ${p.src?.length ? `<p class="psrc">Sources: ${p.src.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</p>` : ""}
-        <div class="peps"><span>${p.eps.length ? `Comes up in ${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}` : "Not in an episode yet"}</span>${chips}</div></div></article>`;
-  };
-  return `<section class="ppage">
-    <a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
-    <h1>Ghalib's world</h1>
-    <p class="plead">The people in Ghalib's life and in his verse: family, kings, friends he wrote to, rivals, the poets he looked up to, and the legends in his shers. Tap an episode to hear where they come up. <a href="#life" data-nav>Read his life year by year ›</a> · <a href="#pictures" data-nav>About the pictures in the episodes ›</a></p>
-    <div class="chips" role="group" aria-label="Show">${[["all", "Everyone"], ...PEOPLE_GROUPS].map(([k, l]) => `<button class="chip ${g === k ? "on" : ""}" data-pgroup="${k}" data-nav>${esc(l)}</button>`).join("")}</div>
-    ${PEOPLE_GROUPS.filter(([k]) => shown.some((p) => p.g === k)).map(([k, l]) => `<h2 class="pgh">${esc(l)}</h2><div class="pgrid">${shown.filter((p) => p.g === k).map(card).join("")}</div>`).join("")}
-    <p class="small pnote">Pictures are period paintings, documents and photographs of places from public-domain collections. They are not portraits of the people named.</p>
+  const shown = PEOPLE.filter((p) => g === "all" || p.g === g);
+  const card = (p) => `<a class="gwcard" href="#people/${esc(p.id)}" data-nav id="p-${esc(p.id)}">
+      <span class="pcimg" style="background-image:url('${esc(p.img)}')"><span class="ptag">${esc(pf(p, "tag"))}</span></span>
+      <span class="pcbody"><b class="pname">${esc(p.name)}</b><span class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</span>
+        <span class="pintro">${esc(pf(p, "intro"))}</span>
+        <span class="pcfoot">${p.eps.length ? tr(`${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}`, `${p.eps.length} एपिसोड`) : tr("Not in an episode yet", "अभी किसी एपिसोड में नहीं")} ›</span></span></a>`;
+  return `<section class="ppage">${worldNav("people")}
+    <h1>${tr("Ghalib's world", "ग़ालिब की दुनिया")}</h1>
+    <p class="plead">${tr("The people in Ghalib's life and in his verse: family and teachers, kings, friends he wrote to, rivals, the poets he looked up to, and the legends in his shers. Open anyone to read more and play the episodes where they come up.", "ग़ालिब की ज़िंदगी और शायरी के लोग: घर-परिवार और उस्ताद, बादशाह, दोस्त जिन्हें उन्होंने ख़त लिखे, हरीफ़, वो शायर जिन्हें वो मानते थे, और उनके शेरों के किरदार। किसी पर भी टैप करें, उनके बारे में पढ़ें और वो एपिसोड चलाएँ जिनमें उनका ज़िक्र है।")}</p>
+    <div class="chips" role="group" aria-label="Show">${[["all", tr("Everyone", "सब")], ...PEOPLE_GROUPS.map(([k, l, h]) => [k, tr(l, h)])].map(([k, l]) => `<button class="chip ${g === k ? "on" : ""}" data-pgroup="${k}" data-nav>${esc(l)}</button>`).join("")}</div>
+    ${PEOPLE_GROUPS.filter(([k]) => shown.some((p) => p.g === k)).map(([k, l, h]) => `<h2 class="pgh">${esc(tr(l, h))}</h2><div class="pgrid">${shown.filter((p) => p.g === k).map(card).join("")}</div>`).join("")}
+    <p class="small pnote">${tr("Pictures are period paintings, documents and photographs of places from public-domain collections. They are not portraits of the people named.", "तस्वीरें उस दौर की पेंटिंग, दस्तावेज़ और जगहों की फ़ोटो हैं, सार्वजनिक संग्रहों से। ये उन लोगों के चित्र नहीं हैं।")}</p>
+  </section>`;
+}
+// One person's page: who they were, their place in his life, the people around them, and every episode they come up in.
+async function vPerson(id) {
+  const p = PEOPLE.find((x) => x.id === id); if (!p) return empty("We couldn't find that person.", `<a class="btn ghost" href="#people">Ghalib's world</a>`);
+  const [L, eps] = await Promise.all([import("./ghalib-life.js"), episodesOf(GHALIB_HERO).catch(() => [])]);
+  const byN = new Map(eps.map((e) => [Number(e.n), e])); const T = new Map(L.EPISODE_TIMES.map((x) => [Number(x.n), x]));
+  const cs = chapOf(p, byN).sort((a, b) => a - b);
+  const grp = PEOPLE_GROUPS.find(([k]) => k === p.g) || [];
+  const ms = L.MILESTONES.filter((m) => m.p.includes(p.id));
+  const linked = p.links.map((l) => PEOPLE.find((x) => x.id === l)).filter(Boolean);
+  const also = PEOPLE.filter((x) => x.links.includes(p.id) && !p.links.includes(x.id));
+  const face = (x) => `<a class="pface" href="#people/${esc(x.id)}" data-nav><span class="pimg" style="background-image:url('${esc(x.img)}')"></span><b>${esc(shortName(x))}</b><small>${esc(pf(x, "tag"))}</small></a>`;
+  const KD = { g: tr("ghazal", "ग़ज़ल"), K: tr("letter", "ख़त"), Q: tr("story", "क़िस्सा"), Z: tr("chapter opening", "अध्याय की शुरुआत") };
+  const row = ([n, k]) => { const e = byN.get(Number(n)); if (!e) return ""; const x = T.get(Number(n));
+    return `<button class="prow" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav><span class="prn">Ep ${n}</span><span><b>${esc(e.name || "")}</b><small>${esc(KD[k] || "")}${x?.y ? ` · ${esc(x.y)}` : ""} · ${tr("Chapter", "अध्याय")} ${esc(e.chapter || x?.ch || "")}</small></span><span class="prplay" aria-hidden="true">▶</span></button>`; };
+  const i = PEOPLE.indexOf(p), prev = PEOPLE[i - 1], next = PEOPLE[i + 1];
+  return `<section class="ppage person">${worldNav("people")}
+    <div class="phero"><div class="phimg" style="background-image:url('${esc(p.img)}')"></div>
+      <div class="phbody"><a class="chback" href="#people" data-nav>‹ ${tr("Ghalib's world", "ग़ालिब की दुनिया")}${grp[1] ? " · " + esc(tr(grp[1], grp[2])) : ""}</a>
+        <span class="ptag">${esc(pf(p, "tag"))}</span><h1>${esc(p.name)}</h1><p class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</p>
+        <small class="pcap2">${tr("Picture", "तस्वीर")}: ${esc(p.pic)}</small></div></div>
+    <div class="pcols"><div>
+      <p class="pintro big">${esc(pf(p, "intro"))}</p>
+      ${pf(p, "more") ? `<p class="pmore">${esc(pf(p, "more"))}</p>` : ""}
+      ${ms.length ? `<h3 class="crh">${tr("In his life", "ज़िंदगी में")}</h3><ol class="crtime">${ms.map((m) => `<li><b>${m.y}</b><span>${esc(pf(m, "t"))}</span></li>`).join("")}</ol>` : ""}
+      ${cs.length ? `<p class="plinks"><span>${tr("In the chapters", "इन अध्यायों में")}</span>${cs.map((c) => `<a href="#t/${esc(GHALIB_HERO)}/c${esc(c)}" data-nav>${esc(c)}. ${esc((SERIES_CHAPTERS[GHALIB_HERO]?.[c] || {}).en || "")}</a>`).join("")}</p>` : ""}
+      ${p.src?.length ? `<p class="psrc">${tr("Sources", "स्रोत")}: ${p.src.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</p>` : ""}
+    </div><div>
+      <h3 class="crh">${p.eps.length ? tr(`Comes up in ${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}`, `${p.eps.length} एपिसोड में ज़िक्र`) : tr("Not in an episode yet", "अभी किसी एपिसोड में नहीं")}</h3>
+      <div class="prows">${p.eps.map(row).join("")}</div>
+    </div></div>
+    ${linked.length || also.length ? `<h3 class="crh">${tr("Connected people", "जुड़े हुए लोग")}</h3><div class="track ppl crppl">${[...linked, ...also].map(face).join("")}</div>` : ""}
+    <nav class="chnav">${prev ? `<a class="chmini prev" href="#people/${esc(prev.id)}" data-nav><span class="chmimg" style="background-image:url('${esc(prev.img)}')"></span><span><span class="small">‹ ${tr("Previous", "पिछला")}</span><b>${esc(prev.name)}</b></span></a>` : "<span></span>"}${next ? `<a class="chmini next" href="#people/${esc(next.id)}" data-nav><span class="chmimg" style="background-image:url('${esc(next.img)}')"></span><span><span class="small">${tr("Next", "अगला")} ›</span><b>${esc(next.name)}</b></span></a>` : "<span></span>"}</nav>
   </section>`;
 }
 // Reading for a Ghalib chapter: his own telling (the chapter opening), the year-by-year events, and the people in it.
@@ -236,12 +284,12 @@ async function fillChapterRead() {
   const ms = L.MILESTONES.filter((m) => String(m.ch) === cn);
   const ppl = PEOPLE.filter((p) => chapOf(p, byN).includes(cn));
   const txt = L.CHAPTER_READ[cn] || "";
-  host.innerHTML = `<div class="deps-h"><h2>Read this chapter</h2><a class="small" href="#life/${esc(cn)}" data-nav>Year by year, with every episode ›</a></div>
+  host.innerHTML = `<div class="deps-h"><h2>${tr("Read this chapter", "यह अध्याय पढ़ें")}</h2><a class="small" href="#life/${esc(cn)}" data-nav>${tr("Year by year, with every episode", "साल-दर-साल, हर एपिसोड के साथ")} ›</a></div>
     <div class="crgrid">
-      ${txt ? `<article class="crtell"><span class="eyebrow">In Ghalib's words</span>${txt.split("\n").map((l) => `<p>${esc(l)}</p>`).join("")}</article>` : ""}
-      ${ms.length ? `<ol class="crtime">${ms.map((m) => `<li><b>${m.y}</b><span>${esc(m.t)}</span></li>`).join("")}</ol>` : ""}
+      ${txt ? `<article class="crtell"><span class="eyebrow">${tr("In Ghalib's words", "ग़ालिब की ज़बानी")}</span>${txt.split("\n").map((l) => `<p>${esc(l)}</p>`).join("")}</article>` : ""}
+      ${ms.length ? `<ol class="crtime">${ms.map((m) => `<li><b>${m.y}</b><span>${esc(pf(m, "t"))}</span></li>`).join("")}</ol>` : ""}
     </div>
-    ${ppl.length ? `<h3 class="crh">People in this chapter</h3><div class="track ppl crppl">${ppl.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(p.tag)}</small></a>`).join("")}</div>` : ""}`;
+    ${ppl.length ? `<h3 class="crh">${tr("People in this chapter", "इस अध्याय के लोग")}</h3><div class="track ppl crppl">${ppl.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(pf(p, "tag"))}</small></a>`).join("")}</div>` : ""}`;
 }
 // Ghalib's life year by year: the events, and under each chapter every episode in order with its year and contents.
 async function vLife(only) {
@@ -250,17 +298,19 @@ async function vLife(only) {
   const chs = Object.keys(SERIES_CHAPTERS[GHALIB_HERO] || {});
   const pname = (id) => { const p = PEOPLE.find((x) => x.id === id); return p ? `<a href="#people/${esc(id)}" data-nav>${esc(shortName(p))}</a>` : ""; };
   const epLine = (x) => { const e = byN.get(x.n); if (!e) return "";
-    return `<li class="lfep"><button class="epchip" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav>Ep ${x.n}<small>${esc(x.y || "")}</small></button>
+    return `<li class="lfep${x.n === hereN ? " here" : ""}"${x.n === hereN ? ' id="lfhere"' : ""}>${x.n === hereN ? `<span class="lfyou">${tr("You are here", "आप यहाँ हैं")}</span>` : ""}<button class="epchip" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav>Ep ${x.n}<small>${esc(x.y || "")}</small></button>
       <div><b>${esc(x.name || e.name || "")}</b>${x.items.map((i) => i.k === "g" ? (i.t ? `<p>Ghazal · ${esc(i.t)}</p>` : "") : `<p><span class="lfk">${i.k === "K" ? `Letter${i.to ? " to " + esc(i.to) : ""}` : "Story"}</span> ${esc(i.t)}. ${esc(i.s || "")}</p>`).join("")}</div></li>`; };
   const block = (cn) => { const m = chapterMeta(t, cn) || {};
-    const mine = L.EPISODE_TIMES.filter((x) => String(x.ch) === cn);
+    const mine = L.EPISODE_TIMES.filter((x) => String(x.ch) === cn); const isHere = hereCh === cn;
     return `<section class="lfch" id="life-${esc(cn)}"><div class="lfhead" style="${m.img ? `background-image:url('${esc(m.img)}')` : ""}"><span class="eyebrow">Chapter ${esc(cn)}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</span><h2>${esc(m.dev || "")}</h2><p>${esc(m.en || "")}</p></div>
-      <ol class="crtime">${L.MILESTONES.filter((x) => String(x.ch) === cn).map((x) => `<li><b>${x.y}</b><span>${esc(x.t)}${x.p.length ? `<small class="lfp">${x.p.map(pname).join("")}</small>` : ""}</span></li>`).join("")}</ol>
-      <details class="lfeps"${only === cn ? " open" : ""}><summary data-nav>All ${mine.length} episodes of this chapter, in order</summary><ol>${mine.map(epLine).join("")}</ol></details>
-      <a class="small" href="#t/${esc(GHALIB_HERO)}/c${esc(cn)}" data-nav>Open chapter ${esc(cn)} ›</a></section>`; };
-  return `<section class="ppage lfpage"><a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
-    <h1>Ghalib's life, year by year</h1>
-    <p class="plead">From Agra in 1797 to Delhi in 1869: the events of his life, and every episode placed where it belongs, with the ghazal, letter or story it holds. <a href="#people" data-nav>Meet the people in his life ›</a> · <a href="#pictures" data-nav>About the pictures ›</a></p>
+      <ol class="crtime">${L.MILESTONES.filter((x) => String(x.ch) === cn).map((x) => `<li><b>${x.y}</b><span>${esc(pf(x, "t"))}${x.p.length ? `<small class="lfp">${x.p.map(pname).join("")}</small>` : ""}</span></li>`).join("")}</ol>
+      <details class="lfeps"${only === cn || (!only && isHere) ? " open" : ""}><summary data-nav>${tr(`All ${mine.length} episodes of this chapter, in order`, `इस अध्याय के सारे ${mine.length} एपिसोड, क्रम से`)}${isHere ? ` · <span class="lfhere">${tr("you are here", "आप यहाँ हैं")}</span>` : ""}</summary><ol>${mine.map(epLine).join("")}</ol></details>
+      <a class="small" href="#t/${esc(GHALIB_HERO)}/c${esc(cn)}" data-nav>${tr(`Open chapter ${cn}`, `अध्याय ${cn} खोलें`)} ›</a></section>`; };
+  const here = S.progress[GHALIB_HERO]; const hereN = here ? Number(here.n || byN.get(Number(here.n))?.n) : 0;
+  const hereCh = hereN ? String(L.EPISODE_TIMES.find((x) => x.n === hereN)?.ch || "") : "";
+  return `<section class="ppage lfpage">${worldNav("life")}
+    <h1>${tr("Ghalib's life, year by year", "ग़ालिब की ज़िंदगी, साल-दर-साल")}</h1>
+    <p class="plead">${tr("From Agra in 1797 to Delhi in 1869: the events of his life, and every episode placed where it belongs, with the ghazal, letter or story it holds.", "1797 के आगरा से 1869 की दिल्ली तक: उनकी ज़िंदगी के वाक़िए, और हर एपिसोड अपनी जगह पर, उसकी ग़ज़ल, ख़त या क़िस्से के साथ।")}${hereN ? ` <a href="#life/${esc(hereCh)}" data-nav>${tr(`You are at episode ${hereN}`, `आप एपिसोड ${hereN} पर हैं`)} ›</a>` : ""}</p>
     <div class="chips" role="group" aria-label="Chapters">${chs.map((cn) => `<a class="chip" href="#life/${esc(cn)}" data-nav>${esc(cn)}. ${esc((chapterMeta(t, cn) || {}).en || "")}</a>`).join("")}</div>
     ${chs.map(block).join("")}</section>`;
 }
@@ -277,12 +327,18 @@ async function vPictures(sel) {
         ${x.eps.length ? `<div class="peps">${x.eps.map((n) => { const e = byN.get(Number(n)); return e ? `<button class="epchip" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav>Ep ${n}</button>` : ""; }).join("")}</div>` : ""}
         <a class="small" href="${esc(x.src)}" target="_blank" rel="noopener">Source: Wikimedia Commons ↗</a></div></article>`;
   const shown = PICTURES.filter((x) => g === "all" || x.grp === g);
-  return `<section class="ppage"><a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
-    <h1>Pictures in the series</h1>
+  return `<section class="ppage">${worldNav("pictures")}
+    <h1>${tr("Pictures in the series", "सीरीज़ की तस्वीरें")}</h1>
     <p class="plead">All ${PICTURES.length} paintings, photographs and documents you see in Ghalib Zinda Hai: what each one is, who made it and when, and why it is there. Pictures of Delhi, Agra, the Red Fort and 1857 are from Ghalib's own time; the miniature paintings behind the shers are older Mughal, Rajput and Persian art, chosen to match the mood of the verse. For letters and stories, the episodes they appear in are listed. (Ghazal episodes pick pictures by the mood of each sher, so they aren't listed per episode.)</p>
     <div class="chips" role="group" aria-label="Show">${[["all", "All"], ...groups.map((x) => [x, x])].map(([k, l]) => `<button class="chip ${g === k ? "on" : ""}" data-picgroup="${esc(k)}" data-nav>${esc(l)}</button>`).join("")}</div>
     ${groups.filter((k) => shown.some((x) => x.grp === k)).map((k) => `<h2 class="pgh">${esc(k)}</h2><div class="gpicgrid">${shown.filter((x) => x.grp === k).map(card).join("")}</div>`).join("")}
   </section>`;
+}
+// Search: people from Ghalib's world whose names match.
+function peopleHits(q) {
+  const k = String(q || "").toLowerCase().trim(); if (k.length < 3) return "";
+  const hits = PEOPLE.filter((p) => `${p.name} ${p.dev} ${p.tag}`.toLowerCase().includes(k)).slice(0, 8);
+  return hits.length ? `<h2 class="rowh">${tr("People in Ghalib's world", "ग़ालिब की दुनिया के लोग")}</h2><div class="track ppl crppl">${hits.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(pf(p, "tag"))}</small></a>`).join("")}</div>` : "";
 }
 // Continue watching: exactly where they stopped, episode number and name, and the time left.
 function contLine(t, p) {
@@ -533,6 +589,7 @@ function vSearch(q = "") {
     <div class="searchrow"><label class="search"><span class="sr">Search titles or shers</span><input id="q" type="search" placeholder="Titles, actors, or any line of a sher" value="${esc(q)}" autocomplete="off" data-nav></label>
     ${canListen() ? `<button class="qmic" id="qmic" type="button" data-qmic aria-label="Say a sher" title="Say a line of a sher" data-nav><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>` : ""}</div>
     ${words.length ? "" : `<p class="qhint">Remember a sher but not the ghazal? Type or say any part of it, in Hindi, Urdu or English letters: <button class="linkish" data-qtry="dil e nadan" data-nav>dil e nadan</button> · <button class="linkish" data-qtry="नींद क्यूँ रात भर नहीं आती" data-nav>नींद क्यूँ रात भर</button> · <button class="linkish" data-qtry="qarz ki peete the" data-nav>qarz ki peete the</button></p>`}
+    <div id="pplhits">${peopleHits(q)}</div>
     <div id="shers" class="sherhits" aria-live="polite"></div>
     <div class="grid" id="hits">${(words.length ? hits : visible().slice(0, 12)).map((t) => tile(t)).join("")}</div>
     ${words.length && !hits.length ? `<div id="qnone">${empty(`No titles or shers match “${esc(q)}”.`)}</div>` : ""}`;
@@ -601,7 +658,7 @@ async function vTitle(id, sub = "") {
     return `<button class="ep" data-play="${esc(t.id)}" data-ep="${esc(e.id)}" data-epid="${esc(e.id)}"${e.chapter ? ` data-ch="${esc(e.chapter)}"` : ""} data-nav aria-label="Episode ${e.n}: ${esc(e.name || "")}">
       <span class="ethumb${e.thumb ? " real" : ""}" style="${art}"><span class="eplay" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>${e.duration ? `<span class="edur">${esc(dur(e.duration))}</span>` : ""}${pct ? `<span class="eprog"><i style="width:${pct}%"></i></span>` : ""}</span>
       <span class="einfo"><span class="etop"><span class="en">${e.n}</span>${badge}</span>
-        <b class="et">${esc(e.name || "Episode " + e.n)}</b>
+        <b class="et">${esc(e.name || "Episode " + e.n)}</b>${t.id === GHALIB_HERO ? faces(e.n) : ""}
         ${meta ? `<span class="emeta">${esc(meta)}</span>` : ""}</span>
       ${e.desc ? `<span class="ed">${esc(e.desc)}</span>` : ""}</button>`;
   };
@@ -628,7 +685,6 @@ async function vTitle(id, sub = "") {
         <button class="dico" data-listtog="${esc(t.id)}" data-nav><span aria-hidden="true">${S.list.includes(t.id) ? "✓" : "＋"}</span>${S.list.includes(t.id) ? "In My List" : "My List"}</button>
         <button class="dico" data-share="${esc(t.id)}" data-nav><span aria-hidden="true">↗</span>Share</button>
         ${t.kind !== "movie" && eps.length > 1 ? `<a class="dico" href="#episodes" data-jump="episodes" data-nav><span aria-hidden="true">≡</span>${big ? "Chapters" : "Episodes"}</a>` : ""}
-        ${t.id === GHALIB_HERO ? `<a class="dico" href="#people" data-nav><span aria-hidden="true">👥</span>People</a><a class="dico" href="#life" data-nav><span aria-hidden="true">📜</span>Life story</a><a class="dico" href="#pictures" data-nav><span aria-hidden="true">🖼</span>Pictures</a>` : ""}
       </div>
       ${synopsis ? `<p class="desc clamp" id="dsyn">${esc(synopsis)}</p><button class="linkish dmore" data-more="dsyn" data-nav>More</button>` : ""}
       ${t.synopsis && t.desc && t.desc !== t.synopsis ? `<p class="tagline">“${esc(t.desc)}”</p>` : ""}
@@ -636,7 +692,7 @@ async function vTitle(id, sub = "") {
       ${soon && S.admin ? `<p class="small">Admin: ${concept ? "untick “Concept showcase” and add a release date when this becomes a real production. " : ""}Upload the film in <a href="#admin">Admin</a>, then untick “Coming soon”.</p>` : ""}
     </div>
   </section>
-  ${big ? `<section class="chaps" id="episodes">
+  ${big ? `${t.id === GHALIB_HERO ? worldNav("chapters") : ""}<section class="chaps" id="episodes">
     <div class="deps-h"><h2>Chapters</h2><span class="small">${eps.length} episodes in ${chs.length} chapters · pick one to see its episodes</span></div>
     <div class="chgrid">${chs.map((c) => chapterCard(t, eps, c, chs.length)).join("")}</div>
   </section>` : t.kind !== "movie" && eps.length ? `<section class="deps" id="episodes">
@@ -694,8 +750,9 @@ function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
       <div class="row dact">${playBtn(here || mine[0], here ? `Continue ep ${here.n}` : `Play episode ${mine[0]?.n}`)}</div>
     </div>
   </section>
-  ${t.id === GHALIB_HERO ? `<section class="chread" id="chread" data-ch="${esc(cn)}"></section>` : ""}
-  <section class="deps" id="episodes">
+  ${t.id === GHALIB_HERO ? `<div class="chsw" role="tablist"><button role="tab" class="${S.chtab !== "read" ? "on" : ""}" data-chtab="eps" data-nav>${tr("Episodes", "एपिसोड")} · ${mine.length}</button><button role="tab" class="${S.chtab === "read" ? "on" : ""}" data-chtab="read" data-nav>${tr("Read this chapter", "यह अध्याय पढ़ें")}</button>${langSwitch()}</div>
+  <section class="chread" id="chread" data-ch="${esc(cn)}"${S.chtab === "read" ? "" : " hidden"}></section>` : ""}
+  <section class="deps" id="episodes"${t.id === GHALIB_HERO && S.chtab === "read" ? " hidden" : ""}>
     <div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
     <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>
   </section>
@@ -1014,7 +1071,7 @@ async function play(titleId, epId, trailer = false, listen = false, at = null) {
   if (!epId && !trailer) epId = p?.epId || eps[0]?.id;
   const startAt = at != null ? at : !trailer && p && p.epId === epId && p.pos < (p.dur || 0) - 30 ? p.pos : 0;
   openPlayer({
-    api, title: t, episodes: eps, epId, trailer, startAt, listen, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
+    api, title: t, episodes: eps, epId, trailer, startAt, listen, about: t.id === GHALIB_HERO ? aboutEpisode : undefined, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
     onNeedPlan: () => { location.hash = "#plans"; },
     onNeedSignIn: () => joinSheet("Create a free account to watch this", "This title is rated A (18+), so we need an account with your date of birth first."),
     onNeedAge: () => { location.hash = "#account"; },
@@ -1134,10 +1191,12 @@ function phoneSheet() {
 const pinHash = async (pin) => { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("lm-kids:" + pin)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join(""); };
 
 document.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-pgroup],[data-picgroup],[data-avail],[data-hero],[data-listtog],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
+  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-pgroup],[data-picgroup],[data-rlang],[data-chtab],[data-avail],[data-hero],[data-listtog],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
   if (!el) return;
   if (el.dataset.play) { if (el.tagName === "A") e.preventDefault(); return play(el.dataset.play, el.dataset.ep, false, el.hasAttribute("data-listen")); }
   if (el.dataset.trailer) return play(el.dataset.trailer, null, true);
+  if (el.dataset.rlang) { S.rlang = el.dataset.rlang; store.set("rlang", S.rlang); S.keepScroll = true; return route(); }
+  if (el.dataset.chtab) { S.chtab = el.dataset.chtab; const rd = el.dataset.chtab === "read"; $("#chread").hidden = !rd; $("#episodes").hidden = rd; $$("[data-chtab]").forEach((b) => b.classList.toggle("on", b === el)); return; }
   if (el.dataset.picgroup) { S.picgroup = el.dataset.picgroup; S.keepScroll = true; return route(); }
   if (el.dataset.pgroup) { S.pgroup = el.dataset.pgroup; S.keepScroll = true; return route(); }
   if (el.dataset.lang) { S.lang = el.dataset.lang; store.set("lang", S.lang); S.keepScroll = true; return route(); }
@@ -1305,6 +1364,7 @@ function sherTime(ep, hit) {
 async function fillShers(q) {
   const box = $("#shers"); if (!box) return;
   const qq = String(q || "").trim();
+  { const ph = $("#pplhits"); if (ph) { ph.innerHTML = peopleHits(qq); if (ph.innerHTML) { const nn = $("#qnone"); if (nn) nn.hidden = true; } } }
   if (qq.length < 3) { box.innerHTML = ""; return; }
   const my = (S.sherQ = qq);
   // show "searching" straight away if the answer takes more than a moment (first search loads the sher list)
