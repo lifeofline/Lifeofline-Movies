@@ -4,7 +4,7 @@ They show places, objects and paintings of the period, not portraits of the peop
 father.jpg  The Delhi Gate of Agra Fort, Samuel Bourne, late 1860s
 uncle.jpg  Gateway to the Taj Mahal, Agra aquatint by Thomas Daniell, 1796
 umrao.jpg  Dohleh, the covered litter carrying a bride, Metcalfe album, 1843
-maroof.jpg  Ornate house facade on Chandni Chowk and its inner courtyard, 1858
+maroof.jpg  Chandni Chowk, detail of Mazhar Ali Khans Delhi Panorama, 1846
 yusuf_bro.jpg  Remains of a gateway in Delhi, photograph, 186264
 arif.jpg  A tomb in Delhi, Samuel Bourne, c.1860
 arif_sons.jpg  A colonnade in Delhi, photograph, 186264
@@ -44,8 +44,16 @@ saadi.jpg  Verses in Persian and Chaghatay WDL221
 urfi.jpg  Nastaliq Quatrain, 1098 AH, Signed Abu al-Baqa' al-Musawi
 zahuri.jpg  Page from the Khamsah-yi Navai (The Quintet of Navai) (RCIN 1005032)
 momin.jpg  Muhammad Rizavi Hindi - Calligraphy of Lyrical Quatrains - 2013.348.b - Cleveland Museum of Art
-hali.jpg  The Delhi Institute, Delhi, photograph, c.1860
+hali.jpg  Interior of a building in Delhi, Samuel Bourne, c.1860
 nizamuddin.jpg  Nizamuddin Auliyas tomb, Delhi, Samuel Bourne, c.1860
+mother.jpg  The Taj Mahal, Agra aquatint by Thomas and William Daniell, 1801
+samad.jpg  Ruba'i of Ḥāfiẓ WDL6857
+muazzam.jpg  Spousal Advice WDL6832
+fakhru.jpg  Bahadur Shah II enthroned with Mirza Fakhruddin, Ghulam Ali Khan, 1837
+kale.jpg  Ornate house facade on Chandni Chowk and its inner courtyard, 1858
+mahmud.jpg  View in Chandni Chowk, Delhi, Felice Beato, 1858
+syed.jpg  The Delhi Institute, Delhi, photograph, c.1860
+qateel.jpg  Calcutta from Garden Reach, by Thomas Daniell, c.1810
 majnun.jpg  Yar Muhammad al-Haravi - Majnun Playing with Wild Animals - Walters W609157B - Full Page
 laila.jpg  Amir Khusraw Dihlavi - Laylá Visits Majnun in the Wilderness - Walters W624115A - Full Page
 farhad.jpg  Indian - Embracing Lovers with Sparklers - Walters W870
