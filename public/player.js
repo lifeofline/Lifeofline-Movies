@@ -533,7 +533,12 @@ function wire(P) {
     if (b.hasAttribute("data-ploop")) { P.loopN = P.loopN >= 3 ? 1 : P.loopN + 1; P.loopLeft = P.loopN - 1; b.textContent = loopLabel(P.loopN); b.setAttribute("aria-pressed", P.loopN > 1); return toast(P.loopN > 1 ? `Each sher plays ${P.loopN} times` : "Each sher plays once", 2200); }
     if (b.hasAttribute("data-plist")) return sherList(P);
     if (b.hasAttribute("data-pabout")) return aboutSheet(P);
-    if (b.dataset.pnav) { const to = b.dataset.pnav; closePlayer(); setTimeout(() => { location.hash = to; }, 300); return; }
+    if (b.dataset.pview) return aboutSheet(P, b.dataset.pview);
+    if (b.dataset.pnav) {
+      // Leaving to read more: remember exactly where they were, so the page can offer "Back to the episode".
+      const to = b.dataset.pnav; try { P.onLeave?.({ titleId: P.title.id, epId: P.ep?.id || "", n: P.ep?.n, name: P.ep?.name || "", pos: Math.floor(v.currentTime || 0) }); } catch { /* ignore */ }
+      closePlayer(); setTimeout(() => { location.hash = to; }, 300); return;
+    }
     if (b.dataset.pscript) { try { localStorage.setItem("sherScript", b.dataset.pscript); } catch { /* ignore */ } sherList(P); if (P.listen) showSher(P, P.sherI); return; }
     if (b.dataset.pjump) { layer(P, ""); v.currentTime = Number(b.dataset.pjump); P.loopLeft = P.loopN - 1; if (v.paused) playSafe(P); return; }
     if (b.hasAttribute("data-pfs")) return toggleFullscreen(P);
@@ -771,11 +776,13 @@ function sherList(P) {
 }
 
 // "About this episode": the series supplies the content (chapter and year, people, pictures); shown like the shers list.
-async function aboutSheet(P) {
-  layer(P, `<div class="plsheet" role="dialog" aria-label="About this episode"><div class="plbox"><div class="plhead"><span class="eyebrow">About this episode</span><button class="pic plx" data-plclose aria-label="Close">${ICON_X}</button></div><div class="shl pabt"><span class="spin"></span></div></div></div>`);
+async function aboutSheet(P, view = "main") {
+  if (view !== "main" && $(".pabt", P.ov)) { $(".pabt", P.ov).innerHTML = `<span class="spin"></span>`; }
+  else layer(P, `<div class="plsheet" role="dialog" aria-label="About this episode"><div class="plbox"><div class="plhead"><span class="eyebrow">About this episode</span><button class="pic plx" data-plclose aria-label="Close">${ICON_X}</button></div><div class="shl pabt"><span class="spin"></span></div></div></div>`);
   let html = "";
-  try { html = await P.about(P.ep); } catch { html = ""; }
+  try { html = await P.about(P.ep, view); } catch { html = ""; }
   const box = $(".pabt", P.ov); if (box) box.innerHTML = html || `<p class="small">Nothing more about this episode yet.</p>`;
+  if (box) box.scrollTop = 0;
   if (document.body.classList.contains("tv")) $(".pabt button", P.ov)?.focus();
 }
 

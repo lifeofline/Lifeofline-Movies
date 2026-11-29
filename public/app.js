@@ -55,7 +55,7 @@ const store = {
 const S = {
   user: null, profile: null, premium: false, sub: null, billing: DEMO ? "test" : "", admin: false,
   titles: [], progress: {}, list: [], ads: [],
-  lang: store.get("lang", "All"), rlang: store.get("rlang", "en"), kids: store.get("kids", null), tv: store.get("tv", isTV()), heroI: 0, ready: false,
+  lang: store.get("lang", "All"), rlang: store.get("rlang", "en"), back: ((b) => (b && Date.now() - b.at < 7.2e6 ? b : null))(store.get("backTo", null)), kids: store.get("kids", null), tv: store.get("tv", isTV()), heroI: 0, ready: false,
   after: null, // where to go after signing in
 };
 // The concept-film showcase (posters + animated teasers) is off for viewers: the site now leads with Ghalib Zinda Hai.
@@ -196,20 +196,61 @@ let PEP = null;
 const peopleIn = (n) => { if (!PEP) { PEP = new Map(); for (const p of PEOPLE) for (const [m] of p.eps) { const k = Number(m); if (!PEP.has(k)) PEP.set(k, []); PEP.get(k).push(p); } } return PEP.get(Number(n)) || []; };
 const faces = (n, max = 4) => { const ps = peopleIn(n); if (!ps.length) return "";
   return `<span class="efaces" aria-label="People in this episode: ${esc(ps.map((p) => p.name).join(", "))}">${ps.slice(0, max).map((p) => `<i style="background-image:url('${esc(p.img)}')" title="${esc(p.name)}"></i>`).join("")}${ps.length > max ? `<em>+${ps.length - max}</em>` : ""}</span>`; };
-// "About this episode" in the player: chapter and year, what's in it, the people and the pictures.
-async function aboutEpisode(ep) {
+// "About this episode" in the player. Everything opens inside the same sheet (the episode keeps playing above it),
+// with a short intro and a "Back" to the summary; "Read more" leaves for the full page and offers a way back to the episode.
+async function aboutEpisode(ep, view = "main") {
   if (!ep) return "";
   const [L, Pc] = await Promise.all([import("./ghalib-life.js"), import("./ghalib-pictures.js")]);
   const x = L.EPISODE_TIMES.find((y) => Number(y.n) === Number(ep.n)); const t = byId(GHALIB_HERO);
   const m = x ? chapterMeta(t, x.ch) || {} : {};
   const ps = peopleIn(ep.n), pics = Pc.PICTURES.filter((q) => q.eps.includes(Number(ep.n)));
-  const go = (h, l) => `<button class="btn ghost sm" data-pnav="${esc(h)}">${l}</button>`;
+  const more = (h, l) => `<button class="btn gold sm" data-pnav="${esc(h)}">${l} ›</button>`;
+  const back = `<button class="abtback" data-pview="main">‹ ${tr("Back", "वापस")}</button>`;
+  const leaveNote = `<p class="abtnote">${tr("The full page opens outside the player. A “Back to episode” button there brings you right back to this moment.", "पूरा पेज प्लेयर के बाहर खुलेगा। वहाँ “एपिसोड पर वापस” बटन आपको ठीक इसी पल पर लौटा देगा।")}</p>`;
+  if (view.startsWith("person:")) {
+    const p = PEOPLE.find((q) => q.id === view.slice(7)); if (!p) return back;
+    return `<div class="abt">${back}
+      <div class="abtphero" style="background-image:url('${esc(p.img)}')"></div>
+      <span class="ptag">${esc(pf(p, "tag"))}</span><h3 class="abth">${esc(p.name)}</h3><p class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</p>
+      <p class="abti">${esc(pf(p, "intro"))}</p>
+      <p class="small">${tr(`Comes up in ${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}`, `${p.eps.length} एपिसोड में ज़िक्र`)}</p>
+      <div class="row">${more(`#people/${p.id}`, tr("Read more about them", "इनके बारे में और पढ़ें"))}</div>${leaveNote}</div>`;
+  }
+  if (view === "chapter" && x) {
+    const ms = L.MILESTONES.filter((q) => String(q.ch) === String(x.ch));
+    return `<div class="abt">${back}
+      <div class="abtphero" style="background-image:url('${esc(m.img || "")}')"></div>
+      <span class="eyebrow">${tr("Chapter", "अध्याय")} ${esc(x.ch)}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</span><h3 class="abth dev">${esc(m.dev || "")}</h3><p class="pdev">${esc(m.en || "")}</p>
+      <p class="abti">${esc(m.text || "")}</p>
+      ${ms.length ? `<ol class="crtime sm">${ms.slice(0, 4).map((q) => `<li><b>${q.y}</b><span>${esc(pf(q, "t"))}</span></li>`).join("")}</ol>` : ""}
+      <div class="row">${more(`#t/${GHALIB_HERO}/c${x.ch}`, tr("Read the whole chapter", "पूरा अध्याय पढ़ें"))}</div>${leaveNote}</div>`;
+  }
+  if (view === "life" && x) {
+    const y = x.y0 || 0; const all = L.MILESTONES;
+    let k = all.findIndex((q) => q.y > y); if (k < 0) k = all.length;
+    const near = all.slice(Math.max(0, k - 2), k + 2);
+    return `<div class="abt">${back}
+      <span class="eyebrow">${tr("Where this episode sits in his life", "उनकी ज़िंदगी में ये एपिसोड कहाँ है")}</span>
+      <h3 class="abth">${esc(x.y || "")}</h3>
+      <ol class="crtime sm">${near.map((q) => `<li${q.y <= y && (all[all.indexOf(q) + 1]?.y ?? 9999) > y ? ' class="now"' : ""}><b>${q.y}</b><span>${esc(pf(q, "t"))}</span></li>`).join("")}</ol>
+      <div class="row">${more(`#life/${x.ch}`, tr("Open his whole life story", "पूरी जीवन कथा खोलें"))}</div>${leaveNote}</div>`;
+  }
+  if (view === "pictures") {
+    return `<div class="abt">${back}
+      <span class="eyebrow">${tr("Pictures in this episode", "इस एपिसोड की तस्वीरें")}</span>
+      ${pics.length ? `<div class="abtpl">${pics.map((q) => `<figure><img src="series/ghalib/pics/${esc(q.id)}.jpg" alt="" loading="lazy"><figcaption><b>${esc(q.t)}</b><span>${esc([q.by, q.when].filter(Boolean).join(" · "))}</span><em>${esc(q.why)}</em></figcaption></figure>`).join("")}</div>`
+        : `<p class="abti">${tr("In ghazal episodes the paintings behind each sher are chosen to match its mood: love, longing, wine, the desert of Majnun, the court. They are Mughal, Rajput and Persian paintings, most of them older than Ghalib.", "ग़ज़ल वाले एपिसोड में हर शेर के पीछे की पेंटिंग उसके मूड से चुनी गई है: इश्क़, इंतज़ार, मय, मजनूँ का सहरा, दरबार। ये मुग़ल, राजपूत और फ़ारसी पेंटिंग हैं, ज़्यादातर ग़ालिब से पुरानी।")}</p>`}
+      <div class="row">${more("#pictures", tr("See every picture in the series", "सीरीज़ की सारी तस्वीरें देखें"))}</div>${leaveNote}</div>`;
+  }
   return `<div class="abt">
     ${x ? `<p class="abtch"><span class="eyebrow">${tr("Chapter", "अध्याय")} ${esc(x.ch)}${x.y ? ` · ${esc(x.y)}` : ""}</span><b>${esc(m.dev || "")}</b> ${esc(m.en || "")}</p>` : ""}
     ${x ? x.items.map((i) => i.k === "g" ? (i.t ? `<p class="abti">${tr("Ghazal", "ग़ज़ल")} · “${esc(i.t)}”</p>` : "") : `<p class="abti"><b>${i.k === "K" ? `${tr("Letter", "ख़त")}${i.to ? " · " + esc(i.to) : ""}` : tr("Story", "क़िस्सा")}: ${esc(i.t)}</b><br>${esc(i.s || "")}</p>`).join("") : ""}
-    ${ps.length ? `<h4>${tr("People in this episode", "इस एपिसोड के लोग")}</h4><div class="abtppl">${ps.map((p) => `<button class="abtp" data-pnav="#people/${esc(p.id)}"><i style="background-image:url('${esc(p.img)}')"></i><span><b>${esc(p.name)}</b><small>${esc(pf(p, "tag"))}</small></span></button>`).join("")}</div>` : ""}
-    ${pics.length ? `<h4>${tr("Pictures in this episode", "इस एपिसोड की तस्वीरें")}</h4><div class="abtpics">${pics.map((q) => `<figure><img src="series/ghalib/pics/${esc(q.id)}.jpg" alt="" loading="lazy"><figcaption>${esc(q.t)}</figcaption></figure>`).join("")}</div>` : ""}
-    <div class="row">${x ? go(`#t/${GHALIB_HERO}/c${x.ch}`, tr(`Read chapter ${x.ch}`, `अध्याय ${x.ch} पढ़ें`)) + go(`#life/${x.ch}`, tr("Life story", "जीवन कथा")) : ""}${go("#pictures", tr("All pictures", "सारी तस्वीरें"))}</div></div>`;
+    ${ps.length ? `<h4>${tr("People in this episode", "इस एपिसोड के लोग")}</h4><div class="abtppl">${ps.map((p) => `<button class="abtp" data-pview="person:${esc(p.id)}"><i style="background-image:url('${esc(p.img)}')"></i><span><b>${esc(p.name)}</b><small>${esc(pf(p, "tag"))}</small></span><em aria-hidden="true">›</em></button>`).join("")}</div>` : ""}
+    <h4>${tr("Know more", "और जानें")}</h4>
+    <div class="abtmore">
+      ${x ? `<button data-pview="chapter"><b>${tr("This chapter", "यह अध्याय")}</b><small>${esc(m.en || "")}</small></button><button data-pview="life"><b>${tr("In his life", "उनकी ज़िंदगी में")}</b><small>${esc(x.y || "")}</small></button>` : ""}
+      <button data-pview="pictures"><b>${tr("Pictures", "तस्वीरें")}</b><small>${pics.length ? tr(`${pics.length} in this episode`, `इस एपिसोड में ${pics.length}`) : tr("How they're chosen", "कैसे चुनी गईं")}</small></button>
+    </div></div>`;
 }
 // "Ghalib's world": the people in his life and in his verse, each linked to the episodes where they come up.
 const KIND = { g: "ghazal", K: "letter", Q: "story", Z: "chapter opening" };
@@ -334,6 +375,19 @@ async function vPictures(sel) {
     ${groups.filter((k) => shown.some((x) => x.grp === k)).map((k) => `<h2 class="pgh">${esc(k)}</h2><div class="gpicgrid">${shown.filter((x) => x.grp === k).map(card).join("")}</div>`).join("")}
   </section>`;
 }
+// After "Read more" from the player: a button on every page that goes back to the same moment of the episode.
+function backPill(r) {
+  $("#backpill")?.remove();
+  const b = S.back; if (!b || Date.now() - b.at > 7.2e6 || r === "admin") return;
+  const mm = Math.floor((b.pos || 0) / 60), ss = String((b.pos || 0) % 60).padStart(2, "0");
+  const el = document.createElement("div"); el.id = "backpill"; el.className = "backpill";
+  el.innerHTML = `<button class="bpgo" data-backgo data-nav><span aria-hidden="true">▶</span><span><b>${tr("Back to episode", "एपिसोड पर वापस")} ${esc(b.n || "")}</b><small>${tr("from", "यहाँ से")} ${mm}:${ss}${b.name ? " · " + esc(b.name) : ""}</small></span></button><button class="bpx" data-backx aria-label="${tr("Dismiss", "हटाएँ")}" data-nav>×</button>`;
+  document.body.append(el);
+}
+document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-backx]")) { S.back = null; store.set("backTo", null); $("#backpill")?.remove(); return; }
+  if (e.target.closest("[data-backgo]")) { const b = S.back; S.back = null; store.set("backTo", null); $("#backpill")?.remove(); if (b) play(b.titleId, b.epId, false, false, b.pos || 0); }
+});
 // Search: people from Ghalib's world whose names match.
 function peopleHits(q) {
   const k = String(q || "").toLowerCase().trim(); if (k.length < 3) return "";
@@ -1022,6 +1076,7 @@ async function route() {
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
   if (r === "t") fillThumbs(arg);
   if (r === "signin" && S.tv && !S.user) tvPair(); else tvPairStop();
+  backPill(r);
   mountFlips(); fillContNames(); if (tab === "home") fillGhalibEps();
   if (r === "search") { const q = $("#q"); q.focus(); q.setSelectionRange(q.value.length, q.value.length); loadSherIndex().catch(() => {}); fillShers(S.q || ""); }
 }
@@ -1071,7 +1126,7 @@ async function play(titleId, epId, trailer = false, listen = false, at = null) {
   if (!epId && !trailer) epId = p?.epId || eps[0]?.id;
   const startAt = at != null ? at : !trailer && p && p.epId === epId && p.pos < (p.dur || 0) - 30 ? p.pos : 0;
   openPlayer({
-    api, title: t, episodes: eps, epId, trailer, startAt, listen, about: t.id === GHALIB_HERO ? aboutEpisode : undefined, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
+    api, title: t, episodes: eps, epId, trailer, startAt, listen, about: t.id === GHALIB_HERO ? aboutEpisode : undefined, onLeave: (r) => { S.back = { ...r, at: Date.now() }; store.set("backTo", S.back); }, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
     onNeedPlan: () => { location.hash = "#plans"; },
     onNeedSignIn: () => joinSheet("Create a free account to watch this", "This title is rated A (18+), so we need an account with your date of birth first."),
     onNeedAge: () => { location.hash = "#account"; },

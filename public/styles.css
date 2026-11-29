@@ -1014,3 +1014,39 @@ a.gwcard:hover, a.gwcard:focus-visible { border-color: var(--gold); transform: t
   .pmid .pic.big svg { width: 24px; height: 24px; } .pmid .pic.huge svg { width: 30px; height: 30px; }
 }
 @container (max-width: 380px) { .pctl.pbtns .pbtn { padding: 6px 8px; font-size: 12px; } .pctl.pbtns .pside { gap: 4px; } }
+/* About sheet: sub-views */
+.abtback { align-self: flex-start; background: none; border: 1px solid var(--line); color: var(--gold); font-weight: 700; font-size: 14px; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+.abtback:focus-visible, .abtback:hover { border-color: var(--gold); outline: none; }
+.abtphero { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: var(--ink-3) center / cover no-repeat; }
+.abt .ptag { position: static; align-self: flex-start; }
+.abth { margin: 0; font-family: var(--f-display); font-size: 20px; line-height: 1.25; color: #fff; }
+.abth.dev { font-family: "Tiro Devanagari Hindi", var(--f-display); font-weight: 400; font-size: 24px; }
+.abt .pdev { margin: -6px 0 0; font-size: 16px; }
+.abtnote { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+.crtime.sm { gap: 10px; }
+.crtime.sm span { font-size: 14px; }
+.crtime li.now span { color: #fff; font-weight: 600; }
+.crtime li.now::before { box-shadow: 0 0 0 3px var(--ink), 0 0 0 6px rgba(233,162,26,.35); }
+.abtp em { margin-left: auto; font-style: normal; color: var(--gold); font-size: 18px; }
+.abtmore { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.abtmore button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; background: rgba(255,255,255,.06); border: 1px solid var(--line); color: #fff; border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+.abtmore button:hover, .abtmore button:focus-visible { border-color: var(--gold); outline: none; }
+.abtmore b { font-size: 14px; }
+.abtmore small { color: var(--muted); font-size: 12px; line-height: 1.3; }
+.abtpl { display: flex; flex-direction: column; gap: 10px; }
+.abtpl figure { margin: 0; display: flex; gap: 10px; }
+.abtpl img { flex: none; width: 96px; height: 72px; object-fit: cover; border-radius: 8px; }
+.abtpl figcaption { display: flex; flex-direction: column; gap: 2px; font-size: 13px; line-height: 1.35; }
+.abtpl figcaption span { color: var(--muted); font-size: 12px; }
+.abtpl figcaption em { color: var(--gold); font-style: normal; font-size: 12px; }
+/* Back to the episode */
+.backpill { position: fixed; z-index: 60; left: 12px; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); display: flex; align-items: stretch; background: var(--gold); color: var(--gold-ink, #2a1d00); border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.5); max-width: calc(100vw - 96px); }
+@media (min-width: 761px) { .backpill { bottom: 24px; left: 24px; } }
+.backpill button { background: none; border: 0; color: inherit; cursor: pointer; }
+.bpgo { display: flex; align-items: center; gap: 10px; padding: 9px 6px 9px 16px; text-align: left; min-width: 0; }
+.bpgo > span:first-child { font-size: 16px; }
+.bpgo > span:last-child { display: flex; flex-direction: column; min-width: 0; }
+.bpgo b { font-size: 14px; }
+.bpgo small { font-size: 12px; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bpx { padding: 0 14px 0 8px; font-size: 20px; font-weight: 700; }
+body.playing .backpill { display: none; }
