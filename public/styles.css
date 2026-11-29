@@ -834,3 +834,5 @@ html { overflow-x: clip; }
 body.tv .pov button:focus, body.tv .pov .pbar:focus { outline: 3px solid var(--gold); outline-offset: 3px; transform: scale(1.08); box-shadow: 0 0 0 6px rgba(255,210,63,.25); }
 /* TV: keep the episode arrows at the left so they never sit over the logo at the top right of the picture */
 body.tv .pepnav { margin-left: 0; margin-right: 0; order: 20; flex-basis: 100%; justify-content: flex-start; padding-left: 4px; }
+/* Top bar keeps only the "Ep N" picker; first / previous / next / last live in the bottom bar */
+.pepnav .epn { display: none !important; }
