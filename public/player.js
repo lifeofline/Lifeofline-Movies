@@ -91,7 +91,14 @@ export async function openPlayer(opts) {
       <div class="plyr" id="plyr"></div>
       <div class="pslow" role="status"><span class="spin" aria-hidden="true"></span>Slow connection · still loading, it will start by itself<button class="btn sm ghost" data-pretry>Retry</button></div>
       <div class="pvst" id="pvst" hidden aria-live="polite"><i></i><span id="pvtx">Say “phir se”, “agla” or “ruko”</span></div>
-      <div class="ptop"><button class="pic" data-pclose aria-label="Close">${ICON_X}</button><div class="pttl"><span class="pt2"><b id="pname">${esc(title.title)}</b><span class="psubrow"><small id="psub" hidden></small><span class="rating" id="prate">${esc(title.rating || "U")}</span></span></span></div></div>
+      <div class="ptop"><button class="pic" data-pclose aria-label="Close">${ICON_X}</button><div class="pttl"><span class="pt2"><b id="pname">${esc(title.title)}</b><span class="psubrow"><small id="psub" hidden></small><span class="rating" id="prate">${esc(title.rating || "U")}</span></span></span></div>
+        <div class="pepnav" id="pepnav" hidden role="group" aria-label="Go to episode">
+          <button class="pic epn" data-pfirst aria-label="First episode">«</button>
+          <button class="pic epn" data-pprev aria-label="Previous episode">‹</button>
+          <button class="pepsel" data-peplist id="pepsel" aria-haspopup="dialog" aria-label="Choose any episode">Ep 1</button>
+          <button class="pic epn" data-pnext aria-label="Next episode">›</button>
+          <button class="pic epn" data-plast aria-label="Last episode">»</button>
+        </div></div>
       <div class="pbot" id="pbot">
         <div class="pctl">
           <span class="ptime" id="ptime">0:00</span>
@@ -105,11 +112,13 @@ export async function openPlayer(opts) {
           ${opts.trailer || !listen ? "" : `<button class="pbtn pmode" data-pmode aria-label="${listen ? "Watch the video" : "Listen with the screen off"}">${listen ? ICON_TV + "<span>Watch</span>" : ICON_HEAD + "<span>Listen</span><small>screen can be off</small>"}</button>`}
           </span>
           <div class="pmid" id="pmid" role="group" aria-label="Playback">
+            <button class="pic ep epf" data-pfirst id="pfirstb" hidden aria-label="First episode"><span aria-hidden="true">«</span></button>
             <button class="pic ep" data-pprev id="pprev" hidden aria-label="Previous episode">${ICON_PREV}<span>Previous</span></button>
             <button class="pic big" data-seek="-10" aria-label="Back 10 seconds">${ICON_BACK}</button>
             <button class="pic huge" data-pp aria-label="Play or pause" id="ppb"></button>
             <button class="pic big" data-seek="10" aria-label="Forward 10 seconds">${ICON_FWD}</button>
             <button class="pic ep" data-pnext id="pnext" hidden aria-label="Next episode">${ICON_NEXT}<span>Next</span></button>
+            <button class="pic ep epf" data-plast id="plastb" hidden aria-label="Last episode"><span aria-hidden="true">»</span></button>
           </div>
           <span class="pside r">
           <button class="pbtn pmorebtn" data-pmore id="pmoreb" aria-expanded="false" aria-controls="pmenu" aria-label="More options">⋯<span class="pl"> More</span></button>
@@ -186,6 +195,16 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
   $("#ploop", P.ov).textContent = loopLabel(P.loopN); $("#ploop", P.ov).setAttribute("aria-pressed", P.loopN > 1);
   showSher(P, -1);
   const nx = nextEp(P); $("#pnext", P.ov).hidden = !nx; $("#pprev", P.ov).hidden = !prevEp(P); $("#pauto", P.ov).hidden = !(P.episodes?.length > 1) || trailer;
+  // Episode navigator: first / prev / pick-any / next / last, shown at the top and in the bottom controls.
+  { const multi = (P.episodes?.length > 1) && !trailer;
+    const idx = multi ? P.episodes.findIndex((e) => e.id === P.ep?.id) : -1;
+    const nav = $("#pepnav", P.ov); if (nav) nav.hidden = !multi;
+    const sel = $("#pepsel", P.ov); if (sel) sel.textContent = P.ep ? `Ep ${P.ep.n}` : "";
+    const fb = $("#pfirstb", P.ov), lb = $("#plastb", P.ov);
+    if (fb) fb.hidden = !multi; if (lb) lb.hidden = !multi;
+    P.ov.querySelectorAll("[data-pfirst]").forEach((b) => { b.disabled = idx <= 0; });
+    P.ov.querySelectorAll("[data-plast]").forEach((b) => { b.disabled = idx < 0 || idx >= P.episodes.length - 1; });
+  }
   if (P.listen) { const le = $("#lep", P.ov); if (le) le.textContent = P.title.kind === "movie" ? "" : `Episode ${r.n}${r.name && !/^Episode \d+$/.test(r.name) ? " · " + r.name : ""}`; }
   if ("mediaSession" in navigator && window.MediaMetadata) {
     const epLine = !trailer && P.title.kind !== "movie" ? `Ep ${r.n}${r.name && !/^Episode \d+$/.test(r.name) ? ": " + r.name : ""}` : "";
@@ -495,6 +514,10 @@ function wire(P) {
     if (b.dataset.seek) return skip(Number(b.dataset.seek));
     if (b.hasAttribute("data-pnext")) return goNext(P, nextEp(P));
     if (b.hasAttribute("data-pprev")) return goNext(P, prevEp(P));
+    if (b.hasAttribute("data-pfirst")) { const e = P.episodes?.[0]; return e && e.id !== P.ep?.id && goNext(P, e); }
+    if (b.hasAttribute("data-plast")) { const e = P.episodes?.[P.episodes.length - 1]; return e && e.id !== P.ep?.id && goNext(P, e); }
+    if (b.hasAttribute("data-peplist")) return episodeList(P);
+    if (b.dataset.pgoep) { const e = (P.episodes || []).find((x) => x.id === b.dataset.pgoep); layer(P, ""); return e && e.id !== P.ep?.id && goNext(P, e); }
     if (b.hasAttribute("data-pgo")) { clearInterval(P.countT); return goNext(P, nextEp(P)); }
     if (b.hasAttribute("data-plclose")) return layer(P, "");
     if (b.hasAttribute("data-pstay")) { clearInterval(P.countT); return layer(P, `<div class="pcard"><span class="eyebrow">Autoplay stopped</span><div class="row"><button class="btn gold" data-pgo>Play the next episode</button><button class="btn ghost" data-pclose>Close</button></div></div>`); }
@@ -686,6 +709,18 @@ function showSher(P, i) {
   const sc = scriptOf(P); if (sc === "ur") loadUrduFont();
   box.innerHTML = `<p>${sherHtml(sherText(sh, sc), sc)}</p>${sh.en ? `<small>${esc(sh.en).replace(/\n/g, "<br>")}</small>` : ""}<span class="lsn">Sher ${i + 1} of ${P.shers.length}</span>`;
 }
+// A jump-to-any-episode sheet: every episode listed, the current one highlighted.
+function episodeList(P) {
+  const eps = P.episodes || [], curId = P.ep?.id;
+  if (eps.length < 2) return;
+  layer(P, `<div class="plsheet" role="dialog" aria-label="All episodes"><div class="plbox">
+    <div class="plhead"><span class="eyebrow">All episodes · ${eps.length}</span>
+      <button class="pic plx" data-plclose aria-label="Close the list">${ICON_X}</button></div>
+    <div class="shl">${eps.map((e) => `<button class="shr epl ${e.id === curId ? "on" : ""}" data-pgoep="${esc(e.id)}"><span class="tm">${esc(String(e.n))}</span><span class="tx">${esc(e.name || ("Episode " + e.n))}</span></button>`).join("")}</div>
+  </div></div>`);
+  $(".shr.on", P.ov)?.scrollIntoView({ block: "center" });
+}
+
 function sherList(P) {
   const parts = !P.shers.length && P.parts.length, list = parts ? P.parts : P.shers;
   const cur = sherIndex(list, P.video.currentTime);

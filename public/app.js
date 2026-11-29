@@ -158,6 +158,27 @@ async function fillContNames() {
     el.removeAttribute("data-contname");
   }
 }
+// Home row of every Ghalib Zinda Hai episode, so a viewer can jump straight to any chapter.
+async function fillGhalibEps() {
+  const host = $("#ghEpsRail"); if (!host) return;
+  const t = byId(GHALIB_HERO); if (!t) { host.hidden = true; return; }
+  const eps = await episodesOf(GHALIB_HERO); if (!host.isConnected) return;
+  if (!eps.length) { host.hidden = true; return; }
+  const poster = t.poster ? `url('${String(t.poster).replace(/'/g, "%27")}')` : "";
+  const prog = S.progress[GHALIB_HERO];
+  const card = (e) => {
+    const bg = e.thumb ? `url('${String(e.thumb).replace(/'/g, "%27")}')` : poster;
+    const here = prog && String(prog.n) === String(e.n);
+    return `<a class="tile" href="#t/${esc(GHALIB_HERO)}" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav aria-label="Ghalib Zinda Hai episode ${esc(String(e.n))}${e.name ? ": " + esc(e.name) : ""}">
+      <div class="poster tall" style="${bg ? `background-image:${bg}` : ""}"><span class="tag r">Ep ${esc(String(e.n))}</span>${here ? `<span class="tag">Resume</span>` : ""}</div>
+      <div class="cap"><b>Ep ${esc(String(e.n))}</b><span>${esc(e.name || "")}</span></div></a>`;
+  };
+  host.innerHTML = `<div class="rail-h"><h2>Ghalib Zinda Hai · All episodes</h2><span>${eps.length} episodes · tap any to play</span></div>
+    <div class="rowwrap"><button class="rarr l" data-scroll="-1" aria-label="Scroll left" tabindex="-1">‹</button>
+    <div class="track tall">${eps.map(card).join("")}</div>
+    <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div>`;
+  host.hidden = false;
+}
 // Continue watching: exactly where they stopped, episode number and name, and the time left.
 function contLine(t, p) {
   const name = String(p.name || "").trim();
@@ -224,6 +245,7 @@ function vHome() {
     ${chips()}
     ${S.premium ? "" : rail("Watch free now", R.filter(freeNow), { sub: "No plan needed · short ad breaks" })}
     ${rail("Continue watching", cont, { cont: true })}
+    <section class="rail" id="ghEpsRail" hidden></section>
     ${rail("New on Lifeofline", newest.slice(0, 12))}
     ${many ? "" : rail("Series · demo", demos, { sub: "Fictional animated story cards · free, no ads" })}
     ${top10(ready)}
@@ -776,7 +798,7 @@ async function route() {
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
   if (r === "t") fillThumbs(arg);
-  mountFlips(); fillContNames();
+  mountFlips(); fillContNames(); if (tab === "home") fillGhalibEps();
   if (r === "search") { const q = $("#q"); q.focus(); q.setSelectionRange(q.value.length, q.value.length); loadSherIndex().catch(() => {}); fillShers(S.q || ""); }
 }
 window.addEventListener("hashchange", () => { if (history.state?.player) return; route(); });
