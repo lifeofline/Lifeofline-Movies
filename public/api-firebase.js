@@ -25,7 +25,7 @@ const friendly = (e) => {
     "auth/invalid-phone-number": "Check the mobile number.", "auth/missing-phone-number": "Enter your mobile number.",
     "auth/invalid-verification-code": "That OTP isn't right. Check the SMS and try again.", "auth/code-expired": "That OTP has expired. Tap Resend OTP.",
     "auth/quota-exceeded": "We can't send more OTPs right now. Try again later or use email.", "auth/captcha-check-failed": "The security check failed. Close this and try again.",
-    "auth/operation-not-allowed": "This sign-in option isn't switched on yet. Use email or Google for now.",
+    "auth/operation-not-allowed": "This sign-in option isn't switched on yet. Sign in with email for now.",
     "auth/account-exists-with-different-credential": "You already have an account with this email. Sign in with Google or email, then you can use it here.",
     "auth/unauthorized-domain": "Sign-in isn't set up for this address yet.",
   };
