@@ -675,7 +675,7 @@ function nextSher(P) {
 // Follows the sher being recited (Listen mode shows it under the poster) and loops it when "🔁 ×2 / ×3" is on.
 function sherTick(P) {
   const v = P.video, now = v.currentTime, i = sherIndex(P.shers, now);
-  if (i !== P.sherI) { P.sherI = i; P.loopLeft = P.loopN - 1; showSher(P, i); }
+  if (i !== P.sherI) { P.sherI = i; P.loopLeft = P.loopN - 1; showSher(P, i); highlightSherList(P, i); }
   if (i < 0 || P.loopLeft <= 0) return;
   const sh = P.shers[i], nx = P.shers[i + 1];
   const end = sh.e ? sh.e + 0.3 : nx ? nx.t - 0.6 : (v.duration || 0) - 0.5;
@@ -701,6 +701,13 @@ const sherText = (x, sc) => (sc === "ur" && x.ur) || (sc === "ro" && x.ro) || x.
 const hasScript = (list, sc) => sc === "hi" || list.some((x) => (sc === "ur" ? x.ur : x.ro));
 const scriptOf = (P) => { const sc = sherScript(); return hasScript(P.shers, sc) ? sc : "hi"; };
 const sherHtml = (t, sc) => `<span class="${sc === "ur" ? "ur" : ""}" ${sc === "ur" ? 'dir="rtl" lang="ur"' : ""}>${esc(t).replace(/\n/g, "<br>")}</span>`;
+// Keep the open "Shers in this ghazal" list in step with the recited sher, and scroll it into view.
+function highlightSherList(P, i) {
+  const items = P.ov.querySelectorAll('.plsheet .shr[data-pjump]');
+  if (!items.length) return;
+  items.forEach((el, k) => el.classList.toggle("on", k === i));
+  if (i >= 0 && items[i]) items[i].scrollIntoView({ block: "nearest" });
+}
 function showSher(P, i) {
   const box = $("#lsher", P.ov); if (!box) return;
   const sh = i >= 0 ? P.shers[i] : null;
