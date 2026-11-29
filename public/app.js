@@ -13,6 +13,7 @@ import { searchShers, soundKey, listenOnce, canListen, loadIndex as loadSherInde
 import { createHelp } from "./help-widget.js";
 import { initInstall, installCard, markEngaged, STORE_APP } from "./install.js";
 import { chapterMeta, SERIES_CHAPTERS } from "./chapters.js";
+import { PEOPLE, PEOPLE_GROUPS } from "./people.js";
 
 const DEMO = String(firebaseConfig.apiKey || "").startsWith("PASTE");
 // Sign-in pages served from movies.lifeofline.com itself (Render forwards /__/auth to Firebase), so Google sign-in
@@ -158,26 +159,68 @@ async function fillContNames() {
     el.removeAttribute("data-contname");
   }
 }
-// Home row of every Ghalib Zinda Hai episode, so a viewer can jump straight to any chapter.
+// Ghalib Zinda Hai's 7 chapters as poster tiles. When Continue watching has only one or two titles, the chapters
+// fill the rest of that row (so it isn't half empty); otherwise they get a row of their own.
+const chapTile = (id, n, m, count, total) => `<a class="tile chtile" href="#t/${esc(id)}/c${esc(n)}" data-nav aria-label="Chapter ${esc(n)} of ${total}: ${esc(m.en || "")}${count ? `, ${count} episodes` : ""}">
+    <div class="poster tall" style="${m.img ? `background-image:url('${esc(m.img)}')` : ""}"><span class="chtn">${esc(n)}</span>
+      <span class="chtov"><small>Chapter ${esc(n)}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</small><b>${esc(m.dev || "")}</b></span></div>
+    <div class="cap"><b>${esc(m.en || `Chapter ${n}`)}</b><span>${count ? `${count} episodes` : "Ghalib Zinda Hai"}</span></div></a>`;
 async function fillGhalibEps() {
   const host = $("#ghEpsRail"); if (!host) return;
-  const t = byId(GHALIB_HERO); if (!t) { host.hidden = true; return; }
-  const eps = await episodesOf(GHALIB_HERO); if (!host.isConnected) return;
-  if (!eps.length) { host.hidden = true; return; }
-  const poster = t.poster ? `url('${String(t.poster).replace(/'/g, "%27")}')` : "";
-  const prog = S.progress[GHALIB_HERO];
-  const card = (e) => {
-    const bg = e.thumb ? `url('${String(e.thumb).replace(/'/g, "%27")}')` : poster;
-    const here = prog && String(prog.n) === String(e.n);
-    return `<a class="tile" href="#t/${esc(GHALIB_HERO)}" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav aria-label="Ghalib Zinda Hai episode ${esc(String(e.n))}${e.name ? ": " + esc(e.name) : ""}">
-      <div class="poster tall" style="${bg ? `background-image:${bg}` : ""}"><span class="tag r">Ep ${esc(String(e.n))}</span>${here ? `<span class="tag">Resume</span>` : ""}</div>
-      <div class="cap"><b>Ep ${esc(String(e.n))}</b><span>${esc(e.name || "")}</span></div></a>`;
-  };
-  host.innerHTML = `<div class="rail-h"><h2>Ghalib Zinda Hai · All episodes</h2><span>${eps.length} episodes · tap any to play</span></div>
+  const t = byId(GHALIB_HERO); const chs = SERIES_CHAPTERS[GHALIB_HERO];
+  if (!t || !chs) { host.hidden = true; return; }
+  const eps = await episodesOf(GHALIB_HERO).catch(() => []); if (!host.isConnected) return;
+  const ns = Object.keys(chs).sort((a, b) => a - b);
+  const count = (n) => eps.filter((e) => String(e.chapter) === String(n)).length;
+  const tiles = ns.map((n) => chapTile(GHALIB_HERO, n, chapterMeta(t, n) || {}, count(n), ns.length)).join("");
+  const cont = $("#contTrack");
+  if (cont && cont.children.length < 3) {
+    cont.insertAdjacentHTML("beforeend", `<div class="chsep" aria-hidden="true"><span>Ghalib Zinda Hai</span><b>${ns.length} chapters of his life</b></div>${tiles}`);
+    cont.closest(".rail").querySelector(".rail-h span").textContent = "Pick up where you left off, or start any chapter";
+    host.hidden = true; return;
+  }
+  host.innerHTML = `<div class="rail-h"><h2>Ghalib Zinda Hai · ${ns.length} chapters of his life</h2><a href="#t/${esc(GHALIB_HERO)}" data-nav>All episodes</a></div>
     <div class="rowwrap"><button class="rarr l" data-scroll="-1" aria-label="Scroll left" tabindex="-1">‹</button>
-    <div class="track tall">${eps.map(card).join("")}</div>
+    <div class="track tall">${tiles}</div>
     <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div>`;
   host.hidden = false;
+}
+// "Ghalib's world": the people in his life and in his verse, each linked to the episodes where they come up.
+const KIND = { g: "ghazal", K: "letter", Q: "story", Z: "chapter opening" };
+const shortName = (p) => (p.name.match(/‘(.+)’/) || [])[1] || p.name.replace(/^(Nawab|Munshi|Hakim|Maulvi|Mufti|Mirza|Khwaja|Chaudhri|Shaikh) /, "");
+function peopleRail() {
+  const top = ["zafar", "zauq", "umrao", "tafta", "majrooh", "rampur", "bedil", "mir", "azurda", "shefta", "haqir", "arif", "momin", "majnun", "farhad", "khizr"];
+  const list = top.map((id) => PEOPLE.find((p) => p.id === id)).filter(Boolean);
+  return `<section class="rail"><div class="rail-h"><h2>Ghalib's world · people in his life</h2><a href="#people" data-nav>See all ${PEOPLE.length}</a></div>
+    <div class="rowwrap"><button class="rarr l" data-scroll="-1" aria-label="Scroll left" tabindex="-1">‹</button>
+    <div class="track ppl">${list.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav aria-label="${esc(p.name)}, ${esc(p.tag)}"><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(p.tag)}</small></a>`).join("")}
+    <a class="pface more" href="#people" data-nav><span class="pimg">→</span><b>Everyone</b><small>${PEOPLE.length} people</small></a></div>
+    <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div></section>`;
+}
+async function vPeople(sel) {
+  const eps = await episodesOf(GHALIB_HERO).catch(() => []);
+  const byN = new Map(eps.map((e) => [Number(e.n), e]));
+  const g = S.pgroup || "all";
+  const shown = PEOPLE.filter((p) => g === "all" || p.g === g || (sel && p.id === sel));
+  const name = (id) => PEOPLE.find((p) => p.id === id)?.name.replace(/ ‘.*’$/, "") || id;
+  const card = (p) => {
+    const chips = p.eps.map(([n, k]) => { const e = byN.get(Number(n));
+      return e ? `<button class="epchip k${k}" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav title="Episode ${n}${e.name ? ": " + esc(e.name) : ""} · ${KIND[k]}">Ep ${n}<small>${KIND[k]}</small></button>` : ""; }).join("");
+    return `<article class="gwcard${p.id === sel ? " sel" : ""}" id="p-${esc(p.id)}">
+      <div class="pcimg" style="background-image:url('${esc(p.img)}')"><span class="ptag">${esc(p.tag)}</span><small class="pcap">Picture: ${esc(p.pic)}</small></div>
+      <div class="pcbody"><h3>${esc(p.name)}</h3><p class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</p>
+        <p class="pintro">${esc(p.intro)}</p>
+        ${p.links.length ? `<p class="plinks"><span>Linked with</span>${p.links.map((l) => `<a href="#people/${esc(l)}" data-nav>${esc(name(l))}</a>`).join("")}</p>` : ""}
+        <div class="peps"><span>${p.eps.length ? `Comes up in ${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}` : "Not in an episode yet"}</span>${chips}</div></div></article>`;
+  };
+  return `<section class="ppage">
+    <a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
+    <h1>Ghalib's world</h1>
+    <p class="plead">The people in Ghalib's life and in his verse: family, kings, friends he wrote to, rivals, the poets he looked up to, and the legends in his shers. Tap an episode to hear where they come up.</p>
+    <div class="chips" role="group" aria-label="Show">${[["all", "Everyone"], ...PEOPLE_GROUPS].map(([k, l]) => `<button class="chip ${g === k ? "on" : ""}" data-pgroup="${k}" data-nav>${esc(l)}</button>`).join("")}</div>
+    ${PEOPLE_GROUPS.filter(([k]) => shown.some((p) => p.g === k)).map(([k, l]) => `<h2 class="pgh">${esc(l)}</h2><div class="pgrid">${shown.filter((p) => p.g === k).map(card).join("")}</div>`).join("")}
+    <p class="small pnote">Pictures are period paintings, documents and photographs of places from public-domain collections. They are not portraits of the people named.</p>
+  </section>`;
 }
 // Continue watching: exactly where they stopped, episode number and name, and the time left.
 function contLine(t, p) {
@@ -190,7 +233,7 @@ function rail(title, items, { shape = "tall", sub = "", more = "", cont = false 
   if (!items.length) return "";
   return `<section class="rail"><div class="rail-h"><h2>${title}</h2>${more ? `<a href="${more}" data-nav>See all</a>` : `<span>${sub}</span>`}</div>
     <div class="rowwrap"><button class="rarr l" data-scroll="-1" aria-label="Scroll left" tabindex="-1">‹</button>
-    <div class="track ${shape}">${items.map((t) => tile(t, shape, cont)).join("")}</div>
+    <div class="track ${shape}"${cont ? ' id="contTrack"' : ""}>${items.map((t) => tile(t, shape, cont)).join("")}</div>
     <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div></section>`;
 }
 // Ten picks with big rank numbers, like a streaming "Top 10" row (an editorial list, set by the order in Admin).
@@ -246,6 +289,7 @@ function vHome() {
     ${S.premium ? "" : rail("Watch free now", R.filter(freeNow), { sub: "No plan needed · short ad breaks" })}
     ${rail("Continue watching", cont, { cont: true })}
     <section class="rail" id="ghEpsRail" hidden></section>
+    ${byId(GHALIB_HERO) ? peopleRail() : ""}
     ${rail("New on Lifeofline", newest.slice(0, 12))}
     ${many ? "" : rail("Series · demo", demos, { sub: "Fictional animated story cards · free, no ads" })}
     ${top10(ready)}
@@ -522,6 +566,7 @@ async function vTitle(id, sub = "") {
         <button class="dico" data-listtog="${esc(t.id)}" data-nav><span aria-hidden="true">${S.list.includes(t.id) ? "✓" : "＋"}</span>${S.list.includes(t.id) ? "In My List" : "My List"}</button>
         <button class="dico" data-share="${esc(t.id)}" data-nav><span aria-hidden="true">↗</span>Share</button>
         ${t.kind !== "movie" && eps.length > 1 ? `<a class="dico" href="#episodes" data-jump="episodes" data-nav><span aria-hidden="true">≡</span>${big ? "Chapters" : "Episodes"}</a>` : ""}
+        ${t.id === GHALIB_HERO ? `<a class="dico" href="#people" data-nav><span aria-hidden="true">👥</span>People</a>` : ""}
       </div>
       ${synopsis ? `<p class="desc clamp" id="dsyn">${esc(synopsis)}</p><button class="linkish dmore" data-more="dsyn" data-nav>More</button>` : ""}
       ${t.synopsis && t.desc && t.desc !== t.synopsis ? `<p class="tagline">“${esc(t.desc)}”</p>` : ""}
@@ -824,6 +869,7 @@ async function route() {
   else if (r === "reels") html = vReels();
   else if (r === "movies" || r === "series") html = vGrid(r);
   else if (r === "search") html = vSearch(S.q || "");
+  else if (r === "people") { html = await vPeople(arg); tab = ""; }
   else if (r === "plans") html = vPlans();
   else if (r === "pitch") { html = vPitch(); tab = "pitch"; }
   else if (r === "account") html = vAccount();
@@ -847,6 +893,7 @@ async function route() {
   clearTimeout(peekT);
   if (!S.keepScroll) window.scrollTo(0, 0);
   S.keepScroll = false;
+  if (r === "people" && arg) { const c = document.getElementById("p-" + arg); if (c) setTimeout(() => { c.scrollIntoView({ block: "center" }); if (S.tv) c.querySelector("[data-nav]")?.focus({ preventScroll: true }); }, 60); }
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
   if (r === "t") fillThumbs(arg);
@@ -1020,10 +1067,11 @@ function phoneSheet() {
 const pinHash = async (pin) => { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("lm-kids:" + pin)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join(""); };
 
 document.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-avail],[data-hero],[data-listtog],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
+  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-pgroup],[data-avail],[data-hero],[data-listtog],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
   if (!el) return;
   if (el.dataset.play) { if (el.tagName === "A") e.preventDefault(); return play(el.dataset.play, el.dataset.ep, false, el.hasAttribute("data-listen")); }
   if (el.dataset.trailer) return play(el.dataset.trailer, null, true);
+  if (el.dataset.pgroup) { S.pgroup = el.dataset.pgroup; S.keepScroll = true; return route(); }
   if (el.dataset.lang) { S.lang = el.dataset.lang; store.set("lang", S.lang); S.keepScroll = true; return route(); }
   if (el.dataset.avail) { S.avail = el.dataset.avail; S.keepScroll = true; return route(); }
   if (el.dataset.listtog) {
