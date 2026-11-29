@@ -882,3 +882,31 @@ body.tv .pepnav { margin-left: 0; margin-right: 0; order: 20; flex-basis: 100%; 
 .epchip:hover, .epchip:focus-visible { border-color: var(--gold); background: rgba(233,162,26,.12); }
 .pnote { margin: 28px 0 10px; }
 body.tv .gwcard:focus-within { border-color: var(--gold); }
+/* Chapter reading and the year-by-year life page */
+.chread { margin-top: 30px; }
+.crgrid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+@media (max-width: 860px) { .crgrid { grid-template-columns: 1fr; } }
+.crtell { background: var(--ink-2); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+.crtell p { font-family: "Tiro Devanagari Hindi", var(--f-display); font-size: 19px; line-height: 1.75; color: #f1ebfa; margin: 0 0 8px; }
+.crtime { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px solid color-mix(in srgb, var(--gold) 55%, transparent); display: flex; flex-direction: column; gap: 14px; }
+.crtime li { position: relative; display: flex; flex-direction: column; gap: 2px; }
+.crtime li::before { content: ""; position: absolute; left: -23px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--ink); }
+.crtime b { font-family: var(--f-mono); color: var(--gold); font-size: 14px; }
+.crtime span { font-size: 15.5px; line-height: 1.5; color: #e7e1f2; }
+.lfp { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.lfp a { font-size: 12.5px; color: var(--gold); text-decoration: none; border: 1px solid var(--line); padding: 2px 9px; border-radius: 999px; }
+.crh { font-family: var(--f-display); font-size: 19px; margin: 24px 0 8px; }
+.crppl { grid-auto-columns: 112px; }
+.lfch { margin: 34px 0 10px; display: flex; flex-direction: column; gap: 16px; scroll-margin-top: calc(var(--toph, 58px) + 10px); }
+.lfhead { position: relative; border-radius: 16px; overflow: hidden; padding: 60px 20px 16px; background: var(--ink-3) center 35% / cover no-repeat; }
+.lfhead::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,15,28,.15), rgba(20,15,28,.92)); }
+.lfhead > * { position: relative; }
+.lfhead h2 { font-family: "Tiro Devanagari Hindi", var(--f-display); font-weight: 400; font-size: 30px; margin: 2px 0 0; color: #fff; }
+.lfhead p { margin: 0; color: #f6e2bd; font-family: var(--f-display); font-weight: 700; font-size: 18px; }
+.lfeps summary { cursor: pointer; font-weight: 700; color: var(--gold); padding: 8px 0; }
+.lfeps ol { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.lfep { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; background: var(--ink-2); border: 1px solid var(--line); }
+.lfep .epchip { flex: none; }
+.lfep b { font-size: 15px; }
+.lfep p { margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #d9d2e6; }
+.lfk { color: var(--gold); font-weight: 700; }

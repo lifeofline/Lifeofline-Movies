@@ -204,6 +204,7 @@ async function vPeople(sel) {
   const shown = PEOPLE.filter((p) => g === "all" || p.g === g || (sel && p.id === sel));
   const name = (id) => PEOPLE.find((p) => p.id === id)?.name.replace(/ ‘.*’$/, "") || id;
   const card = (p) => {
+    const cs = chapOf(p, byN).sort((a, b) => a - b);
     const chips = p.eps.map(([n, k]) => { const e = byN.get(Number(n));
       return e ? `<button class="epchip k${k}" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav title="Episode ${n}${e.name ? ": " + esc(e.name) : ""} · ${KIND[k]}">Ep ${n}<small>${KIND[k]}</small></button>` : ""; }).join("");
     return `<article class="gwcard${p.id === sel ? " sel" : ""}" id="p-${esc(p.id)}">
@@ -211,16 +212,55 @@ async function vPeople(sel) {
       <div class="pcbody"><h3>${esc(p.name)}</h3><p class="pdev">${esc(p.dev)}${p.yrs ? ` <span>· ${esc(p.yrs)}</span>` : ""}</p>
         <p class="pintro">${esc(p.intro)}</p>
         ${p.links.length ? `<p class="plinks"><span>Linked with</span>${p.links.map((l) => `<a href="#people/${esc(l)}" data-nav>${esc(name(l))}</a>`).join("")}</p>` : ""}
+        ${cs.length ? `<p class="plinks"><span>In the chapters</span>${cs.map((c) => `<a href="#t/${esc(GHALIB_HERO)}/c${esc(c)}" data-nav>${esc(c)}. ${esc((SERIES_CHAPTERS[GHALIB_HERO]?.[c] || {}).en || "")}</a>`).join("")}</p>` : ""}
         <div class="peps"><span>${p.eps.length ? `Comes up in ${p.eps.length} episode${p.eps.length === 1 ? "" : "s"}` : "Not in an episode yet"}</span>${chips}</div></div></article>`;
   };
   return `<section class="ppage">
     <a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
     <h1>Ghalib's world</h1>
-    <p class="plead">The people in Ghalib's life and in his verse: family, kings, friends he wrote to, rivals, the poets he looked up to, and the legends in his shers. Tap an episode to hear where they come up.</p>
+    <p class="plead">The people in Ghalib's life and in his verse: family, kings, friends he wrote to, rivals, the poets he looked up to, and the legends in his shers. Tap an episode to hear where they come up. <a href="#life" data-nav>Read his life year by year ›</a></p>
     <div class="chips" role="group" aria-label="Show">${[["all", "Everyone"], ...PEOPLE_GROUPS].map(([k, l]) => `<button class="chip ${g === k ? "on" : ""}" data-pgroup="${k}" data-nav>${esc(l)}</button>`).join("")}</div>
     ${PEOPLE_GROUPS.filter(([k]) => shown.some((p) => p.g === k)).map(([k, l]) => `<h2 class="pgh">${esc(l)}</h2><div class="pgrid">${shown.filter((p) => p.g === k).map(card).join("")}</div>`).join("")}
     <p class="small pnote">Pictures are period paintings, documents and photographs of places from public-domain collections. They are not portraits of the people named.</p>
   </section>`;
+}
+// Reading for a Ghalib chapter: his own telling (the chapter opening), the year-by-year events, and the people in it.
+const chapOf = (p, epsByN) => [...new Set(p.eps.map(([n]) => epsByN.get(Number(n))?.chapter).filter(Boolean).map(String))];
+async function fillChapterRead() {
+  const host = $("#chread"); if (!host) return;
+  const cn = host.dataset.ch;
+  const [L, eps] = await Promise.all([import("./ghalib-life.js"), episodesOf(GHALIB_HERO).catch(() => [])]); if (!host.isConnected) return;
+  const byN = new Map(eps.map((e) => [Number(e.n), e]));
+  const ms = L.MILESTONES.filter((m) => String(m.ch) === cn);
+  const ppl = PEOPLE.filter((p) => chapOf(p, byN).includes(cn));
+  const txt = L.CHAPTER_READ[cn] || "";
+  host.innerHTML = `<div class="deps-h"><h2>Read this chapter</h2><a class="small" href="#life/${esc(cn)}" data-nav>Year by year, with every episode ›</a></div>
+    <div class="crgrid">
+      ${txt ? `<article class="crtell"><span class="eyebrow">In Ghalib's words</span>${txt.split("\n").map((l) => `<p>${esc(l)}</p>`).join("")}</article>` : ""}
+      ${ms.length ? `<ol class="crtime">${ms.map((m) => `<li><b>${m.y}</b><span>${esc(m.t)}</span></li>`).join("")}</ol>` : ""}
+    </div>
+    ${ppl.length ? `<h3 class="crh">People in this chapter</h3><div class="track ppl crppl">${ppl.map((p) => `<a class="pface" href="#people/${esc(p.id)}" data-nav><span class="pimg" style="background-image:url('${esc(p.img)}')"></span><b>${esc(shortName(p))}</b><small>${esc(p.tag)}</small></a>`).join("")}</div>` : ""}`;
+}
+// Ghalib's life year by year: the events, and under each chapter every episode in order with its year and contents.
+async function vLife(only) {
+  const [L, eps] = await Promise.all([import("./ghalib-life.js"), episodesOf(GHALIB_HERO).catch(() => [])]);
+  const t = byId(GHALIB_HERO); const byN = new Map(eps.map((e) => [Number(e.n), e]));
+  const chs = Object.keys(SERIES_CHAPTERS[GHALIB_HERO] || {});
+  const pname = (id) => { const p = PEOPLE.find((x) => x.id === id); return p ? `<a href="#people/${esc(id)}" data-nav>${esc(shortName(p))}</a>` : ""; };
+  const epLine = (x) => { const e = byN.get(x.n); if (!e) return "";
+    return `<li class="lfep"><button class="epchip" data-play="${esc(GHALIB_HERO)}" data-ep="${esc(e.id)}" data-nav>Ep ${x.n}<small>${esc(x.y || "")}</small></button>
+      <div><b>${esc(x.name || e.name || "")}</b>${x.items.map((i) => i.k === "g" ? (i.t ? `<p>Ghazal · ${esc(i.t)}</p>` : "") : `<p><span class="lfk">${i.k === "K" ? `Letter${i.to ? " to " + esc(i.to) : ""}` : "Story"}</span> ${esc(i.t)}. ${esc(i.s || "")}</p>`).join("")}</div></li>`; };
+  const block = (cn) => { const m = chapterMeta(t, cn) || {};
+    const mine = L.EPISODE_TIMES.filter((x) => String(x.ch) === cn);
+    return `<section class="lfch" id="life-${esc(cn)}"><div class="lfhead" style="${m.img ? `background-image:url('${esc(m.img)}')` : ""}"><span class="eyebrow">Chapter ${esc(cn)}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</span><h2>${esc(m.dev || "")}</h2><p>${esc(m.en || "")}</p></div>
+      <ol class="crtime">${L.MILESTONES.filter((x) => String(x.ch) === cn).map((x) => `<li><b>${x.y}</b><span>${esc(x.t)}${x.p.length ? `<small class="lfp">${x.p.map(pname).join("")}</small>` : ""}</span></li>`).join("")}</ol>
+      <details class="lfeps"${only === cn ? " open" : ""}><summary data-nav>All ${mine.length} episodes of this chapter, in order</summary><ol>${mine.map(epLine).join("")}</ol></details>
+      <a class="small" href="#t/${esc(GHALIB_HERO)}/c${esc(cn)}" data-nav>Open chapter ${esc(cn)} ›</a></section>`; };
+  return `<section class="ppage lfpage"><a class="chback" href="#t/${esc(GHALIB_HERO)}" data-nav>‹ Ghalib Zinda Hai</a>
+    <h1>Ghalib's life, year by year</h1>
+    <p class="plead">From Agra in 1797 to Delhi in 1869: the events of his life, and every episode placed where it belongs, with the ghazal, letter or story it holds. <a href="#people" data-nav>Meet the people in his life ›</a></p>
+    <div class="chips" role="group" aria-label="Chapters">${chs.map((cn) => `<a class="chip" href="#life/${esc(cn)}" data-nav>${esc(cn)}. ${esc((chapterMeta(t, cn) || {}).en || "")}</a>`).join("")}</div>
+    ${chs.map(block).join("")}</section>`;
 }
 // Continue watching: exactly where they stopped, episode number and name, and the time left.
 function contLine(t, p) {
@@ -566,7 +606,7 @@ async function vTitle(id, sub = "") {
         <button class="dico" data-listtog="${esc(t.id)}" data-nav><span aria-hidden="true">${S.list.includes(t.id) ? "✓" : "＋"}</span>${S.list.includes(t.id) ? "In My List" : "My List"}</button>
         <button class="dico" data-share="${esc(t.id)}" data-nav><span aria-hidden="true">↗</span>Share</button>
         ${t.kind !== "movie" && eps.length > 1 ? `<a class="dico" href="#episodes" data-jump="episodes" data-nav><span aria-hidden="true">≡</span>${big ? "Chapters" : "Episodes"}</a>` : ""}
-        ${t.id === GHALIB_HERO ? `<a class="dico" href="#people" data-nav><span aria-hidden="true">👥</span>People</a>` : ""}
+        ${t.id === GHALIB_HERO ? `<a class="dico" href="#people" data-nav><span aria-hidden="true">👥</span>People</a><a class="dico" href="#life" data-nav><span aria-hidden="true">📜</span>Life story</a>` : ""}
       </div>
       ${synopsis ? `<p class="desc clamp" id="dsyn">${esc(synopsis)}</p><button class="linkish dmore" data-more="dsyn" data-nav>More</button>` : ""}
       ${t.synopsis && t.desc && t.desc !== t.synopsis ? `<p class="tagline">“${esc(t.desc)}”</p>` : ""}
@@ -632,6 +672,7 @@ function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
       <div class="row dact">${playBtn(here || mine[0], here ? `Continue ep ${here.n}` : `Play episode ${mine[0]?.n}`)}</div>
     </div>
   </section>
+  ${t.id === GHALIB_HERO ? `<section class="chread" id="chread" data-ch="${esc(cn)}"></section>` : ""}
   <section class="deps" id="episodes">
     <div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
     <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>
@@ -870,6 +911,7 @@ async function route() {
   else if (r === "movies" || r === "series") html = vGrid(r);
   else if (r === "search") html = vSearch(S.q || "");
   else if (r === "people") { html = await vPeople(arg); tab = ""; }
+  else if (r === "life") { html = await vLife(arg); tab = ""; }
   else if (r === "plans") html = vPlans();
   else if (r === "pitch") { html = vPitch(); tab = "pitch"; }
   else if (r === "account") html = vAccount();
@@ -893,6 +935,8 @@ async function route() {
   clearTimeout(peekT);
   if (!S.keepScroll) window.scrollTo(0, 0);
   S.keepScroll = false;
+  if (r === "life" && arg) { const c = document.getElementById("life-" + arg); if (c) setTimeout(() => c.scrollIntoView({ block: "start" }), 60); }
+  if (r === "t") fillChapterRead();
   if (r === "people" && arg) { const c = document.getElementById("p-" + arg); if (c) setTimeout(() => { c.scrollIntoView({ block: "center" }); if (S.tv) c.querySelector("[data-nav]")?.focus({ preventScroll: true }); }, 60); }
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
