@@ -17,7 +17,7 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(
 const friendly = (e) => {
   const c = e?.code || "";
   const m = {
-    "auth/invalid-credential": "That email and password don't match.", "auth/wrong-password": "That email and password don't match.",
+    "auth/invalid-credential": "That email and password don't match. If you usually sign in with Google, this account has no password yet: tap \"Forgot password\" below to set one.", "auth/wrong-password": "That email and password don't match.",
     "auth/user-not-found": "No account uses that email. Sign up instead.", "auth/email-already-in-use": "An account already uses that email. Sign in instead.",
     "auth/weak-password": "Use a password of at least 6 characters.", "auth/invalid-email": "Check the email address.",
     "auth/too-many-requests": "Too many tries. Wait a few minutes and try again.", "auth/network-request-failed": "No connection. Check your internet and try again.",
