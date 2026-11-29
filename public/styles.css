@@ -830,3 +830,5 @@ html { overflow-x: clip; }
 @media (max-width:640px){.tvlink{grid-template-columns:1fr;justify-items:center}.tvq{width:180px;height:180px}}
 /* Keep the episode arrows clear of the "movies.lifeofline ORIGINAL" mark in the video's top-right corner */
 @media (min-width: 761px) { .pepnav { margin-right: 28vw; } }
+/* TV remote: make the highlighted player button obvious from across the room */
+body.tv .pov button:focus, body.tv .pov .pbar:focus { outline: 3px solid var(--gold); outline-offset: 3px; transform: scale(1.08); box-shadow: 0 0 0 6px rgba(255,210,63,.25); }

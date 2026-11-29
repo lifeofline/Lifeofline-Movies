@@ -1,7 +1,7 @@
 // Lifeofline Movies — the app people open on phones, computers and TVs.
 // Hash routes: #home #reels #movies #series #search #t/<titleId> #plans #account #signin #grievance #admin
 import { firebaseConfig, appConfig } from "./config.js";
-import { $, $$, esc, day, dur, posterStyle, isSoon, loadScript, toast, isTV } from "./util.js";
+import { $, $$, esc, day, dur, posterStyle, isSoon, loadScript, toast, isTV, spatialPick } from "./util.js";
 import { STARTER_TITLES, withStarter } from "./starter-titles.js";
 import { DEMO_SERIES, isDemo, demoEpisodes } from "./demo-series.js";
 const SHOW_DEMOS = false;
@@ -1114,18 +1114,8 @@ document.addEventListener("keydown", (e) => {
   const all = $$("[data-nav], .sheet-ov button, .sheet-ov input").filter((x) => x.offsetParent !== null);
   const cur = document.activeElement;
   if (!all.includes(cur)) { all[0]?.focus(); e.preventDefault(); return; }
-  const a = cur.getBoundingClientRect(), ax = a.left + a.width / 2, ay = a.top + a.height / 2;
-  const horiz = e.key === "ArrowLeft" || e.key === "ArrowRight";
-  let best = null, bd = Infinity;
-  for (const t of all) {
-    if (t === cur) continue;
-    const b = t.getBoundingClientRect(), dx = b.left + b.width / 2 - ax, dy = b.top + b.height / 2 - ay;
-    const ok = e.key === "ArrowRight" ? dx > 8 : e.key === "ArrowLeft" ? dx < -8 : e.key === "ArrowDown" ? dy > 8 : dy < -8;
-    if (!ok) continue;
-    const d = horiz ? Math.abs(dx) + Math.abs(dy) * 3 : Math.abs(dy) + Math.abs(dx) * 0.6;
-    if (d < bd) { bd = d; best = t; }
-  }
-  if (best) { e.preventDefault(); best.focus({ preventScroll: true }); best.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
+  const best = spatialPick(all, cur, e.key);
+  if (best) { e.preventDefault(); best.focus({ preventScroll: true }); best.scrollIntoView({ block: e.key === "ArrowUp" || e.key === "ArrowDown" ? "center" : "nearest", inline: "center", behavior: "smooth" }); }
 });
 
 /* ---------- start ---------- */

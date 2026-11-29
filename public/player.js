@@ -2,7 +2,7 @@
 // Plays HLS from Cloudflare Stream with hls.js wherever the browser supports it, and the browser's own HLS only where
 // hls.js can't run (iPhone Safari). Newer Chrome also claims native HLS but fails on some streams, so hls.js comes first.
 // Saves where you stopped, reports starts / completions / errors (Admin → Numbers) and never leaves a spinner forever.
-import { $, esc, clock, loadScript, toast, TV_APP } from "./util.js";
+import { $, $$, spatialPick, esc, clock, loadScript, toast, TV_APP } from "./util.js";
 import { freeEpisode } from "./access.js";
 import { STORE_APP } from "./install.js";
 // Google Play / App Store apps (phone and TV) don't sell Premium or show its price.
@@ -367,8 +367,9 @@ function wire(P) {
   // Controls appear on a tap and fade after a few seconds of playing (like Netflix / ZEE5); they stay while paused.
   // Hidden again after 2 s without use with a mouse (3 s after a tap); never while paused, seeking, a menu is open
   // or the mouse rests on the bar.
-  const hide = () => { if (!v.paused && !P.seeking && !P.listen && !P.overBar && $("#pmenu", ov)?.hidden !== false) ov.classList.add("idle"); };
-  const wake = () => { ov.classList.remove("idle"); clearTimeout(P.idleT); P.idleT = setTimeout(hide, P.touch ? 3000 : 2000); };
+  const TV = document.body.classList.contains("tv");
+  const hide = () => { if (!v.paused && !P.seeking && !P.listen && !P.overBar && $("#pmenu", ov)?.hidden !== false) { ov.classList.add("idle"); if (TV && ov.contains(document.activeElement) && document.activeElement !== ov) { ov.tabIndex = -1; ov.focus({ preventScroll: true }); } } };
+  const wake = () => { ov.classList.remove("idle"); clearTimeout(P.idleT); P.idleT = setTimeout(hide, TV ? 6000 : P.touch ? 3000 : 2000); };
   P.wake = wake;
   // The picture and the bottom bar are laid out as one block: the bar sits right under the picture (in the black band
   // when there is one, moving the picture up a little), so the controls never cover the video or its captions.
@@ -548,9 +549,31 @@ function wire(P) {
 
   // No swipe-to-change-episode: swiping only scrolls (the shers list, the menus). Previous / Next are buttons.
 
+  // TV remote: with the controls hidden, ◀ ▶ skip 10 s and ▲ ▼ change the sher; OK shows the controls.
+  // With the controls showing, the arrows move between buttons (Sher, Shers, Previous, Next, More, top arrows…),
+  // OK presses the highlighted one, and Back hides the controls (Back again closes the player).
+  const tvTargets = () => $$("button:not([disabled]), .pbar, select", ov).filter((x) => x.offsetParent !== null && !x.closest("[hidden]") && getComputedStyle(x).visibility !== "hidden");
+  const tvMove = (key) => {
+    const all = tvTargets(), cur = document.activeElement;
+    if (!all.includes(cur)) return ($("#ppb", ov) || all[0])?.focus();
+    const best = spatialPick(all, cur, key);
+    best?.focus();
+  };
   P.onKey = (e) => {
     if (e.target.closest?.("select")) return;
     if ((e.ctrlKey || e.metaKey) && /^[spu]$/i.test(e.key)) { e.preventDefault(); return; } // save page, print, view source
+    if (TV && P.phase === "play") {
+      const inUi = ov.contains(document.activeElement) && document.activeElement !== ov && document.activeElement !== v;
+      const back = e.key === "Escape" || e.key === "Backspace" || e.key === "BrowserBack" || e.key === "GoBack";
+      if (back && inUi) { e.preventDefault(); document.activeElement.blur(); ov.tabIndex = -1; ov.focus({ preventScroll: true }); if (!v.paused) { clearTimeout(P.idleT); ov.classList.add("idle"); } return; }
+      if (inUi && ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key)) {
+        wake();
+        if (document.activeElement.classList.contains("pbar") && (e.key === "ArrowLeft" || e.key === "ArrowRight")) return; // the bar seeks itself
+        e.preventDefault(); tvMove(e.key); return;
+      }
+      if (inUi && e.key === "Enter") { wake(); return; } // the highlighted button gets pressed
+      if (!inUi && (e.key === "Enter" || ((e.key === "ArrowUp" || e.key === "ArrowDown") && !P.shers.length))) { e.preventDefault(); wake(); ($("#ppb", ov))?.focus(); return; }
+    }
     wake();
     if (e.key === "Escape" || e.key === "Backspace" || e.key === "BrowserBack" || e.key === "GoBack") { e.preventDefault(); return closePlayer(); }
     if (P.phase !== "play") return;

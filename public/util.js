@@ -48,3 +48,27 @@ export function toast(msg, ms = 2400) {
 // The Lifeofline Movies Android TV app adds "LifeoflineTV" to its browser name.
 export const TV_APP = /LifeoflineTV/.test(navigator.userAgent);
 export const isTV = () => /LifeoflineTV|Android TV|GoogleTV|AFT[A-Z]|SMART-TV|SmartTV|Tizen|Web0S|webOS|BRAVIA|CrKey|HbbTV|Large Screen/i.test(navigator.userAgent);
+
+// TV remote: pick the control to move to. Up/Down only go to the next row (something fully above or below the
+// current control), Left/Right stay in the same row when there is something there; nearest wins.
+export function spatialPick(all, cur, key) {
+  const a = cur.getBoundingClientRect(), ax = a.left + a.width / 2, ay = a.top + a.height / 2;
+  const horiz = key === "ArrowLeft" || key === "ArrowRight";
+  let best = null, bd = Infinity, bestRow = null, bdRow = Infinity;
+  for (const t of all) {
+    if (t === cur) continue;
+    const b = t.getBoundingClientRect(); if (!b.width && !b.height) continue;
+    const bx = b.left + b.width / 2, by = b.top + b.height / 2, dx = bx - ax, dy = by - ay;
+    if (key === "ArrowDown" && b.top < a.bottom - 4) continue;
+    if (key === "ArrowUp" && b.bottom > a.top + 4) continue;
+    if (key === "ArrowRight" && dx <= 8) continue;
+    if (key === "ArrowLeft" && dx >= -8) continue;
+    // Gap to the nearest edge in the direction of travel, plus how far off to the side it is.
+    const gap = key === "ArrowDown" ? b.top - a.bottom : key === "ArrowUp" ? a.top - b.bottom : key === "ArrowRight" ? b.left - a.right : a.left - b.right;
+    const side = horiz ? Math.abs(dy) : Math.max(0, Math.abs(dx) - (a.width + b.width) / 2);
+    const d = Math.max(0, gap) + side * (horiz ? 3 : 1.5);
+    if (horiz && b.top < a.bottom && b.bottom > a.top) { if (d < bdRow) { bdRow = d; bestRow = t; } }
+    if (d < bd) { bd = d; best = t; }
+  }
+  return bestRow || best;
+}
