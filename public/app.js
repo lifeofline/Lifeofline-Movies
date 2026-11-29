@@ -36,7 +36,7 @@ const HELP_FAQS = [
   { id: "pay", q: "How can I pay?", keys: /\b(pay|payment|upi|card|netbank|gpay|phonepe|paytm|razorpay|failed|declined|deducted)\w*/, a: STORE_APP ? "Nothing can be bought in this app. Free titles play with short ad breaks, and if you already have Premium, sign in with the same account to unlock everything." : "Pay with UPI (GPay, PhonePe, Paytm and others), debit or credit card, or netbanking through Razorpay. If money was deducted but Premium didn't start, wait 10 minutes and reopen the app; if it still hasn't, chat with the Helpdesk and we'll fix it.", next: ["price", "refund"] },
   { id: "cancel", q: "How do I cancel?", keys: /\b(cancel|stop|unsubscri|autopay|mandate|renew)\w*/, a: "Open <b>Account → Plan → Cancel renewal</b>. No more charges are made and Premium keeps working until the end of the period you paid for. You can also cancel the UPI Autopay mandate in your UPI app.", links: [["Open Account", "#lh:go:#account"]], next: ["refund"] },
   { id: "refund", q: "Refunds", keys: /\b(refund|money back|charged twice|double|wrong charge|by mistake)\w*/, a: "A Premium period that has started isn't refunded. <b>Charged twice, after cancelling or by mistake?</b> Tell us within 30 days and we refund the extra payment in full. Refunds reach your bank in 5–7 working days.", links: [["Refund policy", "refund.html"]], next: ["pay"] },
-  { id: "tv", q: "Watch on my TV", keys: /\b(tv|television|fire ?tv|android tv|google tv|smart tv|chromecast|cast|big screen)\w*/, a: "Open <b>movies.lifeofline.com</b> in the browser of your Android TV, Google TV or Fire TV and sign in. It switches to a TV layout you can use with the remote. Store apps for TV and phones are coming.", next: ["devices"] },
+  { id: "tv", q: "Watch on my TV", keys: /\b(tv|television|fire ?tv|android tv|google tv|smart tv|chromecast|cast|big screen)\w*/, a: "Open <b>movies.lifeofline.com</b> in the browser of your Android TV, Google TV or Fire TV (or the Lifeofline Movies TV app) and go to Sign in: <b>scan the QR code with your phone</b>, or open <b>movies.lifeofline.com/link</b> on your phone and type the code shown on the TV, then tap Allow. No typing on the TV. It switches to a TV layout you can use with the remote. Store apps for TV and phones are coming.", next: ["devices"] },
   { id: "devices", q: "Which devices work?", keys: /\b(device|phone|iphone|android|laptop|computer|screen|install|app|download|household|share)\w*/, a: "Android phones and iPhones (in the browser, or add it to your home screen), computers and smart TVs with a browser. Sign in with the same account everywhere and Continue watching follows you. Premium is for you and your household.", next: ["tv", "play"] },
   { id: "play", q: "Video isn't playing", keys: /\b(not play|won.?t play|buffer|loading|stuck|error|black screen|no sound|lag|slow|quality)\w*/, a: "Try: 1) check your internet, 2) pick a lower quality from the ⚙ menu in the player, 3) reload the page, 4) update your browser. Still stuck? Tap <b>Report a problem</b> in the player or chat with the Helpdesk with the title name.", next: ["devices"] },
   { id: "age", q: "Age ratings and Kids mode", keys: /\b(kid|child|age|rated|rating|adult|18|pin|parental)\w*/, a: "Every title shows its age rating (U, U/A 7+, 13+, 16+, A). To watch A-rated titles, add your date of birth in Account. <b>Kids mode</b> (Account) shows only U and U/A 7+ titles and needs a 4-digit PIN to leave.", links: [["Open Account", "#lh:go:#account"]], next: ["account"] },
@@ -701,7 +701,12 @@ function vPlans() {
 
 function vSignin(mode = "in") {
   const up = mode === "up", reset = mode === "reset";
-  return `<div class="auth"><span class="eyebrow">Lifeofline Movies</span><h1>${up ? "Create your account" : reset ? "Reset your password" : "Sign in"}</h1>
+  const tvPanel = S.tv && !up && !reset ? `<div class="tvlink"><div class="tvq" id="tvq" aria-hidden="true"></div><div class="tvl-t">
+      <h2>Sign in with your phone</h2>
+      <ol><li><b>Scan</b> this code with your phone's camera</li><li>or open <b>movies.lifeofline.com/link</b> and type <span class="tvcode" id="tvcode">······</span></li><li>Tap <b>Allow</b> on your phone. This TV signs in by itself.</li></ol>
+      <p class="small" id="tvst">Getting a code…</p></div></div><p class="small or">or sign in with email</p>` : "";
+  return `<div class="auth${tvPanel ? " tvauth" : ""}"><span class="eyebrow">Lifeofline Movies</span><h1>${up ? "Create your account" : reset ? "Reset your password" : "Sign in"}</h1>
+    ${tvPanel}
     <form id="authf" novalidate>
       ${up ? `<label class="f">Your name<input id="an" autocomplete="name" required maxlength="60" data-nav></label>` : ""}
       <label class="f">Email<input id="ae" type="email" autocomplete="email" required data-nav></label>
@@ -715,6 +720,52 @@ function vSignin(mode = "in") {
       <button class="btn ghost wide" data-facebook data-nav><span class="ai fb" aria-hidden="true">f</span> Continue with Facebook</button></div>`}
     <p class="small">${up ? `Have an account? <a href="#signin">Sign in</a>` : `New here? <a href="#signup">Create an account</a>`}${up || reset ? "" : ` · <a href="#reset">Forgot password?</a>`}</p>
     ${up ? `<p class="small">By continuing you agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>` : ""}</div>`;
+}
+
+/* ---------- sign in on a TV with your phone ---------- */
+let tvT = null, tvSeq = 0, tvCur = null;
+function tvPairStop() { clearTimeout(tvT); tvT = null; tvSeq++; tvCur = null; }
+// The sign-in page can be redrawn (catalogue loads, account changes); keep the same code and just paint it again.
+function tvPaint() {
+  const p = tvCur; if (!p) return;
+  if ($("#tvcode")) $("#tvcode").textContent = p.code.slice(0, 3) + " " + p.code.slice(3);
+  if ($("#tvst")) $("#tvst").textContent = "Waiting for your phone… The code changes every 10 minutes.";
+  if ($("#tvq") && !$("#tvq svg")) import("./qr.js").then(({ qrSvg }) => { if (tvCur === p && $("#tvq")) $("#tvq").innerHTML = qrSvg(`${location.origin}/#link/${p.code}`); })
+    .catch(() => { $("#tvq") && ($("#tvq").innerHTML = `<p class="small">Open movies.lifeofline.com/link on your phone</p>`); });
+}
+async function tvPair(fresh = false) {
+  if (!fresh && tvCur && tvT && Date.now() < tvCur.expires - 5000) return tvPaint();
+  tvPairStop(); const my = tvSeq;
+  const st = (m) => { const e = $("#tvst"); if (e) e.textContent = m; };
+  let pair;
+  try { pair = await api.tvStart(/fire|AFT/i.test(navigator.userAgent) ? "Fire TV" : "TV"); }
+  catch { if (my === tvSeq) { st("Couldn't get a code. Retrying…"); tvT = setTimeout(() => tvPair(true), 8000); } return; }
+  if (my !== tvSeq) return;
+  tvCur = pair; tvPaint();
+  const poll = async () => {
+    if (my !== tvSeq || S.user || !/^#signin/.test(location.hash)) return;
+    if (Date.now() > pair.expires - 5000) return tvPair(true); // fresh code
+    try {
+      const r = await api.tvPoll(pair.code, pair.secret);
+      if (my !== tvSeq) return;
+      if (r.status === "approved") { st("Allowed! Signing you in…"); await api.tvSignIn(r.token); return; }
+      if (r.status === "expired") return tvPair(true);
+    } catch { /* keep trying */ }
+    tvT = setTimeout(poll, 3000);
+  };
+  tvT = setTimeout(poll, 3000);
+}
+function vLink(code) {
+  code = String(code).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+  if (!S.user) { S.after = "#link" + (code ? "/" + code : ""); return `<div class="auth"><span class="eyebrow">Sign in on your TV</span><h1>First, sign in on this phone</h1>
+    <p>Sign in here with the account you want on the TV. You'll come straight back to allow the TV.</p>
+    <div class="row"><a class="btn gold" href="#signin" data-nav>Sign in</a><a class="btn ghost" href="#signup" data-nav>Create free account</a></div></div>`; }
+  return `<div class="auth"><span class="eyebrow">Sign in on your TV</span><h1>Allow your TV?</h1>
+    <p>Signed in as <b>${esc(S.user.email || S.user.phone || S.user.name)}</b>. Type the code shown on your TV${code ? " (already filled in from the QR)" : ""}.</p>
+    <label class="f">Code on the TV<input id="tvin" value="${esc(code)}" maxlength="7" autocapitalize="characters" autocomplete="one-time-code" placeholder="ABC 123" style="text-transform:uppercase;letter-spacing:.2em;font-size:22px"></label>
+    <p class="err" id="tverr" hidden></p>
+    <button class="btn gold wide" data-tvallow>Allow this TV</button>
+    <p class="small">Only allow a code that's on <b>your own</b> TV right now. Never type a code someone sent you. To sign the TV out later, use Sign out on the TV.</p></div>`;
 }
 
 function vAccount() {
@@ -778,6 +829,7 @@ async function route() {
   else if (r === "account") html = vAccount();
   else if (r === "signin" || r === "signup" || r === "reset") { html = S.user ? vAccount() : vSignin(r === "signup" ? "up" : r === "reset" ? "reset" : "in"); tab = "account"; }
   else if (r === "grievance") html = vGrievance();
+  else if (r === "link") { html = vLink(arg || ""); tab = "account"; }
   else if (r === "admin") {
     if (!S.admin) html = empty("Admins only.", `<a class="btn ghost" href="#account">Account</a>`);
     else { const m = await import("./admin.js"); if (seq !== renderSeq) return; html = `<div id="adm"></div>`; setTimeout(() => m.mountAdmin($("#adm"), { api, S, reload: async () => { await loadCatalogue(); } }), 0); }
@@ -796,8 +848,9 @@ async function route() {
   if (!S.keepScroll) window.scrollTo(0, 0);
   S.keepScroll = false;
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
-  if (S.tv) setTimeout(() => { const f = $("#app [data-nav]"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
+  if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
   if (r === "t") fillThumbs(arg);
+  if (r === "signin" && S.tv && !S.user) tvPair(); else tvPairStop();
   mountFlips(); fillContNames(); if (tab === "home") fillGhalibEps();
   if (r === "search") { const q = $("#q"); q.focus(); q.setSelectionRange(q.value.length, q.value.length); loadSherIndex().catch(() => {}); fillShers(S.q || ""); }
 }
@@ -1017,6 +1070,16 @@ document.addEventListener("input", (e) => {
   if (e.target.id !== "q") return;
   S.q = e.target.value;
   clearTimeout(S.qT); S.qT = setTimeout(() => { const pos = e.target.selectionStart; route().then(() => { const q = $("#q"); if (q) q.setSelectionRange(pos, pos); }); }, 220);
+});
+
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-tvallow]"); if (!b) return;
+  const err = $("#tverr"); err.hidden = true;
+  const code = ($("#tvin").value || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (code.length !== 6) { err.textContent = "Type the 6 letters and numbers shown on your TV."; err.hidden = false; return; }
+  b.disabled = true;
+  try { const r = await api.tvApprove(code); $("#app").innerHTML = `<div class="auth"><span class="eyebrow">Done</span><h1>✓ Your ${esc(r?.device || "TV")} is signing in</h1><p>It will show your account in a few seconds. You can put your phone away.</p><a class="btn ghost" href="#home">Back to Home</a></div>`; }
+  catch (er) { err.textContent = er.message; err.hidden = false; b.disabled = false; }
 });
 
 document.addEventListener("submit", async (e) => {

@@ -64,6 +64,12 @@ export function createDemoApi() {
     async signUp(name, email) { D.user = { uid: "demo", email, name: name || email.split("@")[0], emailVerified: true }; save(); emit(); return D.user; },
     async signIn(email) { D.user = { uid: "demo", email, name: email.split("@")[0], emailVerified: true }; save(); emit(); return D.user; },
     async google() { return api.signIn("demo.viewer@gmail.com"); },
+    // Demo: the "TV" code is approved by opening #link/<code> in this same browser.
+    async tvStart() { const code = Array.from({ length: 6 }, () => "ABCDEFGHJKMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 31)]).join(""); localStorage.setItem("lm-demo-tv", JSON.stringify({ code, ok: false })); return { code, secret: "demo", expires: Date.now() + 6e5 }; },
+    async tvPoll(code) { const t = JSON.parse(localStorage.getItem("lm-demo-tv") || "{}"); return t.code === code && t.ok ? { status: "approved", token: "demo" } : { status: "waiting" }; },
+    async tvCheck(code) { const t = JSON.parse(localStorage.getItem("lm-demo-tv") || "{}"); if (t.code !== String(code).toUpperCase()) throw new Error("That code has expired or doesn't exist."); return { device: "TV" }; },
+    async tvApprove(code) { const t = JSON.parse(localStorage.getItem("lm-demo-tv") || "{}"); if (t.code !== String(code).toUpperCase()) throw new Error("That code has expired or doesn't exist."); t.ok = true; localStorage.setItem("lm-demo-tv", JSON.stringify(t)); return { ok: true, device: "TV" }; },
+    async tvSignIn() { return api.signIn("demo.tv@example.com"); },
     async facebook() { return api.signIn("demo.facebook@example.com"); },
     async phoneStart(n) { D.pendingPhone = n; return wait(true); },
     async phoneConfirm(code) { if (code !== "123456") throw Object.assign(new Error("In the demo, the OTP is 123456."), { code: "auth/invalid-verification-code" }); D.user = { uid: "demo", email: "", phone: D.pendingPhone, name: "Viewer " + String(D.pendingPhone).slice(-4), emailVerified: true }; save(); emit(); return D.user; },

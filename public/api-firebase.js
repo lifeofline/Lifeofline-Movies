@@ -4,7 +4,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebas
 import {
   getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, GoogleAuthProvider,
   signInWithPopup, signInWithRedirect, getRedirectResult, sendPasswordResetEmail, sendEmailVerification, signOut, updateProfile,
-  FacebookAuthProvider, RecaptchaVerifier, signInWithPhoneNumber,
+  FacebookAuthProvider, RecaptchaVerifier, signInWithPhoneNumber, signInWithCustomToken,
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, addDoc, collection, query, where, orderBy, getDocs, serverTimestamp, onSnapshot, limit, writeBatch,
@@ -97,6 +97,12 @@ export function createFirebaseApi(config, appConfig = {}) {
       return user;
     }),
     signIn: wrap((email, pass) => signInWithEmailAndPassword(auth, email, pass)),
+    // Sign in on a TV with your phone: the TV gets a code, the phone allows it, the TV signs in.
+    tvStart: (device) => call("/tv", { action: "start", device }, { needAuth: false }),
+    tvPoll: (code, secret) => call("/tv", { action: "poll", code, secret }, { needAuth: false }),
+    tvCheck: (code) => call("/tv", { action: "check", code }),
+    tvApprove: (code) => call("/tv", { action: "approve", code }),
+    tvSignIn: wrap((token) => signInWithCustomToken(auth, token)),
     google: wrap(async () => { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: "select_account" }); return popupOrRedirect(p); }),
     facebook: wrap(async () => { const p = new FacebookAuthProvider(); p.addScope("email"); return popupOrRedirect(p); }),
     phoneStart: wrap(async (number) => {

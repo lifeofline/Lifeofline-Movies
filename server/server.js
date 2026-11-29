@@ -301,6 +301,54 @@ async function admin(uid, body) {
   throw show("bad request");
 }
 
+/* ---------- sign in on a TV with your phone (QR code or a short code, like Netflix) ----------
+   1. The TV asks for a code (start) and shows it with a QR code. It keeps a secret only it knows.
+   2. On a phone where you're signed in, you open movies.lifeofline.com/link (or scan), check the code and tap Allow.
+   3. The TV asks (poll) with its secret; once allowed it gets a one-time sign-in token for that account.
+   Codes last 10 minutes and work once. */
+const crypto = require("crypto");
+const TV_ABC = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // no 0/O, 1/I/L
+const sha = (x) => crypto.createHash("sha256").update(String(x)).digest("hex");
+const tvRef = (code) => db.doc(`tvLinks/${code}`);
+const normCode = (c) => String(c || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+async function tv(uid, body, ip) {
+  const action = String(body.action || "");
+  if (action === "start") {
+    const name = String(body.device || "TV").replace(/[^\w .()-]/g, "").slice(0, 40) || "TV";
+    for (let i = 0; i < 6; i++) {
+      const code = Array.from(crypto.randomBytes(6), (b) => TV_ABC[b % TV_ABC.length]).join("");
+      const secret = crypto.randomBytes(24).toString("hex");
+      const ok = await db.runTransaction(async (tx) => { const d = await tx.get(tvRef(code)); if (d.exists && d.data().expires > Date.now()) return false;
+        tx.set(tvRef(code), { secret: sha(secret), status: "waiting", device: name, ip: String(ip || "").slice(0, 60), created: Date.now(), expires: Date.now() + 10 * 60e3 }); return true; });
+      if (ok) return { code, secret, expires: Date.now() + 10 * 60e3 };
+    }
+    throw show("Couldn't make a code. Try again.");
+  }
+  const code = normCode(body.code);
+  if (code.length !== 6) throw show("Type the 6-letter code shown on your TV.");
+  if (action === "poll") {
+    const ref = tvRef(code), d = (await ref.get()).data();
+    if (!d || d.secret !== sha(body.secret)) return { status: "expired" };
+    if (d.expires < Date.now()) { await ref.delete().catch(() => {}); return { status: "expired" }; }
+    if (d.status !== "approved" || !d.uid) return { status: "waiting" };
+    await ref.delete(); // one time only
+    return { status: "approved", token: await auth.createCustomToken(d.uid, { via: "tv" }) };
+  }
+  if (!uid) throw show("Sign in on this phone first.", 401);
+  if (action === "check" || action === "approve") {
+    const ref = tvRef(code);
+    return db.runTransaction(async (tx) => {
+      const d = (await tx.get(ref)).data();
+      if (!d || d.expires < Date.now()) throw show("That code has expired or doesn't exist. Check the code on your TV; it changes every 10 minutes.");
+      if (d.status === "approved") throw show("That TV is already signed in.");
+      if (action === "check") return { device: d.device || "TV" };
+      tx.update(ref, { status: "approved", uid, approvedAt: Date.now() });
+      return { ok: true, device: d.device || "TV" };
+    });
+  }
+  throw show("bad request");
+}
+
 /* ---------- web server ---------- */
 const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "POST, GET, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization", "Access-Control-Max-Age": "86400" };
 function reply(res, code, body) {
@@ -329,7 +377,7 @@ async function supportAlert(caller, { id }) {
 const server = http.createServer(async (req, res) => {
   if (req.method === "OPTIONS") { res.writeHead(204, cors); return res.end(); }
   if (req.method === "GET" && (req.url === "/health" || req.url === "/")) { hourly(); return reply(res, 200, { ok: true, billing: billing.MODE, video: stream.LIVE ? "live" : "test", ai: ai.LIVE ? "on" : "off", price: billing.PRICE }); }
-  const routes = ["/play", "/thumbs", "/sub", "/me", "/admin", "/event", "/support", "/pay/webhook"];
+  const routes = ["/play", "/thumbs", "/sub", "/me", "/admin", "/event", "/support", "/pay/webhook", "/tv"];
   if (req.method !== "POST" || !routes.includes(req.url)) return reply(res, 404, { error: "not found" });
   let raw = "";
   const cap = req.url === "/pay/webhook" ? 200000 : req.url === "/admin" ? 12e6 : 5000; // admin: AI reference pictures
@@ -343,6 +391,7 @@ const server = http.createServer(async (req, res) => {
       if (token) uid = (await auth.verifyIdToken(token)).uid;
       if (req.url === "/thumbs") return reply(res, 200, { result: await thumbs(body) });
       if (req.url === "/play") return reply(res, 200, { result: await play(uid, body) });
+      if (req.url === "/tv") return reply(res, 200, { result: await tv(uid, body, String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim()) });
       if (req.url === "/event") return reply(res, 200, { result: await recordEvent(uid, body, String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim()) });
       if (!uid) return reply(res, 401, { error: "Sign in first." });
       if (req.url === "/sub") {
