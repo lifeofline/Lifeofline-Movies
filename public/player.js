@@ -16,6 +16,13 @@ import { isPoetry, FALLBACK_BACK, repeatTarget, sherIndex, fmt } from "./shers.j
 const SHARE_CARDS = true;
 const SHARE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 15V3"/><path d="m8 7 4-4 4 4"/></svg>';
 // [/SHARE_CARDS]
+// [MEANING_LAYER] opt-in: a "meaning" toggle on each sher that has an explanation
+// filed in sher-meanings.js, so a listener can delve into the sher. Off = false.
+import { meaningFor } from "./sher-meanings.js";
+const MEANING_LAYER = true;
+const MEAN_ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>';
+const meaningHtml = (m) => `<div class="shexp-in"><p class="mex">${esc(m.en)}</p>${m.hi ? `<p class="mex hi" lang="hi">${esc(m.hi)}</p>` : ""}${m.words?.length ? `<p class="mwords">${m.words.map(([t, g]) => `<span><b lang="hi">${esc(t)}</b> ${esc(g)}</span>`).join("")}</p>` : ""}</div>`;
+// [/MEANING_LAYER]
 
 const HLS_JS = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.15/hls.min.js";
 const RATING_MS = 2800;
@@ -609,6 +616,13 @@ function wire(P) {
       return;
     }
     // [/SHARE_CARDS]
+    // [MEANING_LAYER]
+    if (MEANING_LAYER && b.dataset.shmean !== undefined) {
+      const panel = $(`#shexp${b.dataset.shmean}`, P.ov);
+      if (panel) { const open = panel.hidden; panel.hidden = !open; b.setAttribute("aria-expanded", String(open)); if (open) panel.scrollIntoView({ block: "nearest" }); }
+      return;
+    }
+    // [/MEANING_LAYER]
     if (b.dataset.pjump) { layer(P, ""); v.currentTime = Number(b.dataset.pjump); P.loopLeft = P.loopN - 1; if (v.paused) playSafe(P); return; }
     if (b.hasAttribute("data-pfs")) return toggleFullscreen(P);
     if (b.hasAttribute("data-pretry")) { const at = Math.max(P.lastPos || 0, v.currentTime || 0); return start(P, P.ep?.id || P.epId, P.trailer, at, true); }
@@ -840,8 +854,12 @@ function sherList(P) {
     <div class="plhead"><span class="eyebrow">${parts ? "Letters and stories in this episode" : "Shers in this ghazal"}</span>
       <button class="pic plx" data-plclose aria-label="Close the list">${ICON_X}</button>
       ${avail.length > 1 ? `<div class="plsc" role="group" aria-label="Script">${avail.map(([k, l]) => `<button class="${k === sc ? "on" : ""} ${k === "ur" ? "ur" : ""}" data-pscript="${k}" aria-pressed="${k === sc}">${l}</button>`).join("")}</div>` : ""}</div>
-    <div class="shl">${list.map((x, i) => { const row = `<button class="shr ${i === cur ? "on" : ""}" data-pjump="${x.t}"><span class="tm">${fmt(x.t)}</span><span class="tx">${sherHtml(sherText(x, sc) || `Sher ${i + 1}`, sc)}${x.en ? `<small>${esc(x.en).replace(/\n/g, "<br>")}</small>` : ""}</span></button>`;
-      /* [SHARE_CARDS] */ return (SHARE_CARDS && !parts) ? `<div class="shrow">${row}<button class="shr-share" data-shercard="${i}" aria-label="Share this sher">${SHARE_ICON}</button></div>` : row; /* [/SHARE_CARDS] */
+    <div class="shl">${list.map((x, i) => {
+      const jump = `<button class="shr ${i === cur ? "on" : ""}" data-pjump="${x.t}"><span class="tm">${fmt(x.t)}</span><span class="tx">${sherHtml(sherText(x, sc) || `Sher ${i + 1}`, sc)}${x.en ? `<small>${esc(x.en).replace(/\n/g, "<br>")}</small>` : ""}</span></button>`;
+      /* [MEANING_LAYER] */ const mean = (MEANING_LAYER && !parts) ? meaningFor(P.ep?.ghazal, i + 1) : null; /* [/MEANING_LAYER] */
+      const extra = parts ? "" : `${/* [SHARE_CARDS] */ SHARE_CARDS ? `<button class="shr-share" data-shercard="${i}" aria-label="Share this sher">${SHARE_ICON}</button>` : "" /* [/SHARE_CARDS] */}${/* [MEANING_LAYER] */ mean ? `<button class="shr-mean" data-shmean="${i}" aria-label="Show the meaning" aria-expanded="false">${MEAN_ICON}</button>` : "" /* [/MEANING_LAYER] */}`;
+      const row = extra ? `<div class="shrow">${jump}${extra}</div>` : jump;
+      /* [MEANING_LAYER] */ return mean ? `<div class="shitem">${row}<div class="shexp" id="shexp${i}" hidden>${meaningHtml(mean)}</div></div>` : row; /* [/MEANING_LAYER] */
     }).join("")}</div>
   </div></div>`);
   $(".shr.on", P.ov)?.scrollIntoView({ block: "center" });
