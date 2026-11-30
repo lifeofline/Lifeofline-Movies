@@ -90,7 +90,8 @@ body.home .top:not(.solid), body.titlepg .top:not(.solid) { background: linear-g
 .rating { font-family: var(--f-mono); font-size: 11px; border: 1px solid var(--muted); border-radius: 4px; padding: 1px 6px; color: var(--fg); white-space: nowrap; }
 .harrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(0,0,0,.4); font-size: 28px; line-height: 1; opacity: 0; transition: opacity .25s; }
 .harrow.prev { left: 14px; } .harrow.next { right: 14px; }
-.hero:hover .harrow, .harrow:focus-visible { opacity: 1; }
+.harrow:focus-visible { opacity: 1; }
+@media (hover: hover) { .hero:hover .harrow { opacity: 1; } }
 .dots { position: absolute; z-index: 3; left: 50%; transform: translateX(-50%); bottom: 26px; display: flex; gap: 8px; }
 .dots button { width: 34px; height: 4px; border: 0; border-radius: 3px; background: rgba(255,255,255,.25); padding: 0; overflow: hidden; position: relative; }
 .dots button i { position: absolute; inset: 0; width: 0; background: var(--gold); }
@@ -154,7 +155,8 @@ body.home .top:not(.solid), body.titlepg .top:not(.solid) { background: linear-g
 .track.tall { grid-auto-columns: 150px; }
 .track.wide { grid-auto-columns: 270px; }
 .tile { scroll-snap-align: start; text-decoration: none; display: flex; flex-direction: column; gap: 7px; min-width: 0; border-radius: var(--r); transition: transform .18s; }
-.tile:hover .poster, .tile:focus-visible .poster { box-shadow: 0 0 0 2px var(--gold); }
+.tile:focus-visible .poster { box-shadow: 0 0 0 2px var(--gold); }
+@media (hover: hover) { .tile:hover .poster { box-shadow: 0 0 0 2px var(--gold); } }
 .tile:focus-visible { outline: none; }
 .poster { position: relative; border-radius: var(--r); overflow: hidden; width: 100%; aspect-ratio: 2 / 3; }
 .poster.wide { aspect-ratio: 16 / 9; }
@@ -237,7 +239,8 @@ body.titlepg #app { position: relative; z-index: 0; }
 .ethumb:not(.real) { filter: saturate(.6) brightness(.75); }
 .ethumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, #000a); }
 .eplay { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.9); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #000a; color: #fff; border: 1.5px solid #fffc; opacity: 0; transition: opacity .15s, transform .15s; z-index: 1; }
-.ep:hover .eplay, .ep:focus-visible .eplay { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.ep:focus-visible .eplay { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+@media (hover: hover) { .ep:hover .eplay { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
 @media (hover: none) { .eplay { opacity: .9; width: 38px; height: 38px; } }
 .edur { position: absolute; right: 7px; bottom: 7px; z-index: 1; font-size: 12.5px; font-weight: 700; padding: 2px 7px; border-radius: 7px; background: #000c; color: #fff; }
 .eprog { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #ffffff33; z-index: 2; }
@@ -836,6 +839,7 @@ body.tv .pov button:focus, body.tv .pov .pbar:focus { outline: 3px solid var(--g
 body.tv .pepnav { margin-left: 0; margin-right: 0; order: 20; flex-basis: 100%; justify-content: flex-start; padding-left: 4px; }
 /* Top bar keeps only the "Ep N" picker; first / previous / next / last live in the bottom bar */
 .pepnav .epn { display: none !important; }
+html { touch-action: manipulation; }
 /* Ghalib Zinda Hai chapter tiles (home) */
 .chtile .poster { background: var(--ink-3) center / cover no-repeat; }
 .chtile .poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,15,28,.1) 30%, rgba(20,15,28,.92)); }

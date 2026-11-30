@@ -830,6 +830,8 @@ async function thumbsFor(id) {
   (S.thumbs ||= {})[id] = { map, until: Date.now() + 60 * 60e3 }; return map;
 }
 // One ticker for the whole app; it works on whatever tiles are on screen at each tick, so re-drawn pages keep flipping.
+let lastTouch = 0;
+document.addEventListener("touchstart", () => { lastTouch = Date.now(); }, { passive: true, capture: true });
 async function mountFlips() {
   if (calm()) return;
   const ids = [...new Set($$(".tile[data-flip]").map((x) => x.dataset.flip))].slice(0, 6);
@@ -842,7 +844,7 @@ async function mountFlips() {
   }));
   if (flipTimer) return;
   flipTimer = setInterval(() => {
-    if (document.hidden || document.body.classList.contains("playing")) return;
+    if (document.hidden || document.body.classList.contains("playing") || Date.now() - lastTouch < 1500) return;
     for (const [id, F] of Object.entries(FLIPS)) {
       if (!F.pics?.length) continue;
       F.k = (F.k + 1) % (F.pics.length + 1); // one step on the poster itself after each round
@@ -1110,8 +1112,10 @@ function peek(tileEl) {
   }, 450);
 }
 function unpeek(tileEl) { clearTimeout(peekT); if (!tileEl) return; tileEl.classList.remove("peek"); $$("video.tvid", tileEl).forEach((v) => v.remove()); }
-document.addEventListener("mouseover", (e) => { if (!canHover.matches) return; const t = e.target.closest(".tile"); if (t) peek(t); });
-document.addEventListener("mouseout", (e) => { const t = e.target.closest(".tile"); if (t && !t.contains(e.relatedTarget)) unpeek(t); });
+// Only on computers with a mouse: on a phone, any listener on "mouseover" makes the iPhone treat the first tap as a
+// hover (and wait for a second tap) whenever something on the page changes at that moment.
+if (canHover.matches) document.addEventListener("mouseover", (e) => { const t = e.target.closest(".tile"); if (t) peek(t); });
+if (canHover.matches) document.addEventListener("mouseout", (e) => { const t = e.target.closest(".tile"); if (t && !t.contains(e.relatedTarget)) unpeek(t); });
 document.addEventListener("focusin", (e) => { if (!S.tv) return; const t = e.target.closest?.(".tile"); $$(".tile.peek").forEach((x) => x !== t && unpeek(x)); if (t) peek(t); });
 
 /* ---------- actions ---------- */
