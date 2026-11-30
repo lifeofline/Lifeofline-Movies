@@ -60,7 +60,10 @@ const S = {
 };
 // The concept-film showcase (posters + animated teasers) is off for viewers: the site now leads with Ghalib Zinda Hai.
 const SHOW_CONCEPTS = false;
-const visible = () => S.titles.filter((t) => (!S.kids?.on || KIDS_OK.has(t.rating || "U")) && (SHOW_CONCEPTS || !t.concept));
+// Reels (short dramas) and Movies are switched off for viewers for now: the titles stay in the system (and in Admin),
+// but no tab, row, search result or "Coming soon" card shows them. Remove a kind from this list to bring it back.
+const HIDDEN_KINDS = new Set(["short", "movie"]);
+const visible = () => S.titles.filter((t) => !HIDDEN_KINDS.has(t.kind) && (!S.kids?.on || KIDS_OK.has(t.rating || "U")) && (SHOW_CONCEPTS || !t.concept));
 const byId = (id) => S.titles.find((t) => t.id === id);
 const inLang = (list) => (S.lang === "All" ? list : list.filter((t) => t.lang === S.lang));
 
@@ -88,8 +91,8 @@ async function loadMine() {
 }
 
 /* ---------- shell ---------- */
-const NAV = [["home", "Home"], ["reels", "Reels"], ["movies", "Movies"], ["series", "Series"], ["search", "Search"], ["plans", "Plans"], ["pitch", "Pitch to us"]];
-const TABS = [["home", "Home", "M3 11 12 4l9 7v9h-6v-6H9v6H3z"], ["reels", "Reels", "M8 2h8a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zm2 7v6l5-3z"], ["movies", "Movies", "M3 6h18v13H3zM3 10h18M8 6v4M13 6v4M18 6v4"], ["series", "Series", "M3 7h18v12H3zM7 3l5 4 5-4"], ["search", "Search", "M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zm5 11.5L20 20"], ["account", "Account", "M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4 21c1-4 4-6 8-6s7 2 8 6"]];
+const NAV = [["home", "Home"], ["series", "Series"], ["search", "Search"], ["plans", "Plans"], ["pitch", "Pitch to us"]];
+const TABS = [["home", "Home", "M3 11 12 4l9 7v9h-6v-6H9v6H3z"], ["series", "Series", "M3 7h18v12H3zM7 3l5 4 5-4"], ["search", "Search", "M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zm5 11.5L20 20"], ["account", "Account", "M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4 21c1-4 4-6 8-6s7 2 8 6"]];
 
 function shell(route) {
   const nav = S.admin ? [...NAV, ["admin", "Admin"]] : NAV;
@@ -416,7 +419,7 @@ function top10(items) {
     <div class="track top10">${items.slice(0, 10).map((t, i) => `<div class="rank"><span class="num" aria-hidden="true">${i + 1}</span>${tile(t, "tall")}</div>`).join("")}</div>
     <button class="rarr r" data-scroll="1" aria-label="Scroll right" tabindex="-1">›</button></div></section>`;
 }
-const chips = () => `<div class="chips" role="group" aria-label="Language">${["All", ...LANGS.filter((l) => S.titles.some((t) => t.lang === l))].map((l) => `<button class="chip ${S.lang === l ? "on" : ""}" data-lang="${esc(l)}" data-nav>${l === "All" ? "All languages" : esc(l)}</button>`).join("")}</div>`;
+const chips = () => `<div class="chips" role="group" aria-label="Language">${["All", ...LANGS.filter((l) => visible().some((t) => t.lang === l))].map((l) => `<button class="chip ${S.lang === l ? "on" : ""}" data-lang="${esc(l)}" data-nav>${l === "All" ? "All languages" : esc(l)}</button>`).join("")}</div>`;
 const empty = (msg, cta = "") => `<div class="empty"><p>${msg}</p>${cta}</div>`;
 
 /* ---------- views ---------- */
@@ -1042,8 +1045,8 @@ async function route() {
   if (r === "help" || r === "help-live") { location.replace("#home"); setTimeout(() => (r === "help-live" && S.user ? help.goLive() : help.open()), 300); return; }
   let html = "", tab = r;
   if (r === "t") { html = await vTitle(arg, sub); tab = ""; }
-  else if (r === "reels") html = vReels();
-  else if (r === "movies" || r === "series") html = vGrid(r);
+  else if (r === "reels" || r === "movies") { location.replace("#home"); return; } // switched off for now (see HIDDEN_KINDS)
+  else if (r === "series") html = vGrid(r);
   else if (r === "search") html = vSearch(S.q || "");
   else if (r === "people") { html = await vPeople(arg); tab = ""; }
   else if (r === "life") { html = await vLife(arg); tab = ""; }
