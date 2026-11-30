@@ -217,7 +217,7 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
   const pv = $("#ppv", P.ov); pv.hidden = !r.preview; pv.textContent = r.preview ? `Free preview · ${r.preview} seconds` : "";
 
   P.started = false; P.netRetries = 0;
-  await attach(P, r.hls).catch((e) => errCard(P, "This video didn't load.", e.message, "attach"));
+  await attach(P, r.hls, r.audio).catch((e) => errCard(P, "This video didn't load.", e.message, "attach"));
   if (P.destroyed || P.phase === "error") return;
 
   // 1. Age rating and content descriptor, shown before every title (IT Rules 2021). Not repeated when switching
@@ -253,21 +253,23 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
 // The audio-only rendition of a Cloudflare HLS stream (its EXT-X-MEDIA TYPE=AUDIO playlist), so the iPhone's sound
 // element doesn't download the picture a second time. Falls back to the whole stream.
 const AUDIO_SRC = new Map();
-function audioSrc(src) {
+function audioSrc(src, known = "") {
   if (!/\.m3u8(\?|$)/i.test(src)) return Promise.resolve(src);
+  // The server already looked it up (it sends "audio" with the link): no extra round trip on a slow connection.
+  if (known) { AUDIO_SRC.set(src, Promise.resolve(known)); return AUDIO_SRC.get(src); }
   if (!AUDIO_SRC.has(src)) AUDIO_SRC.set(src, (async () => {
     try {
-      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 2500);
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
       const txt = await (await fetch(src, { signal: ctl.signal })).text(); clearTimeout(t);
       const m = txt.split("\n").find((l) => /^#EXT-X-MEDIA:.*TYPE=AUDIO/.test(l) && /URI="/.test(l));
       const uri = m && m.match(/URI="([^"]+)"/)[1];
       return uri ? new URL(uri, src).href : src;
-    } catch { return src; }
+    } catch { AUDIO_SRC.delete(src); return src; }
   })());
   return AUDIO_SRC.get(src);
 }
 
-async function attach(P, src) {
+async function attach(P, src, audio = "") {
   const v = P.video;
   if (P.hls) { P.hls.destroy(); P.hls = null; }
   const q = $("#pq", P.ov); q.innerHTML = `<option value="-1">Quality: Auto</option>`; q.hidden = true;
@@ -276,8 +278,10 @@ async function attach(P, src) {
   // Listening on an iPhone or iPad: Safari's own HLS keeps playing with the screen locked and moves on to the next
   // episode in the background; hls.js there runs on Media Source, which the phone stops feeding once the screen is off.
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  if (P.listen && native && ios) { const a = await audioSrc(src); if (!P.destroyed) v.src = a; return; }
-  if (P.vis) { const a = await audioSrc(src); if (P.destroyed) return; P.vis.src = src; v.src = a; return; }
+  if (P.listen && native && ios) { const a = await audioSrc(src, audio); if (!P.destroyed) v.src = a; return; }
+  // iPhone watching: the sound plays from its own sound-only stream, the picture alongside it. With the screen off
+  // the picture isn't loaded at all (only the voice is fetched); it loads again when the screen comes back.
+  if (P.vis) { const a = await audioSrc(src, audio); if (P.destroyed) return; P.visSrc = src; if (document.hidden) { P.visPending = true; try { P.vis.removeAttribute("src"); P.vis.load(); } catch { /* ignore */ } } else { P.visPending = false; P.vis.src = src; } v.src = a; return; }
   try { await loadScript(HLS_JS); } catch { if (native) { v.src = src; return; } throw new Error("The video player didn't load. Check your connection and try again."); }
   if (!window.Hls?.isSupported()) {
     if (native) { v.src = src; return; }
@@ -424,9 +428,9 @@ function wire(P) {
     if (!P.trailer && !P.completed && d > 60 && v.currentTime / d > 0.9) { P.completed = true; track(P, "complete"); }
     // Listening with the screen off: fetch the next episode's link early, so when this one ends the next starts at once.
     // (A locked phone pauses the page as soon as the sound stops; any wait in between leaves it silent until unlocked.)
-    if ((P.listen || P.vis) && d && d - v.currentTime < 60 && !P.pre && pref.autoplay && !P.res?.preview) {
+    if ((P.listen || P.vis || document.hidden) && d && d - v.currentTime < 120 && !P.pre && pref.autoplay && !P.res?.preview) {
       const nx = nextEp(P);
-      if (nx && (freeEpisode(P.title, nx) || P.res?.premium || P.title.previewSec)) { const pt = !P.listen && uprightPhone(); P.pre = { id: nx.id, pt, p: P.api.play(P.title.id, nx.id, false, pt) }; P.pre.p.then((r) => { if (IOS && r?.hls) audioSrc(r.hls); }).catch(() => {}); }
+      if (nx && (freeEpisode(P.title, nx) || P.res?.premium || P.title.previewSec)) { const pt = !P.listen && uprightPhone(); P.pre = { id: nx.id, pt, p: P.api.play(P.title.id, nx.id, false, pt) }; P.pre.p.then((r) => { if (IOS && r?.hls) audioSrc(r.hls, r.audio); }).catch(() => {}); }
     }
   });
   if (P.vis) {
@@ -462,7 +466,15 @@ function wire(P) {
     if (document.hidden && P.countT && P.phase === "play" && P.video.ended) { clearInterval(P.countT); P.countT = 0; goNext(P, nextEp(P), true); }
     // Back on screen after the phone refused to start the next episode on its own: start it now.
     else if (!document.hidden && P.autoNext && P.phase === "play" && P.video.paused) playSafe(P);
-    // iPhone: back in the app, the picture catches up with the sound that kept playing.
+    // Screen off: stop fetching the picture (iPhone) or drop to the lightest quality (other phones), so only the voice
+    // uses the connection. Back on screen: the picture loads again and catches up with the sound that kept playing.
+    if (document.hidden) {
+      if (P.vis && P.vis.getAttribute("src")) { try { P.vis.pause(); P.vis.removeAttribute("src"); P.vis.load(); } catch { /* ignore */ } P.visPending = true; }
+      if (P.hls && P.hls.levels?.length > 1) { P.hlsCap = true; P.hls.autoLevelCapping = 0; P.hls.nextLevel = 0; }
+    } else {
+      if (P.vis && P.visPending && P.visSrc) { P.visPending = false; P.vis.src = P.visSrc; P.vis.addEventListener("loadedmetadata", () => syncVis(P, true), { once: true }); }
+      if (P.hls && P.hlsCap) { P.hlsCap = false; P.hls.autoLevelCapping = -1; P.hls.nextLevel = -1; }
+    }
     if (!document.hidden && P.vis) syncVis(P, true);
   };
   v.addEventListener("playing", () => { P.autoNext = false; });

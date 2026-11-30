@@ -68,7 +68,21 @@ module.exports = function makeStream({ db, env }) {
   async function playUrl(videoUid) {
     if (!LIVE || !videoUid || videoUid.startsWith("test_")) return { hls: SAMPLE_HLS, poster: "", test: true };
     const token = sign(videoUid, await signingKey());
-    return { hls: `${HOST}/${token}/manifest/video.m3u8`, poster: `${HOST}/${token}/thumbnails/thumbnail.jpg?time=8s&height=720`, test: false };
+    const hls = `${HOST}/${token}/manifest/video.m3u8`;
+    return { hls, audio: await audioUrl(hls), poster: `${HOST}/${token}/thumbnails/thumbnail.jpg?time=8s&height=720`, test: false };
+  }
+
+  // The sound-only playlist inside a stream (Cloudflare lists it as EXT-X-MEDIA TYPE=AUDIO). Phones play this with the
+  // screen locked: a few hundred KB a minute instead of the picture, so it keeps going on a slow connection.
+  async function audioUrl(hls) {
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 3000);
+      const site = `https://${ORIGINS[0] || "movies.lifeofline.com"}`;
+      const res = await fetch(hls, { signal: ctl.signal, headers: { Origin: site, Referer: site + "/" } }); clearTimeout(t);
+      if (!res.ok) return "";
+      const line = (await res.text()).split("\n").find((l) => /^#EXT-X-MEDIA:.*TYPE=AUDIO/.test(l) && /URI="/.test(l));
+      return line ? new URL(line.match(/URI="([^"]+)"/)[1], hls).href : "";
+    } catch { return ""; }
   }
 
   // Title page: a still from each episode's video (signed, 24 hours). For ghazals the frame is a few seconds into
