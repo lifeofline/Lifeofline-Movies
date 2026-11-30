@@ -41,8 +41,8 @@ const HELP_FAQS = [
   { id: "devices", q: "Which devices work?", keys: /\b(device|phone|iphone|android|laptop|computer|screen|install|app|download|household|share)\w*/, a: "Android phones and iPhones (in the browser, or add it to your home screen), computers and smart TVs with a browser. Sign in with the same account everywhere and Continue watching follows you. Premium is for you and your household.", next: ["tv", "play"] },
   { id: "play", q: "Video isn't playing", keys: /\b(not play|won.?t play|buffer|loading|stuck|error|black screen|no sound|lag|slow|quality)\w*/, a: "Try: 1) check your internet, 2) pick a lower quality from the ⚙ menu in the player, 3) reload the page, 4) update your browser. Still stuck? Tap <b>Report a problem</b> in the player or chat with the Helpdesk with the title name.", next: ["devices"] },
   { id: "age", q: "Age ratings and Kids mode", keys: /\b(kid|child|age|rated|rating|adult|18|pin|parental)\w*/, a: "Every title shows its age rating (U, U/A 7+, 13+, 16+, A). To watch A-rated titles, add your date of birth in Account. <b>Kids mode</b> (Account) shows only U and U/A 7+ titles and needs a 4-digit PIN to leave.", links: [["Open Account", "#lh:go:#account"]], next: ["account"] },
-  { id: "account", q: "Sign in or password help", keys: /\b(sign ?in|login|log in|password|forgot|account|email|verify)\w*/, a: "Use <b>Sign in</b> with your email and password, or Google. Forgot it? Tap <b>Forgot password</b> on the sign-in screen and check your email (and spam). A free account keeps your place in every title and saves My List.", links: [["Sign in", "#lh:go:#signin"]], next: ["price"] },
-  { id: "new", q: "What's new and coming soon?", keys: /\b(new|coming|release|when|upcoming|concept|request|add a (movie|film|show))\w*/, a: "New films and series are added regularly; titles marked <b>Coming soon</b> show their release date, and the Concept showcase shows films in development. Add titles to My List to find them on release. Want a film added? Tell the Helpdesk.", next: ["free"] },
+  { id: "account", q: "Sign in or password help", keys: /\b(sign ?in|login|log in|password|forgot|account|email|verify)\w*/, a: "Use <b>Sign in</b> with your email and password, or Google. Forgot it? Tap <b>Forgot password</b> on the sign-in screen and check your email (and spam). A free account keeps your place in every title across your devices.", links: [["Sign in", "#lh:go:#signin"]], next: ["price"] },
+  { id: "new", q: "What's new and coming soon?", keys: /\b(new|coming|release|when|upcoming|concept|request|add a (movie|film|show))\w*/, a: "New films and series are added regularly; titles marked <b>Coming soon</b> show their release date. Want a film added? Tell the Helpdesk.", next: ["free"] },
   { id: "complaint", q: "Complaint about a title", keys: /\b(complain|grievance|offensive|objection|copyright|report (a )?title)\w*/, a: "Use the <b>Grievance form</b>: we reply within 24 hours and resolve within 15 days, as required by the IT Rules 2021.", links: [["Grievance form", "#lh:go:#grievance"]], next: ["account"] },
 ];
 const HELP_STARTERS = ["price", "free", "cancel", "tv", "play", "pay"];
@@ -78,12 +78,12 @@ async function loadCatalogue() {
 // Episodes planned ahead (no video yet) stay hidden from viewers until their video is uploaded.
 const episodesOf = (id) => (demoEpisodes(id) ? Promise.resolve(demoEpisodes(id)) : api.episodes(id).then((eps) => (S.admin ? eps : eps.filter((e) => e.videoUid))).catch(() => []));
 async function loadMine() {
-  if (!S.user) { S.progress = {}; S.list = []; S.premium = false; S.sub = null; S.admin = false; S.profile = null; return; }
-  const [progress, list, st, admin, profile] = await Promise.all([
-    api.getProgress().catch(() => ({})), api.myList().catch(() => []),
+  if (!S.user) { S.progress = {}; S.premium = false; S.sub = null; S.admin = false; S.profile = null; return; }
+  const [progress, st, admin, profile] = await Promise.all([
+    api.getProgress().catch(() => ({})),
     api.subStatus().catch(() => null), api.isAdmin().catch(() => false), api.profile().catch(() => null),
   ]);
-  Object.assign(S, { progress, list, admin, profile });
+  Object.assign(S, { progress, admin, profile });
   // Admins are set by email on the server (ADMIN_EMAILS). An allowlisted account becomes admin silently on sign-in;
   // everyone else never sees any admin option.
   if (!S.admin && !DEMO) S.admin = await api.claimAdmin().then(() => true, () => false);
@@ -457,7 +457,6 @@ function vHome() {
   base.forEach((h, k) => { pool.push(h); if ((k + 1) % 3 === 0 && ads.length && k < base.length - 1) pool.push(ads[(((k + 1) / 3) - 1) % ads.length]); });
   if (pool.length && pool.length < 4 && ads.length) pool.splice(1, 0, ...ads);
   const cont = Object.entries(S.progress).sort((a, b) => b[1].at - a[1].at).map(([id]) => byId(id)).filter(Boolean).filter((t) => visible().includes(t) && avail(t));
-  const list = S.list.map(byId).filter(Boolean);
   const newest = [...R].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0) || (a.order ?? 999) - (b.order ?? 999));
   const many = R.length >= 8; // collections only once there's enough to fill them without repeating
   const row = (name, list2, opts) => (list2.length >= 3 ? rail(name, list2, opts) : "");
@@ -476,7 +475,6 @@ function vHome() {
     ${many ? row("Web series", R.filter((t) => t.kind === "series"), { shape: "wide", more: "#series" }) : ""}
     ${many ? GENRE_RAILS.map(([name, re]) => row(name, R.filter((t) => re.test(t.genre || "")))).join("") : ""}
     ${many ? LANGS.map((l) => row(`In ${l}`, ready.filter((t) => t.lang === l))).join("") : ""}
-    ${rail("My List", list, { shape: "tall" })}
     ${R.length ? "" : `<div class="note-strip"><b>New films and series are being added.</b> Check back soon.</div>`}
     ${many ? rail("Demo series", demos, { sub: "Fictional animated story cards · 3 silent 5-second episodes each · free, no ads" }) : ""}
     ${rail("Coming soon", upcoming, { sub: "Release dates where confirmed" })}
@@ -535,7 +533,6 @@ function chapterSlide(h, i, n) {
         <p>${esc(m.text)}</p>
         <div class="row">
           <a class="btn gold" href="#t/${esc(t.id)}/c${esc(h.n)}" data-nav>▶ Watch chapter ${esc(h.n)}</a>
-          <button class="btn ghost" data-listtog="${esc(t.id)}" data-nav>${S.list.includes(t.id) ? "✓ My List" : "＋ My List"}</button>
           <a class="btn ghost" href="#t/${esc(t.id)}" data-nav>ⓘ All chapters</a>
         </div>
       </div>
@@ -562,7 +559,6 @@ function heroCarousel(pool) {
         <p>${esc(h.synopsis || h.desc || "")}</p>
         <div class="row">
           ${mainAction(h)}
-          <button class="btn ghost" data-listtog="${esc(h.id)}" data-nav>${S.list.includes(h.id) ? "✓ My List" : "＋ My List"}</button>
           <a class="btn ghost" href="#t/${esc(h.id)}" data-nav>ⓘ More info</a>
         </div>
       </div>
@@ -634,8 +630,7 @@ function vReels() {
     return `<section class="reel"><div class="rframe" style="${posterStyle(t)}">
       <div class="rover"><span class="eyebrow">${esc(t.genre || "")} · ${t.episodeCount || "?"} episodes</span><h3>${esc(t.title)}</h3><p>${esc(t.desc || "")}</p>
         <div class="row"><button class="btn gold" data-play="${esc(t.id)}" data-nav>▶ ${p ? `Continue ep ${p.n}` : "Watch ep 1"}</button>${!S.premium && t.premium && freeCount(t) > 0 ? `<span class="free">${freeCount(t) === 1 ? "Ep 1" : `Ep 1–${freeCount(t)}`} free</span>` : ""}</div></div>
-      <div class="rside"><button data-listtog="${esc(t.id)}" aria-label="My List" data-nav>${S.list.includes(t.id) ? "✓" : "＋"}</button><span>My List</span>
-        <a href="#t/${esc(t.id)}" aria-label="All episodes" data-nav>≡</a><span>Episodes</span>
+      <div class="rside"><a href="#t/${esc(t.id)}" aria-label="All episodes" data-nav>≡</a><span>Episodes</span>
         <button data-share="${esc(t.id)}" aria-label="Share" data-nav>↗</button><span>Share</span></div>
     </div></section>`;
   }).join("")}</div>`;
@@ -683,7 +678,7 @@ async function vTitle(id, sub = "") {
   const locks = !S.premium && t.premium && free.length < eps.length;
   const note = concept ? "This is a concept for a fictional film in development. The video is an animated poster teaser, not footage from a film."
     : demo ? "This is a fictional demo series. Each episode is a 5-second animated story card with on-screen text: not filmed, no actors, no dialogue."
-    : soon ? "Not out yet. Add it to My List and you'll find it there on release."
+    : soon ? "Not out yet — check back on release."
     : locks && STORE_APP ? "If you have Premium, sign in with the same account to watch everything here."
     : locks ? `Get Premium for ₹${PRICE} a year to watch ${t.kind === "movie" ? "this movie" : free.length ? "the rest" : "all episodes"} without ads.` : "";
   const runtime = t.kind === "movie" ? dur(eps[0]?.duration) : eps.length ? `${demo ? `Season ${t.season || 1} · ` : ""}${eps.length} episode${eps.length === 1 ? "" : "s"}` : "";
@@ -741,7 +736,6 @@ async function vTitle(id, sub = "") {
       </div>
       <div class="dicons">
         ${!soon && first && playLabel && t.kind !== "movie" && (!vert || isPoetry(t)) ? `<button class="dico" data-play="${esc(t.id)}" data-ep="${esc(first.id)}" data-listen data-nav title="Plays the sound only, so you can lock your phone"><span aria-hidden="true">🎧</span>Listen</button>` : ""}
-        <button class="dico" data-listtog="${esc(t.id)}" data-nav><span aria-hidden="true">${S.list.includes(t.id) ? "✓" : "＋"}</span>${S.list.includes(t.id) ? "In My List" : "My List"}</button>
         <button class="dico" data-share="${esc(t.id)}" data-nav><span aria-hidden="true">↗</span>Share</button>
         ${t.kind !== "movie" && eps.length > 1 ? `<a class="dico" href="#episodes" data-jump="episodes" data-nav><span aria-hidden="true">≡</span>${big ? "Chapters" : "Episodes"}</a>` : ""}
       </div>
@@ -1003,7 +997,7 @@ function vAccount() {
     ${S.user ? `<div class="card"><h3>${esc(S.user.name || "You")}</h3>${S.user.email ? `<div class="kv"><span>Email</span><span>${esc(S.user.email)}</span></div>` : ""}${S.user.phone ? `<div class="kv"><span>Mobile</span><span>${esc(S.user.phone)}</span></div>` : ""}
       ${S.user.emailVerified || DEMO ? "" : `<p class="small">Check your inbox to verify your email. <button class="link" data-verify>Send again</button></p>`}
       <button class="btn ghost" data-signout data-nav>Sign out</button></div>`
-    : `<div class="card hl"><h3>You're browsing as a guest</h3><p class="small">Everything is open to explore and free titles play right away. A free account saves your place in every title, keeps My List on all your devices, and is needed for Premium.</p>
+    : `<div class="card hl"><h3>You're browsing as a guest</h3><p class="small">Everything is open to explore and free titles play right away. A free account saves your place in every title on all your devices, and is needed for Premium.</p>
       <div class="row"><a class="btn gold" href="#signup" data-nav>Create free account</a><a class="btn ghost" href="#signin" data-nav>Sign in</a></div></div>`}
     <div class="card"><h3>Plan</h3><div class="kv"><span>Current plan</span><span>${esc(planLine)}</span></div>
       ${S.premium ? (s?.status === "cancelling" ? `<a class="btn gold" href="#plans" data-nav>Renew</a>` : s?.mode === "subscription" || s?.mode === "test" ? `<button class="btn ghost" data-cancel data-nav>Cancel renewal</button>` : `<a class="btn ghost" href="#plans" data-nav>Renew early</a>`) : STORE_APP ? "" : `<a class="btn gold" href="#plans" data-nav>Get Premium · ₹${PRICE} a year</a>`}</div>
@@ -1128,7 +1122,7 @@ async function play(titleId, epId, trailer = false, listen = false, at = null) {
   const t = withStarter(byId(titleId) || (await api.title(titleId)));
   if (!t) return toast("This title isn't available.");
   markEngaged();
-  if (!trailer && isSoon(t) && !S.admin) return toast(`${t.title} is coming soon. Add it to My List to find it on release.`);
+  if (!trailer && isSoon(t) && !S.admin) return toast(`${t.title} is coming soon.`);
   const eps = S.eps?.id === titleId ? S.eps.eps : await episodesOf(titleId);
   S.eps = { id: titleId, eps };
   const p = S.progress[titleId];
@@ -1189,7 +1183,7 @@ try { nudged = sessionStorage.getItem("lm_nudged") === "1"; } catch { /* private
 function nudgeJoin() {
   if (S.user || nudged) return;
   nudged = true; try { sessionStorage.setItem("lm_nudged", "1"); } catch { /* private mode */ }
-  joinSheet("Enjoying Lifeofline Movies?", "Create a free account to keep your place in every title, build My List and get new releases first. It takes 30 seconds.");
+  joinSheet("Enjoying Lifeofline Movies?", "Create a free account to keep your place in every title and get new releases first. It takes 30 seconds.");
 }
 
 function confirmSheet(html, okLabel, onOk) {
@@ -1255,7 +1249,7 @@ function phoneSheet() {
 const pinHash = async (pin) => { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("lm-kids:" + pin)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join(""); };
 
 document.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-pgroup],[data-picgroup],[data-rlang],[data-chtab],[data-avail],[data-hero],[data-listtog],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
+  const el = e.target.closest("[data-play],[data-trailer],[data-lang],[data-pgroup],[data-picgroup],[data-rlang],[data-chtab],[data-avail],[data-hero],[data-share],[data-subscribe],[data-signout],[data-cancel],[data-dob],[data-kidson],[data-kidsoff],[data-tvtog],[data-google],[data-facebook],[data-phone],[data-verify],[data-claim],[data-demo-reset]");
   if (!el) return;
   if (el.dataset.play) { if (el.tagName === "A") e.preventDefault(); return play(el.dataset.play, el.dataset.ep, false, el.hasAttribute("data-listen")); }
   if (el.dataset.trailer) return play(el.dataset.trailer, null, true);
@@ -1265,14 +1259,6 @@ document.addEventListener("click", async (e) => {
   if (el.dataset.pgroup) { S.pgroup = el.dataset.pgroup; S.keepScroll = true; return route(); }
   if (el.dataset.lang) { S.lang = el.dataset.lang; store.set("lang", S.lang); S.keepScroll = true; return route(); }
   if (el.dataset.avail) { S.avail = el.dataset.avail; S.keepScroll = true; return route(); }
-  if (el.dataset.listtog) {
-    try { const on = await api.toggleList(el.dataset.listtog); S.list = on ? [el.dataset.listtog, ...S.list] : S.list.filter((x) => x !== el.dataset.listtog); toast(on ? "Added to My List" : "Removed from My List");
-      // Update the buttons in place so the banner doesn't jump back to its first slide.
-      $$(`[data-listtog="${CSS.escape(el.dataset.listtog)}"]`).forEach((b) => { b.textContent = b.textContent.replace(/^(✓|＋) (In )?My List$/, (m, _s, inn) => `${on ? "✓" : "＋"} ${inn || ""}My List`); });
-      if (!location.hash.startsWith("#home") && location.hash !== "" && !location.hash.startsWith("#t/")) { S.keepScroll = true; route(); } }
-    catch (er) { if (er.needSignIn) return joinSheet("Create a free account to save titles", "My List keeps the titles you want to watch, on every device you sign in on."); toast(er.message); }
-    return;
-  }
   if (el.dataset.share) {
     const t = byId(el.dataset.share); const url = `${location.origin}${location.pathname}#t/${el.dataset.share}`;
     try { if (navigator.share) await navigator.share({ title: t?.title, text: `Watch ${t?.title} on Lifeofline Movies`, url }); else { await navigator.clipboard.writeText(url); toast("Link copied"); } } catch { /* cancelled */ }
