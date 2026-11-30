@@ -802,10 +802,13 @@ html { overflow-x: clip; }
 .shr-mean { flex: 0 0 auto; display: grid; place-items: center; width: 44px; border: 0; border-radius: 10px; background: rgba(255,255,255,.06); color: var(--gold); cursor: pointer; }
 .shr-mean[aria-expanded="true"], .shr-mean:hover, .shr-mean:focus-visible { background: rgba(244,173,61,.22); }
 .shexp { margin: 5px 0 2px; }
-.shexp-in { background: rgba(244,173,61,.08); border-left: 2px solid var(--gold); border-radius: 8px; padding: 11px 13px; }
-.mex { margin: 0; font-size: 14px; line-height: 1.55; color: var(--fg); }
-.mex.hi { font-family: "Tiro Devanagari Hindi", var(--f-display); color: var(--soft); margin-top: 8px; }
-.mwords { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.shexp-in { background: rgba(244,173,61,.08); border-left: 2px solid var(--gold); border-radius: 8px; padding: 12px 14px; }
+.mex { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--fg); }
+.mex.hi { font-family: "Tiro Devanagari Hindi", var(--f-display); line-height: 1.75; }
+.mex.ur { font-family: "Noto Nastaliq Urdu", serif; line-height: 2.1; text-align: right; }
+.mwords { display: flex; flex-wrap: wrap; gap: 7px 16px; margin: 11px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.6; }
+.mwords.ur { flex-direction: row-reverse; font-family: "Noto Nastaliq Urdu", serif; }
+.mwords.hi b { font-family: "Tiro Devanagari Hindi", var(--f-display); }
 .mwords b { color: var(--gold); font-weight: 600; }
 /* [/MEANING_LAYER] */
 
