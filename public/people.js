@@ -80,7 +80,7 @@ export const PEOPLE = [
 "yrs": "c.1800–1870",
 "tag": "Wife",
 "intro": "Married to Ghalib in 1810, when he was thirteen. None of their seven children lived. She was buried near him a year after his death.",
-"pic": "A bride's covered litter, Delhi, 1843",
+"pic": "The courtyard of Ghalib ki Haveli, Ballimaran — the home they shared",
 "img": "series/ghalib/people/umrao.jpg",
 "links": [
 "maroof",
@@ -480,7 +480,7 @@ export const PEOPLE = [
 "yrs": "",
 "tag": "Neighbour and landlord",
 "intro": "The physician who owned Ghalib's rented house in Ballimaran. In 1857 the Raja of Patiala's guard protected the lane of the Hakims, and Ghalib with it.",
-"pic": "Chandni Chowk, Delhi, 1858",
+"pic": "Ghalib ki Haveli, his home in Ballimaran, Old Delhi",
 "img": "series/ghalib/people/mahmud.jpg",
 "links": [],
 "eps": [
