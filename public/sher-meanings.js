@@ -1207,6 +1207,920 @@ export const MEANINGS = {
     ]
    }
   }
+ ],
+ "223": [
+  {
+   "en": "The world is a children's playground before me; night and day a spectacle unfolds in front of me. Ghalib takes a lofty, half-divine detachment: the whole bustle of existence is child's play to a mind that has seen through it.",
+   "hi": "दुनिया मेरे आगे बच्चों का खेल है; रात-दिन मेरे सामने एक तमाशा चलता रहता है। ग़ालिब एक बुलंद, क़रीब-क़रीब ख़ुदाई बेनियाज़ी अपनाते हैं: हस्ती की सारी चहल-पहल उस ज़हन के लिए बचकाना है जिसने उसकी हक़ीक़त जान ली।",
+   "ur": "دنیا میرے آگے بچوں کا کھیل ہے؛ رات دن میرے سامنے ایک تماشا چلتا رہتا ہے۔ غالب ایک بلند، قریب قریب خدائی بے نیازی اپناتے ہیں: ہستی کی ساری چہل پہل اس ذہن کے لیے بچکانہ ہے جس نے اس کی حقیقت جان لی۔",
+   "words": {
+    "en": [
+     [
+      "bazicha-e-atfal",
+      "a children's plaything or playground"
+     ],
+     [
+      "shab-o-roz",
+      "night and day"
+     ]
+    ],
+    "hi": [
+     [
+      "बाज़ीचा-ए-अतफ़ाल",
+      "बच्चों का खेल, खेल का मैदान"
+     ],
+     [
+      "शब-ओ-रोज़",
+      "रात-दिन"
+     ]
+    ],
+    "ur": [
+     [
+      "بازیچۂ اطفال",
+      "بچوں کا کھیل، کھیل کا میدان"
+     ],
+     [
+      "شب و روز",
+      "رات دن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Solomon's throne is a mere game to me; the Messiah's miracle just a passing word before me. The grandest powers of kingship and prophecy are shrunk to trifles by a vision that measures everything against a greater reality.",
+   "hi": "सुलैमान का तख़्त मेरे नज़दीक एक खेल है; मसीहा का मोजज़ा मेरे आगे बस एक बात है। बादशाहत और नुबूवत की सबसे बड़ी ताक़तें भी उस नज़र के सामने मामूली पड़ जाती हैं जो हर चीज़ को किसी बड़ी हक़ीक़त से तौलती है।",
+   "ur": "سلیمان کا تخت میرے نزدیک ایک کھیل ہے؛ مسیحا کا معجزہ میرے آگے بس ایک بات ہے۔ بادشاہت اور نبوت کی سب سے بڑی طاقتیں بھی اس نظر کے سامنے معمولی پڑ جاتی ہیں جو ہر چیز کو کسی بڑی حقیقت سے تولتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "aurang-e-sulaiman",
+      "the throne of Solomon"
+     ],
+     [
+      "ejaz-e-masiha",
+      "the miracle of the Messiah (Jesus)"
+     ]
+    ],
+    "hi": [
+     [
+      "औरंग-ए-सुलैमाँ",
+      "सुलैमान का तख़्त"
+     ],
+     [
+      "एजाज़-ए-मसीहा",
+      "ईसा का मोजज़ा"
+     ]
+    ],
+    "ur": [
+     [
+      "اورنگِ سلیماں",
+      "سلیمان کا تخت"
+     ],
+     [
+      "اعجازِ مسیحا",
+      "عیسیٰ کا معجزہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The face of the world is to me nothing but a name; the existence of things, nothing but illusion before me. A near-Vedantic line: the visible world is mere appearance, a veil of names and fancies over the one reality.",
+   "hi": "दुनिया की सूरत मुझे बस एक नाम भर मंज़ूर है; चीज़ों की हस्ती मेरे आगे महज़ वहम है। क़रीब-क़रीब वेदांती शेर: नज़र आने वाली दुनिया महज़ नुमूद है, नामों और वहमों का पर्दा जो एक ही हक़ीक़त पर पड़ा है।",
+   "ur": "دنیا کی صورت مجھے بس ایک نام بھر منظور ہے؛ چیزوں کی ہستی میرے آگے محض وہم ہے۔ قریب قریب ویدانتی شعر: نظر آنے والی دنیا محض نمود ہے، ناموں اور وہموں کا پردہ جو ایک ہی حقیقت پر پڑا ہے۔",
+   "words": {
+    "en": [
+     [
+      "surat-e-alam",
+      "the form or face of the world"
+     ],
+     [
+      "hasti-e-ashiya",
+      "the existence of things"
+     ],
+     [
+      "vahm",
+      "illusion, baseless fancy"
+     ]
+    ],
+    "hi": [
+     [
+      "सूरत-ए-आलम",
+      "दुनिया की शक्ल"
+     ],
+     [
+      "हस्ती-ए-अशिया",
+      "चीज़ों का वुजूद"
+     ],
+     [
+      "वहम",
+      "भ्रम, निराधार कल्पना"
+     ]
+    ],
+    "ur": [
+     [
+      "صورتِ عالم",
+      "دنیا کی شکل"
+     ],
+     [
+      "ہستیِ اشیا",
+      "چیزوں کا وجود"
+     ],
+     [
+      "وہم",
+      "بھرم، بے بنیاد خیال"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "While I exist, the desert hides itself in dust for shame; the river grinds its brow in the dirt before me. Nature's vastness is humbled by the far greater turmoil and expanse of the poet's inner state.",
+   "hi": "जब तक मैं हूँ, सहरा शर्म से गर्द में छुप जाता है; दरिया मेरे आगे अपनी पेशानी ख़ाक पर रगड़ता है। क़ुदरत की विशालता भी शायर की अंदरूनी बेचैनी और वुसअत के सामने झुक जाती है।",
+   "ur": "جب تک میں ہوں، صحرا شرم سے گرد میں چھپ جاتا ہے؛ دریا میرے آگے اپنی پیشانی خاک پر رگڑتا ہے۔ قدرت کی وسعت بھی شاعر کی اندرونی بے چینی اور وسعت کے سامنے جھک جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "sahra",
+      "the desert"
+     ],
+     [
+      "jabin",
+      "the forehead, the brow"
+     ],
+     [
+      "darya",
+      "the river, the sea"
+     ]
+    ],
+    "hi": [
+     [
+      "सहरा",
+      "रेगिस्तान"
+     ],
+     [
+      "जबीं",
+      "माथा, पेशानी"
+     ],
+     [
+      "दरिया",
+      "नदी, समंदर"
+     ]
+    ],
+    "ur": [
+     [
+      "صحرا",
+      "ریگستان"
+     ],
+     [
+      "جبیں",
+      "ماتھا، پیشانی"
+     ],
+     [
+      "دریا",
+      "ندی، سمندر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Don't ask what state I am in behind you; just look what colour you yourself turn before me. A sudden, intimate retort: his suffering in her absence is nothing beside how she falters, changes colour, when she faces him.",
+   "hi": "ये मत पूछ कि तेरे पीछे मेरा क्या हाल है; बस ये देख कि मेरे सामने तेरा क्या रंग होता है। एक अचानक, बेतकल्लुफ़ पलटवार: उसकी ग़ैर-मौजूदगी में शायर की तकलीफ़ उस बात के आगे कुछ नहीं कि सामने आते ही उसका रंग उड़ जाता है।",
+   "ur": "یہ مت پوچھ کہ تیرے پیچھے میرا کیا حال ہے؛ بس یہ دیکھ کہ میرے سامنے تیرا کیا رنگ ہوتا ہے۔ ایک اچانک، بے تکلف پلٹ وار: اس کی غیر موجودگی میں شاعر کی تکلیف اس بات کے آگے کچھ نہیں کہ سامنے آتے ہی اس کا رنگ اڑ جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "rang",
+      "colour; here, complexion / state"
+     ]
+    ],
+    "hi": [
+     [
+      "रंग",
+      "रंगत; यहाँ चेहरे का हाल"
+     ]
+    ],
+    "ur": [
+     [
+      "رنگ",
+      "رنگت؛ یہاں چہرے کا حال"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You rightly call me self-regarding and self-adorning — why shouldn't I be, when a mirror-faced idol sits before me? If his beloved is a mirror, then gazing at her is only gazing at himself; his vanity is her beauty reflected.",
+   "hi": "तुम सच कहते हो कि मैं ख़ुद-बीन और ख़ुद-आरा हूँ — क्यों न हूँ, जब मेरे सामने आईने-से चेहरे वाला बुत बैठा हो? अगर महबूब आईना है, तो उसे देखना ख़ुद को ही देखना है; उनकी ख़ुदबीनी दरअसल महबूब के हुस्न का अक्स है।",
+   "ur": "تم سچ کہتے ہو کہ میں خود بین اور خود آرا ہوں — کیوں نہ ہوں، جب میرے سامنے آئینے سے چہرے والا بت بیٹھا ہو؟ اگر محبوب آئینہ ہے، تو اسے دیکھنا خود کو ہی دیکھنا ہے؛ ان کی خودبینی دراصل محبوب کے حُسن کا عکس ہے۔",
+   "words": {
+    "en": [
+     [
+      "khud-bin",
+      "self-regarding, vain"
+     ],
+     [
+      "khud-ara",
+      "self-adorning"
+     ],
+     [
+      "but-e-aaina-sima",
+      "an idol with a mirror-like face"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुद-बीन",
+      "अपने को देखने वाला, घमंडी"
+     ],
+     [
+      "ख़ुद-आरा",
+      "अपने को सजाने वाला"
+     ],
+     [
+      "बुत-ए-आइना-सीमा",
+      "आईने जैसे चेहरे वाला बुत"
+     ]
+    ],
+    "ur": [
+     [
+      "خود بین",
+      "اپنے کو دیکھنے والا، مغرور"
+     ],
+     [
+      "خود آرا",
+      "اپنے کو سنوارنے والا"
+     ],
+     [
+      "بتِ آئینہ سیما",
+      "آئینے جیسے چہرے والا بت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Then watch the flower-scattering of my speech — let someone just set a cup of wine before me. Give him wine and his words will bloom like scattered roses: he ties his poetic gift openly to the intoxication of the cup.",
+   "hi": "फिर देखना मेरी गुफ़्तगू की गुल-अफ़्शानी — कोई ज़रा शराब का पैमाना मेरे आगे रख दे। उसे मय मिल जाए तो उसके अलफ़ाज़ बिखरे फूलों की तरह खिल उठें: वो अपने शायराना कमाल को खुलकर जाम के नशे से जोड़ देते हैं।",
+   "ur": "پھر دیکھنا میری گفتگو کی گل افشانی — کوئی ذرا شراب کا پیمانہ میرے آگے رکھ دے۔ اسے مے مل جائے تو اس کے الفاظ بکھرے پھولوں کی طرح کھل اٹھیں: وہ اپنے شاعرانہ کمال کو کھل کر جام کے نشے سے جوڑ دیتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "gul-afshani-e-guftar",
+      "the flower-scattering of speech"
+     ],
+     [
+      "paimana-e-sahba",
+      "a cup of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "गुल-अफ़्शानी-ए-गुफ़्तार",
+      "बातों से फूल बरसाना"
+     ],
+     [
+      "पैमाना-ए-सहबा",
+      "शराब का प्याला"
+     ]
+    ],
+    "ur": [
+     [
+      "گل افشانیِ گفتار",
+      "باتوں سے پھول برسانا"
+     ],
+     [
+      "پیمانۂ صہبا",
+      "شراب کا پیالہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You'd take it for hatred, but I have passed beyond even envy — how can I say, don't speak her name before me? He can't bear to hear the beloved's name from another's mouth; it is not hatred but a jealousy so fierce it looks like loathing.",
+   "hi": "तुम इसे नफ़रत समझोगे, पर मैं तो रश्क से भी आगे निकल चुका — मैं कैसे कहूँ कि मेरे सामने उसका नाम न लो? वो महबूब का नाम किसी और के मुँह से सुन नहीं सकते; ये नफ़रत नहीं, इतना सख़्त रश्क है जो नफ़रत-सा दिखता है।",
+   "ur": "تم اسے نفرت سمجھو گے، پر میں تو رشک سے بھی آگے نکل چکا — میں کیسے کہوں کہ میرے سامنے اس کا نام نہ لو؟ وہ محبوب کا نام کسی اور کے منہ سے سن نہیں سکتے؛ یہ نفرت نہیں، اتنا سخت رشک ہے جو نفرت سا دکھتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "nafrat",
+      "hatred, loathing"
+     ],
+     [
+      "rashk",
+      "jealousy, envy"
+     ]
+    ],
+    "hi": [
+     [
+      "नफ़रत",
+      "घृणा, बैर"
+     ],
+     [
+      "रश्क",
+      "जलन, ईर्ष्या"
+     ]
+    ],
+    "ur": [
+     [
+      "نفرت",
+      "گھرنا، بیر"
+     ],
+     [
+      "رشک",
+      "جلن، حسد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Faith holds me back while disbelief draws me on — the Kaaba is behind me, the church ahead of me. He is caught exactly between two pulls, torn between the mosque and the temple of love, unable to belong wholly to either.",
+   "hi": "ईमान मुझे रोकता है और कुफ़्र मुझे खींचता है — का'बा मेरे पीछे है, कलीसा मेरे आगे। वो ठीक दो कशिशों के बीच फँसे हैं, मस्जिद और इश्क़ के बुतख़ाने के दरमियान बँटे, किसी एक के पूरी तरह न हो पाते।",
+   "ur": "ایمان مجھے روکتا ہے اور کفر مجھے کھینچتا ہے — کعبہ میرے پیچھے ہے، کلیسا میرے آگے۔ وہ ٹھیک دو کششوں کے بیچ پھنسے ہیں، مسجد اور عشق کے بت خانے کے درمیان بٹے، کسی ایک کے پوری طرح نہ ہو پاتے۔",
+   "words": {
+    "en": [
+     [
+      "iman",
+      "faith"
+     ],
+     [
+      "kufr",
+      "disbelief, infidelity"
+     ],
+     [
+      "kalisa",
+      "the church"
+     ]
+    ],
+    "hi": [
+     [
+      "ईमाँ",
+      "आस्था, विश्वास"
+     ],
+     [
+      "कुफ़्र",
+      "नास्तिकता, इनकार"
+     ],
+     [
+      "कलीसा",
+      "गिरजाघर"
+     ]
+    ],
+    "ur": [
+     [
+      "ایماں",
+      "عقیدہ، ایمان"
+     ],
+     [
+      "کفر",
+      "انکار، بے دینی"
+     ],
+     [
+      "کلیسا",
+      "گرجا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am a lover, yet deceiving the beloved is my trade — before me, Laila herself calls Majnun a fool. He is so cunning a lover that even the legendary mad-lover Majnun looks naive beside him; love and guile mix in him.",
+   "hi": "मैं आशिक़ हूँ, पर माशूक़ को फ़रेब देना मेरा काम है — मेरे आगे ख़ुद लैला मजनूँ को बेवक़ूफ़ कहती है। वो इतने चालाक आशिक़ हैं कि दीवाना मजनूँ भी उनके सामने भोला लगता है; उनमें इश्क़ और चतुराई दोनों घुले हैं।",
+   "ur": "میں عاشق ہوں، پر معشوق کو فریب دینا میرا کام ہے — میرے آگے خود لیلیٰ مجنوں کو بے وقوف کہتی ہے۔ وہ اتنے چالاک عاشق ہیں کہ دیوانہ مجنوں بھی ان کے سامنے بھولا لگتا ہے؛ ان میں عشق اور چالاکی دونوں گھلے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "mashuq-farebi",
+      "deceiving the beloved"
+     ],
+     [
+      "Laila-Majnun",
+      "the archetypal lovers of legend"
+     ]
+    ],
+    "hi": [
+     [
+      "माशूक़-फ़रेबी",
+      "महबूब को धोखा देना"
+     ],
+     [
+      "लैला-मजनूँ",
+      "रिवायत के आदर्श आशिक़"
+     ]
+    ],
+    "ur": [
+     [
+      "معشوق فریبی",
+      "محبوب کو دھوکا دینا"
+     ],
+     [
+      "لیلیٰ مجنوں",
+      "روایت کے مثالی عاشق"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "One is glad at union, but doesn't simply die of it like this — before me came the longing for the night of separation. A perverse Ghalibian wish: even in union he hankers after the exquisite pain of separation, as if joy alone were not enough.",
+   "hi": "वस्ल में ख़ुशी तो होती है, पर यूँ मर नहीं जाते — मेरे आगे तो शब-ए-हिज्राँ की तमन्ना आ खड़ी हुई। एक अजीब ग़ालिबाना ख़्वाहिश: वस्ल में भी वो जुदाई की नायाब तड़प को तरसते हैं, जैसे अकेली ख़ुशी काफ़ी ही न हो।",
+   "ur": "وصل میں خوشی تو ہوتی ہے، پر یوں مر نہیں جاتے — میرے آگے تو شبِ ہجراں کی تمنا آ کھڑی ہوئی۔ ایک عجیب غالبانہ خواہش: وصل میں بھی وہ جدائی کی نایاب تڑپ کو ترستے ہیں، جیسے اکیلی خوشی کافی ہی نہ ہو۔",
+   "words": {
+    "en": [
+     [
+      "vasl",
+      "union, meeting with the beloved"
+     ],
+     [
+      "shab-e-hijran",
+      "the night of separation"
+     ]
+    ],
+    "hi": [
+     [
+      "वस्ल",
+      "मिलन, महबूब से मुलाक़ात"
+     ],
+     [
+      "शब-ए-हिज्राँ",
+      "जुदाई की रात"
+     ]
+    ],
+    "ur": [
+     [
+      "وصل",
+      "ملن، محبوب سے ملاقات"
+     ],
+     [
+      "شبِ ہجراں",
+      "جدائی کی رات"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A whole sea of blood is surging — and I wish this were all; who knows what more is yet to come before me. His anguish is already an ocean of blood, yet he suspects the worst is still ahead: dread of a future even bleaker than the ruinous present.",
+   "hi": "ख़ून का एक पूरा समंदर मौजें मार रहा है — काश यही सब हो; देखिए अभी और क्या-क्या मेरे सामने आना है। उनका दर्द पहले ही ख़ून का क़ुल्ज़ुम है, फिर भी उन्हें डर है कि बुरा अभी बाक़ी है: तबाह हाल पर भी उससे अँधेरे आने वाले कल का ख़ौफ़।",
+   "ur": "خون کا ایک پورا سمندر موجیں مار رہا ہے — کاش یہی سب ہو؛ دیکھیے ابھی اور کیا کیا میرے سامنے آنا ہے۔ ان کا درد پہلے ہی خون کا قلزم ہے، پھر بھی انہیں ڈر ہے کہ برا ابھی باقی ہے: تباہ حال پر بھی اس سے اندھیرے آنے والے کل کا خوف۔",
+   "words": {
+    "en": [
+     [
+      "qulzum-e-khun",
+      "a sea of blood"
+     ],
+     [
+      "maujzan",
+      "surging, billowing"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ुल्ज़ुम-ए-ख़ूँ",
+      "ख़ून का समंदर"
+     ],
+     [
+      "मौजज़न",
+      "लहरें मारता, उमड़ता"
+     ]
+    ],
+    "ur": [
+     [
+      "قلزمِ خوں",
+      "خون کا سمندر"
+     ],
+     [
+      "موجزن",
+      "لہریں مارتا، امڈتا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though my hand has no strength to move, there is still life in my eyes — so leave the cup and the flask of wine before me a while longer. Broken and dying, he still wants to gaze at the wine even if he can no longer lift it: the eye drinks when the hand cannot.",
+   "hi": "हाथ में हिलने की ताक़त नहीं, पर आँखों में अभी दम है — सो साग़र और मीना थोड़ी देर और मेरे आगे रहने दो। टूटे और मरते हुए भी वो शराब को देखते रहना चाहते हैं, चाहे उठा न सकें: जब हाथ नहीं पी सकता, तब आँख पीती है।",
+   "ur": "ہاتھ میں ہلنے کی طاقت نہیں، پر آنکھوں میں ابھی دم ہے — سو ساغر اور مینا تھوڑی دیر اور میرے آگے رہنے دو۔ ٹوٹے اور مرتے ہوئے بھی وہ شراب کو دیکھتے رہنا چاہتے ہیں، چاہے اٹھا نہ سکیں: جب ہاتھ نہیں پی سکتا، تب آنکھ پیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "jumbish",
+      "movement, stirring"
+     ],
+     [
+      "saghar-o-mina",
+      "the cup and the wine-flask"
+     ]
+    ],
+    "hi": [
+     [
+      "जुम्बिश",
+      "हरकत, हिलना"
+     ],
+     [
+      "साग़र-ओ-मीना",
+      "प्याला और सुराही"
+     ]
+    ],
+    "ur": [
+     [
+      "جنبش",
+      "حرکت، ہلنا"
+     ],
+     [
+      "ساغر و مینا",
+      "پیالہ اور صراحی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "He is my fellow in trade, in drink and in secrets — so why call Ghalib bad; call him good, before me. The maqta defends the poet in his own voice: Ghalib is my comrade in craft, wine and confidences, so speak well of him to my face.",
+   "hi": "वो मेरा हम-पेशा, हम-मशरब और हमराज़ है — सो ग़ालिब को बुरा क्यों कहो, मेरे आगे तो अच्छा कहो। मक़्ता शायर की अपनी ज़बान में उनका दिफ़ा करता है: ग़ालिब फ़न, मय और राज़ का साथी है, सो मेरे सामने उसकी तारीफ़ ही करो।",
+   "ur": "وہ میرا ہم پیشہ، ہم مشرب اور ہم راز ہے — سو غالب کو برا کیوں کہو، میرے آگے تو اچھا کہو۔ مقطع شاعر کی اپنی زبان میں ان کا دفاع کرتا ہے: غالب فن، مے اور راز کا ساتھی ہے، سو میرے سامنے اس کی تعریف ہی کرو۔",
+   "words": {
+    "en": [
+     [
+      "ham-pesha",
+      "of the same profession"
+     ],
+     [
+      "ham-mashrab",
+      "of the same drink or disposition"
+     ],
+     [
+      "hamraz",
+      "a confidant, a keeper of secrets"
+     ]
+    ],
+    "hi": [
+     [
+      "हम-पेशा",
+      "एक ही पेशे वाला"
+     ],
+     [
+      "हम-मशरब",
+      "एक ही मशरब/मिज़ाज वाला"
+     ],
+     [
+      "हमराज़",
+      "राज़दार, भेद साझा करने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "ہم پیشہ",
+      "ایک ہی پیشے والا"
+     ],
+     [
+      "ہم مشرب",
+      "ایک ہی مشرب/مزاج والا"
+     ],
+     [
+      "ہم راز",
+      "رازدار، بھید بانٹنے والا"
+     ]
+    ]
+   }
+  }
+ ],
+ "128": [
+  {
+   "en": "A sigh needs a whole lifetime to take effect — and who lives long enough to see your curl submit? Her disdain is so vast that no span of life, no amount of sighing, could ever soften it; the lover is defeated by sheer time.",
+   "hi": "आह को असर करने में एक उम्र लग जाती है — और तेरी ज़ुल्फ़ के क़ाबू में आने तक कौन जीता है? उसकी बेरुख़ी इतनी बड़ी है कि कोई उम्र, कितनी भी आहें, उसे नरम नहीं कर सकतीं; आशिक़ महज़ वक़्त से हार जाता है।",
+   "ur": "آہ کو اثر کرنے میں ایک عمر لگ جاتی ہے — اور تیری زلف کے قابو میں آنے تک کون جیتا ہے؟ اس کی بے رخی اتنی بڑی ہے کہ کوئی عمر، کتنی بھی آہیں، اسے نرم نہیں کر سکتیں؛ عاشق محض وقت سے ہار جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "aah",
+      "a sigh, a lament"
+     ],
+     [
+      "zulf",
+      "the curl, the tress"
+     ],
+     [
+      "sar hona",
+      "to be subdued, brought under control"
+     ]
+    ],
+    "hi": [
+     [
+      "आह",
+      "आह, कराह"
+     ],
+     [
+      "ज़ुल्फ़",
+      "केश, लट"
+     ],
+     [
+      "सर होना",
+      "क़ाबू में आना, वश में होना"
+     ]
+    ],
+    "ur": [
+     [
+      "آہ",
+      "آہ، کراہ"
+     ],
+     [
+      "زلف",
+      "لٹ، گیسو"
+     ],
+     [
+      "سر ہونا",
+      "قابو میں آنا، مسخر ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In every wave lies a snare of a hundred crocodile-jaws — let's see what befalls the drop before it can become a pearl. Between a raindrop and the pearl it might become lie countless deadly perils; fulfilment is ringed with danger.",
+   "hi": "हर मौज में सौ मगरमच्छ के जबड़ों का जाल है — देखें क़तरे पर क्या गुज़रे, गुहर बनने तक। बूँद और उस मोती के बीच जो वो बन सकती है, बेशुमार जानलेवा ख़तरे हैं; हर कामयाबी ख़तरों से घिरी है।",
+   "ur": "ہر موج میں سو مگرمچھ کے جبڑوں کا جال ہے — دیکھیں قطرے پر کیا گزرے، گہر بننے تک۔ بوند اور اس موتی کے بیچ جو وہ بن سکتی ہے، بے شمار جان لیوا خطرے ہیں؛ ہر کامیابی خطروں سے گھری ہے۔",
+   "words": {
+    "en": [
+     [
+      "daam",
+      "a snare, a net"
+     ],
+     [
+      "nahang",
+      "a crocodile, a sea-monster"
+     ],
+     [
+      "guhar",
+      "a pearl"
+     ]
+    ],
+    "hi": [
+     [
+      "दाम",
+      "जाल, फंदा"
+     ],
+     [
+      "नहंग",
+      "मगरमच्छ, जल-दानव"
+     ],
+     [
+      "गुहर",
+      "मोती"
+     ]
+    ],
+    "ur": [
+     [
+      "دام",
+      "جال، پھندا"
+     ],
+     [
+      "نہنگ",
+      "مگرمچھ، آبی عفریت"
+     ],
+     [
+      "گہر",
+      "موتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Love demands patience, and desire is restless — what colour shall I paint the heart until its very blood is spent? Caught between the patience love requires and the impatience of longing, he wears out his heart's blood in the waiting.",
+   "hi": "आशिक़ी सब्र माँगती है और तमन्ना बेताब है — दिल को क्या रंग दूँ, जब तक जिगर का ख़ून न हो जाए? इश्क़ के माँगे सब्र और आरज़ू की बेताबी के बीच फँसे, वो इंतज़ार में अपने जिगर का ख़ून कर बैठते हैं।",
+   "ur": "عاشقی صبر مانگتی ہے اور تمنا بیتاب ہے — دل کو کیا رنگ دوں، جب تک جگر کا خون نہ ہو جائے؟ عشق کے مانگے صبر اور آرزو کی بیتابی کے بیچ پھنسے، وہ انتظار میں اپنے جگر کا خون کر بیٹھتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "sabr-talab",
+      "demanding patience"
+     ],
+     [
+      "khun-e-jigar",
+      "the blood of the liver/heart; utmost effort and grief"
+     ]
+    ],
+    "hi": [
+     [
+      "सब्र-तलब",
+      "सब्र की माँग करने वाला"
+     ],
+     [
+      "ख़ून-ए-जिगर",
+      "जिगर का ख़ून; अत्यधिक पीड़ा-श्रम"
+     ]
+    ],
+    "ur": [
+     [
+      "صبر طلب",
+      "صبر کی مانگ کرنے والا"
+     ],
+     [
+      "خونِ جگر",
+      "جگر کا خون؛ انتہائی کرب و محنت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted you will not be neglectful — but we shall have turned to dust by the time the news reaches you. Even her eventual, promised attention will come too late; by then the lover is already ashes. Delay itself is the cruelty.",
+   "hi": "मान लिया कि तुम बेपरवाही न करोगे — पर जब तक तुम तक ख़बर पहुँचेगी, हम ख़ाक हो चुके होंगे। उसकी वादा की हुई तवज्जोह भी देर से आएगी; तब तक आशिक़ राख हो चुका होगा। देरी ख़ुद ही सितम है।",
+   "ur": "مان لیا کہ تم بے پروائی نہ کرو گے — پر جب تک تم تک خبر پہنچے گی، ہم خاک ہو چکے ہوں گے۔ اس کی وعدہ کی ہوئی توجہ بھی دیر سے آئے گی؛ تب تک عاشق راکھ ہو چکا ہوگا۔ دیری خود ہی ستم ہے۔",
+   "words": {
+    "en": [
+     [
+      "taghaful",
+      "neglect, deliberate inattention"
+     ],
+     [
+      "khaak hona",
+      "to turn to dust, to be ruined"
+     ]
+    ],
+    "hi": [
+     [
+      "तग़ाफ़ुल",
+      "बेपरवाही, जानबूझकर अनदेखी"
+     ],
+     [
+      "ख़ाक होना",
+      "मिट्टी हो जाना, तबाह होना"
+     ]
+    ],
+    "ur": [
+     [
+      "تغافل",
+      "بے پروائی، جان بوجھ کر نظر انداز کرنا"
+     ],
+     [
+      "خاک ہونا",
+      "مٹی ہو جانا، تباہ ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From the sun's ray the dewdrop learns the lesson of its own vanishing — I too exist only until a single glance of favour falls. Like dew doomed to evaporate at the sun's touch, the lover's whole existence lasts only as long as the beloved's attention.",
+   "hi": "सूरज की किरण से शबनम को अपनी फ़ना का सबक़ मिलता है — मैं भी बस एक इनायत की नज़र पड़ने तक हूँ। जैसे ओस सूरज के छूते ही उड़ जाने को है, वैसे ही आशिक़ की पूरी हस्ती महबूब की तवज्जोह जितनी देर है।",
+   "ur": "سورج کی کرن سے شبنم کو اپنی فنا کا سبق ملتا ہے — میں بھی بس ایک عنایت کی نظر پڑنے تک ہوں۔ جیسے اوس سورج کے چھوتے ہی اڑ جانے کو ہے، ویسے ہی عاشق کی پوری ہستی محبوب کی توجہ جتنی دیر ہے۔",
+   "words": {
+    "en": [
+     [
+      "partav-e-khur",
+      "the ray of the sun"
+     ],
+     [
+      "shabnam",
+      "dew"
+     ],
+     [
+      "fana",
+      "annihilation, passing away"
+     ]
+    ],
+    "hi": [
+     [
+      "परतव-ए-ख़ुर",
+      "सूरज की किरण"
+     ],
+     [
+      "शबनम",
+      "ओस"
+     ],
+     [
+      "फ़ना",
+      "विनाश, मिट जाना"
+     ]
+    ],
+    "ur": [
+     [
+      "پرتوِ خور",
+      "سورج کی کرن"
+     ],
+     [
+      "شبنم",
+      "اوس"
+     ],
+     [
+      "فنا",
+      "مٹ جانا، نیستی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Life's whole leisure is no more than a single glance, heedless one — the gathering's warmth lasts only as long as a spark's brief dance. A reminder of how fleeting existence is: the glow of living, like a spark, flashes once and is gone.",
+   "hi": "ज़िंदगी की सारी फ़ुर्सत एक नज़र भर है, ऐ ग़ाफ़िल — महफ़िल की गर्मी बस एक शरर के नाचने तक है। हस्ती की नापायदारी की याद: जीने की रौनक़, चिंगारी की तरह, एक बार लपकती है और बुझ जाती है।",
+   "ur": "زندگی کی ساری فرصت ایک نظر بھر ہے، اے غافل — محفل کی گرمی بس ایک شرر کے ناچنے تک ہے۔ ہستی کی ناپائیداری کی یاد: جینے کی رونق، چنگاری کی طرح، ایک بار لپکتی ہے اور بجھ جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "fursat-e-hasti",
+      "the brief span of existence"
+     ],
+     [
+      "raqs-e-sharar",
+      "the dance of a spark"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ुर्सत-ए-हस्ती",
+      "ज़िंदगी की मोहलत"
+     ],
+     [
+      "रक़्स-ए-शरर",
+      "चिंगारी का नाच"
+     ]
+    ],
+    "ur": [
+     [
+      "فرصتِ ہستی",
+      "زندگی کی مہلت"
+     ],
+     [
+      "رقصِ شرر",
+      "چنگاری کا رقص"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What cure is there for the grief of existence, Asad, but death — the candle burns in every colour only until the dawn. Being alive is itself the sorrow; like a candle that must burn down by daybreak, the only release from the grief of living is to be spent.",
+   "hi": "हस्ती के ग़म का, ऐ असद, मौत के सिवा क्या इलाज — शमा हर रंग में जलती है, बस सुब्ह होने तक। ज़िंदा होना ही ग़म है; जैसे शमा सहर तक जल बुझने को है, वैसे ही जीने के ग़म से छुटकारा सिर्फ़ मिट जाने में है।",
+   "ur": "ہستی کے غم کا، اے اسد، موت کے سوا کیا علاج — شمع ہر رنگ میں جلتی ہے، بس صبح ہونے تک۔ زندہ ہونا ہی غم ہے؛ جیسے شمع سحر تک جل بجھنے کو ہے، ویسے ہی جینے کے غم سے چھٹکارا صرف مٹ جانے میں ہے۔",
+   "words": {
+    "en": [
+     [
+      "gham-e-hasti",
+      "the grief of existence"
+     ],
+     [
+      "marg",
+      "death"
+     ],
+     [
+      "Asad",
+      "Ghalib's earlier pen-name"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म-ए-हस्ती",
+      "होने का, ज़िंदगी का ग़म"
+     ],
+     [
+      "मर्ग",
+      "मौत"
+     ],
+     [
+      "असद",
+      "ग़ालिब का पुराना तख़ल्लुस"
+     ]
+    ],
+    "ur": [
+     [
+      "غمِ ہستی",
+      "ہونے کا، زندگی کا غم"
+     ],
+     [
+      "مرگ",
+      "موت"
+     ],
+     [
+      "اسد",
+      "غالب کا پرانا تخلص"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Till doomsday my life will pass in the night of separation — even seven days weigh on me as heavily as waiting out one night till dawn. Separation stretches time to an unbearable length: a single night of absence feels endless, and a lifetime of it is eternity.",
+   "hi": "क़यामत तक मेरी उम्र शब-ए-फ़ुर्क़त में गुज़र जाएगी — सात दिन भी मुझ पर एक रात सहर तक काटने जितने भारी हैं। हिज्र वक़्त को नाक़ाबिल-ए-बर्दाश्त लंबा कर देता है: एक रात की जुदाई बेपायाँ लगती है, और उम्र भर की जुदाई हमेशगी।",
+   "ur": "قیامت تک میری عمر شبِ فرقت میں گزر جائے گی — سات دن بھی مجھ پر ایک رات سحر تک کاٹنے جتنے بھاری ہیں۔ ہجر وقت کو ناقابلِ برداشت لمبا کر دیتا ہے: ایک رات کی جدائی بے پایاں لگتی ہے، اور عمر بھر کی جدائی ہمیشگی۔",
+   "words": {
+    "en": [
+     [
+      "shab-e-furqat",
+      "the night of separation"
+     ],
+     [
+      "sahar",
+      "dawn, daybreak"
+     ]
+    ],
+    "hi": [
+     [
+      "शब-ए-फ़ुर्क़त",
+      "जुदाई की रात"
+     ],
+     [
+      "सहर",
+      "सुबह, भोर"
+     ]
+    ],
+    "ur": [
+     [
+      "شبِ فرقت",
+      "جدائی کی رات"
+     ],
+     [
+      "سحر",
+      "صبح، پو پھٹنا"
+     ]
+    ]
+   }
+  }
  ]
 };
 
