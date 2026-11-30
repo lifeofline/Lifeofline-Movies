@@ -791,6 +791,12 @@ html { overflow-x: clip; }
 .shr-share { flex: 0 0 auto; display: grid; place-items: center; width: 44px; border: 0; border-radius: 10px; background: rgba(255,255,255,.06); color: var(--gold); cursor: pointer; }
 .shr-share:hover, .shr-share:focus-visible { background: rgba(244,173,61,.22); }
 /* [/SHARE_CARDS] */
+/* [SHER_OF_DAY] sher of the day card — remove this block with the feature */
+.sod { background: linear-gradient(160deg, var(--ink-2), var(--ink-3)); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; padding: 16px 18px; }
+.sod-t { font-family: "Tiro Devanagari Hindi", var(--f-display); font-size: 20px; line-height: 1.75; color: var(--fg); margin: 0; }
+.sod-m { color: var(--muted); font-size: 13px; margin: 10px 0 14px; }
+.sod-r { display: flex; gap: 8px; flex-wrap: wrap; }
+/* [/SHER_OF_DAY] */
 
 /* Listen sits in the bottom bar with Sher / Shers / More, not over the picture */
 .pbtns .pmode { background: rgba(20,15,28,.92); border: 1.5px solid var(--gold); color: #fff; gap: 6px; }
