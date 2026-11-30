@@ -199,6 +199,8 @@ let PEP = null;
 const peopleIn = (n) => { if (!PEP) { PEP = new Map(); for (const p of PEOPLE) for (const [m] of p.eps) { const k = Number(m); if (!PEP.has(k)) PEP.set(k, []); PEP.get(k).push(p); } } return PEP.get(Number(n)) || []; };
 const faces = (n, max = 4) => { const ps = peopleIn(n); if (!ps.length) return "";
   return `<span class="efaces" aria-label="People in this episode: ${esc(ps.map((p) => p.name).join(", "))}">${ps.slice(0, max).map((p) => `<i style="background-image:url('${esc(p.img)}')" title="${esc(p.name)}"></i>`).join("")}${ps.length > max ? `<em>+${ps.length - max}</em>` : ""}</span>`; };
+// Wide (16:9) Ghalib episodes whose bottom title line is too long for the frame: the player redraws it to fit.
+const GH_FOOT = {"133": "ज़ोफ़-ए-जुनूँ को वक़्त-ए-तपिश दर भी दूर था   ·   Aaina Dekh Apna Sa Munh Le Ke   ·   Mirza Ghalib", "147": "इशरत-ए-क़तरा है दरिया में फ़ना हो जाना   ·   Ishrat-e-Qatra Hai Dariya Mein Fana   ·   Mirza Ghalib", "161": "सादगी पर उस की मर जाने की हसरत दिल में है   ·   Sadgi Par Us Ki Mar Jaane Ki Hasrat   ·   Mirza Ghalib", "194": "हुई ताख़ीर तो कुछ बाइस-ए-ताख़ीर भी था   ·   Hui Taakhir To Kuchh Bais-e-Taakhir   ·   Mirza Ghalib", "197": "हुस्न-ए-मह गरचे ब-हंगाम-ए-कमाल अच्छा है   ·   Hum Ko Maloom Hai Jannat Ki Haqiqat   ·   Mirza Ghalib", "199": "न था कुछ तो ख़ुदा था कुछ न होता तो ख़ुदा होता   ·   Na Tha Kuchh To Khuda Tha   ·   Mirza Ghalib", "212": "लाज़िम था कि देखो मिरा रस्ता कोई दिन और   ·   Lazim Tha Ki Dekho Mera Rasta   ·   Mirza Ghalib", "213": "है बस-कि हर इक उन के इशारे में निशाँ और   ·   Hain Aur Bhi Duniya Mein Sukhanwar   ·   Mirza Ghalib", "225": "दर-ख़ुर-ए-क़हर-ओ-ग़ज़ब जब कोई हम सा न हुआ   ·   Dar-Khur-e-Qahr-o-Ghazab   ·   Mirza Ghalib"};
 // "About this episode" in the player. Everything opens inside the same sheet (the episode keeps playing above it),
 // with a short intro and a "Back" to the summary; "Read more" leaves for the full page and offers a way back to the episode.
 async function aboutEpisode(ep, view = "main") {
@@ -1133,7 +1135,7 @@ async function play(titleId, epId, trailer = false, listen = false, at = null) {
   if (!epId && !trailer) epId = p?.epId || eps[0]?.id;
   const startAt = at != null ? at : !trailer && p && p.epId === epId && p.pos < (p.dur || 0) - 30 ? p.pos : 0;
   openPlayer({
-    api, title: t, episodes: eps, epId, trailer, startAt, listen, about: t.id === GHALIB_HERO ? aboutEpisode : undefined, onLeave: (r) => { S.back = { ...r, at: Date.now() }; store.set("backTo", S.back); }, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
+    api, title: t, episodes: eps, epId, trailer, startAt, listen, about: t.id === GHALIB_HERO ? aboutEpisode : undefined, footFix: t.id === GHALIB_HERO ? (ep) => GH_FOOT[String(ep?.n)] || null : undefined, onLeave: (r) => { S.back = { ...r, at: Date.now() }; store.set("backTo", S.back); }, exactStart: at != null, ads: S.ads, direct: !t.trailerUid && t.teaser ? t.teaser : "",
     onNeedPlan: () => { location.hash = "#plans"; },
     onNeedSignIn: () => joinSheet("Create a free account to watch this", "This title is rated A (18+), so we need an account with your date of birth first."),
     onNeedAge: () => { location.hash = "#account"; },

@@ -180,6 +180,7 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
   // The server picks the shape for this screen: 9:16 for a phone held upright (fills the phone, no forced landscape),
   // 16:9 for TVs, computers and phones turned sideways when the episode has a wide version.
   { const tall = !trailer && !P.listen && (r.format ? r.format === "v" : P.title.format === "v"); P.vertical = tall; $("#pstage", P.ov)?.classList.toggle("v", tall); }
+  footerFix(P, trailer ? null : P.ep || { n: r.n, id: r.epId });
   P.ep = trailer ? null : (P.episodes || []).find((x) => x.id === r.epId) || { id: r.epId, n: r.n, name: r.name };
   // Episode name first (e.g. the ghazal), with the series and episode number underneath.
   const rawName = String(r.name || P.ep?.name || "").trim();
@@ -334,6 +335,29 @@ function syncVis(P, hard = false) {
     else if (a.paused && !vv.paused) vv.pause();
   } catch { /* not ready yet */ }
 }
+// A few wide (16:9) episodes have a title line along the bottom that is too long for the frame and runs off the
+// edge. The series lists them (footFix); the player covers that strip and writes the same line again, sized to fit.
+function footerFix(P, ep) {
+  P.foot?.remove(); P.foot = null; clearInterval(P.footT);
+  const info = ep && !P.vertical && !P.listen && typeof P.footFix === "function" ? P.footFix(ep) : null;
+  if (!info) return;
+  const st = $("#pstage", P.ov); if (!st) return;
+  const el = P.foot = document.createElement("div"); el.className = "pfoot"; el.setAttribute("aria-hidden", "true");
+  el.innerHTML = `<i></i><span>${esc(info)}</span>`; st.append(el);
+  const place = () => {
+    const vid = P.vis || P.video; if (!vid || !el.isConnected) return;
+    const a = st.getBoundingClientRect(), b = vid.getBoundingClientRect(); if (!b.width || !b.height) return;
+    // Where the picture really sits inside the element (it keeps its 16:9 shape).
+    let w = b.width, h = b.width * 9 / 16; if (h > b.height) { h = b.height; w = h * 16 / 9; }
+    const x0 = b.left - a.left + (b.width - w) / 2, y0 = b.top - a.top + (b.height - h) / 2, k = w / 1920;
+    Object.assign(el.style, { left: x0 + 763 * k + "px", width: (1920 - 763) * k + "px", top: y0 + 972 * k + "px", height: 108 * k + "px" });
+    const sp = el.querySelector("span"); let fs = 30 * k; sp.style.fontSize = fs + "px";
+    for (let i = 0; i < 12 && sp.scrollWidth > (1920 - 763 - 60) * k; i++) { fs *= 0.94; sp.style.fontSize = fs + "px"; }
+    el.querySelector("i").style.top = 18 * k + "px"; sp.style.top = (1035 - 972) * k - sp.offsetHeight * 0.8 + "px";
+  };
+  place(); setTimeout(place, 300); P.footT = setInterval(place, 1500);
+}
+
 // A phone call (or another app's sound) paused us without the viewer asking: keep trying to carry on, quietly, a
 // couple of seconds back so no words are lost. The phone refuses while the call is on and allows it once it ends,
 // whether the call was answered or not. Stops after 30 minutes, or if the viewer pressed pause or pulled out headphones.
@@ -655,7 +679,7 @@ function teardown(fromCode) {
   save(P);
   clearInterval(P.countT); clearTimeout(P.idleT); clearTimeout(P.startT); wakeLock(P, false);
   document.removeEventListener("visibilitychange", P.onVis);
-  clearTimeout(P.arT); try { navigator.mediaDevices?.removeEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
+  clearInterval(P.footT); clearTimeout(P.arT); try { navigator.mediaDevices?.removeEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
   document.removeEventListener("visibilitychange", P.onVisVoice);
   document.removeEventListener("visibilitychange", P.onResume); window.removeEventListener("focus", P.onResume); window.removeEventListener("pageshow", P.onResume); clearInterval(P.resumeT);
   if (P.voice) { P.voice.stop(); P.voice = null; }

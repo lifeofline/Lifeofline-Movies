@@ -1054,3 +1054,8 @@ a.gwcard:hover, a.gwcard:focus-visible { border-color: var(--gold); transform: t
 .bpgo small { font-size: 12px; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bpx { padding: 0 14px 0 8px; font-size: 20px; font-weight: 700; }
 body.playing .backpill { display: none; }
+/* Redrawn bottom title line on a few wide Ghalib episodes */
+.pfoot { position: absolute; z-index: 2; pointer-events: none; background: linear-gradient(180deg, rgba(20,15,28,0), rgb(20,15,28) 14%); }
+.pfoot i { position: absolute; left: 30%; right: 30%; height: 1px; background: rgba(255,184,64,.47); }
+.pfoot span { white-space: pre; color: rgb(200,190,175); font-family: "Tiro Devanagari Hindi", "Noto Serif Devanagari", Georgia, serif; line-height: 1; position: absolute; left: 50%; transform: translateX(-50%); }
+.pov.listen .pfoot, .pstage.v .pfoot { display: none; }
