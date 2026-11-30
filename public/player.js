@@ -334,6 +334,22 @@ function syncVis(P, hard = false) {
     else if (a.paused && !vv.paused) vv.pause();
   } catch { /* not ready yet */ }
 }
+// A phone call (or another app's sound) paused us without the viewer asking: keep trying to carry on, quietly, a
+// couple of seconds back so no words are lost. The phone refuses while the call is on and allows it once it ends,
+// whether the call was answered or not. Stops after 30 minutes, or if the viewer pressed pause or pulled out headphones.
+function autoResume(P) {
+  clearTimeout(P.arT); const since = Date.now(); let n = 0;
+  const tryIt = () => {
+    const v = P.video;
+    if (P.destroyed || !P.sysPaused || !v.paused || P.phase !== "play" || P.userPaused) return;
+    if (P.devChangedAt && Math.abs(P.devChangedAt - (P.pausedAt || since)) < 3000) { P.sysPaused = false; return; }
+    if (Date.now() - since > 30 * 60 * 1000) return;
+    const back = Math.max(0, (v.currentTime || 0) - 2);
+    const p = v.play();
+    if (p?.then) p.then(() => { P.sysPaused = false; try { if (back && Math.abs(v.currentTime - back) < 5) v.currentTime = back; } catch { /* ignore */ } }).catch(() => { P.arT = setTimeout(tryIt, Math.min(10000, 1500 + n++ * 1000)); });
+  };
+  P.arT = setTimeout(tryIt, 1500);
+}
 function playSafe(P) { const p = P.video.play(); if (p?.catch) p.catch(() => { $("#ppb", P.ov).innerHTML = ICON_PLAY; }); }
 
 function nextEp(P) {
@@ -398,6 +414,9 @@ function wire(P) {
     P.pausedAt = 0; wakeLock(P, !P.listen); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; ppb.innerHTML = ICON_PAUSE; ppb.setAttribute("aria-label", "Pause"); wake(); });
   v.addEventListener("play", () => { P.userPaused = false; P.sysPaused = false; });
   // Back in the app after a phone call (or anything else that paused it without the viewer asking): carry on.
+  // Headphones pulled out also pause the sound; that pause should stay (the phone may be in a pocket).
+  P.onDevices = () => { P.devChangedAt = Date.now(); };
+  try { navigator.mediaDevices?.addEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
   P.onResume = () => { if (!document.hidden && P.sysPaused && P.phase === "play" && v.paused && !P.destroyed) { P.sysPaused = false; playSafe(P); } };
   document.addEventListener("visibilitychange", P.onResume); window.addEventListener("focus", P.onResume); window.addEventListener("pageshow", P.onResume);
   v.addEventListener("playing", () => {
@@ -414,6 +433,7 @@ function wire(P) {
   });
   v.addEventListener("pause", () => {
     P.sysPaused = !P.userPaused && P.phase === "play" && !v.ended && !P.seeking && !P.destroyed;
+    if (P.sysPaused) autoResume(P);
     P.pausedAt = Date.now(); wakeLock(P, false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; ppb.innerHTML = ICON_PLAY; ppb.setAttribute("aria-label", "Play"); ov.classList.remove("idle"); clearTimeout(P.idleT); save(P); });
   v.addEventListener("timeupdate", () => {
     const d = v.duration || 0;
@@ -635,6 +655,7 @@ function teardown(fromCode) {
   save(P);
   clearInterval(P.countT); clearTimeout(P.idleT); clearTimeout(P.startT); wakeLock(P, false);
   document.removeEventListener("visibilitychange", P.onVis);
+  clearTimeout(P.arT); try { navigator.mediaDevices?.removeEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
   document.removeEventListener("visibilitychange", P.onVisVoice);
   document.removeEventListener("visibilitychange", P.onResume); window.removeEventListener("focus", P.onResume); window.removeEventListener("pageshow", P.onResume); clearInterval(P.resumeT);
   if (P.voice) { P.voice.stop(); P.voice = null; }
