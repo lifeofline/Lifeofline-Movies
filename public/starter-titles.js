@@ -10,8 +10,7 @@ const t = (n, id, title, tagline, genre, rating, lang = "Hindi") => ({
 });
 
 export const STARTER_TITLES = [
-  t(1, "sarhad", "Sarhad", "Desh se bada kuch nahi.", "Action · Patriotism · Thriller", "U/A 13+"),
-  t(2, "dil-ka-sheher", "Dil Ka Sheher", "Kuch raaste rukte nahi.", "Romance · Drama · Musical", "U/A 13+"),
+  // Slate cleared: the site carries only Ghalib Zinda Hai for now. Concept films can be re-added here later.
 ];
 
 // Titles saved in Firestore earlier pick up the poster, teaser and concept label from here,
