@@ -785,6 +785,12 @@ html { overflow-x: clip; }
 .plsc button.ur { font-family: "Noto Nastaliq Urdu", serif; padding-block: 2px; }
 .shr .tx small { display: block; margin-top: 4px; color: rgba(255,255,255,.62); font-size: 13px; line-height: 1.4; }
 .shr .tx .ur, .lsher .ur { display: block; font-family: "Noto Nastaliq Urdu", serif; font-size: 1.05em; line-height: 2.1; text-align: right; }
+/* [SHARE_CARDS] shareable sher cards — remove this block with the feature */
+.shrow { display: flex; gap: 6px; align-items: stretch; }
+.shrow .shr { flex: 1 1 auto; min-width: 0; }
+.shr-share { flex: 0 0 auto; display: grid; place-items: center; width: 44px; border: 0; border-radius: 10px; background: rgba(255,255,255,.06); color: var(--gold); cursor: pointer; }
+.shr-share:hover, .shr-share:focus-visible { background: rgba(244,173,61,.22); }
+/* [/SHARE_CARDS] */
 
 /* Listen sits in the bottom bar with Sher / Shers / More, not over the picture */
 .pbtns .pmode { background: rgba(20,15,28,.92); border: 1.5px solid var(--gold); color: #fff; gap: 6px; }

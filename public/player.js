@@ -11,6 +11,12 @@ const PLAN_LINE = STORE_APP ? "If you have Premium, sign in with the same accoun
 import { voiceSupported, startVoice } from "./voice.js";
 import { isPoetry, FALLBACK_BACK, repeatTarget, sherIndex, fmt } from "./shers.js";
 
+// [SHARE_CARDS] opt-in: a "share this sher" button on each sher in the list,
+// which renders the sher as an image to share. Set to false to switch off.
+const SHARE_CARDS = true;
+const SHARE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 15V3"/><path d="m8 7 4-4 4 4"/></svg>';
+// [/SHARE_CARDS]
+
 const HLS_JS = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.15/hls.min.js";
 const RATING_MS = 2800;
 const MIDROLL_MIN_SEC = 600; // titles longer than 10 minutes get one mid-roll for free viewers
@@ -596,6 +602,13 @@ function wire(P) {
       closePlayer(); setTimeout(() => { location.hash = to; }, 300); return;
     }
     if (b.dataset.pscript) { try { localStorage.setItem("sherScript", b.dataset.pscript); } catch { /* ignore */ } sherList(P); if (P.listen) showSher(P, P.sherI); return; }
+    // [SHARE_CARDS]
+    if (SHARE_CARDS && b.dataset.shercard !== undefined) {
+      const x = P.shers[Number(b.dataset.shercard)];
+      if (x) import("./sher-card.js").then((m) => m.shareSherCard(x, { series: P.title?.title || "", title: P.ep?.name || "" })).catch(() => toast("Couldn't make the card"));
+      return;
+    }
+    // [/SHARE_CARDS]
     if (b.dataset.pjump) { layer(P, ""); v.currentTime = Number(b.dataset.pjump); P.loopLeft = P.loopN - 1; if (v.paused) playSafe(P); return; }
     if (b.hasAttribute("data-pfs")) return toggleFullscreen(P);
     if (b.hasAttribute("data-pretry")) { const at = Math.max(P.lastPos || 0, v.currentTime || 0); return start(P, P.ep?.id || P.epId, P.trailer, at, true); }
@@ -827,7 +840,9 @@ function sherList(P) {
     <div class="plhead"><span class="eyebrow">${parts ? "Letters and stories in this episode" : "Shers in this ghazal"}</span>
       <button class="pic plx" data-plclose aria-label="Close the list">${ICON_X}</button>
       ${avail.length > 1 ? `<div class="plsc" role="group" aria-label="Script">${avail.map(([k, l]) => `<button class="${k === sc ? "on" : ""} ${k === "ur" ? "ur" : ""}" data-pscript="${k}" aria-pressed="${k === sc}">${l}</button>`).join("")}</div>` : ""}</div>
-    <div class="shl">${list.map((x, i) => `<button class="shr ${i === cur ? "on" : ""}" data-pjump="${x.t}"><span class="tm">${fmt(x.t)}</span><span class="tx">${sherHtml(sherText(x, sc) || `Sher ${i + 1}`, sc)}${x.en ? `<small>${esc(x.en).replace(/\n/g, "<br>")}</small>` : ""}</span></button>`).join("")}</div>
+    <div class="shl">${list.map((x, i) => { const row = `<button class="shr ${i === cur ? "on" : ""}" data-pjump="${x.t}"><span class="tm">${fmt(x.t)}</span><span class="tx">${sherHtml(sherText(x, sc) || `Sher ${i + 1}`, sc)}${x.en ? `<small>${esc(x.en).replace(/\n/g, "<br>")}</small>` : ""}</span></button>`;
+      /* [SHARE_CARDS] */ return (SHARE_CARDS && !parts) ? `<div class="shrow">${row}<button class="shr-share" data-shercard="${i}" aria-label="Share this sher">${SHARE_ICON}</button></div>` : row; /* [/SHARE_CARDS] */
+    }).join("")}</div>
   </div></div>`);
   $(".shr.on", P.ov)?.scrollIntoView({ block: "center" });
 }
