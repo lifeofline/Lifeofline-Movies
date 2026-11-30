@@ -412,7 +412,7 @@ export const PEOPLE = [
 "yrs": "d. 1856",
 "tag": "The crown prince",
 "intro": "Zafar's heir, who paid Ghalib ₹400 a year and studied verse with him. He died of cholera in 1856, two years after the arrangement began.",
-"pic": "Zafar enthroned with Mirza Fakhruddin, 1837",
+"pic": "Prince Mirza Fakhru, by William Carpenter, 1856",
 "img": "series/ghalib/people/fakhru.jpg",
 "links": [
 "zafar"
@@ -512,7 +512,7 @@ export const PEOPLE = [
 "yrs": "1817–1898",
 "tag": "The modern-minded younger friend",
 "intro": "In 1855 he asked Ghalib to praise his edition of Ain-e-Akbari; Ghalib wrote a poem telling him to look at the new age instead. They stayed on good terms, and in 1860 Sir Syed hosted him at Moradabad.",
-"pic": "The Delhi Institute, c.1860",
+"pic": "Sir Syed Ahmad Khan",
 "img": "series/ghalib/people/syed.jpg",
 "links": [
 "hali"
@@ -560,7 +560,7 @@ export const PEOPLE = [
 "yrs": "1775–1862",
 "tag": "The last Mughal emperor",
 "intro": "Poet-king of Delhi. In 1850 he made Ghalib court historian, and after Zauq died, his master in verse. Exiled to Rangoon after 1857.",
-"pic": "Bahadur Shah II as calligrapher, c.1850",
+"pic": "Bahadur Shah Zafar, the last Mughal emperor",
 "img": "series/ghalib/people/zafar.jpg",
 "links": [
 "zauq",
@@ -632,7 +632,7 @@ export const PEOPLE = [
 "yrs": "1823–1886",
 "tag": "The emperor's queen",
 "intro": "Zafar's favourite wife and a power at court in the last Mughal years.",
-"pic": "Her marriage certificate, 1840",
+"pic": "Zinat Mahal, c.1857",
 "img": "series/ghalib/people/zinat.jpg",
 "links": [
 "zafar"
@@ -691,7 +691,7 @@ export const PEOPLE = [
 "yrs": "1822–1887",
 "tag": "King of Awadh",
 "intro": "The Lucknow king paid Ghalib a yearly gift for his praise poems, until Awadh was annexed in 1856.",
-"pic": "Farhat Bakhsh palace, Lucknow, 1858",
+"pic": "Wajid Ali Shah, the last king of Awadh",
 "img": "series/ghalib/people/wajid.jpg",
 "links": [],
 "eps": [
@@ -773,7 +773,7 @@ export const PEOPLE = [
 "yrs": "1832–1887",
 "tag": "Kept the stipend going",
 "intro": "Yusuf Ali Khan's son and successor, who continued the monthly allowance.",
-"pic": "A royal decree of the period, c.1848",
+"pic": "Nawab Kalb-e-Ali Khan of Rampur",
 "img": "series/ghalib/people/kalbeali.jpg",
 "links": [
 "rampur"
@@ -954,7 +954,7 @@ export const PEOPLE = [
 "yrs": "1799–1879",
 "tag": "His dearest pupil",
 "intro": "A Hindu poet from Sikandarabad whom Ghalib fondly called “Mirza Tafta”. Dozens of letters correct his verse and tease him.",
-"pic": "A letter from Ghalib to Tafta, in his own hand",
+"pic": "Munshi Hargopal Tafta",
 "img": "series/ghalib/people/tafta.jpg",
 "links": [
 "umrao_singh"
@@ -1562,7 +1562,7 @@ export const PEOPLE = [
 "yrs": "1789–1854",
 "tag": "The royal rival",
 "intro": "Poet-laureate and master of Zafar. Simpler and more popular than Ghalib in their day; Ghalib took his place only after Zauq died.",
-"pic": "The Diwan-i-Khas, Red Fort, 1843",
+"pic": "Shaikh Ibrahim Zauq, Delhi, c.1850",
 "img": "series/ghalib/people/zauq.jpg",
 "links": [
 "zafar",
@@ -1602,7 +1602,7 @@ export const PEOPLE = [
 "yrs": "1800–1851",
 "tag": "Admired rival",
 "intro": "The third great Delhi poet of the age. Ghalib is said to have offered his whole diwan for one of Momin's verses.",
-"pic": "Persian calligraphy",
+"pic": "Momin Khan Momin",
 "img": "series/ghalib/people/momin.jpg",
 "links": [
 "zauq"
@@ -1657,7 +1657,7 @@ export const PEOPLE = [
 "yrs": "1837–1914",
 "tag": "Pupil and biographer",
 "intro": "Ghalib's young pupil, whose Yadgar-e-Ghalib (1897) is the first life of the poet.",
-"pic": "A Delhi interior, c.1860",
+"pic": "Altaf Husain Hali",
 "img": "series/ghalib/people/hali.jpg",
 "links": [],
 "eps": [],
@@ -1680,7 +1680,7 @@ export const PEOPLE = [
 "yrs": "1723–1810",
 "tag": "The master before him",
 "intro": "The great Urdu poet of the 1700s. Ghalib: “You are not the only master of Rekhta, Ghalib; they say there was once a Mir.”",
-"pic": "Persian calligraphy folio",
+"pic": "Mir Taqi Mir — a portrait of 1786",
 "img": "series/ghalib/people/mir.jpg",
 "links": [
 "dard",
@@ -1719,7 +1719,7 @@ export const PEOPLE = [
 "yrs": "1721–1785",
 "tag": "Sufi poet of Delhi",
 "intro": "Delhi's Sufi master-poet. Ghalib quotes his verse in a letter.",
-"pic": "Dervishes before divines, Mughal painting",
+"pic": "Khwaja Mir Dard",
 "img": "series/ghalib/people/dard.jpg",
 "links": [
 "mir"
@@ -1800,7 +1800,7 @@ export const PEOPLE = [
 "yrs": "c.1210–1291",
 "tag": "Persian classic",
 "intro": "Author of the Bustan and Gulistan. Ghalib asks what fame ever gave Saadi.",
-"pic": "Persian verses, calligraphy",
+"pic": "Saadi, from a 1547 manuscript of his Bustan",
 "img": "series/ghalib/people/saadi.jpg",
 "links": [
 "urfi"
@@ -1880,7 +1880,7 @@ export const PEOPLE = [
 "yrs": "1238–1325",
 "tag": "Where he rests",
 "intro": "The great Sufi saint of Delhi. Ghalib is buried near his shrine, and Umrao Begum beside him.",
-"pic": "Nizamuddin's tomb, c.1860",
+"pic": "Nizamuddin Auliya — a 19th-century painting",
 "img": "series/ghalib/people/nizamuddin.jpg",
 "links": [
 "umrao"
