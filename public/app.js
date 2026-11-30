@@ -60,6 +60,9 @@ const S = {
 };
 // The concept-film showcase (posters + animated teasers) is off for viewers: the site now leads with Ghalib Zinda Hai.
 const SHOW_CONCEPTS = false;
+// [SHER_OF_DAY] opt-in: a rotating "Sher of the day" card on the home screen. Set to false to switch off.
+const SHER_OF_DAY = true;
+// [/SHER_OF_DAY]
 // Reels (short dramas) and Movies are switched off for viewers for now: the titles stay in the system (and in Admin),
 // but no tab, row, search result or "Coming soon" card shows them. Remove a kind from this list to bring it back.
 const HIDDEN_KINDS = new Set(["short", "movie"]);
@@ -462,6 +465,7 @@ function vHome() {
   const row = (name, list2, opts) => (list2.length >= 3 ? rail(name, list2, opts) : "");
   return `${pool.length ? heroCarousel(pool) : ""}
     ${chips()}
+    ${/* [SHER_OF_DAY] */ SHER_OF_DAY ? `<section class="rail" id="sherOfDay" hidden></section>` : "" /* [/SHER_OF_DAY] */}
     ${S.premium ? "" : rail("Watch free now", R.filter(freeNow), { sub: "No plan needed · short ad breaks" })}
     ${rail("Continue watching", cont, { cont: true })}
     <section class="rail" id="ghEpsRail" hidden></section>
@@ -1079,6 +1083,7 @@ async function route() {
   if (r === "signin" && S.tv && !S.user) tvPair(); else tvPairStop();
   backPill(r);
   mountFlips(); fillContNames(); if (tab === "home") fillGhalibEps();
+  /* [SHER_OF_DAY] */ if (SHER_OF_DAY && tab === "home") fillSherOfDay(); /* [/SHER_OF_DAY] */
   if (r === "search") { const q = $("#q"); q.focus(); q.setSelectionRange(q.value.length, q.value.length); loadSherIndex().catch(() => {}); fillShers(S.q || ""); }
 }
 window.addEventListener("hashchange", () => { if (history.state?.player) return; route(); });
@@ -1411,6 +1416,38 @@ function sherTime(ep, hit) {
   if (byText) return byText.t;
   return sh.length === hit.of ? sh[hit.n - 1]?.t ?? null : null;
 }
+// [SHER_OF_DAY] Pick one sher a day (same all day, changes daily) and show it on the home screen.
+let SHER_DAY = null; // the chosen sher, kept for the Share button
+async function fillSherOfDay() {
+  const host = $("#sherOfDay"); if (!host) return;
+  const idx = await loadSherIndex().catch(() => null); if (!idx || !host.isConnected) return;
+  const eps = await ghalibEpisodes().catch(() => []); if (!host.isConnected) return;
+  // Map ghazal number -> a playable episode, so the daily sher can always be played.
+  const epByG = new Map();
+  for (const e of eps) { if (e.uid || e.video || e.duration) { const k = gnum(e.ghazal); if (k && !epByG.has(k)) epByG.set(k, e); } }
+  const playable = idx.rows.filter((r) => epByG.has(gnum(r.g)));
+  const pool = playable.length ? playable : idx.rows;
+  if (!pool.length) { host.hidden = true; return; }
+  const d = new Date(); const key = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+  let h = 0; for (let i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+  const row = pool[h % pool.length];
+  SHER_DAY = row;
+  const ep = epByG.get(gnum(row.g));
+  const at = ep ? sherTime(ep, { text: row.text, n: row.n, of: row.of }) : null;
+  const lines = esc(row.text).replace(/\n/g, "<br>");
+  const where = ep ? `${tr("Episode", "एपिसोड")} ${ep.n}${ep.name ? ": " + esc(ep.name) : ""}` : "";
+  host.innerHTML = `<div class="rail-h"><h2>${tr("Sher of the day", "आज का शेर")}</h2></div>
+    <div class="sod">
+      <p class="sod-t" lang="hi">${lines}</p>
+      <p class="sod-m">${tr("Mirza Ghalib", "मिर्ज़ा ग़ालिब")}${row.title ? ` · “${esc(row.title)}”` : ""}${where ? ` · ${where}` : ""}</p>
+      <div class="sod-r">
+        ${ep ? `<button class="btn gold sm" data-shplay="${esc(ep.id)}" data-at="${at ?? ""}" data-nav>▶ ${at != null ? tr("Play from this sher", "यहीं से सुनें") : tr("Play the ghazal", "ग़ज़ल सुनें")}</button>` : ""}
+        <button class="btn ghost sm" data-sherday-share>${tr("Share", "शेयर")}</button>
+      </div>
+    </div>`;
+  host.hidden = false;
+}
+// [/SHER_OF_DAY]
 async function fillShers(q) {
   const box = $("#shers"); if (!box) return;
   const qq = String(q || "").trim();
@@ -1442,7 +1479,8 @@ async function fillShers(q) {
   }).join("");
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-shplay], [data-qmic], [data-qtry], [data-vsdone], [data-vsx]"); if (!t) return;
+  const t = e.target.closest("[data-shplay], [data-qmic], [data-qtry], [data-vsdone], [data-vsx], [data-sherday-share]"); if (!t) return;
+  /* [SHER_OF_DAY] */ if (t.hasAttribute("data-sherday-share")) { if (SHER_DAY) import("./sher-card.js").then((m) => m.shareSherCard({ text: SHER_DAY.text }, { series: "Ghalib Zinda Hai", title: SHER_DAY.title })).catch(() => {}); return; } /* [/SHER_OF_DAY] */
   if (t.hasAttribute("data-vsdone")) { S.qrec?.done(); return; }
   if (t.hasAttribute("data-vsx")) { S.qrec?.stop(); closeVoiceSheet(); return; }
   if (t.dataset.shplay) { const at = t.dataset.at === "" ? null : Math.max(0, Number(t.dataset.at)); play(GHALIB, t.dataset.shplay, false, false, at); return; }
