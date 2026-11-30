@@ -343,7 +343,7 @@ export const PEOPLE = [
 "father"
 ],
 "eps": [],
-"more": "",
+"more": "Izzat-un-Nisa Begum came from a prosperous Kashmiri family settled in Agra. After her husband was killed she did not raise the children alone and poor, as an orphan's story might suggest: she brought them up in her own father's well-to-do household, and Ghalib's childhood was comfortable, full of the kites, chess and company of a wealthy Agra home. That early ease, and the pension lost when the shelter ended, shadowed the money troubles of all his later life.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -351,7 +351,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "वालिदा",
-"intro_hi": "आगरे के एक खाते-पीते कश्मीरी घराने से। शौहर के बाद बच्चों को आगरे में अपने मायके में पाला।"
+"intro_hi": "आगरे के एक खाते-पीते कश्मीरी घराने से। शौहर के बाद बच्चों को आगरे में अपने मायके में पाला।",
+"more_hi": "इज़्ज़त-उन-निसा बेगम आगरा में बसे एक ख़ुशहाल कश्मीरी ख़ानदान से थीं। शौहर के क़त्ल के बाद उन्होंने बच्चों को तन्हा और ग़रीबी में नहीं पाला, जैसा यतीमी का क़िस्सा सुझाए — उन्होंने उन्हें अपने वालिद के मालदार घराने में पाला, और ग़ालिब का बचपन आसूदा रहा, एक दौलतमंद आगरा घर की पतंगों, शतरंज और सोहबत से भरा। वही शुरुआती आसाइश, और जो वज़ीफ़ा उस पनाह के ख़त्म होने पर छूटा, उनकी सारी बाद की ज़िंदगी की माली उलझनों पर साया डालता रहा।"
 },
 {
 "id": "samad",
@@ -367,7 +368,7 @@ export const PEOPLE = [
 "muazzam"
 ],
 "eps": [],
-"more": "",
+"more": "Mulla Abdus Samad is the Persian teacher Ghalib credited with his learning — a traveller said to have been born a Zoroastrian named Hurmuzd, turned Muslim, who reached Agra around 1811 and taught the boy for about two years. Scholars have long doubted whether he existed at all: some think Ghalib half-invented a glamorous master to explain a gift he would rather not trace to ordinary schooling. Real or imagined, the figure tells us how Ghalib wished his Persian to be seen — as something handed down by a rare wanderer, not learned at a desk.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -375,7 +376,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "फ़ारसी के उस्ताद",
-"intro_hi": "एक ईरानी मुसाफ़िर, पहले पारसी फिर मुसलमान, जिनके बारे में कहा जाता है कि 1811 में आगरे आए और दो बरस लड़के को फ़ारसी पढ़ाई।"
+"intro_hi": "एक ईरानी मुसाफ़िर, पहले पारसी फिर मुसलमान, जिनके बारे में कहा जाता है कि 1811 में आगरे आए और दो बरस लड़के को फ़ारसी पढ़ाई।",
+"more_hi": "मुल्ला अब्दुस्समद वो फ़ारसी उस्ताद हैं जिन्हें ग़ालिब अपने इल्म का सबब बताते थे — एक सय्याह, कहा जाता है कि पैदाइशी ज़रतुश्ती 'हुरमुज़द' थे, फिर मुसलमान हुए, जो क़रीब 1811 में आगरा पहुँचे और लड़के को दो बरस पढ़ाया। अहल-ए-इल्म मुद्दत से शक करते हैं कि वो थे भी या नहीं — कुछ समझते हैं कि ग़ालिब ने एक पुरशकोह उस्ताद आधा ख़ुद गढ़ लिया, ताकि उस देन को समझा सकें जिसे वो मामूली मकतब से जोड़ना न चाहते थे। हक़ीक़ी हों या ख़याली, यह किरदार बताता है कि ग़ालिब अपनी फ़ारसी को कैसे देखा जाना चाहते थे — एक नादिर सय्याह की सौंपी हुई चीज़, न कि मेज़ पर सीखी हुई।"
 },
 {
 "id": "muazzam",
@@ -391,7 +393,7 @@ export const PEOPLE = [
 "samad"
 ],
 "eps": [],
-"more": "",
+"more": "Maulvi Muhammad Muazzam kept a maktab, a traditional school, in Agra, and it is remembered as the place where the boy still called Asad first bent over Persian letters. Little else is known of him, which is itself the point: before the famous wandering tutor and the legend of a gifted child, there was an ordinary Agra schoolmaster and the ordinary first grind of the alphabet.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -399,7 +401,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "आगरे के पहले उस्ताद",
-"intro_hi": "आगरे के आलिम, जिनके मकतब में नन्हे असद ने पहले-पहल फ़ारसी पढ़ी।"
+"intro_hi": "आगरे के आलिम, जिनके मकतब में नन्हे असद ने पहले-पहल फ़ारसी पढ़ी।",
+"more_hi": "मौलवी मुहम्मद मुअज़्ज़म आगरा में एक मकतब, एक रिवायती मदरसा चलाते थे, और उसे उस जगह के तौर पर याद किया जाता है जहाँ वो लड़का, जो तब तक 'असद' कहलाता था, पहली बार फ़ारसी हुरूफ़ पर झुका। उनके बारे में और कुछ ख़ास मालूम नहीं, और यही असल बात है — मशहूर सय्याह उस्ताद और बाप्रतिभा बच्चे की दास्तान से पहले, एक मामूली आगरा का उस्ताद था और हुरूफ़ की मामूली पहली मशक़्क़त।"
 },
 {
 "id": "fakhru",
@@ -420,7 +423,7 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Mirza Fakhru became Zafar's heir after his elder brothers were gone, and in 1853 the British recognised him as successor — on their own terms, which chipped further at what the throne would mean. He studied verse with Ghalib and paid him ₹400 a year. Then cholera took him in 1856, barely two years into the arrangement, and the succession fell open again — the opening Zinat Mahal pressed hard for her own son, in the last, fraught season before 1857 swept the question away entirely.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -428,7 +431,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "वली-अहद",
-"intro_hi": "ज़फ़र के वारिस, जो ग़ालिब को चार सौ सालाना देते थे और उनसे शेर की इस्लाह लेते थे। 1856 में हैज़े से गुज़र गए।"
+"intro_hi": "ज़फ़र के वारिस, जो ग़ालिब को चार सौ सालाना देते थे और उनसे शेर की इस्लाह लेते थे। 1856 में हैज़े से गुज़र गए।",
+"more_hi": "मिर्ज़ा फ़ख़रू अपने बड़े भाइयों के जाने के बाद ज़फ़र के वली-अहद बने, और 1853 में अंग्रेज़ों ने उन्हें जाँनशीन माना — अपनी शर्तों पर, जिसने तख़्त के मअनी को और घटा दिया। वो ग़ालिब से शेर की तालीम लेते और उन्हें साल के ₹400 देते। फिर 1856 में हैज़े ने उन्हें ले लिया, इस बंदोबस्त के मुश्किल से दो बरस बाद, और जाँनशीनी का सवाल फिर खुल गया — वही मौक़ा जिसे ज़ीनत महल ने अपने बेटे के लिए ज़ोर से दबाया, 1857 से ठीक पहले के उस तनावभरे मौसम में, जिसके बाद यह सवाल ही बह गया।"
 },
 {
 "id": "kale",
@@ -457,7 +461,7 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Miyan Kale Sahib — Maulana Nasiruddin — was a revered elder of Delhi in whose house Ghalib took shelter after his release from jail in 1847, a low point he never quite stopped feeling. The trust ran deep enough that in 1857, when the city turned to fire and looting, Umrao Begum sent the family's valuables to Kale Sahib's house as the safest place she knew. They were lost there all the same — one small line in the year's enormous ledger of loss.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -465,7 +469,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "जिन्होंने पनाह दी",
-"intro_hi": "एक बुज़ुर्ग (मौलाना नसीरुद्दीन), जिनके घर ग़ालिब 1847 में जेल से छूटकर रहे। 1857 में उमराव बेगम ने घर का क़ीमती सामान वहीं भेजा, और वो लुट गया।"
+"intro_hi": "एक बुज़ुर्ग (मौलाना नसीरुद्दीन), जिनके घर ग़ालिब 1847 में जेल से छूटकर रहे। 1857 में उमराव बेगम ने घर का क़ीमती सामान वहीं भेजा, और वो लुट गया।",
+"more_hi": "मियाँ काले साहब — मौलाना नसीरुद्दीन — दिल्ली के एक मोअज़्ज़ज़ बुज़ुर्ग थे, जिनके घर में ग़ालिब ने 1847 की क़ैद से रिहाई के बाद पनाह ली, एक ऐसा बुरा वक़्त जिसका एहसास उन्हें मुद्दत तक रहा। भरोसा इतना गहरा था कि 1857 में, जब शहर आग और लूट की तरफ़ मुड़ा, उमराव बेगम ने ख़ानदान की क़ीमती चीज़ें काले साहब के घर भेज दीं, जो उन्हें सबसे महफ़ूज़ जगह लगी। फिर भी वो वहीं खो गईं — उस बरस के नुक़सान के बेपनाह हिसाब की एक छोटी-सी सतर।"
 },
 {
 "id": "mahmud",
@@ -488,7 +493,7 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Hakim Mahmud Khan owned the rented house in Ballimaran where Ghalib spent his Delhi years, so he was at once landlord and neighbour in the lane of the physicians. That address may have saved Ghalib's life: in the sack of 1857 the Raja of Patiala's men guarded the Hakims' quarter for their own reasons, and the protection that kept the doctors' lane also covered the poet living in it.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -496,7 +501,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "पड़ोसी और मकान-मालिक",
-"intro_hi": "वो हकीम जिनका मकान बल्लीमारान में ग़ालिब किराये पर रहते थे। 1857 में पटियाला के राजा के सिपाहियों ने हकीमों की गली की हिफ़ाज़त की, और ग़ालिब भी बचे रहे।"
+"intro_hi": "वो हकीम जिनका मकान बल्लीमारान में ग़ालिब किराये पर रहते थे। 1857 में पटियाला के राजा के सिपाहियों ने हकीमों की गली की हिफ़ाज़त की, और ग़ालिब भी बचे रहे।",
+"more_hi": "हकीम महमूद ख़ाँ का वो किराए का मकान था जहाँ ग़ालिब ने अपने दिल्ली के बरस गुज़ारे, सो वो हकीमों की गली में एक साथ मकान-मालिक और पड़ोसी थे। यह पता शायद ग़ालिब की जान बचा गया — 1857 की तबाही में पटियाला के राजा के आदमियों ने अपने सबब से हकीमों के मोहल्ले की हिफ़ाज़त की, और जिस हिफ़ाज़त ने तबीबों की गली को बचाया, उसी ने उसमें रहने वाले शायर को भी ढाँप लिया।"
 },
 {
 "id": "syed",
@@ -512,7 +518,7 @@ export const PEOPLE = [
 "hali"
 ],
 "eps": [],
-"more": "",
+"more": "Sir Syed Ahmad Khan belonged to the next generation and the next India. When he brought out his careful edition of Abul Fazl's Ain-e-Akbari in 1855 and asked Ghalib for a prefatory poem of praise, Ghalib gave him instead a famous one that pointed away from the Mughal past and toward the new age the English had brought — look at them, not at this old register of a vanished court. The two stayed warm; in 1860 Sir Syed had Ghalib as his guest at Moradabad. Afterwards Sir Syed built the college at Aligarh that carried his modernising mission into the century Ghalib did not live to see.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -520,7 +526,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "नए ज़माने वाला दोस्त",
-"intro_hi": "1855 में उन्होंने आईन-ए-अकबरी के अपने एडिशन पर ग़ालिब से तारीफ़ माँगी; ग़ालिब ने नज़्म में कहा कि नए ज़माने को देखो। फिर भी ताल्लुक़ अच्छे रहे, और 1860 में मुरादाबाद में मेज़बानी की।"
+"intro_hi": "1855 में उन्होंने आईन-ए-अकबरी के अपने एडिशन पर ग़ालिब से तारीफ़ माँगी; ग़ालिब ने नज़्म में कहा कि नए ज़माने को देखो। फिर भी ताल्लुक़ अच्छे रहे, और 1860 में मुरादाबाद में मेज़बानी की।",
+"more_hi": "सर सय्यद अहमद ख़ाँ अगली नस्ल और अगले हिंदुस्तान से थे। जब उन्होंने 1855 में अबुल-फ़ज़्ल की 'आईन-ए-अकबरी' का अपना एहतियाती एडिशन निकाला और ग़ालिब से तारीफ़ी मंज़ूम दीबाचा माँगा, तो ग़ालिब ने इसके बजाय एक मशहूर नज़्म दी जो मुग़ल माज़ी से हटकर उस नए दौर की तरफ़ इशारा करती थी जो अंग्रेज़ लाए थे — उन्हें देखो, इस मिटी हुई दरबार की पुरानी बही को नहीं। दोनों में गर्मजोशी क़ायम रही; 1860 में सर सय्यद ने ग़ालिब को मुरादाबाद में मेहमान रखा। आगे चलकर सर सय्यद ने अलीगढ़ का कॉलेज बनाया जिसने उनका तजद्दुद का मिशन उस सदी में ले गया जो ग़ालिब ने नहीं देखी।"
 },
 {
 "id": "qateel",
@@ -534,7 +541,7 @@ export const PEOPLE = [
 "img": "series/ghalib/people/qateel.jpg",
 "links": [],
 "eps": [],
-"more": "",
+"more": "Mirza Muhammad Hasan 'Qateel' was an Indian-born authority on Persian whose followers, during Ghalib's hard Calcutta years around 1828, publicly attacked his Persian usage. Ghalib answered in a poem with a bold and provoking claim: that Persian belonged to the Iranians, and an Indian-born writer like Qateel — however learned — was no final authority on it, least of all over a man of Ghalib's Turkish descent and Persian schooling. The quarrel marked him; the question of who owns a language ran through his sense of himself for years.",
 "src": [
 [
 "A Desertful of Roses: Ghalib timeline (F. W. Pritchett, Columbia University)",
@@ -542,7 +549,8 @@ export const PEOPLE = [
 ]
 ],
 "tag_hi": "कलकत्ते का झगड़ा",
-"intro_hi": "फ़ारसी के हिंदुस्तानी आलिम। 1828 में कलकत्ते में उनके शागिर्दों ने ग़ालिब की फ़ारसी पर एतराज़ किए; ग़ालिब ने नज़्म में जवाब दिया कि हिंदुस्तान में पैदा हुए लोग फ़ारसी की सनद नहीं।"
+"intro_hi": "फ़ारसी के हिंदुस्तानी आलिम। 1828 में कलकत्ते में उनके शागिर्दों ने ग़ालिब की फ़ारसी पर एतराज़ किए; ग़ालिब ने नज़्म में जवाब दिया कि हिंदुस्तान में पैदा हुए लोग फ़ारसी की सनद नहीं।",
+"more_hi": "मिर्ज़ा मुहम्मद हसन 'क़तील' हिंदुस्तान में पैदा हुए फ़ारसी के एक माहिर थे, जिनके पैरोकारों ने ग़ालिब के कठिन कलकत्ता के बरसों में, क़रीब 1828 में, उनके फ़ारसी इस्तेमाल पर सरेआम हमला किया। ग़ालिब ने एक नज़्म में जुरअतमंद और भड़काने वाला दावा किया — कि फ़ारसी ईरानियों की है, और क़तील जैसा हिंदुस्तानी-उल-असल लिखने वाला, चाहे कितना ही आलिम हो, उस पर आख़िरी सनद नहीं, ख़ासकर ग़ालिब जैसे तुर्की-उल-नस्ल और फ़ारसी-तालीमयाफ़्ता शख़्स पर। इस झगड़े ने उन पर निशान छोड़ा; ज़बान किसकी है, यह सवाल बरसों उनके अपने एहसास में दौड़ता रहा।"
 },
 {
 "id": "zafar",
@@ -669,10 +677,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Hakim Ahsanullah Khan was Zafar's personal physician and his most trusted counsellor — in effect the hand that ran much of the palace's business, and a useful door for Ghalib into the Red Fort. His closeness to the throne made him a target: in the upheaval of 1857 the rebel soldiers suspected him of leaning to the British, and his house was plundered. He survived the fall of Delhi and later gave evidence at the emperor's trial, a reminder of how tangled loyalty became in that year.",
 "src": [],
 "tag_hi": "बादशाह के हकीम",
-"intro_hi": "ज़फ़र के शाही हकीम और ख़ास सलाहकार, और लाल क़िले में ग़ालिब का एक सहारा।"
+"intro_hi": "ज़फ़र के शाही हकीम और ख़ास सलाहकार, और लाल क़िले में ग़ालिब का एक सहारा।",
+"more_hi": "हकीम अहसनुल्लाह ख़ाँ ज़फ़र के ज़ाती तबीब और उनके सबसे मोतबर मुशीर थे — दरअसल वही हाथ जो महल का बहुत-सा काम चलाता था, और ग़ालिब के लिए लाल क़िले का एक काम का दरवाज़ा। तख़्त से उनकी क़ुर्बत ने उन्हें निशाना बना दिया — 1857 की उथल-पुथल में बाग़ी सिपाहियों ने उन्हें अंग्रेज़ों की तरफ़ झुका समझा, और उनका घर लूट लिया गया। वो दिल्ली के सुक़ूत से बचे और बाद में बादशाह के मुक़दमे में गवाही दी — इस बात की याद कि उस बरस वफ़ादारी कितनी उलझ गई थी।"
 },
 {
 "id": "wajid",
@@ -931,10 +940,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Mir Sarfaraz Husain was one of the young men of Majrooh's circle whom Ghalib loved almost as family. He is less a figure of events than a warmth in the letters: Ghalib keeps closing to him with blessings, messages and embraces, the small tenderness of an old man toward the young friends who made his last, battered years in Delhi bearable.",
 "src": [],
 "tag_hi": "हर ख़त में दुआ",
-"intro_hi": "मजरूह के हलक़े का एक प्यारा नौजवान। ग़ालिब के ख़त अक्सर उसके लिए दुआ और प्यार पर ख़त्म होते हैं।"
+"intro_hi": "मजरूह के हलक़े का एक प्यारा नौजवान। ग़ालिब के ख़त अक्सर उसके लिए दुआ और प्यार पर ख़त्म होते हैं।",
+"more_hi": "मीर सरफ़राज़ हुसैन मजरूह के हलक़े के उन नौजवानों में थे जिन्हें ग़ालिब क़रीब-क़रीब घर वालों की तरह चाहते थे। वो वाक़िआत का किरदार कम और ख़तों की एक गर्मजोशी ज़्यादा हैं — ग़ालिब उन्हें बार-बार दुआओं, पैग़ामों और गले लगाने पर ख़त्म करते हैं, एक बूढ़े की उन जवान दोस्तों के लिए छोटी-सी शफ़क़त जिन्होंने दिल्ली में उनके आख़िरी, ज़ख़्मी बरसों को क़ाबिल-ए-बर्दाश्त बनाया।"
 },
 {
 "id": "tafta",
@@ -1009,10 +1019,11 @@ export const PEOPLE = [
 "Q"
 ]
 ],
-"more": "",
+"more": "Umrao Singh 'Jauhar' was a relative of Ghalib's beloved pupil Tafta. When his second wife died, Ghalib wrote to console him and reached, as he so often did, past comfort into dark wit — the line about the noose of life that tightens but never quite breaks, so that one goes on living through loss after loss. It is consolation in Ghalib's own key: no false brightness, only the grim company of a man who had buried more than most.",
 "src": [],
 "tag_hi": "तफ़्ता के रिश्तेदार",
-"intro_hi": "जब उनकी दूसरी बीवी गुज़री, तो ग़ालिब ने तफ़्ता को वो मशहूर बात लिखी: न फंदा टूटता है, न दम निकलता है।"
+"intro_hi": "जब उनकी दूसरी बीवी गुज़री, तो ग़ालिब ने तफ़्ता को वो मशहूर बात लिखी: न फंदा टूटता है, न दम निकलता है।",
+"more_hi": "उमराव सिंह 'जौहर' ग़ालिब के अज़ीज़ शागिर्द तफ़्ता के रिश्तेदार थे। जब उनकी दूसरी बीवी का इंतक़ाल हुआ, ग़ालिब ने तसल्ली का ख़त लिखा और, जैसा वो अक्सर करते, तसल्ली से आगे तारीक ज़राफ़त तक पहुँचे — ज़िंदगी के उस फंदे की सतर, जो कसता तो है पर पूरा टूटता नहीं, कि इंसान नुक़सान-दर-नुक़सान जीता चला जाए। यह ग़ालिब के अपने सुर में तसल्ली है — कोई झूठी रौशनी नहीं, बस उस शख़्स की संजीदा रिफ़ाक़त जिसने औरों से ज़्यादा दफ़नाया था।"
 },
 {
 "id": "haqir",
@@ -1074,10 +1085,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Munshi Nabi Bakhsh 'Haqir' was a friend from the Agra days who stayed close by letter for the rest of Ghalib's life. The notes that passed between them hold the ordinary texture of the last bright years of Mughal Delhi — verse corrected, gossip traded, invitations and complaints — the everyday that the catastrophe of 1857 would make suddenly precious in hindsight.",
 "src": [],
 "tag_hi": "आगरे का पुराना यार",
-"intro_hi": "आगरे के दिनों के दोस्त। उनके नाम के ख़तों में मुग़ल दिल्ली के आख़िरी रौशन बरस हैं।"
+"intro_hi": "आगरे के दिनों के दोस्त। उनके नाम के ख़तों में मुग़ल दिल्ली के आख़िरी रौशन बरस हैं।",
+"more_hi": "मुंशी नबी बख़्श 'हक़ीर' आगरा के दिनों के दोस्त थे जो ग़ालिब की बाक़ी ज़िंदगी ख़तों के ज़रिए क़रीब रहे। उनके बीच आने-जाने वाली चिट्ठियाँ मुग़ल दिल्ली के आख़िरी रौशन बरसों की आम बुनावट रखती हैं — शेर की इस्लाह, गप, दावतें और शिकवे — वो रोज़मर्रा जिसे 1857 की क़यामत बाद में अचानक क़ीमती बना देगी।"
 },
 {
 "id": "aram",
@@ -1110,10 +1122,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Munshi Shiv Narain 'Aram' was a young man of Agra who gathered up Ghalib's Urdu ghazals for printing — one of the admirers whose care, as much as the poet's own, is why the verse survives. Ghalib writes to him with the easy affection of an elder, calling him 'barkhurdar', my dear boy, the tone he kept for the young who looked after his work.",
 "src": [],
 "tag_hi": "आगरे का नौजवान चाहने वाला",
-"intro_hi": "आगरे का एक नौजवान जिसने ग़ालिब की उर्दू ग़ज़लें छपवाने को जमा कीं; ग़ालिब उसे “बरख़ुरदार” कहते हैं।"
+"intro_hi": "आगरे का एक नौजवान जिसने ग़ालिब की उर्दू ग़ज़लें छपवाने को जमा कीं; ग़ालिब उसे “बरख़ुरदार” कहते हैं।",
+"more_hi": "मुंशी शिव नारायण 'आराम' आगरा के एक नौजवान थे जिन्होंने ग़ालिब की उर्दू ग़ज़लें छपाई के लिए जमा कीं — उन चाहने वालों में से एक जिनकी देखभाल, शायर की अपनी जितनी ही, इस बात का सबब है कि कलाम बचा रहा। ग़ालिब उन्हें एक बुज़ुर्ग की बेतकल्लुफ़ मुहब्बत से लिखते हैं, 'बरख़ुरदार' कहकर — मेरे प्यारे बेटे — वही लहजा जो वो अपने काम का ख़याल रखने वाले नौजवानों के लिए रखते।"
 },
 {
 "id": "mehr",
@@ -1151,10 +1164,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Mirza Hatim Ali 'Mehr' was a poet of Agra and a friend of Tafta's, and one more of the correspondents who kept Ghalib company on paper across the miles. The letters to him do what Ghalib's letters do best — slide from real comfort in grief to sudden jokes and back — so that reading them is like sitting with him as he moves, in a breath, from the graveside to the pun.",
 "src": [],
 "tag_hi": "आगरे के शायर, दोस्त",
-"intro_hi": "आगरे के शायर और तफ़्ता के दोस्त। उनके नाम ग़ालिब के ख़तों में तसल्ली भी है, मज़ाक़ भी।"
+"intro_hi": "आगरे के शायर और तफ़्ता के दोस्त। उनके नाम ग़ालिब के ख़तों में तसल्ली भी है, मज़ाक़ भी।",
+"more_hi": "मिर्ज़ा हातिम अली 'मेहर' आगरा के एक शायर और तफ़्ता के दोस्त थे, और उन ख़तो-किताबत करने वालों में एक, जो मीलों के फ़ासले पर काग़ज़ पर ग़ालिब का साथ देते रहे। उन्हें लिखे ख़त वही करते हैं जो ग़ालिब के ख़त सबसे अच्छे करते हैं — ग़म में सच्ची तसल्ली से अचानक मज़ाह और वापस — कि उन्हें पढ़ना ऐसा है जैसे उनके पास बैठे हों जब वो एक साँस में क़ब्र से नुक्ते तक आ जाते हैं।"
 },
 {
 "id": "suroor",
@@ -1181,10 +1195,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Chaudhri Abdul Ghafoor 'Suroor' was a gentleman of Marehra who wrote to Ghalib often. To him belongs one of the small comic masterpieces of the letters: pressed once too often for verse he had no heart to write, Ghalib explains, deadpan, that the man they are asking is as good as dead, and a dead man cannot be expected to turn out poems — grief dressed as a joke, which was Ghalib's whole art in prose.",
 "src": [],
 "tag_hi": "मारहरे के दोस्त",
-"intro_hi": "मारहरे के एक शरीफ़ जो अक्सर लिखते। उन्हीं को ग़ालिब समझाते हैं कि मुर्दा शेर नहीं कह सकता।"
+"intro_hi": "मारहरे के एक शरीफ़ जो अक्सर लिखते। उन्हीं को ग़ालिब समझाते हैं कि मुर्दा शेर नहीं कह सकता।",
+"more_hi": "चौधरी अब्दुल ग़फ़ूर 'सुरूर' मड़ेहरा के एक शरीफ़ थे जो ग़ालिब को अक्सर लिखते। उन्हीं के नाम ख़तों के छोटे कॉमिक शाहकारों में से एक है — एक बार हद से ज़्यादा उस शेर का तक़ाज़ा हुआ जो लिखने का दिल न था, तो ग़ालिब संजीदा सूरत से समझाते हैं कि जिससे वो माँग रहे हैं वो तो मुर्दा-सा है, और मुर्दे से शेर कहलवाने की उम्मीद नहीं की जाती — मज़ाह के भेस में ग़म, जो नस्र में ग़ालिब का पूरा फ़न था।"
 },
 {
 "id": "bekhabar",
@@ -1215,10 +1230,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Khwaja Ghulam Ghaus Khan 'Bekhabar' was a senior clerk in the Lieutenant-Governor's office, well placed to help Ghalib thread the endless paperwork of his pension claims through the British administration. He stands for a whole side of Ghalib's later life that the ghazals hide: the petitions, the waiting, the dependence on friends inside the offices who could move a file or put in a word.",
 "src": [],
 "tag_hi": "अंग्रेज़ी दफ़्तर में दोस्त",
-"intro_hi": "लेफ़्टिनेंट गवर्नर के दफ़्तर के बड़े मुंशी, जिन्होंने ग़ालिब की पेंशन की अर्ज़ियों में मदद की।"
+"intro_hi": "लेफ़्टिनेंट गवर्नर के दफ़्तर के बड़े मुंशी, जिन्होंने ग़ालिब की पेंशन की अर्ज़ियों में मदद की।",
+"more_hi": "ख़्वाजा ग़ुलाम ग़ौस ख़ाँ 'बेख़बर' लेफ़्टिनेंट-गवर्नर के दफ़्तर में एक आला मुंशी थे, इस मक़ाम पर कि ग़ालिब के वज़ीफ़े के दावों की बेपनाह काग़ज़ी कार्रवाई को अंग्रेज़ी निज़ाम में से निकलवाने में मदद कर सकें। वो ग़ालिब की बाद की ज़िंदगी के उस पूरे पहलू की नुमाइंदगी करते हैं जिसे ग़ज़लें छुपाती हैं — अर्ज़ियाँ, इंतज़ार, और दफ़्तरों के अंदर बैठे उन दोस्तों पर इनहिसार जो कोई फ़ाइल सरका दें या एक लफ़्ज़ कह दें।"
 },
 {
 "id": "najaf",
@@ -1245,10 +1261,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Hakim Ghulam Najaf Khan was a Delhi physician and a dear pupil, close enough that Ghalib wrote to him in the frankest comic vein — the running joke about marriage as a life sentence he had served without parole among them. The ease of those letters is its own record: of how much Ghalib's pleasure in living leaned, at the end, on a handful of younger men who let him be funny about his sorrows.",
 "src": [],
 "tag_hi": "हकीम और प्यारे शागिर्द",
-"intro_hi": "दिल्ली के हकीम, ग़ालिब के क़रीबी। उनके नाम के ख़तों में शादी को उम्रक़ैद कहने वाला मज़ाक़ है।"
+"intro_hi": "दिल्ली के हकीम, ग़ालिब के क़रीबी। उनके नाम के ख़तों में शादी को उम्रक़ैद कहने वाला मज़ाक़ है।",
+"more_hi": "हकीम ग़ुलाम नजफ़ ख़ाँ दिल्ली के एक तबीब और अज़ीज़ शागिर्द थे, इतने क़रीब कि ग़ालिब उन्हें सबसे बेबाक कॉमिक अंदाज़ में लिखते — निकाह को उम्रक़ैद कहने वाला चलता मज़ाक़ भी उन्हीं के बीच। उन ख़तों की बेतकल्लुफ़ी ख़ुद एक रिकॉर्ड है — कि आख़िर में ग़ालिब का जीने का लुत्फ़ कितना चंद नौजवानों पर टिका था, जो उन्हें अपने ग़मों पर हँसने देते थे।"
 },
 {
 "id": "sayyah",
@@ -1315,10 +1332,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Nawab Anwaruddaula 'Shafaq' was a Persian-writing poet and nobleman of Kalpi and one of Ghalib's correspondents through the catastrophe. It is to him that Ghalib gives the stark image of the five armies that fell on Delhi in 1857 — the rebels and the British and the hungry hangers-on of each — a city eaten alive from several sides at once, set down in a few plain sentences more terrible than any lament.",
 "src": [],
 "tag_hi": "कालपी के दोस्त",
-"intro_hi": "फ़ारसी के शायर-रईस। उन्हीं को ग़ालिब बताते हैं कि दिल्ली पर पाँच लश्कर टूटे।"
+"intro_hi": "फ़ारसी के शायर-रईस। उन्हीं को ग़ालिब बताते हैं कि दिल्ली पर पाँच लश्कर टूटे।",
+"more_hi": "नवाब अनवरुद्दौला 'शफ़क़' कालपी के एक फ़ारसी-गो शायर और रईस थे, और क़यामत के दौर में ग़ालिब के मुकातबों में से एक। उन्हीं को ग़ालिब वो सख़्त तस्वीर देते हैं — पाँच लश्कर जो 1857 में दिल्ली पर टूट पड़े — बाग़ी, अंग्रेज़, और दोनों के भूखे लटके — एक शहर जो कई तरफ़ से एक साथ ज़िंदा निगला गया, चंद सादा जुमलों में दर्ज, जो किसी मर्सिये से ज़्यादा हौलनाक हैं।"
 },
 {
 "id": "husain_mirza",
@@ -1347,10 +1365,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Nawab Husain Mirza was a Delhi friend who, with Ziauddin, made himself one of Ghalib's unpaid scribes, writing down whatever the poet recited so the lines would not be lost to his own carelessness. His house is the setting of the much-loved Ramazan paan story, one of the anecdotes in which Ghalib's wit about his own loose observance of the fast becomes a small comedy of faith and appetite.",
 "src": [],
 "tag_hi": "दोस्त, जो शेर लिख लेते",
-"intro_hi": "दिल्ली के दोस्त जो ज़ियाउद्दीन के साथ ग़ालिब का कहा हुआ लिख लेते। रमज़ान वाले पान के क़िस्से की जगह इन्हीं का घर।"
+"intro_hi": "दिल्ली के दोस्त जो ज़ियाउद्दीन के साथ ग़ालिब का कहा हुआ लिख लेते। रमज़ान वाले पान के क़िस्से की जगह इन्हीं का घर।",
+"more_hi": "नवाब हुसैन मिर्ज़ा एक दिल्ली के दोस्त थे जिन्होंने, ज़ियाउद्दीन के साथ, ख़ुद को ग़ालिब के बे-मुआवज़ा कातिबों में से एक बना लिया, जो कुछ शायर कहते उसे लिख लेते ताकि शेर उनकी अपनी लापरवाही में खो न जाएँ। उनका घर मशहूर रमज़ान-पान के क़िस्से की जगह है, उन लतीफ़ों में से एक जिनमें रोज़े की अपनी ढीली पाबंदी पर ग़ालिब की ज़राफ़त ईमान और भूख की एक छोटी कॉमेडी बन जाती है।"
 },
 {
 "id": "azurda",
@@ -1387,10 +1406,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Mufti Sadruddin 'Azurda' was the chief judge of Delhi, a scholar and poet and one of Ghalib's closest and steadiest friends across decades. He helped Ghalib more than once out of real trouble, and took the famous teasing in good part — Ghalib's crack that there can be no Mufti in God's own court, since there the Judge needs no second opinion. After 1857 Azurda too was caught in the reprisals and briefly stripped of his place, another respectable life the year did not spare.",
 "src": [],
 "tag_hi": "क़ाज़ी और दोस्त",
-"intro_hi": "दिल्ली के सदरुस्सुदूर, आलिम और शायर, ग़ालिब के सबसे क़रीबी दोस्तों में। ग़ालिब ने मज़ाक़ किया कि ख़ुदा के दरबार में कोई मुफ़्ती नहीं बैठा।"
+"intro_hi": "दिल्ली के सदरुस्सुदूर, आलिम और शायर, ग़ालिब के सबसे क़रीबी दोस्तों में। ग़ालिब ने मज़ाक़ किया कि ख़ुदा के दरबार में कोई मुफ़्ती नहीं बैठा।",
+"more_hi": "मुफ़्ती सदरुद्दीन 'आज़ुर्दा' दिल्ली के क़ाज़ी-उल-क़ुज़ात, एक आलिम और शायर, और दहाइयों तक ग़ालिब के सबसे क़रीबी और साबित-क़दम दोस्तों में से एक थे। उन्होंने एक से ज़्यादा बार ग़ालिब को सच्ची मुसीबत से निकाला, और मशहूर छेड़ को ख़ुशदिली से लिया — ग़ालिब का वो फ़िक़रा कि ख़ुदा की अपनी अदालत में कोई मुफ़्ती नहीं हो सकता, क्योंकि वहाँ मुंसिफ़ को किसी दूसरी राय की ज़रूरत नहीं। 1857 के बाद आज़ुर्दा भी इंतक़ामी कार्रवाई में फँसे और कुछ अरसे को अपने ओहदे से हटा दिए गए — एक और मोअज़्ज़ज़ ज़िंदगी जिसे उस बरस ने नहीं बख़्शा।"
 },
 {
 "id": "shefta",
@@ -1451,10 +1471,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Hakim Raziuddin Khan was the friend at the centre of Ghalib's most famous joke about mangoes. When Ghalib praised the fruit he loved past all reason, Raziuddin — who could not stand mangoes — pointed at a donkey passing a heap of them untouched; and Ghalib shot back that yes, donkeys don't eat mangoes. The teasing marks a real friendship, which makes its end harder to read: Raziuddin was shot in the Delhi killings of 1857, one more face at the table that the year emptied.",
 "src": [],
 "tag_hi": "आम न खाने वाले दोस्त",
-"intro_hi": "आम वाले क़िस्से के दोस्त, जिन्हें आम पसंद नहीं थे। 1857 के क़त्ल-ए-आम में गोली से मारे गए।"
+"intro_hi": "आम वाले क़िस्से के दोस्त, जिन्हें आम पसंद नहीं थे। 1857 के क़त्ल-ए-आम में गोली से मारे गए।",
+"more_hi": "हकीम रज़ीउद्दीन ख़ाँ वो दोस्त थे जो आमों के बारे में ग़ालिब के सबसे मशहूर लतीफ़े के बीच में हैं। जब ग़ालिब ने उस फल की हद से ज़्यादा तारीफ़ की जिसे वो बेतहाशा चाहते थे, तो रज़ीउद्दीन — जिन्हें आम बिलकुल पसंद न थे — ने आमों के ढेर को बग़ैर छुए गुज़रते एक गधे की तरफ़ इशारा किया; और ग़ालिब ने फ़ौरन कहा, हाँ, गधे आम नहीं खाते। यह छेड़ एक सच्ची दोस्ती की निशानी है, जो उसके अंजाम को और भारी बना देती है — रज़ीउद्दीन 1857 की दिल्ली की ख़ूँरेज़ी में गोली से मारे गए, उस दस्तरख़्वान का एक और चेहरा जिसे उस बरस ने ख़ाली कर दिया।"
 },
 {
 "id": "karamat",
@@ -1475,10 +1496,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Maulvi Karamat Ali was the friend to whom Ghalib wrote one of his most revealing letters about authorship — sorting, verse by verse, which lines were truly his and which had drifted to his name from the Lucknow poets. In an age before fixed texts, when ghazals travelled mouth to mouth and were freely mis-attributed, that patient sorting is Ghalib minding his own legacy, deciding what he would and would not answer for.",
 "src": [],
 "tag_hi": "पूछा, ये शेर किसका",
-"intro_hi": "उन्हें लिखकर ग़ालिब ने छाँटा कि कौन से शेर सच में उनके हैं और कौन से लखनऊ के शायरों के।"
+"intro_hi": "उन्हें लिखकर ग़ालिब ने छाँटा कि कौन से शेर सच में उनके हैं और कौन से लखनऊ के शायरों के।",
+"more_hi": "मौलवी करामत अली वो दोस्त थे जिन्हें ग़ालिब ने शायरी की नुसबत के बारे में अपने सबसे ख़ुलासा करने वाले ख़तों में से एक लिखा — शेर-दर-शेर छाँटते हुए कि कौन-सी सतरें सचमुच उनकी हैं और कौन-सी लखनऊ के शायरों से उनके नाम आ लगीं। मुक़र्रर मतन से पहले के उस दौर में, जब ग़ज़लें मुँह-दर-मुँह सफ़र करतीं और आज़ादी से ग़लत मंसूब होतीं, वह सब्र से छाँटना ग़ालिब का अपनी विरासत की निगरानी करना है — यह तय करना कि किसके लिए वो जवाबदेह हैं और किसके लिए नहीं।"
 },
 {
 "id": "aziz",
@@ -1501,10 +1523,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Azizuddin was a friend away from the city during the ruin, and to him Ghalib sent one of the most desolate of all his word-pictures of Delhi after 1857: the great lanes gone dark and empty, no lamp, no voice, no neighbour — the living capital turned to a shell he walks through like a ghost. In a few lines to a distant friend, Ghalib wrote the elegy for a whole world.",
 "src": [],
 "tag_hi": "दिल्ली से दूर दोस्त",
-"intro_hi": "उनके नाम ग़ालिब का ख़त 1858 की बिना चिराग़ की, सूनी दिल्ली की गलियों में घुमाता है।"
+"intro_hi": "उनके नाम ग़ालिब का ख़त 1858 की बिना चिराग़ की, सूनी दिल्ली की गलियों में घुमाता है।",
+"more_hi": "अज़ीज़ुद्दीन तबाही के दौरान शहर से दूर एक दोस्त थे, और उन्हीं को ग़ालिब ने 1857 के बाद की दिल्ली की अपनी सबसे वीरान लफ़्ज़ी तस्वीरों में से एक भेजी — बड़ी-बड़ी गलियाँ तारीक और सुनसान, न चराग़, न आवाज़, न पड़ोसी — ज़िंदा दारुल-सल्तनत एक ख़ोल बन गई जिसमें वो किसी भूत की तरह चलते हैं। एक दूर के दोस्त को चंद सतरों में, ग़ालिब ने एक पूरी दुनिया का मर्सिया लिख दिया।"
 },
 {
 "id": "baqar",
@@ -1525,10 +1548,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Maulvi Muhammad Baqar edited the Dehli Urdu Akhbar, one of the city's early Urdu newspapers, and was a devoted follower of Ghalib's rival Zauq. He belongs to the tragic roll of 1857: among the first Indians to run a newspaper, he was seized after the British retook Delhi and executed — one of the earliest journalists killed for what the press had carried, and a measure of how wide the year's reprisals reached.",
 "src": [],
 "tag_hi": "अख़बार वाले, ज़ौक़ के मुरीद",
-"intro_hi": "‘देहली उर्दू अख़बार’ के एडिटर और ज़ौक़ के अक़ीदतमंद। 1857 में फाँसी दी गई।"
+"intro_hi": "‘देहली उर्दू अख़बार’ के एडिटर और ज़ौक़ के अक़ीदतमंद। 1857 में फाँसी दी गई।",
+"more_hi": "मौलवी मुहम्मद बाक़र 'देहली उर्दू अख़बार' के एडिटर थे, शहर के शुरुआती उर्दू अख़बारों में से एक, और ग़ालिब के रक़ीब ज़ौक़ के सरसपुर्दा पैरोकार। वो 1857 की दर्दनाक फ़ेहरिस्त से हैं — अख़बार चलाने वाले पहले हिंदुस्तानियों में से एक, जिन्हें अंग्रेज़ों के दिल्ली दोबारा लेने के बाद पकड़कर क़त्ल कर दिया गया — प्रेस ने जो छापा उसके लिए मारे गए सबसे पहले सहाफ़ियों में से एक, और इस बात का पैमाना कि उस बरस का इंतक़ाम कितनी दूर तक पहुँचा।"
 },
 {
 "id": "zauq",
@@ -1619,10 +1643,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Imam Bakhsh Nasikh led the Lucknow school of the Urdu ghazal and set its taste for the age: a polished, heavily Persianised diction, 'cleaned' of the rougher idiom the Delhi poets kept. With his rival Atish he defined what Lucknow prized — surface, finish, correctness — against Delhi's plainer depth. Ghalib paid him respect in a sher even so, and when verses not his own were fathered on him, he guessed shrewdly that the real author was probably Nasikh.",
 "src": [],
 "tag_hi": "लखनऊ के उस्ताद",
-"intro_hi": "लखनऊ के बड़े शायर। ग़ालिब ने एक शेर में उन्हें अदब दिया, और अंदाज़ा लगाया कि उनके नाम से चल रहे कुछ शेर असल में नासिख़ के होंगे।"
+"intro_hi": "लखनऊ के बड़े शायर। ग़ालिब ने एक शेर में उन्हें अदब दिया, और अंदाज़ा लगाया कि उनके नाम से चल रहे कुछ शेर असल में नासिख़ के होंगे।",
+"more_hi": "इमाम बख़्श 'नासिख़' लखनऊ के उर्दू ग़ज़ल स्कूल के सरबराह थे और उन्होंने उस दौर का मज़ाक़ तय किया — एक सँवरी, भारी फ़ारसी-आमेज़ ज़बान, उस खुरदरे मुहावरे से 'पाक' जिसे दिल्ली वाले रखते थे। अपने रक़ीब आतिश के साथ उन्होंने तय किया कि लखनऊ किसे अहमियत दे — सतह, पख़्तगी, दुरुस्ती — दिल्ली की सादा गहराई के मुक़ाबिल। फिर भी ग़ालिब ने एक शेर में उन्हें एहतराम दिया, और जब दूसरों के शेर उनके नाम मंसूब हुए, तो ग़ालिब ने समझदारी से ताड़ लिया कि असल शायर शायद नासिख़ ही हैं।"
 },
 {
 "id": "hali",
@@ -1705,10 +1730,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Khwaja Mir Dard was Delhi's great Sufi poet and, with Mir and Sauda, one of the three pillars on whom the early Urdu ghazal rested. He led the Naqshbandi order his father had founded and wrote from inside that discipline: spare, inward verse about the self, longing and the nearness of God, free of ornament. Where Mir gave Urdu its grief and Sauda its sting, Dard gave it stillness. Ghalib, a century later, still reached for his lines, quoting Dard in a letter as one master acknowledging another.",
 "src": [],
 "tag_hi": "दिल्ली के सूफ़ी शायर",
-"intro_hi": "दिल्ली के सूफ़ी उस्ताद-शायर। ग़ालिब एक ख़त में उनका शेर लिखते हैं।"
+"intro_hi": "दिल्ली के सूफ़ी उस्ताद-शायर। ग़ालिब एक ख़त में उनका शेर लिखते हैं।",
+"more_hi": "ख़्वाजा मीर 'दर्द' दिल्ली के बड़े सूफ़ी शायर थे और मीर व सौदा के साथ उन तीन सतूनों में से एक, जिन पर शुरुआती उर्दू ग़ज़ल टिकी थी। वो अपने वालिद की क़ायम की हुई नक़्शबंदी सिलसिले की रहनुमाई करते और उसी रियाज़त के अंदर से लिखते — सादा, अंदरूनी शायरी, ज़ात, आरज़ू और ख़ुदा की क़ुर्बत पर, बे-तकल्लुफ़। जहाँ मीर ने उर्दू को ग़म दिया और सौदा ने तीखापन, दर्द ने उसे ठहराव दिया। एक सदी बाद भी ग़ालिब उनके शेर की तरफ़ हाथ बढ़ाते हैं, एक ख़त में दर्द को यूँ नक़्ल करते हैं जैसे एक उस्ताद दूसरे को माने।"
 },
 {
 "id": "bedil",
@@ -1785,10 +1811,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Saadi of Shiraz stood at the head of the Persian tradition Ghalib measured himself against. After years of travel across the medieval Muslim world, he came home to write the Bustan in verse and the Gulistan in rhymed prose — the 'orchard' and the 'rose-garden', storehouses of story, ethics and wit that schoolchildren across the Persianate world learned by heart for six centuries. He is the 'nightingale of Shiraz', buried there still. Ghalib invokes him to prick the vanity of fame: if even Saadi's name could not keep Saadi, what is a reputation worth?",
 "src": [],
 "tag_hi": "फ़ारसी का क्लासिक",
-"intro_hi": "‘बोस्ताँ’ और ‘गुलिस्ताँ’ के लेखक। ग़ालिब पूछते हैं कि शोहरत ने सादी को क्या दिया।"
+"intro_hi": "‘बोस्ताँ’ और ‘गुलिस्ताँ’ के लेखक। ग़ालिब पूछते हैं कि शोहरत ने सादी को क्या दिया।",
+"more_hi": "शीराज़ के सादी उस फ़ारसी रिवायत के सरे-फ़ेहरिस्त थे जिससे ग़ालिब अपने आप को तौलते थे। बरसों पूरी इस्लामी दुनिया घूमने के बाद वो शीराज़ लौटे और नज़्म में 'बोस्तान' और मुक़फ़्फ़ा नस्र में 'गुलिस्ताँ' लिखा — क़िस्से, अख़लाक़ और ज़राफ़त के ख़ज़ाने, जिन्हें फ़ारसी-दाँ दुनिया के बच्चे छह सदियों तक ज़बानी याद करते रहे। वो 'बुलबुल-ए-शीराज़' हैं, आज भी वहीं दफ़न। ग़ालिब उन्हें शोहरत की ख़ुदबीनी पर चोट के लिए याद करते हैं — जब सादी का नाम भी सादी को न रख सका, तो नामवरी की क़ीमत क्या?"
 },
 {
 "id": "urfi",
@@ -1810,10 +1837,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Urfi Shirazi left Persia young and made his name in India, at the court of Akbar among Faizi and Abul Fazl, in the brilliant circle that shaped the 'Indian style' of Persian verse. His pride was as famous as his qasidas: he carried himself as the equal of the old masters and said so in his poems, before dying of dysentery in Lahore at about thirty-six. That towering self-regard is exactly why Ghalib reaches for him — to joke about fame and about his own standing, setting his claim beside Urfi's with a straight face.",
 "src": [],
 "tag_hi": "फ़ारसी के उस्ताद",
-"intro_hi": "अकबर के दरबार के फ़ारसी शायर, क़सीदों के लिए मशहूर। ग़ालिब शोहरत पर तंज़ में उनका नाम लेते हैं।"
+"intro_hi": "अकबर के दरबार के फ़ारसी शायर, क़सीदों के लिए मशहूर। ग़ालिब शोहरत पर तंज़ में उनका नाम लेते हैं।",
+"more_hi": "उर्फ़ी शीराज़ी जवानी में ईरान छोड़कर हिंदुस्तान में नामवर हुए, अकबर के दरबार में फ़ैज़ी और अबुल-फ़ज़्ल के बीच, उस रौशन हलक़े में जिसने फ़ारसी शायरी का 'सबक-ए-हिंदी' गढ़ा। उनका ग़ुरूर उनकी क़सीदों जितना मशहूर था — वो ख़ुद को पुराने उस्तादों के बराबर समझते और अपने अशआर में कहते भी, फिर क़रीब छत्तीस बरस की उम्र में लाहौर में पेचिश से चल बसे। यही बुलंद ख़ुदबीनी वजह है कि ग़ालिब उन्हें याद करते हैं — शोहरत पर और अपने मक़ाम पर मज़ाह के लिए, अपना दावा उर्फ़ी के बराबर संजीदगी से रखते हुए।"
 },
 {
 "id": "zahuri",
@@ -1838,10 +1866,11 @@ export const PEOPLE = [
 "K"
 ]
 ],
-"more": "",
+"more": "Zahuri Turshizi was a Persian poet who, like many of his age, found his patrons not in Iran but in the Deccan, at the Nizam Shahi and Adil Shahi courts of Ahmadnagar and Bijapur. He was prized as much for his ornate prose — the famous Sih Nasr, 'three prose pieces' — as for his qasidas, and became a standard that later writers were measured against. Ghalib, sure of his own Persian, measures himself against Zahuri in turn, and quotes him on a fine point of grammar as one craftsman citing another.",
 "src": [],
 "tag_hi": "फ़ारसी के उस्ताद",
-"intro_hi": "दकन के फ़ारसी शायर। ग़ालिब ख़ुद को उनके मुक़ाबले रखते हैं, और व्याकरण की एक बात में उनका हवाला देते हैं।"
+"intro_hi": "दकन के फ़ारसी शायर। ग़ालिब ख़ुद को उनके मुक़ाबले रखते हैं, और व्याकरण की एक बात में उनका हवाला देते हैं।",
+"more_hi": "ज़हूरी तुरशेज़ी एक फ़ारसी शायर थे जिन्होंने, अपने दौर के कई लोगों की तरह, अपने सरपरस्त ईरान में नहीं बल्कि दक्कन में पाए — अहमदनगर और बीजापुर के निज़ामशाही और आदिलशाही दरबारों में। उनकी मुज़य्यन नस्र — मशहूर 'सेह नस्र' यानी 'तीन नस्र-पारे' — उनके क़सीदों जितनी ही सराही गई, और वो एक मेयार बन गए जिससे बाद के लिखने वाले तौले जाते। ग़ालिब, अपनी फ़ारसी पर यक़ीन रखते हुए, ख़ुद को ज़हूरी के मुक़ाबिल रखते हैं, और गरामर के एक बारीक नुक्ते पर उन्हें यूँ नक़्ल करते हैं जैसे एक कारीगर दूसरे का हवाला दे।"
 },
 {
 "id": "nizamuddin",
@@ -1964,10 +1993,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Qais, a youth of the Banu Amir, loved Laila so openly that the tribe nicknamed him Majnun, 'the possessed'. Forbidden her, he left his people and wandered the desert half-naked, reciting verses to the stones and living among wild animals who no longer feared him. Nizami's Persian masnavi fixed the tale, and in Urdu it became the measure of all love: to be Majnun is to lose the self in the beloved. Ghalib takes the image and pushes past it — his own madness is older and larger, so that the desert itself feels small, and Majnun becomes a junior he can smile at: a madman who still kept the decency of clothes.",
 "src": [],
 "tag_hi": "इश्क़ का जुनून",
-"intro_hi": "क़ैस लैला के इश्क़ में दीवाना होकर सहरा में भटका। ग़ालिब के यहाँ वो उस आशिक़ का नमूना है जो दुनिया से नाता तोड़ ले।"
+"intro_hi": "क़ैस लैला के इश्क़ में दीवाना होकर सहरा में भटका। ग़ालिब के यहाँ वो उस आशिक़ का नमूना है जो दुनिया से नाता तोड़ ले।",
+"more_hi": "क़ैस, बनू आमिर क़बीले का एक नौजवान, लैला से इस क़दर खुलकर मुहब्बत करता था कि लोगों ने उसे मजनूँ यानी 'दीवाना' कह दिया। लैला से रोके जाने पर उसने अपने लोग छोड़े और अधनंगा सहरा में भटकता रहा, पत्थरों को शेर सुनाता और जंगली जानवरों के बीच रहता जो अब उससे नहीं डरते थे। निज़ामी की फ़ारसी मसनवी ने इस क़िस्से को अमर कर दिया, और उर्दू में यह इश्क़ की कसौटी बन गया। ग़ालिब इस किरदार को लेकर उससे आगे निकल जाते हैं — उनका जुनून और पुराना, और बड़ा है, सहरा भी छोटा लगता है, और मजनूँ एक छोटा भाई-सा रह जाता है जिस पर वो मुस्कुरा सकें।"
 },
 {
 "id": "farhad",
@@ -2040,10 +2070,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Farhad was a stonemason who loved Shirin, queen of the Sasanian king Khusrau Parviz. To be rid of a rival, Khusrau set him an impossible task: to cut a channel through Mount Bisutun. Farhad swung his axe (teesha) for years, carving her likeness into the rock as he went; when a messenger brought the false news that Shirin was dead, he struck himself with the same axe and died. Ghalib calls him Kohkan, 'the mountain-digger', and needles him gently: the real labour of love is not splitting stone but bearing the heart, and a man who could move a mountain still could not survive one lie.",
 "src": [],
 "tag_hi": "पहाड़ काटने वाला",
-"intro_hi": "फ़रहाद ने शीरीं के लिए पहाड़ काटा और उसके मरने के झूठ पर जान दे दी। ग़ालिब उसे कोहकन कहकर छेड़ते हैं।"
+"intro_hi": "फ़रहाद ने शीरीं के लिए पहाड़ काटा और उसके मरने के झूठ पर जान दे दी। ग़ालिब उसे कोहकन कहकर छेड़ते हैं।",
+"more_hi": "फ़रहाद एक संगतराश था जो सासानी बादशाह ख़ुसरो परवेज़ की मलिका शीरीं से मुहब्बत करता था। रक़ीब को हटाने के लिए ख़ुसरो ने उसे नामुमकिन काम सौंपा — बेसुतून पहाड़ को काटकर नहर निकालना। फ़रहाद बरसों तेशा चलाता रहा, चट्टान में शीरीं की सूरत तराशता गया; जब एक क़ासिद ने झूठी ख़बर दी कि शीरीं मर चुकी, उसने उसी तेशे से अपने आप को मारा। ग़ालिब उसे 'कोहकन' यानी पहाड़ खोदने वाला कहते हैं और हल्के से छेड़ते हैं — इश्क़ की असल मेहनत पत्थर तोड़ना नहीं, दिल सँभालना है; और जो पहाड़ हिला सका, वो एक झूठ न सह सका।"
 },
 {
 "id": "khizr",
@@ -2086,10 +2117,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Khizr, 'the green one', is the deathless guide of legend who found the water of life (aab-e-hayat) in the land of darkness and drank it, so that he lives on through every age to help travellers who lose their way. Sikandar — Alexander — marched armies into the same darkness to drink it and came back with nothing. Poets make Khizr the rescuer who appears on the lost road; Ghalib turns the picture over. He mistrusts a guide who has never been in danger, and he cannot see the gift in a life that never ends — better one short draught of real living, he says, than Khizr's long, cautious, unfinished walk.",
 "src": [],
 "tag_hi": "हमेशा का रहनुमा",
-"intro_hi": "अमर रहनुमा ख़िज़्र, जो सिकंदर को आब-ए-हयात तक ले गए। ग़ालिब पूछते हैं, अनंत उम्र का क्या फ़ायदा।"
+"intro_hi": "अमर रहनुमा ख़िज़्र, जो सिकंदर को आब-ए-हयात तक ले गए। ग़ालिब पूछते हैं, अनंत उम्र का क्या फ़ायदा।",
+"more_hi": "ख़िज़्र यानी 'सब्ज़ पोश', रिवायत का वो अमर रहनुमा है जिसने अंधेरों की सरज़मीन में आब-ए-हयात पाया और पी लिया, और हर दौर में भटके मुसाफ़िरों की मदद को ज़िंदा रहता है। सिकंदर उसी अंधेरे में लश्कर ले गया कि वो पानी पिए, पर ख़ाली हाथ लौटा। शायर ख़िज़्र को खोई राह पर आने वाला नजातदहिंदा बनाते हैं; ग़ालिब तस्वीर उलट देते हैं। वो उस रहबर पर भरोसा नहीं करते जो कभी ख़तरे में पड़ा ही नहीं, और उस ज़िंदगी में तोहफ़ा नहीं देखते जो कभी ख़त्म न हो — कहते हैं, ख़िज़्र की लंबी एहतियाती राह से बेहतर है असल जीने का एक छोटा घूँट।"
 },
 {
 "id": "yusuf",
@@ -2142,10 +2174,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Yusuf — the Joseph of scripture — was so beautiful that his brothers threw him in a well out of envy and he was sold in the slave-market of Egypt for a few coins. Zulaikha, his master's wife, loved him to ruin; he was jailed on her false word, read the king's dreams in prison, and rose to rule Egypt. The Quran calls his the most beautiful of stories, and poetry makes him beauty itself — the face in the well, the price in the bazaar, the torn shirt. Ghalib reaches for all of it, and plays on the name too, so that the beloved's beauty and Yusuf's are weighed in the same breath.",
 "src": [],
 "tag_hi": "हुस्न ख़ुद",
-"intro_hi": "यूसुफ़, इतने हसीन कि बेचे गए, क़ैद हुए; और ज़ुलेख़ा जो उन पर फ़िदा थी। ग़ालिब ने अपने भाई के नाम पर भी इससे खेल किया।"
+"intro_hi": "यूसुफ़, इतने हसीन कि बेचे गए, क़ैद हुए; और ज़ुलेख़ा जो उन पर फ़िदा थी। ग़ालिब ने अपने भाई के नाम पर भी इससे खेल किया।",
+"more_hi": "यूसुफ़ — किताबों के यूसुफ़ — इतने हसीन थे कि भाइयों ने हसद में उन्हें कुएँ में डाल दिया और मिस्र के ग़ुलाम-बाज़ार में चंद सिक्कों में बेच दिया। मालिक की बीवी ज़ुलैख़ा उन पर फ़िदा हो गई; उसके झूठ पर वो क़ैद हुए, जेल में बादशाह के ख़्वाब की ताबीर बताई, और फिर मिस्र के हाकिम बने। क़ुरआन इसे 'अहसन-उल-क़सस' यानी सबसे हसीन क़िस्सा कहता है, और शायरी में यूसुफ़ ख़ुद हुस्न का नाम बन गए — कुएँ का चेहरा, बाज़ार की क़ीमत, फटा गिरेबान। ग़ालिब यह सब बरतते हैं, और नाम पर भी नुक्ता बाँधते हैं, कि महबूब और यूसुफ़ का हुस्न एक ही साँस में तुल जाए।"
 },
 {
 "id": "jamshed",
@@ -2168,10 +2201,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Jamshed was a king of Persia's first, legendary dynasty, remembered above all for his cup — the jaam-e-jam — in whose wine he could see the whole world and read what was hidden. It is the oldest image of worldly glory and worldly knowing, and of how both pass: the cup is long gone, and so is the king. Ghalib keeps the cup only to refuse it. He would rather hold a rough clay bowl filled with real wine now than own Jamshed's magic goblet, because the clay cup pours, and the magic one only shows.",
 "src": [],
 "tag_hi": "दुनिया दिखाने वाला प्याला",
-"intro_hi": "ईरान का बादशाह जिसका जाम पूरी दुनिया दिखाता था। ग़ालिब को मिट्टी का प्याला और शराब ज़्यादा प्यारी।"
+"intro_hi": "ईरान का बादशाह जिसका जाम पूरी दुनिया दिखाता था। ग़ालिब को मिट्टी का प्याला और शराब ज़्यादा प्यारी।",
+"more_hi": "जमशेद ईरान के पहले, दास्तानी ख़ानदान का बादशाह था, जिसे सबसे ज़्यादा उसके जाम — जाम-ए-जम — के लिए याद किया जाता है, जिसकी शराब में वो सारी दुनिया देख लेता और छुपी बातें पढ़ लेता। यह दुनियावी शान और दुनियावी इल्म की, और दोनों के मिट जाने की सबसे पुरानी तस्वीर है — जाम भी गया, बादशाह भी। ग़ालिब जाम को सिर्फ़ ठुकराने के लिए रखते हैं। वो जमशेद के जादुई प्याले के बजाय मिट्टी का खुरदरा सिफ़ाल पसंद करते हैं जिसमें अभी असल शराब हो — क्योंकि मिट्टी का प्याला ढालता है, और जादू वाला सिर्फ़ दिखाता है।"
 },
 {
 "id": "isa",
@@ -2206,10 +2240,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Isa — Jesus, called the Masiha — is remembered in this tradition for a breath that could raise the dead and heal the sick, a gift of God carried on the air he spoke. Lovers' poetry borrows it endlessly: the beloved's lip becomes the Masiha, the one mouth that could bring a dying man back. Ghalib works the irony hard. The lip that could cure him chooses not to; a healing breath is wasted on a patient the beloved would rather keep dying, so that the miracle itself becomes one more proof of cruelty.",
 "src": [],
 "tag_hi": "साँस जो शिफ़ा दे",
-"intro_hi": "उनकी साँस मुर्दे जिला देती थी। ग़ालिब के लिए महबूब के होंठ मसीहा हैं, और फिर भी शिफ़ा नहीं देते।"
+"intro_hi": "उनकी साँस मुर्दे जिला देती थी। ग़ालिब के लिए महबूब के होंठ मसीहा हैं, और फिर भी शिफ़ा नहीं देते।",
+"more_hi": "ईसा — यानी मसीहा — इस रिवायत में उस साँस के लिए याद किए जाते हैं जो मुर्दों को ज़िंदा और बीमारों को शिफ़ा दे सकती थी, एक ख़ुदाई देन जो उनके बोलने की हवा में थी। आशिक़ाना शायरी इसे बार-बार उधार लेती है — महबूब का लब मसीहा बन जाता है, वो इकलौता मुँह जो मरते को लौटा सके। ग़ालिब इस तंज़ को ख़ूब बरतते हैं। जो लब उन्हें शिफ़ा दे सकता है, वो देना नहीं चाहता; शिफ़ा देती साँस उस मरीज़ पर ज़ाया है जिसे महबूब मरता ही देखना चाहे — यूँ मोजज़ा ख़ुद एक और सितम का सबूत बन जाता है।"
 },
 {
 "id": "musa",
@@ -2236,10 +2271,11 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "On Mount Tur — Sinai — Moses, Musa, asked to see God. The answer was that he could not bear it: God turned His light upon the mountain instead, and the mountain could not bear it either and was shattered, while Musa fell senseless. That single flash, the barq-e-tajalli, is poetry's image of a glory too great to survive meeting. Ghalib envies the mountain its ruin. Let the lightning that broke Tur fall on me, he says — on my harvest, my house, my self — for to be destroyed by that light is the only seeing worth asking for.",
 "src": [],
 "tag_hi": "पहाड़ पर बिजली",
-"intro_hi": "मूसा ने ख़ुदा को देखना चाहा और तूर का पहाड़ जल गया। ग़ालिब चाहते हैं कि बिजली उन पर गिरती।"
+"intro_hi": "मूसा ने ख़ुदा को देखना चाहा और तूर का पहाड़ जल गया। ग़ालिब चाहते हैं कि बिजली उन पर गिरती।",
+"more_hi": "कोह-ए-तूर — सीना — पर मूसा ने ख़ुदा को देखना चाहा। जवाब मिला कि वो इसकी ताब न ला सकेंगे — ख़ुदा ने अपना नूर पहाड़ पर डाला, और पहाड़ भी न सह सका, रेज़ा-रेज़ा हो गया, और मूसा बेहोश गिर पड़े। वही एक चमक, बर्क़-ए-तजल्ली, शायरी में उस जलवे की तस्वीर है जिससे मिलना जान लेकर ही होता है। ग़ालिब पहाड़ की उस तबाही पर रश्क करते हैं। कहते हैं, जो बिजली तूर पर गिरी वो मुझ पर गिरे — मेरी खेती, मेरे घर, मेरी ज़ात पर — क्योंकि उस नूर से मिटना ही इकलौता देखना है जो माँगने लायक़ है।"
 },
 {
 "id": "adam",
@@ -2258,9 +2294,10 @@ export const PEOPLE = [
 "g"
 ]
 ],
-"more": "",
+"more": "Adam, the first man, was made to live in paradise and lost it for a single forbidden taste, sent down to the earth and to time. His fall is the oldest story of exile — of a home you cannot return to, and a disgrace you carry out of the gate with you. Ghalib sets his own exile beside it in one of his most quoted couplets: we have all heard how Adam was turned out of Eden, he says, but I left your street in far deeper disgrace. The beloved's lane, losing it, outdoes paradise.",
 "src": [],
 "tag_hi": "जन्नत से निकाले गए",
-"intro_hi": "“निकलना ख़ुल्द से आदम का सुनते आए हैं लेकिन, बहुत बे-आबरू होकर तेरे कूचे से हम निकले।”"
+"intro_hi": "“निकलना ख़ुल्द से आदम का सुनते आए हैं लेकिन, बहुत बे-आबरू होकर तेरे कूचे से हम निकले।”",
+"more_hi": "आदम, पहला इंसान, जन्नत में बसाया गया और एक ममनूअ लुक़्मे पर उसे खो बैठा, ज़मीन और वक़्त की तरफ़ उतार दिया गया। उसका गिरना जिलावतनी की सबसे पुरानी दास्तान है — उस घर की जहाँ लौटा नहीं जा सकता, और उस रुसवाई की जो दरवाज़े से बाहर साथ ले जाई जाती है। ग़ालिब अपने सबसे मशहूर शेरों में से एक में अपनी जिलावतनी इसके बराबर रखते हैं — कहते हैं, आदम का जन्नत से निकलना तो सब सुनते आए हैं, पर मैं तेरे कूचे से कहीं ज़्यादा बेआबरू होकर निकला। महबूब की गली, उसका खोना, जन्नत पर भारी पड़ता है।"
 }
 ];
