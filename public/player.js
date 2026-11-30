@@ -21,7 +21,15 @@ const SHARE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" 
 import { meaningFor } from "./sher-meanings.js";
 const MEANING_LAYER = true;
 const MEAN_ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>';
-const meaningHtml = (m) => `<div class="shexp-in"><p class="mex">${esc(m.en)}</p>${m.hi ? `<p class="mex hi" lang="hi">${esc(m.hi)}</p>` : ""}${m.words?.length ? `<p class="mwords">${m.words.map(([t, g]) => `<span><b lang="hi">${esc(t)}</b> ${esc(g)}</span>`).join("")}</p>` : ""}</div>`;
+// Show the meaning in the language the sher script is set to: हिंदी→hi, اردو→ur, Roman→en.
+function meaningHtml(m, sc) {
+  const lang = sc === "ur" ? "ur" : sc === "ro" ? "en" : "hi";
+  const text = m[lang] || m.en || m.hi || "";
+  const ws = (m.words && (m.words[lang] || m.words.en || m.words.hi)) || [];
+  const rtl = lang === "ur";
+  const attr = rtl ? ' dir="rtl" lang="ur"' : lang === "hi" ? ' lang="hi"' : "";
+  return `<div class="shexp-in"><p class="mex ${lang}"${attr}>${esc(text).replace(/\n/g, "<br>")}</p>${ws.length ? `<p class="mwords ${lang}"${rtl ? ' dir="rtl"' : ""}>${ws.map(([t, g]) => `<span><b>${esc(t)}</b> ${esc(g)}</span>`).join("")}</p>` : ""}</div>`;
+}
 // [/MEANING_LAYER]
 
 const HLS_JS = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.15/hls.min.js";
@@ -859,7 +867,7 @@ function sherList(P) {
       /* [MEANING_LAYER] */ const mean = (MEANING_LAYER && !parts) ? meaningFor(P.ep?.ghazal, i + 1) : null; /* [/MEANING_LAYER] */
       const extra = parts ? "" : `${/* [SHARE_CARDS] */ SHARE_CARDS ? `<button class="shr-share" data-shercard="${i}" aria-label="Share this sher">${SHARE_ICON}</button>` : "" /* [/SHARE_CARDS] */}${/* [MEANING_LAYER] */ mean ? `<button class="shr-mean" data-shmean="${i}" aria-label="Show the meaning" aria-expanded="false">${MEAN_ICON}</button>` : "" /* [/MEANING_LAYER] */}`;
       const row = extra ? `<div class="shrow">${jump}${extra}</div>` : jump;
-      /* [MEANING_LAYER] */ return mean ? `<div class="shitem">${row}<div class="shexp" id="shexp${i}" hidden>${meaningHtml(mean)}</div></div>` : row; /* [/MEANING_LAYER] */
+      /* [MEANING_LAYER] */ return mean ? `<div class="shitem">${row}<div class="shexp" id="shexp${i}" hidden>${meaningHtml(mean, sc)}</div></div>` : row; /* [/MEANING_LAYER] */
     }).join("")}</div>
   </div></div>`);
   $(".shr.on", P.ov)?.scrollIntoView({ block: "center" });
