@@ -6338,6 +6338,389 @@ export const MEANINGS = {
    }
   }
  ],
+ "183": [
+  {
+   "en": "When she showed faithfulness to me, the rivals brand it as cruelty to them; it has always been the way of the world — the good are called bad. Her kindness to him is denounced as unfairness by others; virtue has forever been maligned. A famous opening.",
+   "hi": "उसने मुझ से वफ़ा की, तो ग़ैर उसे (अपने हक़ में) जफ़ा कहते हैं; यही तो होता आया है — अच्छों को बुरा कहते हैं। उसकी मेरे प्रति मेहरबानी को लोग ज़्यादती कहते हैं; नेकी हमेशा से बदनाम होती आई है। एक मशहूर मतला।",
+   "ur": "اس نے مجھ سے وفا کی، تو غیر اسے (اپنے حق میں) جفا کہتے ہیں؛ یہی تو ہوتا آیا ہے — اچھوں کو برا کہتے ہیں۔ اس کی میرے ساتھ مہربانی کو لوگ زیادتی کہتے ہیں؛ نیکی ہمیشہ سے بدنام ہوتی آئی ہے۔ ایک مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "vafa",
+      "faithfulness, loyalty"
+     ],
+     [
+      "jafa",
+      "cruelty, injustice"
+     ]
+    ],
+    "hi": [
+     [
+      "वफ़ा",
+      "वफ़ादारी, निष्ठा"
+     ],
+     [
+      "जफ़ा",
+      "सितम, ज़्यादती"
+     ]
+    ],
+    "ur": [
+     [
+      "وفا",
+      "وفاداری، نبھانا"
+     ],
+     [
+      "جفا",
+      "ستم، زیادتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Today I am at least setting out to tell her of my heart's distress — but let us see what, in the end, I manage to say. He goes to pour out his troubled heart, uncertain whether words will come once he stands before her.",
+   "hi": "आज अपने दिल की परेशानी उन से कहने जा तो रहा हूँ — पर देखिए, आख़िर कह क्या पाता हूँ। वो अपने बेक़रार दिल का हाल सुनाने चले हैं, पर पता नहीं सामने जाकर ज़बान साथ देगी या नहीं।",
+   "ur": "آج اپنے دل کی پریشانی ان سے کہنے جا تو رہا ہوں — پر دیکھیے، آخر کہہ کیا پاتا ہوں۔ وہ اپنے بے قرار دل کا حال سنانے چلے ہیں، پر پتا نہیں سامنے جا کر زبان ساتھ دے گی یا نہیں۔",
+   "words": {
+    "en": [
+     [
+      "pareshani-e-khatir",
+      "distress of the heart/mind"
+     ]
+    ],
+    "hi": [
+     [
+      "परेशानी-ए-ख़ातिर",
+      "दिल की परेशानी"
+     ]
+    ],
+    "ur": [
+     [
+      "پریشانیِ خاطر",
+      "دل کی پریشانی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "These are folk of a bygone age — say nothing to them — who still call wine and song the dispellers of grief. A gentle irony aimed at the old-fashioned, who go on believing that wine and music can banish sorrow.",
+   "hi": "ये अगले वक़्तों (पुराने ज़माने) के लोग हैं, इन्हें कुछ मत कहो — जो मय और नग़्मे को अंदोह-रुबा (ग़म मिटाने वाला) कहते हैं। पुराने ख़याल के लोगों पर एक नर्म तंज़, जो अब भी समझते हैं कि शराब और गाना ग़म दूर कर देते हैं।",
+   "ur": "یہ اگلے وقتوں (پرانے زمانے) کے لوگ ہیں، انہیں کچھ مت کہو — جو مے اور نغمے کو اندوہ ربا (غم مٹانے والا) کہتے ہیں۔ پرانے خیال کے لوگوں پر ایک نرم طنز، جو اب بھی سمجھتے ہیں کہ شراب اور گانا غم دور کر دیتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "agle vaqton ke",
+      "of former/bygone times"
+     ],
+     [
+      "andoh-ruba",
+      "grief-dispelling"
+     ]
+    ],
+    "hi": [
+     [
+      "अगले वक़्तों के",
+      "पुराने ज़माने के"
+     ],
+     [
+      "अंदोह-रुबा",
+      "ग़म मिटाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "اگلے وقتوں کے",
+      "پرانے زمانے کے"
+     ],
+     [
+      "اندوہ ربا",
+      "غم مٹانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whenever a moment's respite from swooning comes, grief floods straight back into the heart — so which lament, then, can anyone call one that truly reaches its mark? The instant he revives from fainting, sorrow returns; no wail of his ever has the leisure to be an 'effective' one.",
+   "hi": "ग़श (बेहोशी) से जब ज़रा फ़ुर्सत मिलती है तो (ग़म) दिल में आ जाता है — और फिर किस नाले को रसा (असरदार, पहुँचने वाला) कहें? बेहोशी से होश आते ही ग़म लौट आता है; तो उसकी कौन-सी फ़रियाद ‘मक़सद तक पहुँचने वाली’ कहलाए?",
+   "ur": "غش (بے ہوشی) سے جب ذرا فرصت ملتی ہے تو (غم) دل میں آ جاتا ہے — اور پھر کس نالے کو رسا (اثر دار، پہنچنے والا) کہیں؟ بے ہوشی سے ہوش آتے ہی غم لوٹ آتا ہے؛ تو اس کی کون سی فریاد ‘مقصد تک پہنچنے والی’ کہلائے؟",
+   "words": {
+    "en": [
+     [
+      "ghash",
+      "a swoon, fainting"
+     ],
+     [
+      "fursat",
+      "respite, leisure"
+     ],
+     [
+      "rasa",
+      "reaching, effective"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़श",
+      "बेहोशी, मूर्छा"
+     ],
+     [
+      "फ़ुर्सत",
+      "मोहलत, अवकाश"
+     ],
+     [
+      "रसा",
+      "पहुँचने वाला, असरदार"
+     ]
+    ],
+    "ur": [
+     [
+      "غش",
+      "بے ہوشی، غشی"
+     ],
+     [
+      "فرصت",
+      "مہلت، فرصت"
+     ],
+     [
+      "رسا",
+      "پہنچنے والا، اثر دار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The One I bow to lies beyond the very frontier of comprehension; the people of insight know the qibla itself is only a pointer toward Him. His object of worship transcends all perception; the discerning treat the physical qibla not as the goal but as a mere compass aimed at the unknowable One.",
+   "hi": "मेरा मसजूद (जिसे मैं सजदा करूँ) इदराक (समझ) की सरहद से परे है; अहल-ए-नज़र क़िबले को (महज़) क़िबला-नुमा (दिशा बताने वाला) कहते हैं। उनका माबूद हर इदराक से परे है; बसीरत वाले जानते हैं कि ज़ाहिरी क़िबला मक़सद नहीं, बस उस नादीदा की तरफ़ इशारा है।",
+   "ur": "میرا مسجود (جسے میں سجدہ کروں) ادراک (سمجھ) کی سرحد سے پرے ہے؛ اہلِ نظر قبلے کو (محض) قبلہ نما (سمت بتانے والا) کہتے ہیں۔ ان کا معبود ہر ادراک سے پرے ہے؛ بصیرت والے جانتے ہیں کہ ظاہری قبلہ مقصد نہیں، بس اس نادیدہ کی طرف اشارہ ہے۔",
+   "words": {
+    "en": [
+     [
+      "par-e-sarhad-e-idrak",
+      "beyond the frontier of comprehension"
+     ],
+     [
+      "masjud",
+      "the one bowed to in worship"
+     ],
+     [
+      "qibla-numa",
+      "a qibla-compass, a direction-pointer"
+     ]
+    ],
+    "hi": [
+     [
+      "पर-ए-सरहद-ए-इदराक",
+      "समझ की सरहद से परे"
+     ],
+     [
+      "मसजूद",
+      "जिसे सजदा किया जाए"
+     ],
+     [
+      "क़िबला-नुमा",
+      "क़िबला दिखाने वाला कुतुबनुमा"
+     ]
+    ],
+    "ur": [
+     [
+      "پرِ سرحدِ ادراک",
+      "سمجھ کی سرحد سے پرے"
+     ],
+     [
+      "مسجود",
+      "جسے سجدہ کیا جائے"
+     ],
+     [
+      "قبلہ نما",
+      "قبلہ دکھانے والا قطب نما"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ever since you took pity on my wounded feet, I call the thorn of your path a very sun of healing herbs. Her compassion so transforms her road that even its thorns he now blesses as life-giving medicinal plants.",
+   "hi": "जब से तुझे मेरे ज़ख़्मी पाँव पर रहम आया है, तब से तेरी राह के काँटे को मैं मेहर-ए-गिया (शिफ़ा देने वाली बूटी का सूरज/मेहरबानी) कहता हूँ। उसकी हमदर्दी ने उसकी राह ऐसी बदली कि अब उसके काँटों को भी मैं शिफ़ा-बख़्श बूटी कहकर सराहता हूँ।",
+   "ur": "جب سے تجھے میرے زخمی پاؤں پر رحم آیا ہے، تب سے تیری راہ کے کانٹے کو میں مہرِ گیا (شفا دینے والی بوٹی کا سورج/مہربانی) کہتا ہوں۔ اس کی ہمدردی نے اس کی راہ ایسی بدلی کہ اب اس کے کانٹوں کو بھی میں شفا بخش بوٹی کہہ کر سراہتا ہوں۔",
+   "words": {
+    "en": [
+     [
+      "pa-e-afgar",
+      "the wounded foot"
+     ],
+     [
+      "khar-e-rah",
+      "the thorn of the path"
+     ],
+     [
+      "mehr-e-giya",
+      "the sun/grace of a healing herb"
+     ]
+    ],
+    "hi": [
+     [
+      "पा-ए-अफ़गार",
+      "ज़ख़्मी पाँव"
+     ],
+     [
+      "ख़ार-ए-रह",
+      "रास्ते का काँटा"
+     ],
+     [
+      "मेहर-ए-गिया",
+      "शिफ़ा देने वाली बूटी का सूरज/मेहर"
+     ]
+    ],
+    "ur": [
+     [
+      "پائے افگار",
+      "زخمی پاؤں"
+     ],
+     [
+      "خارِ رہ",
+      "راستے کا کانٹا"
+     ],
+     [
+      "مہرِ گیا",
+      "شفا دینے والی بوٹی کا سورج/مہر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is only a spark in my heart — who would be alarmed by that? What I truly crave is a blaze, the thing they call the wind that feeds it. A mere spark frightens no one; he wants a full fire of passion, and 'hava' — desire, the wind — is what would fan it.",
+   "hi": "दिल में बस एक शरर (चिंगारी) है, उससे कोई घबराएगा क्या? मुझे तो आग मतलूब (मक़सूद) है, जिसे लोग हवा कहते हैं। महज़ चिंगारी से कौन डरे; उन्हें तो भड़कती आग चाहिए — और ‘हवा’ (चाहत/जो आग को हवा दे) ही उसे भड़काती है।",
+   "ur": "دل میں بس ایک شرر (چنگاری) ہے، اس سے کوئی گھبرائے گا کیا؟ مجھے تو آگ مطلوب (مقصود) ہے، جسے لوگ ہوا کہتے ہیں۔ محض چنگاری سے کون ڈرے؛ انہیں تو بھڑکتی آگ چاہیے — اور ‘ہوا’ (چاہت/جو آگ کو ہوا دے) ہی اسے بھڑکاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "sharar",
+      "a spark"
+     ],
+     [
+      "matlub",
+      "desired, sought"
+     ],
+     [
+      "hava",
+      "wind; also desire/passion"
+     ]
+    ],
+    "hi": [
+     [
+      "शरर",
+      "चिंगारी"
+     ],
+     [
+      "मतलूब",
+      "मक़सूद, चाहा हुआ"
+     ],
+     [
+      "हवा",
+      "वायु; चाहत/हवस भी"
+     ]
+    ],
+    "ur": [
+     [
+      "شرر",
+      "چنگاری"
+     ],
+     [
+      "مطلوب",
+      "مقصود، چاہا ہوا"
+     ],
+     [
+      "ہوا",
+      "ہوا؛ چاہت/ہوس بھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let us see what colour that coquette's arrogance finally takes — at her every word I keep saying 'God preserve her!' Even as he wonders where her haughtiness will lead, he blesses her every move with admiration to ward off the evil eye.",
+   "hi": "देखिए उस शोख़ की नख़वत (ग़ुरूर) क्या रंग लाती है — उसकी हर बात पर हम ‘नाम-ए-ख़ुदा’ (माशाअल्लाह) कहते हैं। वो ताड़ते हैं कि उसका ग़ुरूर कहाँ ले जाएगा, और साथ ही उसकी हर अदा पर नज़र-ए-बद से बचाने को ‘नाम-ए-ख़ुदा’ कहते जाते हैं।",
+   "ur": "دیکھیے اس شوخ کی نخوت (غرور) کیا رنگ لاتی ہے — اس کی ہر بات پر ہم ‘نامِ خدا’ (ماشاءاللہ) کہتے ہیں۔ وہ تاڑتے ہیں کہ اس کا غرور کہاں لے جائے گا، اور ساتھ ہی اس کی ہر ادا پر نظرِ بد سے بچانے کو ‘نامِ خدا’ کہتے جاتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "shokh",
+      "a coquette, a playful/pert beloved"
+     ],
+     [
+      "nakhvat",
+      "arrogance, haughtiness"
+     ],
+     [
+      "nam-e-khuda",
+      "'God preserve!' (said in admiration)"
+     ]
+    ],
+    "hi": [
+     [
+      "शोख़",
+      "चंचल/शरारती महबूब"
+     ],
+     [
+      "नख़वत",
+      "घमंड, ग़ुरूर"
+     ],
+     [
+      "नाम-ए-ख़ुदा",
+      "‘माशाअल्लाह’ (तारीफ़ में)"
+     ]
+    ],
+    "ur": [
+     [
+      "شوخ",
+      "چنچل/شوخ محبوب"
+     ],
+     [
+      "نخوت",
+      "غرور، گھمنڈ"
+     ],
+     [
+      "نامِ خدا",
+      "‘ماشاءاللہ’ (تعریف میں)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Perhaps 'Wahshat' and 'Shefta' will now compose an elegy — word is that Ghalib of the frenzied voice has died. The closing verse names his fellow poets, who, it is said, will mourn the passing of Ghalib, singer of wild, distracted song.",
+   "hi": "शायद अब ‘वहशत’ और ‘शेफ़्ता’ मर्सिया (शोक-गीत) कहें — कहते हैं कि ग़ालिब-ए-आशुफ़्ता-नवा (बिखरी आवाज़ वाला ग़ालिब) मर गया। मक़ता में हमअस्र शायरों वहशत और शेफ़्ता का ज़िक्र, जो उसकी मौत पर नौहा कहेंगे।",
+   "ur": "شاید اب ‘وحشت’ اور ‘شیفتہ’ مرثیہ (سوگ گیت) کہیں — کہتے ہیں کہ غالبِ آشفتہ نوا (بکھری آواز والا غالب) مر گیا۔ مقطع میں ہم عصر شاعروں وحشت اور شیفتہ کا ذکر، جو اس کی موت پر نوحہ کہیں گے۔",
+   "words": {
+    "en": [
+     [
+      "marsiya",
+      "an elegy, a dirge"
+     ],
+     [
+      "ashufta-nava",
+      "of distracted/frenzied song"
+     ]
+    ],
+    "hi": [
+     [
+      "मर्सिया",
+      "शोक-गीत, नौहा"
+     ],
+     [
+      "आशुफ़्ता-नवा",
+      "बिखरी/बेक़रार आवाज़ वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "مرثیہ",
+      "سوگ گیت، نوحہ"
+     ],
+     [
+      "آشفتہ نوا",
+      "بکھری/بے قرار آواز والا"
+     ]
+    ]
+   }
+  }
+ ],
  "197": [
   {
    "en": "Though the moon's beauty is fine when it is at the full — finer still to me is my sun-faced beloved. He sets her above even the full moon: she has the moon's loveliness and the sun's brilliance at once.",
@@ -10615,6 +10998,351 @@ export const MEANINGS = {
      [
       "تسکین",
       "سکون، چین"
+     ]
+    ]
+   }
+  }
+ ],
+ "221": [
+  {
+   "en": "Let the rivals take, in the gathering, the very kisses of the wine-cup — while I sit on like this, parched-lipped, waiting merely for a message. Others enjoy the cup and her favour, while he is left thirsting for so much as a word. The opening verse.",
+   "hi": "ग़ैर महफ़िल में जाम के बोसे लें — और हम यूँ ही तिश्ना-लब (प्यासे होंठ) महज़ पैग़ाम के इंतज़ार में रहें। रक़ीब प्याला (और महबूब की इनायत) लूटते रहें, और मैं एक पैग़ाम तक को तरसता रह जाऊँ। मतला।",
+   "ur": "غیر محفل میں جام کے بوسے لیں — اور ہم یوں ہی تشنہ لب (پیاسے ہونٹ) محض پیغام کے انتظار میں رہیں۔ رقیب پیالہ (اور محبوب کی عنایت) لوٹتے رہیں، اور میں ایک پیغام تک کو ترستا رہ جاؤں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "bosa",
+      "a kiss"
+     ],
+     [
+      "jam",
+      "the wine-cup"
+     ],
+     [
+      "tishna-lab",
+      "thirsty-lipped"
+     ],
+     [
+      "paigham",
+      "a message"
+     ]
+    ],
+    "hi": [
+     [
+      "बोसा",
+      "चुंबन"
+     ],
+     [
+      "जाम",
+      "मय का प्याला"
+     ],
+     [
+      "तिश्ना-लब",
+      "प्यासे होंठ"
+     ],
+     [
+      "पैग़ाम",
+      "संदेश"
+     ]
+    ],
+    "ur": [
+     [
+      "بوسہ",
+      "چومنا"
+     ],
+     [
+      "جام",
+      "مے کا پیالہ"
+     ],
+     [
+      "تشنہ لب",
+      "پیاسے ہونٹ"
+     ],
+     [
+      "پیغام",
+      "پیغام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What complaint of my brokenness should I even make to you? These are the tricks of the blue-hued sky. He refuses to blame the beloved for his ruin — it is all the contrivance of the blue heavens, of fate.",
+   "hi": "अपनी ख़स्तगी (टूट-फूट) का तुम से क्या शिकवा — ये तो चर्ख़-ए-नीली-फ़ाम (नीले आसमान/क़िस्मत) के हथकंडे हैं। वो अपनी बर्बादी का इल्ज़ाम महबूब पर नहीं रखते — ये सब नीले आसमान (तक़दीर) की चालें हैं।",
+   "ur": "اپنی خستگی (ٹوٹ پھوٹ) کا تم سے کیا شکوہ — یہ تو چرخِ نیلی فام (نیلے آسمان/قسمت) کے ہتھکنڈے ہیں۔ وہ اپنی بربادی کا الزام محبوب پر نہیں رکھتے — یہ سب نیلے آسمان (تقدیر) کی چالیں ہیں۔",
+   "words": {
+    "en": [
+     [
+      "khastagi",
+      "brokenness, exhaustion"
+     ],
+     [
+      "hathkande",
+      "tricks, contrivances"
+     ],
+     [
+      "charkh-e-nili-fam",
+      "the blue-coloured sky (fate)"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़स्तगी",
+      "टूटन, निढालपन"
+     ],
+     [
+      "हथकण्डे",
+      "चालें, हथकंडे"
+     ],
+     [
+      "चर्ख़-ए-नीली-फ़ाम",
+      "नीले रंग का आसमान (तक़दीर)"
+     ]
+    ],
+    "ur": [
+     [
+      "خستگی",
+      "ٹوٹن، نڈھال پن"
+     ],
+     [
+      "ہتھکنڈے",
+      "چالیں، ہتھکنڈے"
+     ],
+     [
+      "چرخِ نیلی فام",
+      "نیلے رنگ کا آسمان (تقدیر)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I will go on writing you letters even if there is no purpose in it at all — after all, I am a lover merely of your name. The fond absurdity of it: he writes pointless letters because he is in love with her very name. A charming verse.",
+   "hi": "ख़त लिखते रहेंगे, चाहे कोई मतलब (मक़सद) न हो — हम तो तुम्हारे नाम के ही आशिक़ हैं। बे-मक़सद ख़त लिखने की प्यारी बेतुकी: वो महबूब के नाम तक के आशिक़ हैं।",
+   "ur": "خط لکھتے رہیں گے، چاہے کوئی مطلب (مقصد) نہ ہو — ہم تو تمہارے نام کے ہی عاشق ہیں۔ بے مقصد خط لکھنے کی پیاری بے تکی: وہ محبوب کے نام تک کے عاشق ہیں۔",
+   "words": {
+    "en": [
+     [
+      "khat",
+      "a letter"
+     ],
+     [
+      "matlab",
+      "purpose, meaning"
+     ],
+     [
+      "ashiq",
+      "a lover"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़त",
+      "पत्र"
+     ],
+     [
+      "मतलब",
+      "मक़सद, अर्थ"
+     ],
+     [
+      "आशिक़",
+      "प्रेमी"
+     ]
+    ],
+    "ur": [
+     [
+      "خط",
+      "خط"
+     ],
+     [
+      "مطلب",
+      "مقصد، معنی"
+     ],
+     [
+      "عاشق",
+      "عاشق"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "At night I drank wine beside the Zamzam well, and at dawn I washed the stains off my pilgrim's robe. An irreverent flash of wit: he caroused by the sacred spring and, come morning, simply laundered the evidence from his ihram.",
+   "hi": "रात ज़मज़म (मक्का के पवित्र कुएँ) के पास मय पी, और सुबह-दम एहराम (हाजी के लिबास) के धब्बे धो डाले। एक गुस्ताख़ाना तंज़: मुक़द्दस ज़मज़म के पास शराब पी और सुबह चुपके से एहराम के दाग़ धो दिए।",
+   "ur": "رات زمزم (مکہ کے مقدس کنویں) کے پاس مے پی، اور صبح دم احرام (حاجی کے لباس) کے دھبے دھو ڈالے۔ ایک گستاخانہ طنز: مقدس زمزم کے پاس شراب پی اور صبح چپکے سے احرام کے داغ دھو دیے۔",
+   "words": {
+    "en": [
+     [
+      "zamzam",
+      "the sacred well at Mecca"
+     ],
+     [
+      "subh-dam",
+      "at dawn"
+     ],
+     [
+      "jama-e-ehram",
+      "the pilgrim's seamless robe"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़मज़म",
+      "मक्का का पवित्र कुआँ"
+     ],
+     [
+      "सुब्ह-दम",
+      "भोर, सुबह-सवेरे"
+     ],
+     [
+      "जामा-ए-एहराम",
+      "हज का लिबास (एहराम)"
+     ]
+    ],
+    "ur": [
+     [
+      "زمزم",
+      "مکہ کا مقدس کنواں"
+     ],
+     [
+      "صبح دم",
+      "صبح سویرے"
+     ],
+     [
+      "جامۂ احرام",
+      "حج کا لباس (احرام)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Did the eyes really ensnare the heart? No — these too are just the loops of your net. His own eyes did not trap his heart; they are merely rings in the snare the beloved had already set.",
+   "hi": "दिल को आँखों ने फँसाया, ऐसा क्या? नहीं — ये (आँखें) भी तो तुम्हारे दाम (जाल) के ही हल्क़े (फंदे) हैं। उसकी अपनी आँखों ने दिल नहीं फँसाया; वो तो महबूब के बिछाए जाल की कड़ियाँ भर हैं।",
+   "ur": "دل کو آنکھوں نے پھنسایا، ایسا کیا؟ نہیں — یہ (آنکھیں) بھی تو تمہارے دام (جال) کے ہی حلقے (پھندے) ہیں۔ اس کی اپنی آنکھوں نے دل نہیں پھنسایا؛ وہ تو محبوب کے بچھائے جال کی کڑیاں بھر ہیں۔",
+   "words": {
+    "en": [
+     [
+      "phansana",
+      "to ensnare, to trap"
+     ],
+     [
+      "halqe",
+      "loops, rings"
+     ],
+     [
+      "daam",
+      "a net, a snare"
+     ]
+    ],
+    "hi": [
+     [
+      "फँसाना",
+      "जाल में फँसाना"
+     ],
+     [
+      "हल्क़े",
+      "फंदे, कड़ियाँ"
+     ],
+     [
+      "दाम",
+      "जाल, फंदा"
+     ]
+    ],
+    "ur": [
+     [
+      "پھنسانا",
+      "جال میں پھنسانا"
+     ],
+     [
+      "حلقے",
+      "پھندے، کڑیاں"
+     ],
+     [
+      "دام",
+      "جال، پھندا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is news of the King's bath of recovery — let us see when the bath-house's own days will turn for the better. An occasional verse: the king is recovering, and the poet half-hopes his own luck (and the bathhouse's custom) will likewise improve.",
+   "hi": "बादशाह के ग़ुस्ल-ए-सेह्हत (तंदुरुस्ती के ग़ुस्ल) की ख़बर है — देखिए, हम्माम (ग़ुस्लख़ाने) के दिन कब फिरें। एक मौक़ा-महल का शेर: बादशाह सेहतयाब हो रहे हैं, और शायर को उम्मीद कि इसी बहाने उनके (और हम्माम के) दिन भी बदलें।",
+   "ur": "بادشاہ کے غسلِ صحت (تندرستی کے غسل) کی خبر ہے — دیکھیے، حمام (غسل خانے) کے دن کب پھریں۔ ایک موقع محل کا شعر: بادشاہ صحت یاب ہو رہے ہیں، اور شاعر کو امید کہ اسی بہانے ان کے (اور حمام کے) دن بھی بدلیں۔",
+   "words": {
+    "en": [
+     [
+      "ghusl-e-sehhat",
+      "the bath marking recovery"
+     ],
+     [
+      "din phirna",
+      "for one's fortunes to turn"
+     ],
+     [
+      "hammam",
+      "a bath-house"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ुस्ल-ए-सेह्हत",
+      "सेहतयाबी का ग़ुस्ल"
+     ],
+     [
+      "दिन फिरना",
+      "क़िस्मत बदलना"
+     ],
+     [
+      "हम्माम",
+      "ग़ुस्लख़ाना, हमाम"
+     ]
+    ],
+    "ur": [
+     [
+      "غسلِ صحت",
+      "صحت یابی کا غسل"
+     ],
+     [
+      "دن پھرنا",
+      "قسمت بدلنا"
+     ],
+     [
+      "حمام",
+      "غسل خانہ، حمام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Love has made Ghalib utterly good-for-nothing — otherwise, once, I too was a man of use. The legendary closing verse: passion ruined him for every practical purpose, though he had once been a capable man.",
+   "hi": "इश्क़ ने ग़ालिब को निकम्मा कर दिया — वरना हम भी कभी काम के आदमी थे। मशहूर मक़ता: इश्क़ ने उन्हें हर काम के लायक़ न छोड़ा, जबकि कभी वो भी एक कारआमद शख़्स थे।",
+   "ur": "عشق نے غالب کو نکما کر دیا — ورنہ ہم بھی کبھی کام کے آدمی تھے۔ مشہور مقطع: عشق نے انہیں ہر کام کے لائق نہ چھوڑا، جبکہ کبھی وہ بھی ایک کارآمد شخص تھے۔",
+   "words": {
+    "en": [
+     [
+      "nikamma",
+      "worthless, good-for-nothing"
+     ],
+     [
+      "kaam ke",
+      "useful, of use"
+     ]
+    ],
+    "hi": [
+     [
+      "निकम्मा",
+      "बेकार, नाकारा"
+     ],
+     [
+      "काम के",
+      "कारआमद, उपयोगी"
+     ]
+    ],
+    "ur": [
+     [
+      "نکما",
+      "بے کار، ناکارہ"
+     ],
+     [
+      "کام کے",
+      "کارآمد، مفید"
      ]
     ]
    }
