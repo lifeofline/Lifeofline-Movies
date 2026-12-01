@@ -7016,6 +7016,609 @@ export const MEANINGS = {
    }
   }
  ],
+ "126": [
+  {
+   "en": "My pain now makes you restless — alas, alas; what became, O cruel one, of that habitual heedlessness of yours? Addressed to the one now gone: you who were always so indifferent are suddenly troubled by my suffering — where did all your old neglect go? A lament, each line sealed with 'hae hae' (alas). The opening verse.",
+   "hi": "मेरे दर्द से तुझे बेक़रारी है — हाए हाए; ऐ ज़ालिम, तेरी वो ग़फ़लत-शिआरी (बेपरवाही की आदत) क्या हुई — हाए हाए? जो अब जुदा हो चुका उससे ख़िताब: तू जो हमेशा बे-परवाह था, अब मेरे दर्द पर बेक़रार है — तेरी पुरानी अनदेखी कहाँ गई? हर मिसरा ‘हाए हाए’ पर ख़त्म — मर्सिया-आहंग। मतला।",
+   "ur": "میرے درد سے تجھے بے قراری ہے — ہائے ہائے؛ اے ظالم، تیری وہ غفلت شعاری (بے پروائی کی عادت) کیا ہوئی — ہائے ہائے؟ جو اب جدا ہو چکا اس سے خطاب: تو جو ہمیشہ بے پروا تھا، اب میرے درد پر بے قرار ہے — تیری پرانی ان دیکھی کہاں گئی؟ ہر مصرع ‘ہائے ہائے’ پر ختم — مرثیہ آہنگ۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "be-qarari",
+      "restlessness"
+     ],
+     [
+      "ghaflat-shiari",
+      "the habit of heedlessness"
+     ],
+     [
+      "hae hae",
+      "alas, alas (a cry of grief)"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-क़रारी",
+      "बेचैनी"
+     ],
+     [
+      "ग़फ़लत-शिआरी",
+      "बेपरवाही की आदत"
+     ],
+     [
+      "हाए हाए",
+      "अफ़सोस, शोक की पुकार"
+     ]
+    ],
+    "ur": [
+     [
+      "بے قراری",
+      "بے چینی"
+     ],
+     [
+      "غفلت شعاری",
+      "بے پروائی کی عادت"
+     ],
+     [
+      "ہائے ہائے",
+      "افسوس، سوگ کی پکار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If your heart had no courage for the tumult of grief, why then did you ever take on consoling me — alas, alas? If you could not endure sorrow's turmoil, why did you shoulder the task of comforting me, only to leave me grieving now?",
+   "hi": "अगर तेरे दिल में आशोब-ए-ग़म (ग़म के हंगामे) का हौसला न था, तो फिर मेरी ग़म-गुसारी (दिलदारी) क्यों की — हाए हाए? ग़म की उथल-पुथल सह न सकते थे, तो मुझे तसल्ली देने का बीड़ा क्यों उठाया — कि अब छोड़ जाओ?",
+   "ur": "اگر تیرے دل میں آشوبِ غم (غم کے ہنگامے) کا حوصلہ نہ تھا، تو پھر میری غم گساری (دل داری) کیوں کی — ہائے ہائے؟ غم کی اتھل پتھل سہہ نہ سکتے تھے، تو مجھے تسلی دینے کا بیڑا کیوں اٹھایا — کہ اب چھوڑ جاؤ؟",
+   "words": {
+    "en": [
+     [
+      "ashob-e-gham",
+      "the tumult of grief"
+     ],
+     [
+      "hausla",
+      "courage, spirit"
+     ],
+     [
+      "gham-gusari",
+      "consoling, sharing grief"
+     ]
+    ],
+    "hi": [
+     [
+      "आशोब-ए-ग़म",
+      "ग़म का हंगामा"
+     ],
+     [
+      "हौसला",
+      "हिम्मत, दम"
+     ],
+     [
+      "ग़म-गुसारी",
+      "ग़म बाँटना, दिलदारी"
+     ]
+    ],
+    "ur": [
+     [
+      "آشوبِ غم",
+      "غم کا ہنگامہ"
+     ],
+     [
+      "حوصلہ",
+      "ہمت، دم"
+     ],
+     [
+      "غم گساری",
+      "غم بانٹنا، دل داری"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why did the thought of comforting me ever come to you? Befriending me was really your own undoing — alas, alas. Your kindness toward me proved an enmity to yourself: loving me cost you your life.",
+   "hi": "मेरी ग़म-ख़्वारगी (हमदर्दी) का ख़याल तुझे क्यों आया? मुझ से दोस्ती करना दरअसल अपनी ही दुश्मनी था — हाए हाए। मुझ पर मेहरबानी तेरे अपने ही हक़ में दुश्मनी निकली: मुझे चाहना तुझे ले बैठा।",
+   "ur": "میری غم خواری (ہمدردی) کا خیال تجھے کیوں آیا؟ مجھ سے دوستی کرنا دراصل اپنی ہی دشمنی تھا — ہائے ہائے۔ مجھ پر مہربانی تیرے اپنے ہی حق میں دشمنی نکلی: مجھے چاہنا تجھے لے بیٹھا۔",
+   "words": {
+    "en": [
+     [
+      "gham-khwargi",
+      "sympathizing, consoling"
+     ],
+     [
+      "dushmani",
+      "enmity"
+     ],
+     [
+      "dostdari",
+      "befriending"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म-ख़्वार्गी",
+      "हमदर्दी, ग़म बाँटना"
+     ],
+     [
+      "दुश्मनी",
+      "अदावत"
+     ],
+     [
+      "दोस्त-दारी",
+      "दोस्ती निभाना"
+     ]
+    ],
+    "ur": [
+     [
+      "غم خواری",
+      "ہمدردی، غم بانٹنا"
+     ],
+     [
+      "دشمنی",
+      "عداوت"
+     ],
+     [
+      "دوست داری",
+      "دوستی نبھانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even if you bound a vow of faith for a whole lifetime — what of it? Life itself has no permanence — alas, alas. A pledge sworn 'for life' is worth little when life itself does not last.",
+   "hi": "तू ने उम्र भर का पैमान-ए-वफ़ा (वफ़ा का अहद) बाँधा तो क्या? ख़ुद उम्र को भी तो कोई पाएदारी (टिकाव) नहीं — हाए हाए। ‘ज़िंदगी भर’ का वादा बेकार, जब ज़िंदगी ही पाएदार नहीं।",
+   "ur": "تو نے عمر بھر کا پیمانِ وفا (وفا کا عہد) باندھا تو کیا؟ خود عمر کو بھی تو کوئی پائیداری (ٹکاؤ) نہیں — ہائے ہائے۔ ‘زندگی بھر’ کا وعدہ بے کار، جب زندگی ہی پائیدار نہیں۔",
+   "words": {
+    "en": [
+     [
+      "paiman-e-vafa",
+      "a vow of fidelity"
+     ],
+     [
+      "paedari",
+      "permanence, durability"
+     ]
+    ],
+    "hi": [
+     [
+      "पैमान-ए-वफ़ा",
+      "वफ़ा का अहद"
+     ],
+     [
+      "पाएदारी",
+      "टिकाव, स्थायित्व"
+     ]
+    ],
+    "ur": [
+     [
+      "پیمانِ وفا",
+      "وفا کا عہد"
+     ],
+     [
+      "پائیداری",
+      "ٹکاؤ، دوام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The very air and water of life taste like poison to me now — that is, they proved unsuited to you — alas, alas. Life's climate itself feels poisonous, because it turned out to be hostile to the one who died.",
+   "hi": "अब ज़िंदगी की आब-ओ-हवा मुझे ज़हर लगती है — या'नी तुझ से इसकी ना-साज़गारी (नाहमवारी) थी — हाए हाए। ज़िंदगी की हवा-पानी ज़हर-सी, क्योंकि वो उसके (मरने वाले के) ख़िलाफ़ पड़ गई।",
+   "ur": "اب زندگی کی آب و ہوا مجھے زہر لگتی ہے — یعنی تجھ سے اس کی نا سازگاری (ناہمواری) تھی — ہائے ہائے۔ زندگی کی ہوا پانی زہر سی، کیونکہ وہ اس کے (مرنے والے کے) خلاف پڑ گئی۔",
+   "words": {
+    "en": [
+     [
+      "aab-o-hava",
+      "air and water, climate"
+     ],
+     [
+      "na-sazgari",
+      "incompatibility, being ill-suited"
+     ]
+    ],
+    "hi": [
+     [
+      "आब-ओ-हवा",
+      "हवा-पानी, आबोहवा"
+     ],
+     [
+      "ना-साज़गारी",
+      "नाहमवारी, अनुपयुक्तता"
+     ]
+    ],
+    "ur": [
+     [
+      "آب و ہوا",
+      "ہوا پانی، آب و ہوا"
+     ],
+     [
+      "نا سازگاری",
+      "ناہمواری، نامناسبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What has become of the rose-scatterings of your coquettish splendour? Your tulip-planting now takes place upon the dust — alas, alas. The flower-strewing grace that once adorned life now blooms only as red wounds upon the dust of your grave.",
+   "hi": "तेरे नाज़-ए-जल्वा की गुल-फ़िशानियाँ (फूल बरसाना) कहाँ गईं? तेरी लाला-कारी (लाला उगाना) अब ख़ाक पर होती है — हाए हाए। जो जल्वा कभी ज़िंदगी में फूल बरसाता था, अब तेरी क़ब्र की ख़ाक पर सुर्ख़ ज़ख़्मों-सा खिलता है।",
+   "ur": "تیرے نازِ جلوہ کی گل فشانیاں (پھول برسانا) کہاں گئیں؟ تیری لالہ کاری (لالہ اگانا) اب خاک پر ہوتی ہے — ہائے ہائے۔ جو جلوہ کبھی زندگی میں پھول برساتا تھا، اب تیری قبر کی خاک پر سرخ زخموں سا کھلتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "gul-fishani",
+      "the scattering of roses"
+     ],
+     [
+      "naz-e-jalwa",
+      "coquettish splendour"
+     ],
+     [
+      "lala-kari",
+      "tulip-planting (here, on the grave)"
+     ]
+    ],
+    "hi": [
+     [
+      "गुल-फ़िशानी",
+      "फूल बरसाना"
+     ],
+     [
+      "नाज़-ए-जल्वा",
+      "जल्वे का नाज़"
+     ],
+     [
+      "लाला-कारी",
+      "लाला उगाना (क़ब्र पर)"
+     ]
+    ],
+    "ur": [
+     [
+      "گل فشانی",
+      "پھول برسانا"
+     ],
+     [
+      "نازِ جلوہ",
+      "جلوے کا ناز"
+     ],
+     [
+      "لالہ کاری",
+      "لالہ اگانا (قبر پر)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To go and hide in the veil of dust out of shame at disgrace — in you, love's modesty and concealment reach their very end — alas, alas. You hid away in the grave's veil from the shame of exposure; in you, love's instinct to conceal itself is fulfilled to the utmost.",
+   "hi": "रुस्वाई की शर्म से नक़ाब-ए-ख़ाक (ख़ाक के पर्दे) में जा छुपना — उल्फ़त की पर्दा-दारी (परदा-पोशी) तुझ पर ख़त्म है — हाए हाए। तू रुस्वाई के डर से क़ब्र के पर्दे में छुप गया; इश्क़ की परदा-पोशी तुझ में अपनी इंतिहा को पहुँची।",
+   "ur": "رسوائی کی شرم سے نقابِ خاک (خاک کے پردے) میں جا چھپنا — الفت کی پردہ داری (پردہ پوشی) تجھ پر ختم ہے — ہائے ہائے۔ تو رسوائی کے ڈر سے قبر کے پردے میں چھپ گیا؛ عشق کی پردہ پوشی تجھ میں اپنی انتہا کو پہنچی۔",
+   "words": {
+    "en": [
+     [
+      "sharm-e-rusvai",
+      "shame at disgrace"
+     ],
+     [
+      "naqab-e-khak",
+      "the veil of dust (the grave)"
+     ],
+     [
+      "parda-dari",
+      "veiling, concealment"
+     ]
+    ],
+    "hi": [
+     [
+      "शर्म-ए-रुस्वाई",
+      "रुस्वाई की शर्म"
+     ],
+     [
+      "नक़ाब-ए-ख़ाक",
+      "ख़ाक का पर्दा (क़ब्र)"
+     ],
+     [
+      "पर्दा-दारी",
+      "परदा-पोशी"
+     ]
+    ],
+    "ur": [
+     [
+      "شرمِ رسوائی",
+      "رسوائی کی شرم"
+     ],
+     [
+      "نقابِ خاک",
+      "خاک کا پردہ (قبر)"
+     ],
+     [
+      "پردہ داری",
+      "پردہ پوشی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The honour of love's vow has mingled with the dust; the ways and customs of friendship have risen and gone from the world — alas, alas. With the loved one buried, the sanctity of the pledge of love is buried too, and the very conventions of true friendship vanish from the earth.",
+   "hi": "मोहब्बत के पैमान की नामूस (आबरू) ख़ाक में मिल गई; दुनिया से राह-ओ-रस्म-ए-यारी (दोस्ती के रस्म-ओ-रिवाज) उठ गए — हाए हाए। महबूब के दफ़्न होते ही इश्क़ के अहद की आबरू भी दफ़्न, और सच्ची दोस्ती के रस्म-ओ-रिवाज भी दुनिया से रुख़्सत।",
+   "ur": "محبت کے پیمان کی ناموس (آبرو) خاک میں مل گئی؛ دنیا سے راہ و رسمِ یاری (دوستی کے رسم و رواج) اٹھ گئے — ہائے ہائے۔ محبوب کے دفن ہوتے ہی عشق کے عہد کی آبرو بھی دفن، اور سچی دوستی کے رسم و رواج بھی دنیا سے رخصت۔",
+   "words": {
+    "en": [
+     [
+      "namus",
+      "honour, sanctity"
+     ],
+     [
+      "paiman-e-mohabbat",
+      "the vow of love"
+     ],
+     [
+      "rah-o-rasm-e-yari",
+      "the ways and customs of friendship"
+     ]
+    ],
+    "hi": [
+     [
+      "नामूस",
+      "आबरू, इज़्ज़त"
+     ],
+     [
+      "पैमान-ए-मोहब्बत",
+      "मोहब्बत का अहद"
+     ],
+     [
+      "राह-ओ-रस्म-ए-यारी",
+      "दोस्ती के रस्म-ओ-रिवाज"
+     ]
+    ],
+    "ur": [
+     [
+      "ناموس",
+      "آبرو، عزت"
+     ],
+     [
+      "پیمانِ محبت",
+      "محبت کا عہد"
+     ],
+     [
+      "راہ و رسمِ یاری",
+      "دوستی کے رسم و رواج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The very sword-hand itself has gone out of commission; not one deep, mortal wound got the chance to land upon the heart — alas, alas. The hand that once wielded the death-dealing sword is now useless, so his heart never received the single killing stroke it longed for.",
+   "hi": "तेग़-आज़मा (तलवार चलाने वाले) का हाथ ही काम से जाता रहा; दिल पर एक भी ज़ख़्म-ए-कारी (गहरा, जानलेवा ज़ख़्म) लगने न पाया — हाए हाए। जो हाथ कभी तलवार चलाता था वो बेकार हो गया; सो दिल को वो इकलौता कारी ज़ख़्म नसीब ही न हुआ।",
+   "ur": "تیغ آزما (تلوار چلانے والے) کا ہاتھ ہی کام سے جاتا رہا؛ دل پر ایک بھی زخمِ کاری (گہرا، جان لیوا زخم) لگنے نہ پایا — ہائے ہائے۔ جو ہاتھ کبھی تلوار چلاتا تھا وہ بے کار ہو گیا؛ سو دل کو وہ اکلوتا کاری زخم نصیب ہی نہ ہوا۔",
+   "words": {
+    "en": [
+     [
+      "teg-azma",
+      "one who wields/tries the sword"
+     ],
+     [
+      "zakhm-e-kari",
+      "a deep, mortal wound"
+     ]
+    ],
+    "hi": [
+     [
+      "तेग़-आज़मा",
+      "तलवार चलाने वाला"
+     ],
+     [
+      "ज़ख़्म-ए-कारी",
+      "गहरा, जानलेवा घाव"
+     ]
+    ],
+    "ur": [
+     [
+      "تیغ آزما",
+      "تلوار چلانے والا"
+     ],
+     [
+      "زخمِ کاری",
+      "گہرا، جان لیوا زخم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "How is one to pass the dark nights of the rainy season? My eye has grown habituated to counting the stars — alas, alas. Sleepless with grief, he drags through long, black monsoon nights whose clouds even hide the stars he has learned to count.",
+   "hi": "बर्शिगाल (बरसात) की तार (अँधेरी) रातें कोई किस तरह काटे? नज़र अख़्तर-शुमारी (तारे गिनने) की ख़ू-कर्दा (आदी) हो चुकी है — हाए हाए। ग़म में बेख़्वाब, वो लंबी अँधेरी बरसाती रातें काटते हैं — जिनके बादल उन तारों को भी छुपा देते हैं जिन्हें गिनने की आदत पड़ चुकी।",
+   "ur": "برشگال (برسات) کی تار (اندھیری) راتیں کوئی کس طرح کاٹے؟ نظر اختر شماری (تارے گننے) کی خو کردہ (عادی) ہو چکی ہے — ہائے ہائے۔ غم میں بے خواب، وہ لمبی اندھیری برساتی راتیں کاٹتے ہیں — جن کے بادل ان تاروں کو بھی چھپا دیتے ہیں جنہیں گننے کی عادت پڑ چکی۔",
+   "words": {
+    "en": [
+     [
+      "shab-ha-e-tar-e-barshigal",
+      "the dark nights of the rains"
+     ],
+     [
+      "khu-karda",
+      "habituated, accustomed"
+     ],
+     [
+      "akhtar-shumari",
+      "star-counting"
+     ]
+    ],
+    "hi": [
+     [
+      "शब-हा-ए-तार-ए-बर्शिगाल",
+      "बरसात की अँधेरी रातें"
+     ],
+     [
+      "ख़ू-कर्दा",
+      "आदी, अभ्यस्त"
+     ],
+     [
+      "अख़्तर-शुमारी",
+      "तारे गिनना"
+     ]
+    ],
+    "ur": [
+     [
+      "شب ہائے تارِ برشگال",
+      "برسات کی اندھیری راتیں"
+     ],
+     [
+      "خو کردہ",
+      "عادی، خوگر"
+     ],
+     [
+      "اختر شماری",
+      "تارے گننا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The ear deprived of any message, the eye bereft of her beauty; only one heart to bear it — and, on top of that, this hopelessness — alas, alas. His ear gets no word, his eye no sight of the beloved; with just a single heart to endure it all, and despair heaped on besides.",
+   "hi": "गोश (कान) पयाम से महजूर (महरूम), और चश्म (आँख) जमाल (हुस्न) से महरूम; ऊपर से एक ही दिल, और ये ना-उम्मीदवारी (मायूसी) — हाए हाए। कान को कोई ख़बर नहीं, आँख को दीदार नहीं; सहने को बस एक दिल, और उस पर ये मायूसी भी।",
+   "ur": "گوش (کان) پیام سے مہجور (محروم)، اور چشم (آنکھ) جمال (حسن) سے محروم؛ اوپر سے ایک ہی دل، اور یہ ناامیدواری (مایوسی) — ہائے ہائے۔ کان کو کوئی خبر نہیں، آنکھ کو دیدار نہیں؛ سہنے کو بس ایک دل، اور اس پر یہ مایوسی بھی۔",
+   "words": {
+    "en": [
+     [
+      "gosh",
+      "the ear"
+     ],
+     [
+      "mahjur",
+      "separated, deprived"
+     ],
+     [
+      "chashm",
+      "the eye"
+     ],
+     [
+      "na-ummid-wari",
+      "hopelessness"
+     ]
+    ],
+    "hi": [
+     [
+      "गोश",
+      "कान"
+     ],
+     [
+      "महजूर",
+      "जुदा, महरूम"
+     ],
+     [
+      "चश्म",
+      "आँख"
+     ],
+     [
+      "ना-उम्मीद-वारी",
+      "मायूसी"
+     ]
+    ],
+    "ur": [
+     [
+      "گوش",
+      "کان"
+     ],
+     [
+      "مہجور",
+      "جدا، محروم"
+     ],
+     [
+      "چشم",
+      "آنکھ"
+     ],
+     [
+      "ناامیدواری",
+      "مایوسی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Love had not yet taken on the colour of madness, Ghalib; whatever relish for abasement there was still lay unspent in the heart — alas, alas. His love had not even ripened into full frenzy, and his appetite for self-abasement was still only latent, when the blow of loss fell.",
+   "hi": "ग़ालिब, इश्क़ ने अभी वहशत (जुनून) का रंग पकड़ा भी न था; जो कुछ ज़ौक़-ए-ख़्वारी (ज़िल्लत का चाव) था वो अभी दिल में बाक़ी था — हाए हाए। उनका इश्क़ अभी पूरे जुनून तक पहुँचा भी न था, और ख़ुद को ज़लील करने का चाव अभी दिल में सोया हुआ था — कि सदमा आ पड़ा।",
+   "ur": "غالب، عشق نے ابھی وحشت (جنون) کا رنگ پکڑا بھی نہ تھا؛ جو کچھ ذوقِ خواری (ذلت کا چاؤ) تھا وہ ابھی دل میں باقی تھا — ہائے ہائے۔ ان کا عشق ابھی پورے جنون تک پہنچا بھی نہ تھا، اور خود کو ذلیل کرنے کا چاؤ ابھی دل میں سویا ہوا تھا — کہ صدمہ آ پڑا۔",
+   "words": {
+    "en": [
+     [
+      "vahshat",
+      "madness, frenzy"
+     ],
+     [
+      "zauq-e-khwari",
+      "the relish of abasement"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशत",
+      "जुनून, दीवानगी"
+     ],
+     [
+      "ज़ौक़-ए-ख़्वारी",
+      "ज़िल्लत का चाव"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشت",
+      "جنون، دیوانگی"
+     ],
+     [
+      "ذوقِ خواری",
+      "ذلت کا چاؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If calamity had to come, I would rather have borne it in a foreign land, Asad — did this disgrace have to befall me in my very own Delhi? alas, alas. The closing verse: he grieves that this humiliation struck him at home, where it is hardest to bear, rather than away in exile.",
+   "hi": "असद, अगर मुसीबत आनी ही थी तो मैं उसे ग़ुर्बत (परदेस) में झेल लेता — ये ख़्वारी (ज़िल्लत) मेरी अपनी दिल्ली ही में होनी थी? हाए हाए। मक़ता: अफ़सोस कि ये रुस्वाई अपने शहर दिल्ली में हुई, जहाँ सहना सबसे भारी — परदेस में होती तो शायद आसान।",
+   "ur": "اسد، اگر مصیبت آنی ہی تھی تو میں اسے غربت (پردیس) میں جھیل لیتا — یہ خواری (ذلت) میری اپنی دلی ہی میں ہونی تھی؟ ہائے ہائے۔ مقطع: افسوس کہ یہ رسوائی اپنے شہر دلی میں ہوئی، جہاں سہنا سب سے بھاری — پردیس میں ہوتی تو شاید آسان۔",
+   "words": {
+    "en": [
+     [
+      "musibat",
+      "calamity"
+     ],
+     [
+      "ghurbat",
+      "exile, a foreign land"
+     ],
+     [
+      "khwari",
+      "disgrace, abasement"
+     ]
+    ],
+    "hi": [
+     [
+      "मुसीबत",
+      "आफ़त, मुसीबत"
+     ],
+     [
+      "ग़ुर्बत",
+      "परदेस, ग़रीबुल-वतनी"
+     ],
+     [
+      "ख़्वारी",
+      "ज़िल्लत, रुस्वाई"
+     ]
+    ],
+    "ur": [
+     [
+      "مصیبت",
+      "آفت، مصیبت"
+     ],
+     [
+      "غربت",
+      "پردیس، غریب الوطنی"
+     ],
+     [
+      "خواری",
+      "ذلت، رسوائی"
+     ]
+    ]
+   }
+  }
+ ],
  "127": [
   {
    "en": "An age has passed since I last made the beloved my guest and lit up the whole gathering with the blaze of the wine-cup. He pines for the bygone days of hosting her, the assembly aglow with the sparkle of wine. The opening verse.",
