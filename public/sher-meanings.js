@@ -4076,6 +4076,807 @@ export const MEANINGS = {
    }
   }
  ],
+ "123": [
+  {
+   "en": "Come, for my soul has no rest; I no longer have the strength to bear the tyranny of waiting. He begs her to come at last — the cruelty of waiting has worn out his endurance. The opening verse.",
+   "hi": "आ जा, कि मेरी जान को क़रार नहीं; अब इंतिज़ार के सितम को सहने की ताक़त नहीं रही। वो महबूब से आने की मिन्नत करते हैं — इंतिज़ार की बेदाद ने सब्र चुका दिया। मतला।",
+   "ur": "آ جا، کہ میری جان کو قرار نہیں؛ اب انتظار کے ستم کو سہنے کی طاقت نہیں رہی۔ وہ محبوب سے آنے کی منت کرتے ہیں — انتظار کی بے داد نے صبر چکا دیا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "qarar",
+      "rest, peace"
+     ],
+     [
+      "bedad-e-intizar",
+      "the tyranny of waiting"
+     ]
+    ],
+    "hi": [
+     [
+      "क़रार",
+      "चैन, सुकून"
+     ],
+     [
+      "बेदाद-ए-इंतिज़ार",
+      "इंतिज़ार का सितम"
+     ]
+    ],
+    "ur": [
+     [
+      "قرار",
+      "چین، سکون"
+     ],
+     [
+      "بے دادِ انتظار",
+      "انتظار کا ستم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "They offer paradise in exchange for the life of this world — but the intoxication is not worth the hangover. The bargain is a poor one: the promised 'high' of heaven does not match the suffering, the 'hangover,' demanded as its price.",
+   "hi": "दुनिया की ज़िंदगी के बदले वो जन्नत देते हैं — पर नश्शा (लज़्ज़त) ख़ुमार (हैंगओवर/तकलीफ़) के बराबर नहीं। सौदा घाटे का: जन्नत का वादा-नश्शा उस ख़ुमार (दुख) के बराबर नहीं जो इसकी क़ीमत में चुकाना पड़ता है।",
+   "ur": "دنیا کی زندگی کے بدلے وہ جنت دیتے ہیں — پر نشہ (لذت) خمار (ہینگ اوور/تکلیف) کے برابر نہیں۔ سودا گھاٹے کا: جنت کا وعدہ نشہ اس خمار (دکھ) کے برابر نہیں جو اس کی قیمت میں چکانا پڑتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "jannat",
+      "paradise"
+     ],
+     [
+      "hayat-e-dahr",
+      "the life of the world"
+     ],
+     [
+      "khumar",
+      "a hangover, the after-effect of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "जन्नत",
+      "स्वर्ग"
+     ],
+     [
+      "हयात-ए-दहर",
+      "दुनिया की ज़िंदगी"
+     ],
+     [
+      "ख़ुमार",
+      "नशे का उतार, हैंगओवर"
+     ]
+    ],
+    "ur": [
+     [
+      "جنت",
+      "جنت"
+     ],
+     [
+      "حیاتِ دہر",
+      "دنیا کی زندگی"
+     ],
+     [
+      "خمار",
+      "نشے کا اتار، خمار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Weeping drives me out of your gathering — alas, that I have no control over my crying. His uncontrollable tears get him expelled from her assembly, and he cannot hold them back.",
+   "hi": "गिर्या (रोना) मुझे तेरी बज़्म से निकलवा देता है — हाय, कि रोने पर मेरा इख़्तियार नहीं। बे-इख़्तियार आँसू उसे महबूब की महफ़िल से बाहर करा देते हैं, और वो रोक नहीं पाता।",
+   "ur": "گریہ (رونا) مجھے تیری بزم سے نکلوا دیتا ہے — ہائے، کہ رونے پر میرا اختیار نہیں۔ بے اختیار آنسو اسے محبوب کی محفل سے باہر کرا دیتے ہیں، اور وہ روک نہیں پاتا۔",
+   "words": {
+    "en": [
+     [
+      "girya",
+      "weeping"
+     ],
+     [
+      "bazm",
+      "a gathering, an assembly"
+     ],
+     [
+      "ikhtiyar",
+      "control, power"
+     ]
+    ],
+    "hi": [
+     [
+      "गिर्या",
+      "रोना"
+     ],
+     [
+      "बज़्म",
+      "महफ़िल, सभा"
+     ],
+     [
+      "इख़्तियार",
+      "क़ाबू, वश"
+     ]
+    ],
+    "ur": [
+     [
+      "گریہ",
+      "رونا"
+     ],
+     [
+      "بزم",
+      "محفل، مجلس"
+     ],
+     [
+      "اختیار",
+      "قابو، بس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To suspect any grudge in me is pointless — in the dust of true lovers there is not a speck of rancour. Lovers hold no resentment; even their ashes carry no bitterness, so she need not imagine he bears her any grievance.",
+   "hi": "मुझ से रंजिश-ए-ख़ातिर का गुमान अबस (बेकार) है — आशिक़ों की ख़ाक में (रंज का) ग़ुबार तक नहीं होता। सच्चे आशिक़ बैर नहीं रखते; उनकी राख में भी कड़वाहट नहीं, सो मुझ से किसी रंजिश का शक न करो।",
+   "ur": "مجھ سے رنجشِ خاطر کا گمان عبث (بے کار) ہے — عاشقوں کی خاک میں (رنج کا) غبار تک نہیں ہوتا۔ سچے عاشق بیر نہیں رکھتے؛ ان کی راکھ میں بھی کڑواہٹ نہیں، سو مجھ سے کسی رنجش کا شک نہ کرو۔",
+   "words": {
+    "en": [
+     [
+      "abas",
+      "vain, pointless"
+     ],
+     [
+      "ranjish-e-khatir",
+      "resentment of the heart"
+     ],
+     [
+      "ushshaq",
+      "lovers"
+     ],
+     [
+      "gubar",
+      "dust; a trace of rancour"
+     ]
+    ],
+    "hi": [
+     [
+      "अबस",
+      "बेकार, व्यर्थ"
+     ],
+     [
+      "रंजिश-ए-ख़ातिर",
+      "दिल की रंजिश"
+     ],
+     [
+      "उश्शाक़",
+      "आशिक़ लोग"
+     ],
+     [
+      "ग़ुबार",
+      "धूल; रंज की लकीर"
+     ]
+    ],
+    "ur": [
+     [
+      "عبث",
+      "بے کار، فضول"
+     ],
+     [
+      "رنجشِ خاطر",
+      "دل کی رنجش"
+     ],
+     [
+      "عشاق",
+      "عاشق لوگ"
+     ],
+     [
+      "غبار",
+      "دھول؛ رنج کی لکیر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The relish for the manifestations of meaning has left my heart; now nothing but the plain rose is the mirror of spring. He has lost his taste for subtle, deeper beauty; only surface, sensory beauty — the rose — now reflects the season for him.",
+   "hi": "दिल से जल्वा-हा-ए-मआनी (मा'नी की तजल्लियों) का लुत्फ़ उठ गया; अब गुल के सिवा कोई आईना-ए-बहार नहीं। गहरी, मा'नवी ख़ूबसूरती का चाव जाता रहा; अब तो बस ज़ाहिरी गुल ही बहार का आईना है।",
+   "ur": "دل سے جلوہ ہائے معانی (معنی کی تجلیوں) کا لطف اٹھ گیا؛ اب گل کے سوا کوئی آئینۂ بہار نہیں۔ گہری، معنوی خوبصورتی کا چاؤ جاتا رہا؛ اب تو بس ظاہری گل ہی بہار کا آئینہ ہے۔",
+   "words": {
+    "en": [
+     [
+      "lutf",
+      "relish, pleasure"
+     ],
+     [
+      "jalwa-ha-e-maani",
+      "manifestations of meaning"
+     ],
+     [
+      "aaina-e-bahar",
+      "the mirror of spring"
+     ]
+    ],
+    "hi": [
+     [
+      "लुत्फ़",
+      "मज़ा, आनंद"
+     ],
+     [
+      "जल्वा-हा-ए-मआनी",
+      "मा'नी की तजल्लियाँ"
+     ],
+     [
+      "आईना-ए-बहार",
+      "बहार का आईना"
+     ]
+    ],
+    "ur": [
+     [
+      "لطف",
+      "مزا، لطف"
+     ],
+     [
+      "جلوہ ہائے معانی",
+      "معنی کی تجلیاں"
+     ],
+     [
+      "آئینۂ بہار",
+      "بہار کا آئینہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You have at last made a vow to kill me — but alas, only if the vow is not a firm one! She has finally promised him death; his one dread now is that she will not keep the pledge. The lover fears her broken promise more than the killing.",
+   "hi": "आख़िर तुमने मेरे क़त्ल का अहद (वादा) कर तो लिया — पर वाय, अगर अहद उस्तुवार (पक्का) न हो! महबूब ने क़त्ल का वादा कर दिया; अब बस यही डर कि कहीं वादा टूट न जाए। आशिक़ को मौत नहीं, वादा टूटने का ख़ौफ़।",
+   "ur": "آخر تم نے میرے قتل کا عہد (وعدہ) کر تو لیا — پر وائے، اگر عہد استوار (پکا) نہ ہو! محبوب نے قتل کا وعدہ کر دیا؛ اب بس یہی ڈر کہ کہیں وعدہ ٹوٹ نہ جائے۔ عاشق کو موت نہیں، وعدہ ٹوٹنے کا خوف۔",
+   "words": {
+    "en": [
+     [
+      "ahd",
+      "a vow, a promise"
+     ],
+     [
+      "bare",
+      "at last, finally"
+     ],
+     [
+      "ustuvar",
+      "firm, steadfast"
+     ]
+    ],
+    "hi": [
+     [
+      "अहद",
+      "वादा, प्रतिज्ञा"
+     ],
+     [
+      "बारे",
+      "आख़िरकार"
+     ],
+     [
+      "उस्तुवार",
+      "पक्का, दृढ़"
+     ]
+    ],
+    "ur": [
+     [
+      "عہد",
+      "وعدہ، عہد"
+     ],
+     [
+      "بارے",
+      "آخرکار"
+     ],
+     [
+      "استوار",
+      "پکا، مضبوط"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You have sworn an oath to give up wine, Ghalib — but there is no trusting an oath of yours. The famous closing verse, self-mocking: he has forsworn drinking, yet nobody — himself included — believes the vow will hold.",
+   "hi": "ग़ालिब, तूने मय-कशी (शराब छोड़ने) की क़सम तो खाई है — पर तेरी क़सम का कुछ ए'तिबार नहीं। मशहूर मक़ता, ख़ुद पर तंज़: शराब छोड़ने की क़सम खाई है, पर उस क़सम का भरोसा किसी को (ख़ुद को भी) नहीं।",
+   "ur": "غالب، تو نے مے کشی (شراب چھوڑنے) کی قسم تو کھائی ہے — پر تیری قسم کا کچھ اعتبار نہیں۔ مشہور مقطع، خود پر طنز: شراب چھوڑنے کی قسم کھائی ہے، پر اس قسم کا بھروسا کسی کو (خود کو بھی) نہیں۔",
+   "words": {
+    "en": [
+     [
+      "qasam",
+      "an oath"
+     ],
+     [
+      "mai-kashi",
+      "wine-drinking"
+     ],
+     [
+      "etibar",
+      "trust, reliance"
+     ]
+    ],
+    "hi": [
+     [
+      "क़सम",
+      "शपथ"
+     ],
+     [
+      "मय-कशी",
+      "शराब-नोशी"
+     ],
+     [
+      "ए'तिबार",
+      "भरोसा, यक़ीन"
+     ]
+    ],
+    "ur": [
+     [
+      "قسم",
+      "قسم"
+     ],
+     [
+      "مے کشی",
+      "شراب نوشی"
+     ],
+     [
+      "اعتبار",
+      "بھروسا، یقین"
+     ]
+    ]
+   }
+  }
+ ],
+ "124": [
+  {
+   "en": "It is not love I bear — call it mere madness, then; and let my madness be your fame. If she will not grant it the name of love, let it be frenzy — and even his frenzy spreads her renown as the one who caused it. The opening verse.",
+   "hi": "इश्क़ नहीं तो न सही — इसे वहशत (दीवानगी) ही कह लो; और मेरी वहशत तेरी शोहरत ही सही। अगर इसे इश्क़ न कहो तो जुनून कह दो; और मेरा जुनून भी तेरी शोहरत ही बढ़ाता है। मतला।",
+   "ur": "عشق نہیں تو نہ سہی — اسے وحشت (دیوانگی) ہی کہہ لو؛ اور میری وحشت تیری شہرت ہی سہی۔ اگر اسے عشق نہ کہو تو جنون کہہ دو؛ اور میرا جنون بھی تیری شہرت ہی بڑھاتا ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "vahshat",
+      "madness, wildness"
+     ],
+     [
+      "shohrat",
+      "fame, renown"
+     ],
+     [
+      "hi sahi",
+      "so be it, let it be granted"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशत",
+      "दीवानगी, जुनून"
+     ],
+     [
+      "शोहरत",
+      "ख्याति, नाम"
+     ],
+     [
+      "ही सही",
+      "सही, मान लिया"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشت",
+      "دیوانگی، جنون"
+     ],
+     [
+      "شہرت",
+      "شہرت، نام"
+     ],
+     [
+      "ہی سہی",
+      "سہی، مان لیا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not sever your connection with me — if there can be nothing else, then let it at least be enmity. Any bond outlasts none: even hostility will do, so long as the link between them is not cut. A famous verse.",
+   "hi": "मुझ से तअल्लुक़ क़त्अ (ख़त्म) मत करो — कुछ नहीं तो अदावत (दुश्मनी) ही सही। कोई भी रिश्ता न होने से बेहतर है — दुश्मनी ही सही, पर नाता टूटे नहीं। मशहूर शेर।",
+   "ur": "مجھ سے تعلق قطع (ختم) مت کرو — کچھ نہیں تو عداوت (دشمنی) ہی سہی۔ کوئی بھی رشتہ نہ ہونے سے بہتر ہے — دشمنی ہی سہی، پر ناتا ٹوٹے نہیں۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "qat'a karna",
+      "to sever, to cut off"
+     ],
+     [
+      "taalluq",
+      "connection, relationship"
+     ],
+     [
+      "adavat",
+      "enmity"
+     ]
+    ],
+    "hi": [
+     [
+      "क़त्अ करना",
+      "ख़त्म करना, काटना"
+     ],
+     [
+      "तअल्लुक़",
+      "रिश्ता, संबंध"
+     ],
+     [
+      "अदावत",
+      "दुश्मनी"
+     ]
+    ],
+    "ur": [
+     [
+      "قطع کرنا",
+      "ختم کرنا، کاٹنا"
+     ],
+     [
+      "تعلق",
+      "رشتہ، تعلق"
+     ],
+     [
+      "عداوت",
+      "دشمنی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What disgrace can there be in my being present? Oh — if it cannot be a public gathering, then let it be a private meeting. If his presence shames her before others, then let her meet him in private instead.",
+   "hi": "मेरे होने (मौजूद रहने) में कौन-सी रुस्वाई है? ऐ — महफ़िल नहीं तो ख़ल्वत (तन्हाई में मुलाक़ात) ही सही। अगर महफ़िल में मेरा होना बाइस-ए-रुस्वाई है, तो तन्हाई में ही मिल लो।",
+   "ur": "میرے ہونے (موجود رہنے) میں کون سی رسوائی ہے؟ اے — محفل نہیں تو خلوت (تنہائی میں ملاقات) ہی سہی۔ اگر محفل میں میرا ہونا باعثِ رسوائی ہے، تو تنہائی میں ہی مل لو۔",
+   "words": {
+    "en": [
+     [
+      "rusvai",
+      "disgrace"
+     ],
+     [
+      "majlis",
+      "a public gathering"
+     ],
+     [
+      "khalvat",
+      "privacy, a private meeting"
+     ]
+    ],
+    "hi": [
+     [
+      "रुस्वाई",
+      "बदनामी"
+     ],
+     [
+      "मज्लिस",
+      "महफ़िल, सभा"
+     ],
+     [
+      "ख़ल्वत",
+      "तन्हाई, एकांत"
+     ]
+    ],
+    "ur": [
+     [
+      "رسوائی",
+      "بدنامی"
+     ],
+     [
+      "مجلس",
+      "محفل، مجلس"
+     ],
+     [
+      "خلوت",
+      "تنہائی، خلوت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am not my own enemy either — so let the rival, too, be in love with you. A magnanimous resignation: he will not wreck his own standing by objecting, so he lets the rival love her as well.",
+   "hi": "मैं भी अपना दुश्मन तो नहीं हूँ — सो ग़ैर (रक़ीब) को भी तुझ से मोहब्बत ही सही। वो ऐतराज़ करके अपना ही नुक़सान नहीं करेंगे; रक़ीब भी तुझे चाहे तो चाहे।",
+   "ur": "میں بھی اپنا دشمن تو نہیں ہوں — سو غیر (رقیب) کو بھی تجھ سے محبت ہی سہی۔ وہ اعتراض کر کے اپنا ہی نقصان نہیں کریں گے؛ رقیب بھی تجھے چاہے تو چاہے۔",
+   "words": {
+    "en": [
+     [
+      "dushman",
+      "an enemy"
+     ],
+     [
+      "ghair",
+      "the other, the rival"
+     ]
+    ],
+    "hi": [
+     [
+      "दुश्मन",
+      "शत्रु"
+     ],
+     [
+      "ग़ैर",
+      "रक़ीब, पराया"
+     ]
+    ],
+    "ur": [
+     [
+      "دشمن",
+      "دشمن"
+     ],
+     [
+      "غیر",
+      "رقیب، پرایا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whatever there is, is only from one's own existence; if there is no (true) awareness, then let it be heedlessness. All being flows from the self; and if real consciousness is lacking, even ignorance is still a mode of that same existence. A philosophical verse.",
+   "hi": "जो कुछ भी है, अपनी ही हस्ती (वजूद) से है; आगही (शुऊर) नहीं तो ग़फ़लत ही सही। सारा वजूद ख़ुद से है; और अगर सच्ची आगही नहीं, तो ग़फ़लत भी उसी हस्ती का एक रूप है। एक फ़लसफ़ियाना शेर।",
+   "ur": "جو کچھ بھی ہے، اپنی ہی ہستی (وجود) سے ہے؛ آگہی (شعور) نہیں تو غفلت ہی سہی۔ سارا وجود خود سے ہے؛ اور اگر سچی آگہی نہیں، تو غفلت بھی اسی ہستی کا ایک روپ ہے۔ ایک فلسفیانہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "hasti",
+      "existence, being"
+     ],
+     [
+      "aagahi",
+      "awareness, consciousness"
+     ],
+     [
+      "ghaflat",
+      "heedlessness, unawareness"
+     ]
+    ],
+    "hi": [
+     [
+      "हस्ती",
+      "वजूद, अस्तित्व"
+     ],
+     [
+      "आगही",
+      "शुऊर, जागरूकता"
+     ],
+     [
+      "ग़फ़लत",
+      "बेख़बरी, लापरवाही"
+     ]
+    ],
+    "ur": [
+     [
+      "ہستی",
+      "وجود، ہستی"
+     ],
+     [
+      "آگہی",
+      "شعور، آگاہی"
+     ],
+     [
+      "غفلت",
+      "بے خبری، لاپروائی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though life is as fleeting as the gliding of lightning, let it be at least enough leisure to turn the heart to blood. Life flashes past like lightning, yet even that brief span suffices for the long labour of heartbreak.",
+   "hi": "उम्र हरचंद कि बर्क़-ए-ख़िराम (बिजली की चाल) जैसी (तेज़) है, तो भी दिल को ख़ून करने (ग़म सहने) की फ़ुर्सत ही सही। ज़िंदगी बिजली-सी कौंध कर गुज़र जाती है, पर इतनी-सी मोहलत भी दिल को ख़ून करने के काम को काफ़ी है।",
+   "ur": "عمر ہرچند کہ برقِ خرام (بجلی کی چال) جیسی (تیز) ہے، تو بھی دل کو خون کرنے (غم سہنے) کی فرصت ہی سہی۔ زندگی بجلی سی کوندھ کر گزر جاتی ہے، پر اتنی سی مہلت بھی دل کو خون کرنے کے کام کو کافی ہے۔",
+   "words": {
+    "en": [
+     [
+      "barq-e-khiram",
+      "the gait of lightning (fleetingness)"
+     ],
+     [
+      "fursat",
+      "leisure, respite"
+     ],
+     [
+      "dil ka khun karna",
+      "to turn the heart to blood (to grieve)"
+     ]
+    ],
+    "hi": [
+     [
+      "बर्क़-ए-ख़िराम",
+      "बिजली की चाल (क्षणभंगुरता)"
+     ],
+     [
+      "फ़ुर्सत",
+      "मोहलत, अवकाश"
+     ],
+     [
+      "दिल ख़ूँ करना",
+      "दिल को ख़ून करना (ग़म सहना)"
+     ]
+    ],
+    "ur": [
+     [
+      "برقِ خرام",
+      "بجلی کی چال (ناپائیداری)"
+     ],
+     [
+      "فرصت",
+      "مہلت، فرصت"
+     ],
+     [
+      "دل خوں کرنا",
+      "دل کو خون کرنا (غم سہنا)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do I ever renounce faithfulness? If it is not to be called love, then let it be called a calamity. He will never give up loyalty in love; if his devotion cannot bear the name of love, call it a disaster — he holds to it regardless.",
+   "hi": "क्या मैं कभी तर्क-ए-वफ़ा (वफ़ा छोड़ना) करता हूँ? इश्क़ न सही, मुसीबत ही सही। वो वफ़ा कभी नहीं छोड़ते; उनकी लगन को इश्क़ न कहो तो आफ़त कह लो, पर वो डटे रहेंगे।",
+   "ur": "کیا میں کبھی ترکِ وفا (وفا چھوڑنا) کرتا ہوں؟ عشق نہ سہی، مصیبت ہی سہی۔ وہ وفا کبھی نہیں چھوڑتے؛ ان کی لگن کو عشق نہ کہو تو آفت کہہ لو، پر وہ ڈٹے رہیں گے۔",
+   "words": {
+    "en": [
+     [
+      "tark-e-vafa",
+      "renouncing faithfulness"
+     ],
+     [
+      "musibat",
+      "calamity, affliction"
+     ]
+    ],
+    "hi": [
+     [
+      "तर्क-ए-वफ़ा",
+      "वफ़ा का त्याग"
+     ],
+     [
+      "मुसीबत",
+      "आफ़त, मुसीबत"
+     ]
+    ],
+    "ur": [
+     [
+      "ترکِ وفا",
+      "وفا کا ترک"
+     ],
+     [
+      "مصیبت",
+      "آفت، مصیبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Give me something, O unjust sky — if nothing else, then at least leave to sigh and lament. He begs unfair fate for the smallest grant: if it will give nothing more, let it at least permit him to cry out.",
+   "hi": "ऐ फ़लक-ए-ना-इंसाफ़ (बेइंसाफ़ आसमान), कुछ तो दे — और कुछ नहीं तो आह ओ फ़रियाद की रुख़्सत (इजाज़त) ही सही। वो बेइंसाफ़ तक़दीर से कम-से-कम इतना माँगते हैं कि रोने-फ़रियाद करने की इजाज़त तो दे।",
+   "ur": "اے فلکِ ناانصاف (بے انصاف آسمان)، کچھ تو دے — اور کچھ نہیں تو آہ و فریاد کی رخصت (اجازت) ہی سہی۔ وہ بے انصاف تقدیر سے کم از کم اتنا مانگتے ہیں کہ رونے فریاد کرنے کی اجازت تو دے۔",
+   "words": {
+    "en": [
+     [
+      "falak-e-na-insaf",
+      "the unjust sky, cruel fate"
+     ],
+     [
+      "rukhsat",
+      "leave, permission"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़लक-ए-ना-इंसाफ़",
+      "बेइंसाफ़ आसमान/तक़दीर"
+     ],
+     [
+      "रुख़्सत",
+      "इजाज़त, छूट"
+     ]
+    ],
+    "ur": [
+     [
+      "فلکِ ناانصاف",
+      "بے انصاف آسمان/تقدیر"
+     ],
+     [
+      "رخصت",
+      "اجازت، چھوٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I too will school myself in the habit of acceptance — if indifference is your way, so be it. If her settled manner is aloofness, he will cultivate the counter-habit of patient resignation to match it.",
+   "hi": "मैं भी तस्लीम (क़बूलियत, सब्र) की ख़ू (आदत) डाल लूँगा — बे-नियाज़ी (बे-परवाही) तेरी आदत ही सही। अगर उसका तरीक़ा बे-परवाही है, तो वो भी तस्लीम-ओ-रिज़ा की आदत अपना लेंगे।",
+   "ur": "میں بھی تسلیم (قبولیت، صبر) کی خو (عادت) ڈال لوں گا — بے نیازی (بے پروائی) تیری عادت ہی سہی۔ اگر اس کا طریقہ بے پروائی ہے، تو وہ بھی تسلیم و رضا کی عادت اپنا لیں گے۔",
+   "words": {
+    "en": [
+     [
+      "taslim",
+      "acceptance, submission"
+     ],
+     [
+      "khu",
+      "habit"
+     ],
+     [
+      "be-niyazi",
+      "indifference, aloofness"
+     ]
+    ],
+    "hi": [
+     [
+      "तस्लीम",
+      "क़बूलियत, समर्पण"
+     ],
+     [
+      "ख़ू",
+      "आदत"
+     ],
+     [
+      "बे-नियाज़ी",
+      "बे-परवाही, लापरवाही"
+     ]
+    ],
+    "ur": [
+     [
+      "تسلیم",
+      "قبولیت، تسلیم"
+     ],
+     [
+      "خو",
+      "عادت"
+     ],
+     [
+      "بے نیازی",
+      "بے پروائی، لاتعلقی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let the teasing with the beloved go on, Asad — if union is not to be, then at least let the longing remain. Keep up the playful engagement; where union is impossible, the unfulfilled longing is itself worth keeping. The closing verse.",
+   "hi": "यार से छेड़ चलती रहे, असद — वस्ल नहीं तो हसरत ही सही। महबूब से छेड़छाड़ जारी रहे; मिलन न सही, तो अधूरी हसरत ही सही — वो भी ग़नीमत। मक़ता।",
+   "ur": "یار سے چھیڑ چلتی رہے، اسد — وصل نہیں تو حسرت ہی سہی۔ محبوب سے چھیڑ چھاڑ جاری رہے؛ ملن نہ سہی، تو ادھوری حسرت ہی سہی — وہ بھی غنیمت۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "chher",
+      "teasing, playful engagement"
+     ],
+     [
+      "vasl",
+      "union"
+     ],
+     [
+      "hasrat",
+      "longing, unfulfilled wish"
+     ]
+    ],
+    "hi": [
+     [
+      "छेड़",
+      "छेड़छाड़"
+     ],
+     [
+      "वस्ल",
+      "मिलन"
+     ],
+     [
+      "हसरत",
+      "अधूरी आरज़ू"
+     ]
+    ],
+    "ur": [
+     [
+      "چھیڑ",
+      "چھیڑ چھاڑ"
+     ],
+     [
+      "وصل",
+      "ملن"
+     ],
+     [
+      "حسرت",
+      "ادھوری آرزو"
+     ]
+    ]
+   }
+  }
+ ],
  "125": [
   {
    "en": "Since it is so hard for any task to become easy — even to be a true human being is not granted to man. A famous opening: of all difficult attainments, real humanity (insaan) is the rarest and hardest.",
