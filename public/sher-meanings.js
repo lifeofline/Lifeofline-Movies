@@ -3016,6 +3016,816 @@ export const MEANINGS = {
    }
   }
  ],
+ "118": [
+  {
+   "en": "You say you won't give the heart back if you find it lying about — but where is any heart left to be lost? In that very loss I have found what I sought. She threatens to keep his heart should she find it dropped; he answers that no heart remains to lose, and that its very loss is the fulfilment of his desire. The opening verse.",
+   "hi": "तुम कहते हो कि अगर दिल कहीं पड़ा मिला तो लौटाएँगे नहीं — पर दिल है ही कहाँ कि गुम हो? उसी गुम होने में तो मैंने अपना मुद्दआ (मक़सद) पा लिया। वो धमकी देती हैं कि गिरा दिल मिला तो रख लेंगी; वो कहते हैं दिल बचा ही नहीं, और उसी के खोने में मुराद पूरी हो गई। मतला।",
+   "ur": "تم کہتے ہو کہ اگر دل کہیں پڑا ملا تو لوٹائیں گے نہیں — پر دل ہے ہی کہاں کہ گم ہو؟ اسی گم ہونے میں تو میں نے اپنا مدعا (مقصد) پا لیا۔ وہ دھمکی دیتی ہیں کہ گرا دل ملا تو رکھ لیں گی؛ وہ کہتے ہیں دل بچا ہی نہیں، اور اسی کے کھونے میں مراد پوری ہو گئی۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "pada paya",
+      "found lying/dropped"
+     ],
+     [
+      "mudda'a",
+      "purpose, desire"
+     ]
+    ],
+    "hi": [
+     [
+      "पड़ा पाया",
+      "गिरा/पड़ा हुआ मिला"
+     ],
+     [
+      "मुद्दआ'",
+      "मक़सद, मुराद"
+     ]
+    ],
+    "ur": [
+     [
+      "پڑا پایا",
+      "گرا/پڑا ہوا ملا"
+     ],
+     [
+      "مدعا",
+      "مقصد، مراد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Through love my nature found the very taste of living — it found the cure for pain, and found a pain that has no cure. Love gave him life's savour: at once a remedy for all suffering and an incurable suffering of its own, which is its own reward. A famous verse.",
+   "hi": "इश्क़ से तबीअत ने ज़ीस्त (ज़िंदगी) का मज़ा पाया — दर्द की दवा भी पाई और एक बे-दवा दर्द भी पाया। इश्क़ ने जीने का लुत्फ़ दिया: हर दर्द का इलाज, और साथ ही एक ला-इलाज दर्द (ख़ुद इश्क़), जो ख़ुद अपना सिला है। मशहूर शेर।",
+   "ur": "عشق سے طبیعت نے زیست (زندگی) کا مزا پایا — درد کی دوا بھی پائی اور ایک بے دوا درد بھی پایا۔ عشق نے جینے کا لطف دیا: ہر درد کا علاج، اور ساتھ ہی ایک لاعلاج درد (خود عشق)، جو خود اپنا صلہ ہے۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "zist",
+      "life"
+     ],
+     [
+      "dard-e-be-dava",
+      "an incurable pain"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ीस्त",
+      "ज़िंदगी"
+     ],
+     [
+      "दर्द-ए-बे-दवा",
+      "ला-इलाज दर्द"
+     ]
+    ],
+    "ur": [
+     [
+      "زیست",
+      "زندگی"
+     ],
+     [
+      "دردِ بے دوا",
+      "لاعلاج درد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I now know that the heart's own self-trust is a friend to the enemy; I saw my sigh fall flat, and found my lament failing to reach its mark. His heart's confidence betrays him by siding with the beloved; his sighs prove powerless and his wails never arrive.",
+   "hi": "अब मालूम हुआ कि ए'तिमाद-ए-दिल (दिल का भरोसा) दुश्मन का दोस्त है; आह बे-असर देखी और नाला ना-रसा (न पहुँचने वाला) पाया। दिल का अपना भरोसा महबूब (दुश्मन) का साथ देता है; आहें बेअसर रहीं, फ़रियाद अपने निशाने तक न पहुँची।",
+   "ur": "اب معلوم ہوا کہ اعتمادِ دل (دل کا بھروسا) دشمن کا دوست ہے؛ آہ بے اثر دیکھی اور نالہ نارسا (نہ پہنچنے والا) پایا۔ دل کا اپنا بھروسا محبوب (دشمن) کا ساتھ دیتا ہے؛ آہیں بے اثر رہیں، فریاد اپنے نشانے تک نہ پہنچی۔",
+   "words": {
+    "en": [
+     [
+      "etimad-e-dil",
+      "the heart's self-trust"
+     ],
+     [
+      "dostdar-e-dushman",
+      "a friend of the enemy"
+     ],
+     [
+      "nala na-rasa",
+      "a lament that fails to reach"
+     ]
+    ],
+    "hi": [
+     [
+      "ए'तिमाद-ए-दिल",
+      "दिल का भरोसा"
+     ],
+     [
+      "दोस्त-दार-ए-दुश्मन",
+      "दुश्मन का हमदर्द"
+     ],
+     [
+      "नाला ना-रसा",
+      "न पहुँचने वाली फ़रियाद"
+     ]
+    ],
+    "ur": [
+     [
+      "اعتمادِ دل",
+      "دل کا بھروسا"
+     ],
+     [
+      "دوست دارِ دشمن",
+      "دشمن کا ہمدرد"
+     ],
+     [
+      "نالہ نارسا",
+      "نہ پہنچنے والی فریاد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Simplicity and craft, self-oblivion and alertness together — I found that beauty, in its feigned indifference, was trying out its own daring. The beloved's neglect blends artlessness with cunning, absent-mindedness with sharpness; in that negligence her beauty is really testing how bold it can be.",
+   "hi": "सादगी और पुरकारी, बे-ख़ुदी और हुश्यारी एक साथ — हुस्न को उसके तग़ाफ़ुल (बे-रुख़ी) में जुरअत-आज़मा (हिम्मत परखता) पाया। महबूब की बे-एतिनाई में भोलापन भी है और चालाकी भी; उस बे-रुख़ी में उसका हुस्न अपनी जुरअत आज़माता है।",
+   "ur": "سادگی اور پرکاری، بے خودی اور ہوشیاری ایک ساتھ — حسن کو اس کے تغافل (بے رخی) میں جرأت آزما (ہمت پرکھتا) پایا۔ محبوب کی بے اعتنائی میں بھولا پن بھی ہے اور چالاکی بھی؛ اس بے رخی میں اس کا حسن اپنی جرأت آزماتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "sadgi",
+      "simplicity"
+     ],
+     [
+      "purkari",
+      "craft, cunning"
+     ],
+     [
+      "taghaful",
+      "(feigned) indifference, neglect"
+     ],
+     [
+      "jurat-azma",
+      "testing one's daring"
+     ]
+    ],
+    "hi": [
+     [
+      "सादगी",
+      "भोलापन"
+     ],
+     [
+      "पुरकारी",
+      "चालाकी, हुनरमंदी"
+     ],
+     [
+      "तग़ाफ़ुल",
+      "बे-रुख़ी, अनदेखी"
+     ],
+     [
+      "जुरअत-आज़मा",
+      "हिम्मत परखने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "سادگی",
+      "بھولا پن"
+     ],
+     [
+      "پرکاری",
+      "چالاکی، ہنرمندی"
+     ],
+     [
+      "تغافل",
+      "بے رخی، نظر انداز کرنا"
+     ],
+     [
+      "جرأت آزما",
+      "ہمت پرکھنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The bud began to open once more — and today I saw my heart turned to blood, and found again the thing I had lost. As buds reopen with the season, his heart — which he had seen bloodied and believed gone — returns to him; love and its grief come round again.",
+   "hi": "ग़ुंचा (कली) फिर खिलने लगा — और आज मैंने अपना दिल ख़ून हुआ देखा, और खोया हुआ फिर पा लिया। जैसे मौसम में कलियाँ फिर खिलती हैं, वैसे ही दिल — जिसे ख़ून होते देखा और गुम समझा — फिर लौट आया; इश्क़ और उसका ग़म फिर दोहराया।",
+   "ur": "غنچہ (کلی) پھر کھلنے لگا — اور آج میں نے اپنا دل خون ہوا دیکھا، اور کھویا ہوا پھر پا لیا۔ جیسے موسم میں کلیاں پھر کھلتی ہیں، ویسے ہی دل — جسے خون ہوتے دیکھا اور گم سمجھا — پھر لوٹ آیا؛ عشق اور اس کا غم پھر دہرایا۔",
+   "words": {
+    "en": [
+     [
+      "ghuncha",
+      "a bud"
+     ],
+     [
+      "khun kiya hua",
+      "turned to blood"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ुंचा",
+      "कली"
+     ],
+     [
+      "ख़ूँ किया हुआ",
+      "ख़ून किया हुआ"
+     ]
+    ],
+    "ur": [
+     [
+      "غنچہ",
+      "کلی"
+     ],
+     [
+      "خوں کیا ہوا",
+      "خون کیا ہوا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The state of my heart is not known — but at least this much: I searched for it again and again, and you found it again and again. He cannot say how his heart fares, but knows this much — every time he looked for it, it had gone, once more, to her, who found it.",
+   "hi": "दिल का हाल तो मालूम नहीं, पर इतना ज़रूर — या'नी हम ने बार-बार ढूँढा और तुम ने बार-बार पाया। अपने दिल की कैफ़ियत का पता नहीं, पर इतना तय: जब-जब मैंने ढूँढा, वो तुम्हारे पास जा मिला।",
+   "ur": "دل کا حال تو معلوم نہیں، پر اتنا ضرور — یعنی ہم نے بار بار ڈھونڈا اور تم نے بار بار پایا۔ اپنے دل کی کیفیت کا پتا نہیں، پر اتنا طے: جب جب میں نے ڈھونڈا، وہ تمہارے پاس جا ملا۔",
+   "words": {
+    "en": [
+     [
+      "hal-e-dil",
+      "the state of the heart"
+     ],
+     [
+      "bar-ha",
+      "again and again, repeatedly"
+     ]
+    ],
+    "hi": [
+     [
+      "हाल-ए-दिल",
+      "दिल का हाल"
+     ],
+     [
+      "बार-हा",
+      "बार-बार"
+     ]
+    ],
+    "ur": [
+     [
+      "حالِ دل",
+      "دل کا حال"
+     ],
+     [
+      "بار ہا",
+      "بار بار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The clamour of the preacher's advice only sprinkled salt on the wound — someone should ask him what pleasure he got out of it. The adviser's loud counsel did nothing but rub salt in his hurt; he mocks the preacher — what exactly did you gain by it?",
+   "hi": "नासेह (नसीहत देने वाले) के पंद (उपदेश) के शोर ने ज़ख़्म पर नमक छिड़क दिया — कोई उनसे पूछे, तुमने इसमें क्या मज़ा पाया? वाइज़ की ऊँची नसीहत ने सिर्फ़ ज़ख़्म पर नमक मला; तंज़ — भला इससे तुम्हें क्या हासिल हुआ?",
+   "ur": "ناصح (نصیحت دینے والے) کے پند (نصیحت) کے شور نے زخم پر نمک چھڑک دیا — کوئی ان سے پوچھے، تم نے اس میں کیا مزا پایا؟ واعظ کی اونچی نصیحت نے صرف زخم پر نمک ملا؛ طنز — بھلا اس سے تمہیں کیا حاصل ہوا؟",
+   "words": {
+    "en": [
+     [
+      "pand",
+      "counsel, advice"
+     ],
+     [
+      "naseh",
+      "the preacher, adviser"
+     ]
+    ],
+    "hi": [
+     [
+      "पंद",
+      "उपदेश, नसीहत"
+     ],
+     [
+      "नासेह",
+      "उपदेशक"
+     ]
+    ],
+    "ur": [
+     [
+      "پند",
+      "نصیحت"
+     ],
+     [
+      "ناصح",
+      "نصیحت کرنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Where, O Lord, is the second step of desire to fall? I found the whole desert of possibility to be but a single footprint. A famous verse: longing's very first stride already spans all of contingent existence, leaving no room for a second step — the infinite is, to desire, no more than one footmark.",
+   "hi": "या रब, तमन्ना का दूसरा क़दम रखने को जगह कहाँ? मैंने तो दश्त-ए-इम्काँ (मुमकिनात का सहरा) को एक ही नक़्श-ए-पा (क़दम का निशान) पाया। आरज़ू का पहला ही क़दम सारी मुमकिन हस्ती को ढाँप लेता है; दूसरे क़दम की गुंजाइश नहीं — तमन्ना के आगे सारा इम्कान बस एक नक़्श-ए-पा। मशहूर शेर।",
+   "ur": "یا رب، تمنا کا دوسرا قدم رکھنے کو جگہ کہاں؟ میں نے تو دشتِ امکاں (ممکنات کا صحرا) کو ایک ہی نقشِ پا (قدم کا نشان) پایا۔ آرزو کا پہلا ہی قدم ساری ممکن ہستی کو ڈھانپ لیتا ہے؛ دوسرے قدم کی گنجائش نہیں — تمنا کے آگے سارا امکان بس ایک نقشِ پا۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "tamanna",
+      "desire, longing"
+     ],
+     [
+      "dasht-e-imkan",
+      "the desert of possibility/contingency"
+     ],
+     [
+      "naqsh-e-pa",
+      "a footprint"
+     ]
+    ],
+    "hi": [
+     [
+      "तमन्ना",
+      "आरज़ू, चाह"
+     ],
+     [
+      "दश्त-ए-इम्काँ",
+      "इम्कान (मुमकिनात) का सहरा"
+     ],
+     [
+      "नक़्श-ए-पा",
+      "क़दम का निशान"
+     ]
+    ],
+    "ur": [
+     [
+      "تمنا",
+      "آرزو، چاہ"
+     ],
+     [
+      "دشتِ امکاں",
+      "امکان کا صحرا"
+     ],
+     [
+      "نقشِ پا",
+      "قدم کا نشان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I have no capacity left for shame — how long this envy of being put to the test? I found that a single helplessness had made you known to the whole world. Too spent for further humiliation, he is weary of envying others' trials; he sees that sheer friendlessness is itself what made one known to all.",
+   "hi": "अब ख़जलत (शर्मिंदगी) सहने का दिमाग़ नहीं — इम्तिहान का रश्क कब तक? मैंने पाया कि एक बेकसी (बेबसी) ही तुझे आलम-आश्ना (ज़माने में मशहूर) कर गई। और शर्मिंदगी की सकत नहीं; दूसरों की आज़माइश पर रश्क कब तलक — देखा कि महज़ बेकसी ने ही सारे आलम में पहचान दिला दी।",
+   "ur": "اب خجلت (شرمندگی) سہنے کا دماغ نہیں — امتحان کا رشک کب تک؟ میں نے پایا کہ ایک بے کسی (بے بسی) ہی تجھے عالم آشنا (زمانے میں مشہور) کر گئی۔ اور شرمندگی کی سکت نہیں؛ دوسروں کی آزمائش پر رشک کب تلک — دیکھا کہ محض بے کسی نے ہی سارے عالم میں پہچان دلا دی۔",
+   "words": {
+    "en": [
+     [
+      "be-dimagh-e-khajlat",
+      "without capacity for shame"
+     ],
+     [
+      "rashk-e-imtihan",
+      "envy of (undergoing) a test"
+     ],
+     [
+      "alam-ashna",
+      "known to the world"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-दिमाग़-ए-ख़जलत",
+      "शर्म सहने की ताब न होना"
+     ],
+     [
+      "रश्क-ए-इम्तिहाँ",
+      "इम्तिहान का रश्क"
+     ],
+     [
+      "आलम-आश्ना",
+      "ज़माने में जाना-पहचाना"
+     ]
+    ],
+    "ur": [
+     [
+      "بے دماغِ خجلت",
+      "شرم سہنے کی تاب نہ ہونا"
+     ],
+     [
+      "رشکِ امتحاں",
+      "امتحان کا رشک"
+     ],
+     [
+      "عالم آشنا",
+      "زمانے میں جانا پہچانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The dust-play of hope is the workshop of childhood; I found despair, smiling-lipped, set free toward both worlds. Hope's games are childish, like children playing in the dust; despair, by contrast, stands smiling and liberated from both this world and the next.",
+   "hi": "उम्मीद की ख़ाक-बाज़ी (मिट्टी का खेल) बचपन का कारख़ाना है; मैंने यास (मायूसी) को दोनों जहान से लब-ब-ख़ंदा (मुस्कुराते होंठ) वा (आज़ाद) पाया। उम्मीद के खेल बच्चों के मिट्टी-खेल जैसे; जबकि मायूसी मुस्कुराती हुई दोनों आलम से बे-नियाज़ और आज़ाद है।",
+   "ur": "امید کی خاک بازی (مٹی کا کھیل) بچپن کا کارخانہ ہے؛ میں نے یاس (مایوسی) کو دونوں جہان سے لب بہ خندہ (مسکراتے ہونٹ) وا (آزاد) پایا۔ امید کے کھیل بچوں کے مٹی کھیل جیسے؛ جبکہ مایوسی مسکراتی ہوئی دونوں عالم سے بے نیاز اور آزاد ہے۔",
+   "words": {
+    "en": [
+     [
+      "khak-bazi",
+      "playing with dust"
+     ],
+     [
+      "karkhana-e-tifli",
+      "the workshop of childhood"
+     ],
+     [
+      "yas",
+      "despair"
+     ],
+     [
+      "lab-ba-khanda",
+      "smiling-lipped"
+     ],
+     [
+      "do-alam",
+      "the two worlds"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ाक-बाज़ी",
+      "मिट्टी से खेलना"
+     ],
+     [
+      "कार-ख़ाना-ए-तिफ़्ली",
+      "बचपन का कारख़ाना"
+     ],
+     [
+      "यास",
+      "मायूसी"
+     ],
+     [
+      "लब-ब-ख़ंदा",
+      "मुस्कुराते होंठ"
+     ],
+     [
+      "दो-आलम",
+      "दोनों जहान"
+     ]
+    ],
+    "ur": [
+     [
+      "خاک بازی",
+      "مٹی سے کھیلنا"
+     ],
+     [
+      "کارخانۂ طفلی",
+      "بچپن کا کارخانہ"
+     ],
+     [
+      "یاس",
+      "مایوسی"
+     ],
+     [
+      "لب بہ خندہ",
+      "مسکراتے ہونٹ"
+     ],
+     [
+      "دو عالم",
+      "دونوں جہان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why should Ghalib's madness not demand its solace back? I found the one slain by neglect to be a rightful claimant of blood-money. His frenzy has every right to claim the peace owed it: the lover killed by the beloved's indifference is, after all, entitled to compensation.",
+   "hi": "ग़ालिब की वहशत (जुनून) अपनी तस्कीन (सुकून) की बाज़-ख़्वाह (वापसी माँगने वाली) क्यों न हो? मैंने कुश्ता-ए-तग़ाफ़ुल (बे-रुख़ी के मारे) को ख़स्म-ए-ख़ूँ-बहा (ख़ून-बहा का हक़दार) पाया। जुनून को अपना सुकून माँगने का हक़ है; बे-रुख़ी से क़त्ल हुआ आशिक़ ख़ून-बहा का हक़दार है।",
+   "ur": "غالب کی وحشت (جنون) اپنی تسکین (سکون) کی باز خواہ (واپسی مانگنے والی) کیوں نہ ہو؟ میں نے کشتۂ تغافل (بے رخی کے مارے) کو خصمِ خوں بہا (خون بہا کا حق دار) پایا۔ جنون کو اپنا سکون مانگنے کا حق ہے؛ بے رخی سے قتل ہوا عاشق خون بہا کا حق دار ہے۔",
+   "words": {
+    "en": [
+     [
+      "baz-khwah",
+      "one who demands back"
+     ],
+     [
+      "taskin",
+      "solace, peace"
+     ],
+     [
+      "kushta-e-taghaful",
+      "one slain by neglect"
+     ],
+     [
+      "khasm-e-khun-baha",
+      "a claimant of blood-money"
+     ]
+    ],
+    "hi": [
+     [
+      "बाज-ख़्वाह",
+      "वापसी माँगने वाला"
+     ],
+     [
+      "तस्कीन",
+      "सुकून, तसल्ली"
+     ],
+     [
+      "कुश्ता-ए-तग़ाफ़ुल",
+      "बे-रुख़ी का मारा"
+     ],
+     [
+      "ख़स्म-ए-ख़ूँ-बहा",
+      "ख़ून-बहा का हक़दार"
+     ]
+    ],
+    "ur": [
+     [
+      "باز خواہ",
+      "واپسی مانگنے والا"
+     ],
+     [
+      "تسکین",
+      "سکون، تسلی"
+     ],
+     [
+      "کشتۂ تغافل",
+      "بے رخی کا مارا"
+     ],
+     [
+      "خصمِ خوں بہا",
+      "خون بہا کا حق دار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the preoccupation of lament I am, as it were, one coiled link from head to foot; limb by limb, like a chain, I found myself of one heart in sounding out. So wholly given over to lamenting that he has become a single loop head to toe; every limb, like the links of a chain, united in one resonant cry.",
+   "hi": "नाले की फ़िक्र में गोया मैं सर से पाँव तक एक हल्क़ा (कड़ी) हूँ; उज़्व-उज़्व (हर अंग) ज़ंजीर की तरह, और सब एक-दिल होकर यक-सदा (एक ही आवाज़) पाया। फ़रियाद में इतना डूबा कि सरापा एक कड़ी बन गया; हर अंग ज़ंजीर की कड़ियों-सा, सब मिलकर एक ही गूँजती सदा।",
+   "ur": "نالے کی فکر میں گویا میں سر سے پاؤں تک ایک حلقہ (کڑی) ہوں؛ عضو عضو (ہر عضو) زنجیر کی طرح، اور سب ایک دل ہو کر یک صدا (ایک ہی آواز) پایا۔ فریاد میں اتنا ڈوبا کہ سراپا ایک کڑی بن گیا؛ ہر عضو زنجیر کی کڑیوں سا، سب مل کر ایک ہی گونجتی صدا۔",
+   "words": {
+    "en": [
+     [
+      "fikr-e-nala",
+      "preoccupation with lament"
+     ],
+     [
+      "halqa",
+      "a ring, a link"
+     ],
+     [
+      "uzv",
+      "a limb"
+     ],
+     [
+      "zanjir",
+      "a chain"
+     ],
+     [
+      "yak-dil-e-sada",
+      "of one heart in sound"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़िक्र-ए-नाला",
+      "फ़रियाद की धुन"
+     ],
+     [
+      "हल्क़ा",
+      "कड़ी, घेरा"
+     ],
+     [
+      "उज़्व",
+      "अंग"
+     ],
+     [
+      "ज़ंजीर",
+      "श्रृंखला"
+     ],
+     [
+      "यक-दिल-ए-सदा",
+      "आवाज़ में एक-दिल"
+     ]
+    ],
+    "ur": [
+     [
+      "فکرِ نالہ",
+      "فریاد کی دھن"
+     ],
+     [
+      "حلقہ",
+      "کڑی، گھیرا"
+     ],
+     [
+      "عضو",
+      "عضو، اعضا"
+     ],
+     [
+      "زنجیر",
+      "زنجیر"
+     ],
+     [
+      "یک دلِ صدا",
+      "آواز میں یک دل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "By night the thought of her, in dream, was a feast for the eye; by dawn I found the 'wave of roses' to be only the imprint of the reed-mat. At night her dream-image delighted his sight; morning revealed the roses as nothing but the pattern of the coarse mat pressed into his skin — the dream's beauty undone by waking.",
+   "hi": "रात ख़्वाब में उसका ख़याल नज़ारा-परवर (आँख को सेराब करने वाला) था; सुबह मौजा-ए-गुल (फूलों की लहर) को महज़ नक़्श-ए-बोरिया (चटाई के निशान) पाया। रात को उसका ख़्वाबी अक्स आँखों को भाता रहा; सुबह ‘गुलों की लहर’ दरअसल बदन पर पड़े चटाई के निशान निकले — ख़्वाब का हुस्न जागते ही टूट गया।",
+   "ur": "رات خواب میں اس کا خیال نظارہ پرور (آنکھ کو سیراب کرنے والا) تھا؛ صبح موجۂ گل (پھولوں کی لہر) کو محض نقشِ بوریا (چٹائی کے نشان) پایا۔ رات کو اس کا خوابی عکس آنکھوں کو بھاتا رہا؛ صبح ‘گلوں کی لہر’ دراصل بدن پر پڑے چٹائی کے نشان نکلے — خواب کا حسن جاگتے ہی ٹوٹ گیا۔",
+   "words": {
+    "en": [
+     [
+      "nazara-parvar",
+      "nourishing to the gaze"
+     ],
+     [
+      "mauja-e-gul",
+      "a wave of roses"
+     ],
+     [
+      "naqsh-e-boriya",
+      "the imprint of a reed-mat"
+     ]
+    ],
+    "hi": [
+     [
+      "नज़ारा-परवर",
+      "आँख को सेराब करने वाला"
+     ],
+     [
+      "मौजा-ए-गुल",
+      "फूलों की लहर"
+     ],
+     [
+      "नक़्श-ए-बोरिया",
+      "चटाई का निशान"
+     ]
+    ],
+    "ur": [
+     [
+      "نظارہ پرور",
+      "آنکھ کو سیراب کرنے والا"
+     ],
+     [
+      "موجۂ گل",
+      "پھولوں کی لہر"
+     ],
+     [
+      "نقشِ بوریا",
+      "چٹائی کا نشان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "However much the liver turns to blood, it is a strewing of roses in the lane; I found the wound of the killer's sword a wondrous opener of the heart. The more his liver bleeds, the more it is like scattering roses on her street, and the beloved's sword-stroke proves a strange, heart-expanding delight.",
+   "hi": "जितना भी जिगर ख़ून हो, वो (गोया) कूचे में गुल बिछाना है; क़ातिल की तेग़ के ज़ख़्म को एक तुर्फ़ा (अनोखा) दिल-कुशा (दिल खोल देने वाला) पाया। जितना जिगर लहू हो, उतना मानो उसकी गली में फूल बिखेरना; महबूब की तलवार का घाव एक अजीब, दिल खोल देने वाली ख़ुशी निकला।",
+   "ur": "جتنا بھی جگر خون ہو، وہ (گویا) کوچے میں گل بچھانا ہے؛ قاتل کی تیغ کے زخم کو ایک طرفہ (انوکھا) دل کشا (دل کھول دینے والا) پایا۔ جتنا جگر لہو ہو، اتنا مانو اس کی گلی میں پھول بکھیرنا؛ محبوب کی تلوار کا گھاؤ ایک عجیب، دل کھول دینے والی خوشی نکلا۔",
+   "words": {
+    "en": [
+     [
+      "kucha-dadan-e-gul",
+      "strewing roses in the lane"
+     ],
+     [
+      "turfa",
+      "wondrous, strange"
+     ],
+     [
+      "dil-kusha",
+      "heart-opening, delightful"
+     ]
+    ],
+    "hi": [
+     [
+      "कूचा दादन-ए-गुल",
+      "गली में फूल बिछाना"
+     ],
+     [
+      "तुर्फ़ा",
+      "अनोखा, अजीब"
+     ],
+     [
+      "दिल-कुशा",
+      "दिल खोल देने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "کوچہ دادنِ گل",
+      "گلی میں پھول بچھانا"
+     ],
+     [
+      "طرفہ",
+      "انوکھا، عجیب"
+     ],
+     [
+      "دل کشا",
+      "دل کھول دینے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A house keeps its standing by the name of its owner; just so, from me your lane received the very imprint of its meaning. As a dwelling is known and dignified by its master, it was through the devoted lover that her street acquired its significance and fame.",
+   "hi": "मकीं (रहने वाले) की पा-दारी (इज़्ज़त/क़याम) साहिब-ए-ख़ाना (घर के मालिक) के नाम से है; वैसे ही तेरे कूचे ने मुझ से नक़्श-ए-मुद्दआ (मक़सद/मा'नी की छाप) पाया। घर अपने मालिक के नाम से पहचाना जाता है; इसी तरह तेरी गली को मा'नी और शोहरत मुझ (आशिक़) से मिली।",
+   "ur": "مکیں (رہنے والے) کی پا داری (عزت/قیام) صاحبِ خانہ (گھر کے مالک) کے نام سے ہے؛ ویسے ہی تیرے کوچے نے مجھ سے نقشِ مدعا (مقصد/معنی کی چھاپ) پایا۔ گھر اپنے مالک کے نام سے پہچانا جاتا ہے؛ اسی طرح تیری گلی کو معنی اور شہرت مجھ (عاشق) سے ملی۔",
+   "words": {
+    "en": [
+     [
+      "makin",
+      "the dweller"
+     ],
+     [
+      "pa-dari",
+      "standing, permanence"
+     ],
+     [
+      "sahib-e-khana",
+      "the house-owner"
+     ],
+     [
+      "naqsh-e-mudda'a",
+      "the imprint of purpose/meaning"
+     ]
+    ],
+    "hi": [
+     [
+      "मकीं",
+      "रहने वाला"
+     ],
+     [
+      "पा-दारी",
+      "क़याम, इज़्ज़त"
+     ],
+     [
+      "साहिब-ए-ख़ाना",
+      "घर का मालिक"
+     ],
+     [
+      "नक़्श-ए-मुद्दआ",
+      "मक़सद की छाप"
+     ]
+    ],
+    "ur": [
+     [
+      "مکیں",
+      "رہنے والا"
+     ],
+     [
+      "پا داری",
+      "قیام، عزت"
+     ],
+     [
+      "صاحبِ خانہ",
+      "گھر کا مالک"
+     ],
+     [
+      "نقشِ مدعا",
+      "مقصد کی چھاپ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Neither one who begged for cruelty, Asad, nor one driven to madness by tyranny; however much I sought you, I found you only a tester of love. Asad neither solicited the beloved's cruelty nor let her tyranny tip him into frenzy; the more one looked for him, the more he proved to be simply one who puts affection to the test. The closing verse.",
+   "hi": "न तो असद जफ़ा-साइल (सितम माँगने वाला) था, न सितम से जुनूँ-माइल (पागलपन की ओर झुका); तुझे जितना ढूँढा, उतना ही उल्फ़त-आज़मा (मोहब्बत परखने वाला) पाया। असद ने न सितम की भीख माँगी, न ज़ुल्म से दीवाना हुआ; जितना खोजा, उतना ही वो मोहब्बत को आज़माने वाला निकला। मक़ता।",
+   "ur": "نہ تو اسد جفا سائل (ستم مانگنے والا) تھا، نہ ستم سے جنوں مائل (پاگل پن کی اور جھکا)؛ تجھے جتنا ڈھونڈا، اتنا ہی الفت آزما (محبت پرکھنے والا) پایا۔ اسد نے نہ ستم کی بھیک مانگی، نہ ظلم سے دیوانہ ہوا؛ جتنا کھوجا، اتنا ہی وہ محبت کو آزمانے والا نکلا۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "jafa-sail",
+      "one who begs for cruelty"
+     ],
+     [
+      "junun-mail",
+      "inclined to madness"
+     ],
+     [
+      "ulfat-azma",
+      "a tester of affection"
+     ]
+    ],
+    "hi": [
+     [
+      "जफ़ा-साइल",
+      "सितम माँगने वाला"
+     ],
+     [
+      "जुनूँ-माइल",
+      "पागलपन की ओर झुका"
+     ],
+     [
+      "उल्फ़त-आज़मा",
+      "मोहब्बत परखने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "جفا سائل",
+      "ستم مانگنے والا"
+     ],
+     [
+      "جنوں مائل",
+      "پاگل پن کی اور جھکا"
+     ],
+     [
+      "الفت آزما",
+      "محبت پرکھنے والا"
+     ]
+    ]
+   }
+  }
+ ],
  "120": [
   {
    "en": "Where now is that fierce separation and that union; where are those nights and days, those months and years? He looks back on the vivid extremes of young love, all of it now dimmed and gone. A famous opening.",
