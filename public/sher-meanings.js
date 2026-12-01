@@ -3376,6 +3376,706 @@ export const MEANINGS = {
    }
   }
  ],
+ "122": [
+  {
+   "en": "Once again a certain restlessness has seized the heart; the breast goes seeking a deep, mortal wound. The old longing has returned, and his chest craves a fresh, killing wound. The opening verse.",
+   "hi": "फिर कुछ दिल को एक बेक़रारी-सी है; सीना एक गहरे, कारी ज़ख़्म का जूया (तलबगार) है। पुरानी तड़प लौट आई, और सीना एक नए, जानलेवा ज़ख़्म को ढूँढ रहा है। मतला।",
+   "ur": "پھر کچھ دل کو ایک بے قراری سی ہے؛ سینہ ایک گہرے، کاری زخم کا جویا (طلب گار) ہے۔ پرانی تڑپ لوٹ آئی، اور سینہ ایک نئے، جان لیوا زخم کو ڈھونڈ رہا ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "be-qarari",
+      "restlessness"
+     ],
+     [
+      "juya",
+      "seeker, in search of"
+     ],
+     [
+      "zakhm-e-kari",
+      "a deep, mortal wound"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-क़रारी",
+      "बेचैनी"
+     ],
+     [
+      "जूया",
+      "तलाश में, तलबगार"
+     ],
+     [
+      "ज़ख़्म-ए-कारी",
+      "गहरा, जानलेवा घाव"
+     ]
+    ],
+    "ur": [
+     [
+      "بے قراری",
+      "بے چینی"
+     ],
+     [
+      "جویا",
+      "تلاش میں، طلب گار"
+     ],
+     [
+      "زخمِ کاری",
+      "گہرا، جان لیوا زخم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the fingernail has begun to dig at the liver — it is the arrival of the tulip-planting season. His nails claw his liver afresh, and the red wounds bloom like tulips: the spring of self-wounding is back.",
+   "hi": "फिर नाख़ुन जिगर खोदने लगा है — ये लाला-कारी (लाला उगाने) के मौसम की आमद है। नाख़ुन फिर जिगर नोचते हैं, और सुर्ख़ ज़ख़्म लाले की तरह खिलते हैं: ख़ुद-ज़नी की बहार लौट आई।",
+   "ur": "پھر ناخن جگر کھودنے لگا ہے — یہ لالہ کاری (لالہ اگانے) کے موسم کی آمد ہے۔ ناخن پھر جگر نوچتے ہیں، اور سرخ زخم لالے کی طرح کھلتے ہیں: خود زنی کی بہار لوٹ آئی۔",
+   "words": {
+    "en": [
+     [
+      "jigar",
+      "the liver"
+     ],
+     [
+      "nakhun",
+      "the fingernail"
+     ],
+     [
+      "amad",
+      "arrival, coming"
+     ],
+     [
+      "fasl-e-lala-kari",
+      "the season of tulip-planting"
+     ]
+    ],
+    "hi": [
+     [
+      "जिगर",
+      "कलेजा"
+     ],
+     [
+      "नाख़ुन",
+      "नाख़ून"
+     ],
+     [
+      "आमद",
+      "आगमन"
+     ],
+     [
+      "फ़स्ल-ए-लाला-कारी",
+      "लाला उगाने का मौसम"
+     ]
+    ],
+    "ur": [
+     [
+      "جگر",
+      "جگر"
+     ],
+     [
+      "ناخن",
+      "ناخن"
+     ],
+     [
+      "آمد",
+      "آمد، آنا"
+     ],
+     [
+      "فصلِ لالہ کاری",
+      "لالہ اگانے کا موسم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The qibla toward which my humble, supplicating gaze aims is, once more, that same curtained camel-litter. His worshipful eye again turns to the beloved's veiled howdah as the holy direction of its devotion.",
+   "hi": "निगाह-ए-नियाज़ (आजिज़ी भरी निगाह) के मक़सद का क़िबला फिर वही पर्दा-ए-अमारी (ऊँट की पर्देदार पालकी) है। उसकी इबादत-भरी निगाह फिर महबूब की पर्देदार अमारी को अपना क़िबला बना लेती है।",
+   "ur": "نگاہِ نیاز (عاجزی بھری نگاہ) کے مقصد کا قبلہ پھر وہی پردۂ عماری (اونٹ کی پردے دار پالکی) ہے۔ اس کی عبادت بھری نگاہ پھر محبوب کی پردے دار عماری کو اپنا قبلہ بنا لیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "qibla",
+      "the direction of worship, the focal point"
+     ],
+     [
+      "nigah-e-niyaz",
+      "the gaze of humble devotion"
+     ],
+     [
+      "parda-e-amari",
+      "the curtain of the camel-litter (howdah)"
+     ]
+    ],
+    "hi": [
+     [
+      "क़िबला",
+      "इबादत की दिशा, केंद्र"
+     ],
+     [
+      "निगाह-ए-नियाज़",
+      "आजिज़ी भरी निगाह"
+     ],
+     [
+      "पर्दा-ए-अमारी",
+      "अमारी (पालकी) का पर्दा"
+     ]
+    ],
+    "ur": [
+     [
+      "قبلہ",
+      "عبادت کی سمت، مرکز"
+     ],
+     [
+      "نگاہِ نیاز",
+      "عاجزی بھری نگاہ"
+     ],
+     [
+      "پردۂ عماری",
+      "عماری (پالکی) کا پردہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The eye is the broker of the merchandise of disgrace; the heart is the buyer of the relish of abasement. His eye peddles scandal, and his heart willingly purchases the very pleasure of being abased.",
+   "hi": "चश्म (आँख) रुस्वाई के माल की दल्लाल है; दिल ख़्वारी (ज़िल्लत) के ज़ौक़ का ख़रीदार है। आँख बदनामी का सौदा कराती है, और दिल ज़िल्लत के मज़े को ख़रीद लेता है।",
+   "ur": "چشم (آنکھ) رسوائی کے مال کی دلال ہے؛ دل خواری (ذلت) کے ذوق کا خریدار ہے۔ آنکھ بدنامی کا سودا کراتی ہے، اور دل ذلت کے مزے کو خرید لیتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "dallal",
+      "a broker"
+     ],
+     [
+      "jins-e-rusvai",
+      "the merchandise of disgrace"
+     ],
+     [
+      "zauq-e-khwari",
+      "the relish of abasement"
+     ]
+    ],
+    "hi": [
+     [
+      "दल्लाल",
+      "दलाल, बिचौलिया"
+     ],
+     [
+      "जिंस-ए-रुस्वाई",
+      "रुस्वाई का माल"
+     ],
+     [
+      "ज़ौक़-ए-ख़्वारी",
+      "ज़िल्लत का चाव"
+     ]
+    ],
+    "ur": [
+     [
+      "دلال",
+      "دلال، بیچ والا"
+     ],
+     [
+      "جنسِ رسوائی",
+      "رسوائی کا مال"
+     ],
+     [
+      "ذوقِ خواری",
+      "ذلت کا چاؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The same hundred-hued ceaseless lamenting, the same hundredfold shedding of tears. All the old, many-coloured wailing and endless weeping have come flooding back.",
+   "hi": "वही सद-रंग (सौ रंग की) नाला-फ़रसाई (लगातार फ़रियाद), वही सद-गोना (सौ गुना) अश्क-बारी (आँसू बहाना)। पुरानी रंग-बिरंगी फ़रियाद और बे-इंतिहा रुलाई लौट आई।",
+   "ur": "وہی صد رنگ (سو رنگ کی) نالہ فرسائی (مسلسل فریاد)، وہی صد گونہ (سو گنا) اشک باری (آنسو بہانا)۔ پرانی رنگ برنگی فریاد اور بے انتہا رلائی لوٹ آئی۔",
+   "words": {
+    "en": [
+     [
+      "sad-rang",
+      "hundred-coloured"
+     ],
+     [
+      "nala-farsai",
+      "ceaseless lamenting"
+     ],
+     [
+      "sad-gona",
+      "hundredfold"
+     ],
+     [
+      "ashk-bari",
+      "shedding of tears"
+     ]
+    ],
+    "hi": [
+     [
+      "सद-रंग",
+      "सौ रंग वाला"
+     ],
+     [
+      "नाला-फ़रसाई",
+      "लगातार फ़रियाद"
+     ],
+     [
+      "सद-गोना",
+      "सौ गुना"
+     ],
+     [
+      "अश्क-बारी",
+      "आँसू बहाना"
+     ]
+    ],
+    "ur": [
+     [
+      "صد رنگ",
+      "سو رنگ والا"
+     ],
+     [
+      "نالہ فرسائی",
+      "مسلسل فریاد"
+     ],
+     [
+      "صد گونہ",
+      "سو گنا"
+     ],
+     [
+      "اشک باری",
+      "آنسو بہانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Longing once more for her coquettish gait, the heart has become a whole Doomsday-land of restlessness. Desire for her graceful walk turns his heart into an entire plain churning with resurrection-day turmoil.",
+   "hi": "ख़िराम-ए-नाज़ (नाज़ भरी चाल) की हवा (चाहत) से दिल फिर महशरिस्तान-ए-बेक़रारी (बेक़रारी का हश्र-मैदान) बन गया है। उसकी नज़ाकत-भरी चाल की चाहत में दिल पूरा क़यामत-सा बेक़रार मैदान बन जाता है।",
+   "ur": "خرامِ ناز (ناز بھری چال) کی ہوا (چاہت) سے دل پھر محشرستانِ بے قراری (بے قراری کا حشر میدان) بن گیا ہے۔ اس کی نزاکت بھری چال کی چاہت میں دل پورا قیامت سا بے قرار میدان بن جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "hava",
+      "desire, craving"
+     ],
+     [
+      "khiram-e-naz",
+      "coquettish gait"
+     ],
+     [
+      "mahsharistan",
+      "a field of Doomsday tumult"
+     ]
+    ],
+    "hi": [
+     [
+      "हवा",
+      "चाहत, लालसा"
+     ],
+     [
+      "ख़िराम-ए-नाज़",
+      "नाज़ भरी चाल"
+     ],
+     [
+      "महशरिस्तान",
+      "हश्र/क़यामत का मैदान"
+     ]
+    ],
+    "ur": [
+     [
+      "ہوا",
+      "چاہت، للک"
+     ],
+     [
+      "خرامِ ناز",
+      "ناز بھری چال"
+     ],
+     [
+      "محشرستان",
+      "حشر/قیامت کا میدان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Her splendour is once again flaunting its coquetry; every day is a marketplace of laying down one's life. Her beauty displays itself anew, and daily the lovers gather, as in a bazaar, to sacrifice their lives.",
+   "hi": "जल्वा फिर अर्ज़-ए-नाज़ (नाज़ की नुमाइश) करता है; हर रोज़ जाँ-सिपारी (जान वारने) का बाज़ार गर्म है। उसका हुस्न फिर इठलाता है, और रोज़ आशिक़ बाज़ार की तरह जान देने जमा होते हैं।",
+   "ur": "جلوہ پھر عرضِ ناز (ناز کی نمائش) کرتا ہے؛ ہر روز جاں سپاری (جان وارنے) کا بازار گرم ہے۔ اس کا حسن پھر اٹھلاتا ہے، اور روز عاشق بازار کی طرح جان دینے جمع ہوتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jalwa",
+      "splendour, display"
+     ],
+     [
+      "arz-e-naz",
+      "the presenting of coquetry"
+     ],
+     [
+      "bazar-e-jaan-sipari",
+      "a market of life-sacrifice"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा",
+      "तजल्ली, नुमाइश"
+     ],
+     [
+      "अर्ज़-ए-नाज़",
+      "नाज़ की पेशकश"
+     ],
+     [
+      "बाज़ार-ए-जाँ-सिपारी",
+      "जान वारने का बाज़ार"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوہ",
+      "تجلی، نمائش"
+     ],
+     [
+      "عرضِ ناز",
+      "ناز کی پیشکش"
+     ],
+     [
+      "بازارِ جاں سپاری",
+      "جان وارنے کا بازار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again I am dying for that same faithless one; again that same old life is mine. He has fallen once more for the unfaithful beloved, and the whole familiar cycle of his life resumes.",
+   "hi": "फिर उसी बेवफ़ा पर मरते हैं; फिर वही (पुरानी) ज़िंदगी हमारी है। वो फिर उसी बेवफ़ा महबूब पर मर मिटे, और वही जाना-पहचाना ज़िंदगी का चक्र दोबारा शुरू।",
+   "ur": "پھر اسی بے وفا پر مرتے ہیں؛ پھر وہی (پرانی) زندگی ہماری ہے۔ وہ پھر اسی بے وفا محبوب پر مر مٹے، اور وہی جانا پہچانا زندگی کا چکر دوبارہ شروع۔",
+   "words": {
+    "en": [
+     [
+      "bevafa",
+      "faithless one"
+     ],
+     [
+      "zindagi",
+      "life"
+     ]
+    ],
+    "hi": [
+     [
+      "बेवफ़ा",
+      "बेवफ़ा, निष्ठाहीन"
+     ],
+     [
+      "ज़िंदगी",
+      "जीवन"
+     ]
+    ],
+    "ur": [
+     [
+      "بے وفا",
+      "بے وفا"
+     ],
+     [
+      "زندگی",
+      "زندگی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the door of the court of coquetry has opened; the market of criminal justice is doing brisk business. The beloved's court of coquetry is in session once more, busily trying — and condemning — her lovers.",
+   "hi": "फिर दर-ए-अदालत-ए-नाज़ (नाज़ की अदालत का दरवाज़ा) खुला है; फ़ौजदारी (जुर्म की अदालत) का बाज़ार गर्म है। महबूब की नाज़-अदालत फिर लगी है, आशिक़ों पर मुक़दमे और सज़ाएँ ज़ोरों पर।",
+   "ur": "پھر درِ عدالتِ ناز (ناز کی عدالت کا دروازہ) کھلا ہے؛ فوجداری (جرم کی عدالت) کا بازار گرم ہے۔ محبوب کی ناز عدالت پھر لگی ہے، عاشقوں پر مقدمے اور سزائیں زوروں پر۔",
+   "words": {
+    "en": [
+     [
+      "dar-e-adalat-e-naz",
+      "the door of the court of coquetry"
+     ],
+     [
+      "garm-bazar",
+      "a brisk/busy market"
+     ],
+     [
+      "faujdari",
+      "criminal court/jurisdiction"
+     ]
+    ],
+    "hi": [
+     [
+      "दर-ए-अदालत-ए-नाज़",
+      "नाज़ की अदालत का दर"
+     ],
+     [
+      "गर्म-बाज़ार",
+      "गर्म, चलता बाज़ार"
+     ],
+     [
+      "फ़ौजदारी",
+      "फ़ौजदारी (जुर्म की) अदालत"
+     ]
+    ],
+    "ur": [
+     [
+      "درِ عدالتِ ناز",
+      "ناز کی عدالت کا در"
+     ],
+     [
+      "گرم بازار",
+      "گرم، چلتا بازار"
+     ],
+     [
+      "فوجداری",
+      "فوجداری (جرم کی) عدالت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Misrule is spreading across the world — once again the tresses hold the registrar's office. A pun on 'andher' (darkness and lawlessness): the dark curls are back in administrative power, so injustice reigns.",
+   "hi": "जहान में अंधेर (अंधेरा/बेइंसाफ़ी) हो रहा है; ज़ुल्फ़ की फिर सिरिश्ता-दारी (दफ़्तरी ओहदा) है। ‘अंधेर’ पर मा'नी-ख़ेज़ी (अंधेरा और ज़ुल्म): स्याह ज़ुल्फ़ें फिर हुकूमत में हैं, सो बेइंसाफ़ी का राज।",
+   "ur": "جہان میں اندھیر (اندھیرا/بے انصافی) ہو رہا ہے؛ زلف کی پھر سرشتہ داری (دفتری عہدہ) ہے۔ ‘اندھیر’ پر معنی خیزی (اندھیرا اور ظلم): سیاہ زلفیں پھر حکومت میں ہیں، سو بے انصافی کا راج۔",
+   "words": {
+    "en": [
+     [
+      "andher",
+      "darkness; also misrule, injustice"
+     ],
+     [
+      "zulf",
+      "the tresses, locks"
+     ],
+     [
+      "sirishta-dari",
+      "the office of record-keeping/administration"
+     ]
+    ],
+    "hi": [
+     [
+      "अंधेर",
+      "अंधेरा; बेइंसाफ़ी, ज़ुल्म भी"
+     ],
+     [
+      "ज़ुल्फ़",
+      "केश, लट"
+     ],
+     [
+      "सिरिश्ता-दारी",
+      "दफ़्तरी/रिकॉर्ड का ओहदा"
+     ]
+    ],
+    "ur": [
+     [
+      "اندھیر",
+      "اندھیرا؛ بے انصافی، ظلم بھی"
+     ],
+     [
+      "زلف",
+      "زلف، لٹ"
+     ],
+     [
+      "سرشتہ داری",
+      "دفتری/ریکارڈ کا عہدہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the fragment of my liver has filed its plea — one cry, all sighing and wailing. A piece torn from his liver once more lodges its petition, and it is nothing but lament.",
+   "hi": "फिर पारा-ए-जिगर (जिगर के टुकड़े) ने सवाल (फ़रियाद) पेश किया — एक फ़रियाद और आह-ओ-ज़ारी है। जिगर का कटा टुकड़ा फिर अर्ज़ी देता है, और वो महज़ रोना-कराहना है।",
+   "ur": "پھر پارۂ جگر (جگر کے ٹکڑے) نے سوال (فریاد) پیش کیا — ایک فریاد اور آہ و زاری ہے۔ جگر کا کٹا ٹکڑا پھر عرضی دیتا ہے، اور وہ محض رونا کراہنا ہے۔",
+   "words": {
+    "en": [
+     [
+      "para-e-jigar",
+      "a fragment of the liver"
+     ],
+     [
+      "saval",
+      "a plea, a petition"
+     ],
+     [
+      "aah-o-zari",
+      "sighing and wailing"
+     ]
+    ],
+    "hi": [
+     [
+      "पारा-ए-जिगर",
+      "जिगर का टुकड़ा"
+     ],
+     [
+      "सवाल",
+      "फ़रियाद, अर्ज़ी"
+     ],
+     [
+      "आह-ओ-ज़ारी",
+      "आहें और रोना"
+     ]
+    ],
+    "ur": [
+     [
+      "پارۂ جگر",
+      "جگر کا ٹکڑا"
+     ],
+     [
+      "سوال",
+      "فریاد، عرضی"
+     ],
+     [
+      "آہ و زاری",
+      "آہیں اور رونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again witnesses to love have been demanded; the order to shed tears as evidence has been issued. In love's court, proof is required once more, so a decree goes out for tears to flow as testimony.",
+   "hi": "फिर गवाह-ए-इश्क़ (इश्क़ के गवाह) तलब हुए हैं; अश्क-बारी (आँसू बहाने) का हुक्म जारी है। इश्क़ की अदालत में फिर सबूत माँगा गया, सो गवाही के तौर पर आँसू बहाने का हुक्म।",
+   "ur": "پھر گواہِ عشق (عشق کے گواہ) طلب ہوئے ہیں؛ اشک باری (آنسو بہانے) کا حکم جاری ہے۔ عشق کی عدالت میں پھر ثبوت مانگا گیا، سو گواہی کے طور پر آنسو بہانے کا حکم۔",
+   "words": {
+    "en": [
+     [
+      "gavah-e-ishq",
+      "witnesses of love"
+     ],
+     [
+      "talab",
+      "demanded, summoned"
+     ],
+     [
+      "hukm-jari",
+      "an order issued"
+     ]
+    ],
+    "hi": [
+     [
+      "गवाह-ए-इश्क़",
+      "इश्क़ के गवाह"
+     ],
+     [
+      "तलब",
+      "माँगा गया, बुलाया गया"
+     ],
+     [
+      "हुक्म-जारी",
+      "हुक्म जारी होना"
+     ]
+    ],
+    "ur": [
+     [
+      "گواہِ عشق",
+      "عشق کے گواہ"
+     ],
+     [
+      "طلب",
+      "مانگا گیا، بلایا گیا"
+     ],
+     [
+      "حکم جاری",
+      "حکم جاری ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The lawsuit that stood between the heart and the eyelashes — today its hearing comes up once again. The old case of the heart against the beloved's piercing eyelashes is back before the court for proceedings.",
+   "hi": "दिल और मिज़्गाँ (पलकों) का जो मुक़द्दमा था — आज फिर उसकी रू-बकारी (सुनवाई) है। दिल बनाम महबूब की (तीर-सी) पलकों का पुराना मुक़दमा फिर सुनवाई पर है।",
+   "ur": "دل اور مژگاں (پلکوں) کا جو مقدمہ تھا — آج پھر اس کی رو بکاری (سماعت) ہے۔ دل بنام محبوب کی (تیر سی) پلکوں کا پرانا مقدمہ پھر سماعت پر ہے۔",
+   "words": {
+    "en": [
+     [
+      "mizhgan",
+      "the eyelashes"
+     ],
+     [
+      "muqaddama",
+      "a lawsuit, a case"
+     ],
+     [
+      "ru-bakari",
+      "a court hearing/proceeding"
+     ]
+    ],
+    "hi": [
+     [
+      "मिज़्गाँ",
+      "पलकें"
+     ],
+     [
+      "मुक़द्दमा",
+      "मुक़दमा, वाद"
+     ],
+     [
+      "रू-बकारी",
+      "सुनवाई, पेशी"
+     ]
+    ],
+    "ur": [
+     [
+      "مژگاں",
+      "پلکیں"
+     ],
+     [
+      "مقدمہ",
+      "مقدمہ، دعوی"
+     ],
+     [
+      "رو بکاری",
+      "سماعت، پیشی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "This self-oblivion is not without a cause, Ghalib — there is surely something it is keeping veiled. His ecstatic loss of self is no accident; it conceals some real mystery. The famous closing verse.",
+   "hi": "बे-ख़ुदी बे-सबब (बे-वजह) नहीं है, ग़ालिब; कुछ तो है जिसकी ये पर्दा-दारी (परदा-पोशी) कर रही है। उनकी ख़ुद-फ़रामोशी बेवजह नहीं — ये किसी असल राज़ को छुपा रही है। मशहूर मक़ता।",
+   "ur": "بے خودی بے سبب (بے وجہ) نہیں ہے، غالب؛ کچھ تو ہے جس کی یہ پردہ داری (پردہ پوشی) کر رہی ہے۔ ان کی خود فراموشی بے وجہ نہیں — یہ کسی اصل راز کو چھپا رہی ہے۔ مشہور مقطع۔",
+   "words": {
+    "en": [
+     [
+      "be-khudi",
+      "self-oblivion, ecstasy"
+     ],
+     [
+      "be-sabab",
+      "without cause"
+     ],
+     [
+      "parda-dari",
+      "veiling, concealment"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-ख़ुदी",
+      "आत्म-विस्मृति, बेख़ुदी"
+     ],
+     [
+      "बे-सबब",
+      "बेवजह"
+     ],
+     [
+      "पर्दा-दारी",
+      "परदा-पोशी, छुपाना"
+     ]
+    ],
+    "ur": [
+     [
+      "بے خودی",
+      "خود فراموشی، بے خودی"
+     ],
+     [
+      "بے سبب",
+      "بے وجہ"
+     ],
+     [
+      "پردہ داری",
+      "پردہ پوشی، چھپانا"
+     ]
+    ]
+   }
+  }
+ ],
  "125": [
   {
    "en": "Since it is so hard for any task to become easy — even to be a true human being is not granted to man. A famous opening: of all difficult attainments, real humanity (insaan) is the rarest and hardest.",
