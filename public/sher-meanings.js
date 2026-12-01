@@ -2439,6 +2439,583 @@ export const MEANINGS = {
    }
   }
  ],
+ "117": [
+  {
+   "en": "Beauty was freed from the tussle of amorous glancing after I was gone; at last the cruel ones are at ease, now that I am no more. With the lover gone, beauty need no longer exert its coquettish glances, and the cruel beloveds can finally rest. A wry opening.",
+   "hi": "मेरे बाद हुस्न ग़म्ज़े (नाज़-भरी निगाह) की कशाकश से छूट गया; आख़िर अहल-ए-जफ़ा (सितमगर) आराम से हैं मेरे बाद। आशिक़ के जाते ही हुस्न को नाज़-भरी निगाहों की मशक़्क़त न रही, और सितमगर महबूब चैन से हैं। एक तंज़िया मतला।",
+   "ur": "میرے بعد حسن غمزے (ناز بھری نگاہ) کی کشاکش سے چھوٹ گیا؛ آخر اہلِ جفا (ستم گر) آرام سے ہیں میرے بعد۔ عاشق کے جاتے ہی حسن کو ناز بھری نگاہوں کی مشقت نہ رہی، اور ستم گر محبوب چین سے ہیں۔ ایک طنزیہ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "ghamza",
+      "an amorous glance"
+     ],
+     [
+      "kashakash",
+      "a tussle, strain"
+     ],
+     [
+      "ahl-e-jafa",
+      "the cruel ones"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म्ज़ा",
+      "नाज़-भरी निगाह"
+     ],
+     [
+      "कशाकश",
+      "खींचातानी, मशक़्क़त"
+     ],
+     [
+      "अहल-ए-जफ़ा",
+      "सितमगर लोग"
+     ]
+    ],
+    "ur": [
+     [
+      "غمزہ",
+      "ناز بھری نگاہ"
+     ],
+     [
+      "کشاکش",
+      "کھینچا تانی، مشقت"
+     ],
+     [
+      "اہلِ جفا",
+      "ستم گر لوگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "No one was left worthy of the office of devoted love; so style and grace were, as it were, dismissed from their post after me. With the one true lover gone, none was fit to hold love's 'office,' and coquetry itself was retired.",
+   "hi": "शेफ़्तगी (इश्क़) के मंसब (ओहदे) के क़ाबिल कोई न रहा; सो मेरे बाद अंदाज़-ओ-अदा की माज़ूली (बरतरफ़ी) हो गई। सच्चा आशिक़ गया तो इश्क़ के ओहदे का कोई हक़दार न बचा, और नाज़-ओ-अदा गोया ओहदे से हटा दिए गए।",
+   "ur": "شیفتگی (عشق) کے منصب (عہدے) کے قابل کوئی نہ رہا؛ سو میرے بعد انداز و ادا کی معزولی (برطرفی) ہو گئی۔ سچا عاشق گیا تو عشق کے عہدے کا کوئی حق دار نہ بچا، اور ناز و ادا گویا عہدے سے ہٹا دیے گئے۔",
+   "words": {
+    "en": [
+     [
+      "mansab",
+      "an office, a rank"
+     ],
+     [
+      "sheftagi",
+      "enamoured devotion"
+     ],
+     [
+      "mazuli",
+      "dismissal from office"
+     ],
+     [
+      "andaz-o-ada",
+      "style and coquetry"
+     ]
+    ],
+    "hi": [
+     [
+      "मंसब",
+      "ओहदा, पद"
+     ],
+     [
+      "शेफ़्तगी",
+      "इश्क़ की वारफ़्तगी"
+     ],
+     [
+      "माज़ूली",
+      "बरतरफ़ी, पदच्युति"
+     ],
+     [
+      "अंदाज़-ओ-अदा",
+      "अंदाज़ और नाज़"
+     ]
+    ],
+    "ur": [
+     [
+      "منصب",
+      "عہدہ، منصب"
+     ],
+     [
+      "شیفتگی",
+      "عشق کی وارفتگی"
+     ],
+     [
+      "معزولی",
+      "برطرفی، معزولی"
+     ],
+     [
+      "انداز و ادا",
+      "انداز اور ناز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When a candle is snuffed, smoke rises from it; just so, the flame of love put on black mourning after me. As the extinguished candle gives off dark smoke, the flame of love donned black robes of grief once I was gone.",
+   "hi": "शम्अ' बुझती है तो उसमें से धुआँ उठता है; (वैसे ही) शो'ला-ए-इश्क़ मेरे बाद सियह-पोश (मातमी) हो गया। बुझी शमा का काला धुआँ जैसे, इश्क़ की लौ भी मेरे जाने पर काले कपड़े (मातम) पहन बैठी।",
+   "ur": "شمع بجھتی ہے تو اس میں سے دھواں اٹھتا ہے؛ (ویسے ہی) شعلۂ عشق میرے بعد سیہ پوش (ماتمی) ہو گیا۔ بجھی شمع کا کالا دھواں جیسے، عشق کی لو بھی میرے جانے پر کالے کپڑے (ماتم) پہن بیٹھی۔",
+   "words": {
+    "en": [
+     [
+      "shama",
+      "a candle"
+     ],
+     [
+      "shola-e-ishq",
+      "the flame of love"
+     ],
+     [
+      "siyah-posh",
+      "clothed in black, in mourning"
+     ]
+    ],
+    "hi": [
+     [
+      "शम्अ'",
+      "मोमबत्ती, शमा"
+     ],
+     [
+      "शो'ला-ए-इश्क़",
+      "इश्क़ की लौ"
+     ],
+     [
+      "सियह-पोश",
+      "काले कपड़ों में, मातमी"
+     ]
+    ],
+    "ur": [
+     [
+      "شمع",
+      "شمع"
+     ],
+     [
+      "شعلۂ عشق",
+      "عشق کی لو"
+     ],
+     [
+      "سیہ پوش",
+      "کالے کپڑوں میں، ماتمی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My heart bleeds even in the dust over the plight of the idols — that is, their nails came to need henna after me. From the very grave he grieves for the beloveds: with him gone, no lover's blood reddens their nails, so now they must make do with henna.",
+   "hi": "ख़ाक में (क़ब्र में) भी मेरा दिल बुताँ (महबूबों) के अहवाल पर ख़ून है — या'नी मेरे बाद उनके नाख़ुन हिना के मुहताज हो गए। क़ब्र से भी वो महबूबों के लिए दुखी: उनके जाने पर कोई आशिक़ का ख़ून नाख़ुन सुर्ख़ न करे, सो अब हिना की ज़रूरत।",
+   "ur": "خاک میں (قبر میں) بھی میرا دل بتاں (محبوبوں) کے احوال پر خون ہے — یعنی میرے بعد ان کے ناخن حنا کے محتاج ہو گئے۔ قبر سے بھی وہ محبوبوں کے لیے دکھی: ان کے جانے پر کوئی عاشق کا خون ناخن سرخ نہ کرے، سو اب حنا کی ضرورت۔",
+   "words": {
+    "en": [
+     [
+      "ahval-e-butan",
+      "the state of the idols (beloveds)"
+     ],
+     [
+      "nakhun",
+      "fingernails"
+     ],
+     [
+      "muhtaj-e-hina",
+      "in need of henna"
+     ]
+    ],
+    "hi": [
+     [
+      "अहवाल-ए-बुताँ",
+      "महबूबों का हाल"
+     ],
+     [
+      "नाख़ुन",
+      "नाख़ून"
+     ],
+     [
+      "मुहताज-ए-हिना",
+      "हिना के मोहताज"
+     ]
+    ],
+    "ur": [
+     [
+      "احوالِ بتاں",
+      "محبوبوں کا حال"
+     ],
+     [
+      "ناخن",
+      "ناخن"
+     ],
+     [
+      "محتاجِ حنا",
+      "حنا کے محتاج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is no fit place left to display the very art of cruelty; her coquettish glance is cross even with the kohl after me. With no lover to be cruel to, her tyranny has nowhere to show itself, and her amorous eye is annoyed even at its own kohl — mere useless adornment now.",
+   "hi": "जौहर-ए-बेदाद (सितम के हुनर) को पेश करने की कोई जगह नहीं रही; मेरे बाद निगाह-ए-नाज़ सुरमे से भी ख़फ़ा है। अब कोई आशिक़ ही नहीं जिस पर सितम आज़माया जाए; सो नाज़-भरी आँख सुरमे से भी नाराज़ — बेकार का सिंगार।",
+   "ur": "جوہرِ بے داد (ستم کے ہنر) کو پیش کرنے کی کوئی جگہ نہیں رہی؛ میرے بعد نگاہِ ناز سرمے سے بھی خفا ہے۔ اب کوئی عاشق ہی نہیں جس پر ستم آزمایا جائے؛ سو ناز بھری آنکھ سرمے سے بھی ناراض — بے کار کا سنگار۔",
+   "words": {
+    "en": [
+     [
+      "jauhar-e-bedad",
+      "the essence/skill of cruelty"
+     ],
+     [
+      "nigah-e-naz",
+      "coquettish glance"
+     ],
+     [
+      "surma",
+      "kohl, collyrium"
+     ],
+     [
+      "khafa",
+      "displeased, cross"
+     ]
+    ],
+    "hi": [
+     [
+      "जौहर-ए-बेदाद",
+      "सितम का हुनर"
+     ],
+     [
+      "निगह-ए-नाज़",
+      "नाज़-भरी निगाह"
+     ],
+     [
+      "सुरमा",
+      "काजल, सुरमा"
+     ],
+     [
+      "ख़फ़ा",
+      "नाराज़"
+     ]
+    ],
+    "ur": [
+     [
+      "جوہرِ بے داد",
+      "ستم کا ہنر"
+     ],
+     [
+      "نگہِ ناز",
+      "ناز بھری نگاہ"
+     ],
+     [
+      "سرمہ",
+      "کاجل، سرمہ"
+     ],
+     [
+      "خفا",
+      "ناراض"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "For the people of madness, madness itself is now a farewell embrace; the torn collar parts from frenzy after me. With him gone, madness bids its own farewell to the mad, and the rent collar — the very badge of frenzy — is left parted from it.",
+   "hi": "अहल-ए-जुनूँ (दीवानों) के लिए अब जुनून ख़ुद आग़ोश-ए-विदाअ (विदा की गोद) है; मेरे बाद गरेबाँ चाक होकर (जुनून से) जुदा हो जाता है। मेरे जाने पर जुनून दीवानों को अलविदा कहता है, और चाक गरेबाँ — जुनून की निशानी — उससे अलग रह जाता है।",
+   "ur": "اہلِ جنوں (دیوانوں) کے لیے اب جنون خود آغوشِ وداع (وداع کی گود) ہے؛ میرے بعد گریباں چاک ہو کر (جنون سے) جدا ہو جاتا ہے۔ میرے جانے پر جنون دیوانوں کو الوداع کہتا ہے، اور چاک گریباں — جنون کی نشانی — اس سے الگ رہ جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "aghosh-e-vida",
+      "the embrace of farewell"
+     ],
+     [
+      "chaak",
+      "torn, rent"
+     ],
+     [
+      "gareban",
+      "the collar"
+     ]
+    ],
+    "hi": [
+     [
+      "आग़ोश-ए-विदाअ",
+      "विदा की गोद"
+     ],
+     [
+      "चाक",
+      "फटा हुआ"
+     ],
+     [
+      "गरेबाँ",
+      "गिरेबान, कॉलर"
+     ]
+    ],
+    "ur": [
+     [
+      "آغوشِ وداع",
+      "وداع کی گود"
+     ],
+     [
+      "چاک",
+      "پھٹا ہوا"
+     ],
+     [
+      "گریباں",
+      "گریبان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who will prove a match for the man-felling wine of love? After me, the invitation is called again and again on the cup-bearer's lips. None can rival him at draining love's overpowering wine; the cup-bearer keeps repeating her offer, but after him no one dares accept.",
+   "hi": "इश्क़ की मर्द-अफ़गन (मर्दों को गिरा देने वाली) मय का हरीफ़ (मुक़ाबिल) अब कौन होगा? मेरे बाद साक़ी के लब पर सला (बुलावा) बार-बार है। इश्क़ की मदहोश कर देने वाली मय का जवाब कोई नहीं; साक़ी बुलावा दोहराती रहती है, पर मेरे बाद कोई हिम्मत नहीं करता।",
+   "ur": "عشق کی مرد افگن (مردوں کو گرا دینے والی) مے کا حریف (مقابل) اب کون ہوگا؟ میرے بعد ساقی کے لب پر صلا (بلاوا) بار بار ہے۔ عشق کی مدہوش کر دینے والی مے کا جواب کوئی نہیں؛ ساقی بلاوا دہراتی رہتی ہے، پر میرے بعد کوئی ہمت نہیں کرتا۔",
+   "words": {
+    "en": [
+     [
+      "harif",
+      "a rival, a match"
+     ],
+     [
+      "mai-e-mard-afgan",
+      "the man-felling wine"
+     ],
+     [
+      "mukarrar",
+      "repeatedly, again"
+     ],
+     [
+      "sala",
+      "an invitation, a call"
+     ]
+    ],
+    "hi": [
+     [
+      "हरीफ़",
+      "मुक़ाबिल, प्रतिद्वंद्वी"
+     ],
+     [
+      "मय-ए-मर्द-अफ़गन",
+      "मर्दों को गिरा देने वाली मय"
+     ],
+     [
+      "मुकर्रर",
+      "बार-बार, दोबारा"
+     ],
+     [
+      "सला",
+      "बुलावा, न्योता"
+     ]
+    ],
+    "ur": [
+     [
+      "حریف",
+      "مقابل، حریف"
+     ],
+     [
+      "مے مرد افگن",
+      "مردوں کو گرا دینے والی مے"
+     ],
+     [
+      "مکرر",
+      "بار بار، دوبارہ"
+     ],
+     [
+      "صلا",
+      "بلاوا، دعوت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I die of the grief that there is no one left in the world great enough to mourn love and faith after me. His sorrow is that none remains worthy to offer condolence for the death of kindness and fidelity — which pass away with him.",
+   "hi": "इस ग़म से मरता हूँ कि दुनिया में कोई इतना (बड़ा) नहीं जो मेरे बाद मेहर-ओ-वफ़ा की ताज़ियत (मातमपुर्सी) करे। उन्हें ये दुख कि उनके बाद मेहर-ओ-वफ़ा की मौत पर तअज़ियत करने के क़ाबिल कोई न रहा।",
+   "ur": "اس غم سے مرتا ہوں کہ دنیا میں کوئی اتنا (بڑا) نہیں جو میرے بعد مہر و وفا کی تعزیت (ماتم پرسی) کرے۔ انہیں یہ دکھ کہ ان کے بعد مہر و وفا کی موت پر تعزیت کرنے کے قابل کوئی نہ رہا۔",
+   "words": {
+    "en": [
+     [
+      "taziyat",
+      "condolence, mourning"
+     ],
+     [
+      "mehr-o-vafa",
+      "kindness and faithfulness"
+     ]
+    ],
+    "hi": [
+     [
+      "ताज़ियत",
+      "मातमपुर्सी, शोक"
+     ],
+     [
+      "मेहर-ओ-वफ़ा",
+      "मेहरबानी और वफ़ा"
+     ]
+    ],
+    "ur": [
+     [
+      "تعزیت",
+      "ماتم پرسی، تعزیت"
+     ],
+     [
+      "مہر و وفا",
+      "مہربانی اور وفا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am moved to weep at the sheer helplessness of love, Ghalib — whose house will the flood of calamity go to after me? He pities love's forlornness: once he is gone, where will the deluge of affliction, which had lodged in him, find another home?",
+   "hi": "ग़ालिब, इश्क़ की बेकसी (बेबसी) पर रोना आता है — मेरे बाद बला (आफ़त) का सैलाब किसके घर जाएगा? वो इश्क़ की बे-सहारगी पर दुखी: उनके जाने पर मुसीबत का सैलाब आख़िर किस आशिक़ के घर ठिकाना करेगा?",
+   "ur": "غالب، عشق کی بے کسی (بے بسی) پر رونا آتا ہے — میرے بعد بلا (آفت) کا سیلاب کس کے گھر جائے گا؟ وہ عشق کی بے سہارگی پر دکھی: ان کے جانے پر مصیبت کا سیلاب آخر کس عاشق کے گھر ٹھکانہ کرے گا؟",
+   "words": {
+    "en": [
+     [
+      "bekasi-e-ishq",
+      "the helplessness/friendlessness of love"
+     ],
+     [
+      "sailab-e-bala",
+      "the flood of calamity"
+     ]
+    ],
+    "hi": [
+     [
+      "बेकसी-ए-इश्क़",
+      "इश्क़ की बेबसी"
+     ],
+     [
+      "सैलाब-ए-बला",
+      "आफ़त का सैलाब"
+     ]
+    ],
+    "ur": [
+     [
+      "بے کسیِ عشق",
+      "عشق کی بے بسی"
+     ],
+     [
+      "سیلابِ بلا",
+      "آفت کا سیلاب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My gaze was the unmasker of the heart's hidden chamber; the people of hypocrisy live without fear after me. His piercing eye once exposed the secret inner chamber and unmasked pretenders; now that he is gone, the hypocrites live unafraid of being found out.",
+   "hi": "मेरी निगाह दिल के निहाँ-ख़ाने (छुपे कमरे) की नक़्क़ाब (परदा खोलने वाली) थी; मेरे बाद अरबाब-ए-रिया (रियाकार लोग) बे-ख़ौफ़ जीते हैं। उनकी गहरी नज़र दिल के छुपे राज़ और मुनाफ़िक़ों को बेपर्दा कर देती थी; अब वो न रहे तो रियाकार बेख़ौफ़ हैं।",
+   "ur": "میری نگاہ دل کے نہاں خانے (چھپے کمرے) کی نقاب (پردہ کھولنے والی) تھی؛ میرے بعد اربابِ ریا (ریاکار لوگ) بے خوف جیتے ہیں۔ ان کی گہری نظر دل کے چھپے راز اور منافقوں کو بے پردہ کر دیتی تھی؛ اب وہ نہ رہے تو ریاکار بے خوف ہیں۔",
+   "words": {
+    "en": [
+     [
+      "nihan-khana-e-dil",
+      "the hidden chamber of the heart"
+     ],
+     [
+      "naqqab",
+      "an unveiler, a revealer"
+     ],
+     [
+      "arbab-e-riya",
+      "the people of hypocrisy"
+     ]
+    ],
+    "hi": [
+     [
+      "निहाँ-ख़ाना-ए-दिल",
+      "दिल का छुपा कमरा"
+     ],
+     [
+      "नक़्क़ाब",
+      "परदा खोलने वाली"
+     ],
+     [
+      "अरबाब-ए-रिया",
+      "रियाकार, पाखंडी लोग"
+     ]
+    ],
+    "ur": [
+     [
+      "نہاں خانۂ دل",
+      "دل کا چھپا کمرہ"
+     ],
+     [
+      "نقاب",
+      "پردہ کھولنے والی"
+     ],
+     [
+      "اربابِ ریا",
+      "ریاکار، منافق لوگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I was the binding blade of grass in the bouquet of friends; my companions were scattered after me. He was the thread that held the 'bouquet' of friends together; once he was gone, his companions fell apart and dispersed. The closing verse.",
+   "hi": "मैं अहबाब (दोस्तों) के गुलदस्ते की बंदिश की गियाह (बाँधने वाली घास) था; मेरे बाद मेरे रुफ़क़ा (साथी) मुतफ़र्रिक़ (बिखर) गए। वो दोस्तों के गुलदस्ते को बाँधने वाला तिनका थे; उनके जाते ही साथी तितर-बितर हो गए। मक़ता।",
+   "ur": "میں احباب (دوستوں) کے گلدستے کی بندش کی گیاہ (باندھنے والی گھاس) تھا؛ میرے بعد میرے رفقا (ساتھی) متفرق (بکھر) گئے۔ وہ دوستوں کے گلدستے کو باندھنے والا تنکا تھے؛ ان کے جاتے ہی ساتھی تتر بتر ہو گئے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "guldasta-e-ahbab",
+      "the bouquet of friends"
+     ],
+     [
+      "bandish",
+      "binding, arrangement"
+     ],
+     [
+      "giyah",
+      "grass, a blade of grass"
+     ],
+     [
+      "mutafarriq",
+      "scattered, dispersed"
+     ],
+     [
+      "rufaqa",
+      "companions"
+     ]
+    ],
+    "hi": [
+     [
+      "गुलदस्ता-ए-अहबाब",
+      "दोस्तों का गुलदस्ता"
+     ],
+     [
+      "बंदिश",
+      "बाँधना, तरतीब"
+     ],
+     [
+      "गियाह",
+      "घास, तिनका"
+     ],
+     [
+      "मुतफ़र्रिक़",
+      "बिखरा हुआ"
+     ],
+     [
+      "रुफ़क़ा",
+      "साथी, दोस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "گلدستۂ احباب",
+      "دوستوں کا گلدستہ"
+     ],
+     [
+      "بندش",
+      "باندھنا، ترتیب"
+     ],
+     [
+      "گیاہ",
+      "گھاس، تنکا"
+     ],
+     [
+      "متفرق",
+      "بکھرا ہوا"
+     ],
+     [
+      "رفقا",
+      "ساتھی، دوست"
+     ]
+    ]
+   }
+  }
+ ],
  "120": [
   {
    "en": "Where now is that fierce separation and that union; where are those nights and days, those months and years? He looks back on the vivid extremes of young love, all of it now dimmed and gone. A famous opening.",
