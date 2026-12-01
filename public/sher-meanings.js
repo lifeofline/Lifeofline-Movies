@@ -4153,6 +4153,448 @@ export const MEANINGS = {
    }
   }
  ],
+ "133": [
+  {
+   "en": "Looking into the mirror, the beloved was left crestfallen — such pride she had taken in never giving her heart to anyone! She boasted of her heartlessness, then fell for her own reflection and stood abashed: her pride in giving no heart undone by self-love. A famous opening.",
+   "hi": "आईना देखकर महबूब शर्मिंदा-सा रह गया — दिल किसी को न देने पर उसे कितना ग़ुरूर था! वो किसी को दिल न देने पर इतराती थीं, फिर अपने ही अक्स पर रीझ गईं और झेंप गईं — बे-दिली का ग़ुरूर ख़ुद-पसंदी ने तोड़ दिया। मशहूर मतला।",
+   "ur": "آئینہ دیکھ کر محبوب شرمندہ سا رہ گیا — دل کسی کو نہ دینے پر اسے کتنا غرور تھا! وہ کسی کو دل نہ دینے پر اتراتی تھیں، پھر اپنے ہی عکس پر ریجھ گئیں اور جھینپ گئیں — بے دلی کا غرور خود پسندی نے توڑ دیا۔ مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "apna sa munh le ke rah jana",
+      "to be left abashed/crestfallen"
+     ],
+     [
+      "gharur",
+      "pride, conceit"
+     ]
+    ],
+    "hi": [
+     [
+      "अपना सा मुँह ले के रह जाना",
+      "शर्मिंदा/झेंपकर रह जाना"
+     ],
+     [
+      "ग़ुरूर",
+      "घमंड, अभिमान"
+     ]
+    ],
+    "ur": [
+     [
+      "اپنا سا منہ لے کے رہ جانا",
+      "شرمندہ/جھینپ کر رہ جانا"
+     ],
+     [
+      "غرور",
+      "گھمنڈ، تکبر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not behead the messenger with your own hand — the fault was not his; the error was mine. He pleads for the courier who brought back a bad answer: blame the sender, not the one who merely carried the message.",
+   "hi": "क़ासिद की गर्दन अपने हाथ से मत मारिए — ये उसकी ख़ता नहीं, मेरा क़ुसूर था। बुरे जवाब पर क़ासिद को सज़ा न दो; ग़लती भेजने वाले (मेरी) थी, पैग़ाम पहुँचाने वाले की नहीं।",
+   "ur": "قاصد کی گردن اپنے ہاتھ سے مت ماریے — یہ اس کی خطا نہیں، میرا قصور تھا۔ برے جواب پر قاصد کو سزا نہ دو؛ غلطی بھیجنے والے (میری) تھی، پیغام پہنچانے والے کی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "qasid",
+      "a messenger, a courier"
+     ],
+     [
+      "khata",
+      "a fault, a lapse"
+     ],
+     [
+      "qusur",
+      "a fault, blame"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ासिद",
+      "संदेशवाहक"
+     ],
+     [
+      "ख़ता",
+      "ग़लती, चूक"
+     ],
+     [
+      "क़ुसूर",
+      "दोष, अपराध"
+     ]
+    ],
+    "ur": [
+     [
+      "قاصد",
+      "پیغام بر"
+     ],
+     [
+      "خطا",
+      "غلطی، چوک"
+     ],
+     [
+      "قصور",
+      "قصور، خطا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the feebleness of madness, at the moment of agitation, even the door was far away — yet within that one house there was surely a small wilderness. So weak in his frenzy that he could not even reach the door, while the house itself became, to him, a whole little desert to wander.",
+   "hi": "जुनून की कमज़ोरी में, तपिश के वक़्त, दरवाज़ा भी दूर था — फिर भी एक घर में एक छोटा-सा बयाबान ज़रूर था। दीवानगी में इतना निढाल कि दर तक न पहुँचे, और वही घर उसके लिए एक नन्हा सहरा बन गया जिसमें वो भटकता रहा।",
+   "ur": "جنون کی کمزوری میں، تپش کے وقت، دروازہ بھی دور تھا — پھر بھی ایک گھر میں ایک چھوٹا سا بیابان ضرور تھا۔ دیوانگی میں اتنا نڈھال کہ در تک نہ پہنچے، اور وہی گھر اس کے لیے ایک ننھا صحرا بن گیا جس میں وہ بھٹکتا رہا۔",
+   "words": {
+    "en": [
+     [
+      "zof-e-junun",
+      "the weakness of madness"
+     ],
+     [
+      "tapish",
+      "agitation, burning restlessness"
+     ],
+     [
+      "bayaban",
+      "a wilderness, a desert"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ोफ़-ए-जुनूँ",
+      "जुनून की कमज़ोरी"
+     ],
+     [
+      "तपिश",
+      "तड़प, बेक़रारी"
+     ],
+     [
+      "बयाबाँ",
+      "वीराना, सहरा"
+     ]
+    ],
+    "ur": [
+     [
+      "ضعفِ جنوں",
+      "جنون کی کمزوری"
+     ],
+     [
+      "تپش",
+      "تڑپ، بے قراری"
+     ],
+     [
+      "بیاباں",
+      "ویرانہ، صحرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Alas for the heedlessness of the eye of longing — otherwise, here every shard of stone was a fragment of the heart of Mount Sinai. Had the desiring eye not been negligent, it would have seen that each broken stone bore a piece of Mount Tur's heart, which shattered at the divine manifestation — the whole world carries that radiance, but the careless eye misses it.",
+   "hi": "ऐ अफ़सोस, निगाह-ए-शौक़ की ग़फ़लत! वरना यहाँ हर पत्थर का टुकड़ा कोह-ए-तूर के दिल का लख़्त (टुकड़ा) था। अगर चाहत की आँख बे-ख़बर न होती, तो देख लेती कि हर संग-पारा उस तूर के दिल का टुकड़ा है जो तजल्ली पर फट गया था — जल्वा हर शय में है, पर ग़ाफ़िल आँख चूक जाती है।",
+   "ur": "اے افسوس، نگاہِ شوق کی غفلت! ورنہ یہاں ہر پتھر کا ٹکڑا کوہِ طور کے دل کا لخت (ٹکڑا) تھا۔ اگر چاہت کی آنکھ بے خبر نہ ہوتی، تو دیکھ لیتی کہ ہر سنگ پارہ اس طور کے دل کا ٹکڑا ہے جو تجلی پر پھٹ گیا تھا — جلوہ ہر شے میں ہے، پر غافل آنکھ چوک جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ghaflat",
+      "heedlessness, negligence"
+     ],
+     [
+      "para-sang",
+      "a fragment of stone"
+     ],
+     [
+      "lakht-e-dil",
+      "a piece of the heart"
+     ],
+     [
+      "koh-e-tur",
+      "Mount Sinai (which shattered at God's light)"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़फ़लत",
+      "बेख़बरी, लापरवाही"
+     ],
+     [
+      "पारा-संग",
+      "पत्थर का टुकड़ा"
+     ],
+     [
+      "लख़्त-ए-दिल",
+      "दिल का टुकड़ा"
+     ],
+     [
+      "कोह-ए-तूर",
+      "कोह-ए-सीना (जो तजल्ली पर फटा)"
+     ]
+    ],
+    "ur": [
+     [
+      "غفلت",
+      "بے خبری، لاپروائی"
+     ],
+     [
+      "پارہ سنگ",
+      "پتھر کا ٹکڑا"
+     ],
+     [
+      "لختِ دل",
+      "دل کا ٹکڑا"
+     ],
+     [
+      "کوہِ طور",
+      "کوہِ سینا (جو تجلی پر پھٹا)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The lightning now takes its very lesson in burning from the name of that heart whose pen-name once was 'Patience.' The heart that once called itself Suboor — Endurance — has become so fiery that even the lightning learns agitation from it. A bitter irony.",
+   "hi": "बर्क़ (बिजली) अब जिसके नाम से तपिश (जलन) का सबक़ लेती है, वो दिल है जिसका तख़ल्लुस कभी ‘सुबूर’ (सब्र) था। जो दिल कभी ख़ुद को ‘सब्र’ कहता था, अब इतना शोलाबार कि बिजली भी उससे तड़पना सीखती है। एक तल्ख़ तंज़।",
+   "ur": "برق (بجلی) اب جس کے نام سے تپش (جلن) کا سبق لیتی ہے، وہ دل ہے جس کا تخلص کبھی ‘صبور’ (صبر) تھا۔ جو دل کبھی خود کو ‘صبر’ کہتا تھا، اب اتنا شعلہ بار کہ بجلی بھی اس سے تڑپنا سیکھتی ہے۔ ایک تلخ طنز۔",
+   "words": {
+    "en": [
+     [
+      "dars-e-tapish",
+      "the lesson of burning/agitation"
+     ],
+     [
+      "barq",
+      "lightning"
+     ],
+     [
+      "takhallus",
+      "a poet's pen-name"
+     ],
+     [
+      "suboor",
+      "patient, enduring"
+     ]
+    ],
+    "hi": [
+     [
+      "दर्स-ए-तपिश",
+      "जलन/तड़प का सबक़"
+     ],
+     [
+      "बर्क़",
+      "बिजली"
+     ],
+     [
+      "तख़ल्लुस",
+      "शायर का उपनाम"
+     ],
+     [
+      "सुबूर",
+      "सब्र वाला, धैर्यवान"
+     ]
+    ],
+    "ur": [
+     [
+      "درسِ تپش",
+      "جلن/تڑپ کا سبق"
+     ],
+     [
+      "برق",
+      "بجلی"
+     ],
+     [
+      "تخلص",
+      "شاعر کا قلمی نام"
+     ],
+     [
+      "صبور",
+      "صبر والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In every guise Asad burned — he who stirred the whole tumult of waiting — a moth to the flame of the candle of (divine) manifestation. Forever restless in anticipation, Asad burned in form after form, drawn like a moth to the candle of God's self-disclosure.",
+   "hi": "हर रंग (रूप) में असद जला — वो जो इंतिज़ार का फ़ित्ना बरपा करता था — शम-ए-ज़ुहूर (ज़ाहिर होने की शमा) की तजल्ली का परवाना था। इंतिज़ार में हरदम बेक़रार असद हर सूरत में जला, उस इलाही जल्वे की शमा का परवाना बनकर।",
+   "ur": "ہر رنگ (روپ) میں اسد جلا — وہ جو انتظار کا فتنہ برپا کرتا تھا — شمعِ ظہور (ظاہر ہونے کی شمع) کی تجلی کا پروانہ تھا۔ انتظار میں ہر دم بے قرار اسد ہر صورت میں جلا، اس الٰہی جلوے کی شمع کا پروانہ بن کر۔",
+   "words": {
+    "en": [
+     [
+      "fitna-intizar",
+      "one who makes a tumult of waiting"
+     ],
+     [
+      "parwana",
+      "a moth"
+     ],
+     [
+      "tajalli",
+      "manifestation, radiance"
+     ],
+     [
+      "sham-e-zuhur",
+      "the candle of (divine) appearance"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ित्ना-इन्तिज़ार",
+      "इंतिज़ार का फ़ित्ना खड़ा करने वाला"
+     ],
+     [
+      "परवाना",
+      "पतंगा"
+     ],
+     [
+      "तजल्ली",
+      "जल्वा, तजल्ली"
+     ],
+     [
+      "शम-ए-ज़ुहूर",
+      "ज़ुहूर (प्रकटन) की शमा"
+     ]
+    ],
+    "ur": [
+     [
+      "فتنہ انتظار",
+      "انتظار کا فتنہ کھڑا کرنے والا"
+     ],
+     [
+      "پروانہ",
+      "پروانہ"
+     ],
+     [
+      "تجلی",
+      "جلوہ، تجلی"
+     ],
+     [
+      "شمعِ ظہور",
+      "ظہور کی شمع"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Perhaps it died of seeing your cheek — last night the moon's goblet was brimful of light. The moon, overflowing with radiance as though it had gazed on the beloved's cheek, seemed to spill over and die. A hyperbole on her face outshining the moon.",
+   "hi": "शायद तेरे रुख़्सार को देखकर वो मर गया — कल रात माह (चाँद) का पैमाना नूर से लबरेज़ था। चाँद का प्याला रौशनी से इतना भरा (गोया तेरा चेहरा देखकर) कि छलककर मर-सा गया। महबूब के रुख़ के चाँद से बढ़कर होने का मुबालग़ा।",
+   "ur": "شاید تیرے رخسار کو دیکھ کر وہ مر گیا — کل رات ماہ (چاند) کا پیمانہ نور سے لبریز تھا۔ چاند کا پیالہ روشنی سے اتنا بھرا (گویا تیرا چہرہ دیکھ کر) کہ چھلک کر مر سا گیا۔ محبوب کے رخ کے چاند سے بڑھ کر ہونے کا مبالغہ۔",
+   "words": {
+    "en": [
+     [
+      "rukhsar",
+      "the cheek"
+     ],
+     [
+      "paimana",
+      "a goblet, a measure"
+     ],
+     [
+      "mah",
+      "the moon"
+     ],
+     [
+      "labrez-e-noor",
+      "brimming with light"
+     ]
+    ],
+    "hi": [
+     [
+      "रुख़्सार",
+      "गाल, रुख़"
+     ],
+     [
+      "पैमाना",
+      "प्याला, पैमाना"
+     ],
+     [
+      "माह",
+      "चाँद"
+     ],
+     [
+      "लबरेज़-ए-नूर",
+      "नूर से भरा"
+     ]
+    ],
+    "ur": [
+     [
+      "رخسار",
+      "گال، رخ"
+     ],
+     [
+      "پیمانہ",
+      "پیالہ، پیمانہ"
+     ],
+     [
+      "ماہ",
+      "چاند"
+     ],
+     [
+      "لبریزِ نور",
+      "نور سے بھرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Paradise awaits those slain by your sword; the watermark on its blade was the dark outline of the manifestation of the houris' eyelashes. Those cut down by the beloved's sword are awaited in heaven — even the blade's temper-pattern shone like the dark lustre of the houris' lashes, a promise of the reward to come. The closing verse.",
+   "hi": "जन्नत तेरी तेग़ (तलवार) के मक़्तूलों की मुंतज़िर है; उस तेग़ का जौहर हूरों की मिज़्गाँ (पलकों) के जल्वे का सवाद (काली आभा) था। तेरी तलवार से क़त्ल होने वाले जन्नत में मतलूब; ब्लेड का जौहर भी हूरों की पलकों की स्याह चमक-सा था — गोया इनाम का वादा। मक़ता।",
+   "ur": "جنت تیری تیغ (تلوار) کے مقتولوں کی منتظر ہے؛ اس تیغ کا جوہر حوروں کی مژگاں (پلکوں) کے جلوے کا سواد (کالی آبہ) تھا۔ تیری تلوار سے قتل ہونے والے جنت میں مطلوب؛ بلیڈ کا جوہر بھی حوروں کی پلکوں کی سیاہ چمک سا تھا — گویا انعام کا وعدہ۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "teg",
+      "a sword"
+     ],
+     [
+      "muntazir",
+      "awaiting, expectant"
+     ],
+     [
+      "jauhar",
+      "the watermark/temper-pattern on a blade"
+     ],
+     [
+      "mizhgan-e-hur",
+      "the eyelashes of the houris"
+     ]
+    ],
+    "hi": [
+     [
+      "तेग़",
+      "तलवार"
+     ],
+     [
+      "मुंतज़िर",
+      "इंतज़ार करने वाली"
+     ],
+     [
+      "जौहर",
+      "तलवार की धार का पानी/नक़्श"
+     ],
+     [
+      "मिज़्गान-ए-हूर",
+      "हूरों की पलकें"
+     ]
+    ],
+    "ur": [
+     [
+      "تیغ",
+      "تلوار"
+     ],
+     [
+      "منتظر",
+      "انتظار کرنے والی"
+     ],
+     [
+      "جوہر",
+      "تلوار کی دھار کا پانی/نقش"
+     ],
+     [
+      "مژگانِ حور",
+      "حوروں کی پلکیں"
+     ]
+    ]
+   }
+  }
+ ],
  "147": [
   {
    "en": "The raindrop's one joy is to be annihilated in the sea; and pain, once it passes beyond all bounds, becomes its own cure. The drop finds its fulfilment by merging into the ocean — self-loss as union — just as grief, pushed past every limit, turns into the remedy for itself. A famous opening.",
