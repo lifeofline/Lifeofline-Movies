@@ -901,6 +901,852 @@ export const MEANINGS = {
    }
   }
  ],
+ "3": [
+  {
+   "en": "Through lament, gather the one gain of the heart's attachment — for the only merchandise in the house of the chain is, as everyone knows, its sound. A dense early verse: the madman-lover's whole wealth from being bound is the clank of his chain, so it is through lamenting that one earns that attachment.",
+   "hi": "नाले के ज़रिए दिल-बस्तगी की कमाई जुटा ले — कि ज़ंजीर के घर की इकलौती मता, सबको मालूम, उसकी सदा ही है। एक घना शुरुआती शेर: दीवाने आशिक़ की जकड़न से हासिल दौलत बस ज़ंजीर की झंकार है, सो दिल का ये लगाव नाले से ही कमाया जाता है।",
+   "ur": "نالے کے ذریعے دل بستگی کی کمائی جٹا لے — کہ زنجیر کے گھر کی اکلوتی متاع، سب کو معلوم، اس کی صدا ہی ہے۔ ایک گھنا ابتدائی شعر: دیوانے عاشق کی جکڑن سے حاصل دولت بس زنجیر کی جھنکار ہے، سو دل کا یہ لگاؤ نالے سے ہی کمایا جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "nala",
+      "a lament, a wail"
+     ],
+     [
+      "dil-bastagi",
+      "attachment, binding of the heart"
+     ],
+     [
+      "mata",
+      "merchandise, goods"
+     ],
+     [
+      "khana-e-zanjir",
+      "the house/abode of the chain"
+     ],
+     [
+      "sada",
+      "sound, echo"
+     ]
+    ],
+    "hi": [
+     [
+      "नाला",
+      "आह, फ़रियाद"
+     ],
+     [
+      "दिल-बस्तगी",
+      "दिल का लगाव, बँधन"
+     ],
+     [
+      "मता",
+      "माल, पूँजी"
+     ],
+     [
+      "ख़ाना-ए-ज़ंजीर",
+      "ज़ंजीर का घर"
+     ],
+     [
+      "सदा",
+      "आवाज़, झंकार"
+     ]
+    ],
+    "ur": [
+     [
+      "نالہ",
+      "آہ، فریاد"
+     ],
+     [
+      "دل بستگی",
+      "دل کا لگاؤ، بندھن"
+     ],
+     [
+      "متاع",
+      "مال، پونجی"
+     ],
+     [
+      "خانۂ زنجیر",
+      "زنجیر کا گھر"
+     ],
+     [
+      "صدا",
+      "آواز، جھنکار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Splendour reveals itself only to the measure of love's capacity — otherwise the expanse of the house of mirrors is already boundless. The beloved's (or the Divine's) manifestation appears only as much as the lover's heart can hold; the mirror would reflect endlessly if the capacity were there.",
+   "hi": "जल्वा उतना ही बिखरता है जितना इश्क़ का हौसला हो — वरना आईना-ख़ाने की फ़ज़ा तो पहले ही बेकराँ है। महबूब (या ख़ुदा) का ज़ुहूर उतना ही होता है जितना आशिक़ का दिल सह सके; गुंजाइश हो तो आईना बे-इंतिहा अक्स दिखाए।",
+   "ur": "جلوہ اتنا ہی بکھرتا ہے جتنا عشق کا حوصلہ ہو — ورنہ آئینہ خانے کی فضا تو پہلے ہی بے کراں ہے۔ محبوب (یا خدا) کا ظہور اتنا ہی ہوتا ہے جتنا عاشق کا دل سہہ سکے؛ گنجائش ہو تو آئینہ بے انتہا عکس دکھائے۔",
+   "words": {
+    "en": [
+     [
+      "hausla-e-ishq",
+      "the capacity or courage of love"
+     ],
+     [
+      "jalva-rezi",
+      "the scattering of splendour, manifestation"
+     ],
+     [
+      "khana-e-aaina",
+      "the house of mirrors"
+     ],
+     [
+      "faza",
+      "expanse, atmosphere"
+     ]
+    ],
+    "hi": [
+     [
+      "हौसला-ए-इश्क़",
+      "इश्क़ की सकत/हिम्मत"
+     ],
+     [
+      "जल्वा-रेज़ी",
+      "जल्वे का बिखरना, ज़ुहूर"
+     ],
+     [
+      "ख़ाना-ए-आईना",
+      "आईना-घर"
+     ],
+     [
+      "फ़ज़ा",
+      "वुसअत, माहौल"
+     ]
+    ],
+    "ur": [
+     [
+      "حوصلۂ عشق",
+      "عشق کی سکت/ہمت"
+     ],
+     [
+      "جلوہ ریزی",
+      "جلوے کا بکھرنا، ظہور"
+     ],
+     [
+      "خانۂ آئینہ",
+      "آئینہ گھر"
+     ],
+     [
+      "فضا",
+      "وسعت، ماحول"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Spring is pledged to the bud, a whole city of commotion — and the spell of her coquetry is known by nothing but the tightness of her robe. A very dense verse: the beloved's naz can only be sensed through the slim fit of her garment, as spring lies held in the still-closed bud.",
+   "hi": "बहार ग़ुंचे के गिरौ है, एक पूरा शहर-ए-जौलाँ — और नाज़ का तिलिस्म बस क़बा की तंगी से मालूम होता है। एक बेहद घना शेर: महबूब का नाज़ सिर्फ़ उसके तंग लिबास से महसूस होता है, जैसे बहार अब तक बंद ग़ुंचे में क़ैद हो।",
+   "ur": "بہار غنچے کے گرو ہے، ایک پورا شہرِ جولاں — اور ناز کا طلسم بس قبا کی تنگی سے معلوم ہوتا ہے۔ ایک نہایت گھنا شعر: محبوب کا ناز صرف اس کے تنگ لباس سے محسوس ہوتا ہے، جیسے بہار اب تک بند غنچے میں قید ہو۔",
+   "words": {
+    "en": [
+     [
+      "dar-girau",
+      "pledged, in pawn"
+     ],
+     [
+      "ghuncha",
+      "a bud"
+     ],
+     [
+      "tilism-e-naz",
+      "the spell of coquetry"
+     ],
+     [
+      "tangi-e-qaba",
+      "the tightness of the robe"
+     ]
+    ],
+    "hi": [
+     [
+      "दर-गिरौ",
+      "गिरवी, बंधक"
+     ],
+     [
+      "ग़ुंचा",
+      "कली"
+     ],
+     [
+      "तिलिस्म-ए-नाज़",
+      "नाज़ का जादू"
+     ],
+     [
+      "तंगी-ए-क़बा",
+      "लिबास की तंगी"
+     ]
+    ],
+    "ur": [
+     [
+      "در گرو",
+      "گروی، رہن"
+     ],
+     [
+      "غنچہ",
+      "کلی"
+     ],
+     [
+      "طلسمِ ناز",
+      "ناز کا جادو"
+     ],
+     [
+      "تنگیِ قبا",
+      "لباس کی تنگی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The spell of dust is the ambush-place of a whole world of madness — and the pillow of the ease of annihilation is known only through death. The earthly body hides a world of frenzy; true rest is found only in the oblivion of dying.",
+   "hi": "ख़ाक का तिलिस्म एक पूरे जहान-ए-सौदा की कमीं-गाह है — और फ़ना की आसाइश का तकिया बस मौत से मालूम होता है। मिट्टी का ये जिस्म जुनून की पूरी दुनिया छुपाए है; असल आराम सिर्फ़ मौत की फ़ना में मिलता है।",
+   "ur": "خاک کا طلسم ایک پورے جہانِ سودا کی کمیں گاہ ہے — اور فنا کی آسائش کا تکیہ بس موت سے معلوم ہوتا ہے۔ مٹی کا یہ جسم جنون کی پوری دنیا چھپائے ہے؛ اصل آرام صرف موت کی فنا میں ملتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "tilism-e-khaak",
+      "the spell of dust, the earthly body"
+     ],
+     [
+      "kamin-gah",
+      "an ambush, a hiding place"
+     ],
+     [
+      "sauda",
+      "madness, melancholy, passion"
+     ],
+     [
+      "fana",
+      "annihilation, passing away"
+     ]
+    ],
+    "hi": [
+     [
+      "तिलिस्म-ए-ख़ाक",
+      "ख़ाक/जिस्म का जादू"
+     ],
+     [
+      "कमीं-गाह",
+      "घात, छुपने की जगह"
+     ],
+     [
+      "सौदा",
+      "जुनून, उन्माद"
+     ],
+     [
+      "फ़ना",
+      "मिट जाना, नेस्ती"
+     ]
+    ],
+    "ur": [
+     [
+      "طلسمِ خاک",
+      "خاک/جسم کا طلسم"
+     ],
+     [
+      "کمیں گاہ",
+      "گھات، چھپنے کی جگہ"
+     ],
+     [
+      "سودا",
+      "جنون، سودائیت"
+     ],
+     [
+      "فنا",
+      "مٹ جانا، نیستی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ceremony is the mirror that reconciles both worlds — yet a trace remains of one glance acquainted with wrath. One of his most opaque early verses: polished formality smooths over this world and the next, but under it lingers the mark of a single furious look. (A deliberately difficult image; the glosses carry the sense.)",
+   "hi": "तकल्लुफ़ दोनों जहाँ को मिलाने वाला आईना है — फिर भी क़हर-आश्ना एक निगाह का सुराग़ बाक़ी रहता है। उनके सबसे मुश्किल शुरुआती शेरों में से एक: सजी-सँवरी रस्म दोनों जहाँ को हमवार कर देती है, पर उसके नीचे एक ग़ज़बनाक नज़र का निशान रह जाता है। (जान-बूझकर घना बिम्ब; मअनी लफ़्ज़ों के मायनों में है।)",
+   "ur": "تکلف دونوں جہاں کو ملانے والا آئینہ ہے — پھر بھی قہر آشنا ایک نگاہ کا سراغ باقی رہتا ہے۔ ان کے سب سے مشکل ابتدائی شعروں میں سے ایک: سجی سنوری رسم دونوں جہاں کو ہموار کر دیتی ہے، پر اس کے نیچے ایک غضب ناک نظر کا نشان رہ جاتا ہے۔ (جان بوجھ کر گھنا امیج؛ معنی لفظوں کے مطلب میں ہے۔)",
+   "words": {
+    "en": [
+     [
+      "takalluf",
+      "ceremony, formality, affectation"
+     ],
+     [
+      "madara",
+      "conciliation, smoothing-over"
+     ],
+     [
+      "qahr-ashna",
+      "acquainted with wrath"
+     ]
+    ],
+    "hi": [
+     [
+      "तकल्लुफ़",
+      "रस्म, तकल्लुफ़, बनावट"
+     ],
+     [
+      "मदारा",
+      "मेल-मिलाप, नरमी"
+     ],
+     [
+      "क़हर-आश्ना",
+      "क़हर/ग़ज़ब से वाक़िफ़"
+     ]
+    ],
+    "ur": [
+     [
+      "تکلف",
+      "رسم، بناوٹ"
+     ],
+     [
+      "مدارا",
+      "میل ملاپ، نرمی"
+     ],
+     [
+      "قہر آشنا",
+      "قہر سے واقف"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Asad is enamoured of her very choice of the style of cruelty — for the heart-ravishing charm of a promise of faithfulness he already knows well. What captivates him is precisely that she picks cruelty; the sweetness of a faithful vow holds no mystery for him.",
+   "hi": "असद उसके जफ़ा के अंदाज़ चुनने पर ही फ़िदा है — वरना वफ़ा के वादे की दिलबरी तो वो पहले से जानता है। उसे यही लुभाता है कि महबूब सितम चुनती है; वफ़ा-भरे वादे की मिठास में उसके लिए कोई राज़ नहीं।",
+   "ur": "اسد اس کے جفا کے انداز چننے پر ہی فدا ہے — ورنہ وفا کے وعدے کی دلبری تو وہ پہلے سے جانتا ہے۔ اسے یہی لبھاتا ہے کہ محبوب ستم چنتی ہے؛ وفا بھرے وعدے کی مٹھاس میں اس کے لیے کوئی راز نہیں۔",
+   "words": {
+    "en": [
+     [
+      "farefta",
+      "enamoured, captivated"
+     ],
+     [
+      "intikhab",
+      "selection, choice"
+     ],
+     [
+      "tarz-e-jafa",
+      "the style of cruelty"
+     ],
+     [
+      "dilbari",
+      "heart-ravishing charm"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़रेफ़्ता",
+      "मोहित, फ़िदा"
+     ],
+     [
+      "इंतिख़ाब",
+      "चुनाव"
+     ],
+     [
+      "तर्ज़-ए-जफ़ा",
+      "सितम का अंदाज़"
+     ],
+     [
+      "दिलबरी",
+      "दिल लुभाने का हुस्न"
+     ]
+    ],
+    "ur": [
+     [
+      "فریفتہ",
+      "فدا، گرویدہ"
+     ],
+     [
+      "انتخاب",
+      "چناؤ"
+     ],
+     [
+      "طرزِ جفا",
+      "ستم کا انداز"
+     ],
+     [
+      "دلبری",
+      "دل لبھانے کا حُسن"
+     ]
+    ]
+   }
+  }
+ ],
+ "4": [
+  {
+   "en": "It is the monsoon of the lover's weeping — just look: the garden wall has burst into bloom like a flower in a hundred places. His flood of tears has so soaked the garden that its wall cracks open everywhere, the cracks blossoming like flowers.",
+   "hi": "ये आशिक़ के गिर्या का बरसात का मौसम है — ज़रा देखो: चमन की दीवार सौ जगह से गुल की मानिंद खिल उठी है। उसके आँसुओं की बाढ़ ने बाग़ को इतना भिगोया कि दीवार जगह-जगह चटख़ गई, और वो दरारें फूल-सी खिल उठीं।",
+   "ur": "یہ عاشق کے گریہ کا برسات کا موسم ہے — ذرا دیکھو: چمن کی دیوار سو جگہ سے گل کی مانند کھل اٹھی ہے۔ اس کے آنسوؤں کی باڑھ نے باغ کو اتنا بھگویا کہ دیوار جگہ جگہ چٹخ گئی، اور وہ دراڑیں پھول سی کھل اٹھیں۔",
+   "words": {
+    "en": [
+     [
+      "barshikal",
+      "the rainy season, monsoon"
+     ],
+     [
+      "girya",
+      "weeping"
+     ],
+     [
+      "manind-e-gul",
+      "like a flower"
+     ],
+     [
+      "divar-e-chaman",
+      "the garden wall"
+     ]
+    ],
+    "hi": [
+     [
+      "बर्शिकाल",
+      "बरसात का मौसम"
+     ],
+     [
+      "गिर्या",
+      "रोना"
+     ],
+     [
+      "मानिंद-ए-गुल",
+      "फूल की तरह"
+     ],
+     [
+      "दीवार-ए-चमन",
+      "बाग़ की दीवार"
+     ]
+    ],
+    "ur": [
+     [
+      "برشکال",
+      "برسات کا موسم"
+     ],
+     [
+      "گریہ",
+      "رونا"
+     ],
+     [
+      "مانندِ گل",
+      "پھول کی طرح"
+     ],
+     [
+      "دیوارِ چمن",
+      "باغ کی دیوار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Out of love for the rose, the claim of detachment is false — even the cypress, for all its fabled freedom, is a prisoner of the garden. No one is truly unattached: the cypress, the very emblem of freedom, stands captive because it too loves the rose.",
+   "hi": "गुल की उल्फ़त के मारे वारस्तगी का दावा झूठा है — सर्व भी, अपनी मशहूर आज़ादी के बावजूद, चमन का गिरफ़्तार है। कोई सचमुच बे-ताल्लुक़ नहीं: सर्व, जो आज़ादी की निशानी है, वो भी गुल के इश्क़ में बँधा खड़ा है।",
+   "ur": "گل کی الفت کے مارے وارستگی کا دعویٰ جھوٹا ہے — سرو بھی، اپنی مشہور آزادی کے باوجود، چمن کا گرفتار ہے۔ کوئی سچ مچ بے تعلق نہیں: سرو، جو آزادی کی نشانی ہے، وہ بھی گل کے عشق میں بندھا کھڑا ہے۔",
+   "words": {
+    "en": [
+     [
+      "ulfat",
+      "love, affection"
+     ],
+     [
+      "varastagi",
+      "detachment, freedom"
+     ],
+     [
+      "sarv",
+      "the cypress (emblem of upright freedom)"
+     ],
+     [
+      "giraftar",
+      "captive, imprisoned"
+     ]
+    ],
+    "hi": [
+     [
+      "उल्फ़त",
+      "मुहब्बत, लगाव"
+     ],
+     [
+      "वारस्तगी",
+      "बे-ताल्लुक़ी, आज़ादी"
+     ],
+     [
+      "सर्व",
+      "सरो का पेड़ (आज़ादी की निशानी)"
+     ],
+     [
+      "गिरफ़्तार",
+      "क़ैद, बँधा"
+     ]
+    ],
+    "ur": [
+     [
+      "الفت",
+      "محبت، لگاؤ"
+     ],
+     [
+      "وارستگی",
+      "بے تعلقی، آزادی"
+     ],
+     [
+      "سرو",
+      "سرو کا درخت (آزادی کی نشانی)"
+     ],
+     [
+      "گرفتار",
+      "قید، بندھا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Since the garden is so mirror-clear with the reflection of the rose, even its thorn has become heir to the watermark of a mirror. The whole garden glows like polished glass with rose-reflections, until the thorns themselves look like the fine veins on a mirror's surface.",
+   "hi": "चूँकि गुल के अक्स से गुलज़ार इतना साफ़ है, चमन का ख़ार भी आईने के जौहर का जानशीन बन गया है। सारा बाग़ गुल के अक्स से शीशे-सा चमकता है, यहाँ तक कि काँटे भी आईने की महीन लकीरों जैसे लगते हैं।",
+   "ur": "چونکہ گل کے عکس سے گلزار اتنا صاف ہے، چمن کا خار بھی آئینے کے جوہر کا جانشین بن گیا ہے۔ سارا باغ گل کے عکس سے شیشے سا چمکتا ہے، یہاں تک کہ کانٹے بھی آئینے کی باریک لکیروں جیسے لگتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "aks-e-gul",
+      "the reflection of the rose"
+     ],
+     [
+      "janashin",
+      "successor, heir"
+     ],
+     [
+      "jauhar-e-aaina",
+      "the watermark/grain of a mirror"
+     ],
+     [
+      "khar",
+      "thorn"
+     ]
+    ],
+    "hi": [
+     [
+      "अक्स-ए-गुल",
+      "गुल का अक्स"
+     ],
+     [
+      "जानशीन",
+      "उत्तराधिकारी"
+     ],
+     [
+      "जौहर-ए-आईना",
+      "आईने की महीन लकीरें"
+     ],
+     [
+      "ख़ार",
+      "काँटा"
+     ]
+    ],
+    "ur": [
+     [
+      "عکسِ گل",
+      "گل کا عکس"
+     ],
+     [
+      "جانشین",
+      "جانشین، وارث"
+     ],
+     [
+      "جوہرِ آئینہ",
+      "آئینے کی باریک لکیریں"
+     ],
+     [
+      "خار",
+      "کانٹا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Such is the delicacy that, in the rose-season, the garden's architect has cast the very brick of its wall in the mould of a rose. In spring everything turns so tender that even the hard bricks of the wall seem shaped and softened like flowers.",
+   "hi": "ऐसी नज़ाकत है कि फ़स्ल-ए-गुल में चमन के मेमार ने दीवार की ख़िश्त तक गुल के क़ालिब में ढाली है। बहार में सब कुछ इतना नाज़ुक हो जाता है कि दीवार की सख़्त ईंटें भी फूल-सी ढली हुई लगती हैं।",
+   "ur": "ایسی نزاکت ہے کہ فصلِ گل میں چمن کے معمار نے دیوار کی خشت تک گل کے قالب میں ڈھالی ہے۔ بہار میں سب کچھ اتنا نازک ہو جاتا ہے کہ دیوار کی سخت اینٹیں بھی پھول سی ڈھلی ہوئی لگتی ہیں۔",
+   "words": {
+    "en": [
+     [
+      "nazakat",
+      "delicacy, tenderness"
+     ],
+     [
+      "memar",
+      "architect, mason"
+     ],
+     [
+      "qalib",
+      "a mould, a cast"
+     ],
+     [
+      "khisht",
+      "a brick"
+     ]
+    ],
+    "hi": [
+     [
+      "नज़ाकत",
+      "नज़ुकी, कोमलता"
+     ],
+     [
+      "मेमार",
+      "राजमिस्त्री, वास्तुकार"
+     ],
+     [
+      "क़ालिब",
+      "साँचा"
+     ],
+     [
+      "ख़िश्त",
+      "ईंट"
+     ]
+    ],
+    "ur": [
+     [
+      "نزاکت",
+      "نزاکت، نرمی"
+     ],
+     [
+      "معمار",
+      "معمار، مستری"
+     ],
+     [
+      "قالب",
+      "سانچہ"
+     ],
+     [
+      "خشت",
+      "اینٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Spring steps forward to welcome your adornment — here the mirror's watermark is the pattern laid out to receive the garden. The season readies itself like a burnished mirror to greet the beloved's beauty, the whole garden prepared as if for a royal arrival.",
+   "hi": "तेरी आराइश का इस्तिक़बाल बहार करती है — यहाँ आईने का जौहर चमन के एहज़ार (तैयारी) का नक़्श है। मौसम एक चमकाए आईने-सा ख़ुद को सँवारता है महबूब के हुस्न के स्वागत को, गोया सारा बाग़ किसी शाही आमद के लिए तैयार हो।",
+   "ur": "تیری آرائش کا استقبال بہار کرتی ہے — یہاں آئینے کا جوہر چمن کے احضار (تیاری) کا نقش ہے۔ موسم ایک چمکائے آئینے سا خود کو سنوارتا ہے محبوب کے حُسن کے استقبال کو، گویا سارا باغ کسی شاہی آمد کے لیے تیار ہو۔",
+   "words": {
+    "en": [
+     [
+      "araish",
+      "adornment, decoration"
+     ],
+     [
+      "istiqbal",
+      "welcome, reception"
+     ],
+     [
+      "naqsh-e-ehzar",
+      "the design of summoning/readying"
+     ]
+    ],
+    "hi": [
+     [
+      "आराइश",
+      "सजावट"
+     ],
+     [
+      "इस्तिक़बाल",
+      "स्वागत"
+     ],
+     [
+      "नक़्श-ए-एहज़ार",
+      "तैयारी/बुलावे का नक़्श"
+     ]
+    ],
+    "ur": [
+     [
+      "آرائش",
+      "سجاوٹ"
+     ],
+     [
+      "استقبال",
+      "خیر مقدم"
+     ],
+     [
+      "نقشِ احضار",
+      "تیاری/بلاوے کا نقش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Since the rose was defeated by the beloved's colourful grace, the cap of the rose's pride now hangs on the niche of the garden wall. Outdone by the beloved's charm, the rose has hung up its crown of coquetry in surrender, like a trophy set in the wall's alcove.",
+   "hi": "चूँकि गुल यार की रंगीं-अदाई से हार गया, गुल के नाज़ की कुलाह अब चमन की दीवार के ताक़ पर रखी है। महबूब के हुस्न से मात खाकर गुल ने अपने नाज़ का ताज हार मानकर दीवार के ताक़ में टाँग दिया है।",
+   "ur": "چونکہ گل یار کی رنگیں ادائی سے ہار گیا، گل کے ناز کی کلاہ اب چمن کی دیوار کے طاق پر رکھی ہے۔ محبوب کے حُسن سے مات کھا کر گل نے اپنے ناز کا تاج ہار مان کر دیوار کے طاق میں ٹانگ دیا ہے۔",
+   "words": {
+    "en": [
+     [
+      "rangin-adai",
+      "colourful grace, vivid coquetry"
+     ],
+     [
+      "shikast",
+      "defeat"
+     ],
+     [
+      "kulah-e-naz",
+      "the cap/crown of coquetry"
+     ],
+     [
+      "taq",
+      "a niche, an alcove"
+     ]
+    ],
+    "hi": [
+     [
+      "रंगीं-अदाई",
+      "रंगीन अदा, नाज़"
+     ],
+     [
+      "शिकस्त",
+      "हार"
+     ],
+     [
+      "कुलाह-ए-नाज़",
+      "नाज़ का ताज"
+     ],
+     [
+      "ताक़",
+      "आला, दीवार का ख़ाना"
+     ]
+    ],
+    "ur": [
+     [
+      "رنگیں ادائی",
+      "رنگین ادا، ناز"
+     ],
+     [
+      "شکست",
+      "ہار"
+     ],
+     [
+      "کلاہِ ناز",
+      "ناز کا تاج"
+     ],
+     [
+      "طاق",
+      "آلہ، دیوار کا خانہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is the moment, if the poor nightingale would play Zulaikha — for the Yusuf of the rose is on display in the market of the garden. The rose, like Yusuf of surpassing beauty, is shown off in the garden-bazaar; so the love-stricken nightingale may now pine like Zulaikha for it.",
+   "hi": "वक़्त है, अगर मिस्कीं बुलबुल ज़ुलेख़ाई करे — कि गुल का यूसुफ़ चमन के बाज़ार में जल्वा-फ़रमा है। गुल, यूसुफ़-सा बे-मिसाल हुस्न, चमन के बाज़ार में सजा है; सो आशिक़ बुलबुल अब ज़ुलेख़ा की तरह उस पर मर-मिट सकती है।",
+   "ur": "وقت ہے، اگر مسکیں بلبل زلیخائی کرے — کہ گل کا یوسف چمن کے بازار میں جلوہ فرما ہے۔ گل، یوسف سا بے مثال حُسن، چمن کے بازار میں سجا ہے؛ سو عاشق بلبل اب زلیخا کی طرح اس پر مر مٹ سکتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "bulbul-e-miskin",
+      "the poor, wretched nightingale"
+     ],
+     [
+      "zulekhai",
+      "playing Zulaikha, pining with love"
+     ],
+     [
+      "yusuf-e-gul",
+      "the Yusuf (perfect beauty) of the rose"
+     ],
+     [
+      "jalva-farma",
+      "displaying its splendour"
+     ]
+    ],
+    "hi": [
+     [
+      "बुलबुल-ए-मिस्कीं",
+      "बेचारी बुलबुल"
+     ],
+     [
+      "ज़ुलेख़ाई",
+      "ज़ुलेख़ा बनना, इश्क़ में तड़पना"
+     ],
+     [
+      "यूसुफ़-ए-गुल",
+      "गुल का यूसुफ़ (बेमिसाल हुस्न)"
+     ],
+     [
+      "जल्वा-फ़रमा",
+      "जल्वा दिखाता"
+     ]
+    ],
+    "ur": [
+     [
+      "بلبلِ مسکیں",
+      "بے چاری بلبل"
+     ],
+     [
+      "زلیخائی",
+      "زلیخا بننا، عشق میں تڑپنا"
+     ],
+     [
+      "یوسفِ گل",
+      "گل کا یوسف (بے مثال حُسن)"
+     ],
+     [
+      "جلوہ فرما",
+      "جلوہ دکھاتا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The frenzy-swelling weepings wait upon the rose-season, Asad — the river-shedding eye is the water-spout of the garden's court. His maddening tears flow with the spring, as if his eye were the garden's own rain-spout pouring in the monsoon — closing the ghazal where it began, in weeping.",
+   "hi": "वहशत बढ़ाते गिर्या फ़स्ल-ए-गुल के मोहताज हैं, असद — दरिया बहाती आँख चमन-ए-सरकार की मीज़ाब है। उसके जुनून बढ़ाते आँसू बहार के साथ बहते हैं, गोया आँख ही बाग़ का परनाला हो जो बरसात में बहता है — ग़ज़ल वहीं लौटती है जहाँ से चली, रोने पर।",
+   "ur": "وحشت بڑھاتے گریہ فصلِ گل کے محتاج ہیں، اسد — دریا بہاتی آنکھ چمنِ سرکار کی میزاب ہے۔ اس کے جنون بڑھاتے آنسو بہار کے ساتھ بہتے ہیں، گویا آنکھ ہی باغ کا پرنالہ ہو جو برسات میں بہتا ہے — غزل وہیں لوٹتی ہے جہاں سے چلی، رونے پر۔",
+   "words": {
+    "en": [
+     [
+      "vahshat-afza",
+      "frenzy-increasing"
+     ],
+     [
+      "mauquf",
+      "dependent on, contingent upon"
+     ],
+     [
+      "chashm-e-darya-rez",
+      "the river-pouring eye"
+     ],
+     [
+      "mizab",
+      "a water-spout, a gutter"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशत-अफ़्ज़ा",
+      "जुनून बढ़ाने वाला"
+     ],
+     [
+      "मौक़ूफ़",
+      "निर्भर, मुनहसिर"
+     ],
+     [
+      "चश्म-ए-दरिया-रेज़",
+      "दरिया बहाती आँख"
+     ],
+     [
+      "मीज़ाब",
+      "परनाला, नाबदान"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشت افزا",
+      "جنون بڑھانے والا"
+     ],
+     [
+      "موقوف",
+      "منحصر، محتاج"
+     ],
+     [
+      "چشمِ دریا ریز",
+      "دریا بہاتی آنکھ"
+     ],
+     [
+      "میزاب",
+      "پرنالہ، نالی"
+     ]
+    ]
+   }
+  }
+ ],
  "128": [
   {
    "en": "A sigh needs a whole lifetime to take effect — and who lives long enough to see your curl submit? Her disdain is so vast that no span of life, no amount of sighing, could ever soften it; the lover is defeated by sheer time.",
