@@ -18306,6 +18306,474 @@ export const MEANINGS = {
    }
   }
  ],
+ "212": [
+  {
+   "en": "It was only right that you should have watched the road for me a few days more; why did you go on alone — now wait, alone, a few days more. Addressed to the young dead: you should have waited for me, not left so soon; now tarry a little, for I will follow. The opening verse of an elegy.",
+   "hi": "लाज़िम था कि तुम कुछ दिन और मेरी राह देखते; तन्हा (अकेले) क्यों चले गए — अब कुछ दिन और तन्हा ही रहो (ठहरो)। मरने वाले (आरिफ़) से ख़िताब: तुम्हें मेरा इंतज़ार करना था, इतनी जल्दी न जाना था; अब ज़रा ठहरो, मैं भी आता हूँ। मर्सिये का मतला।",
+   "ur": "لازم تھا کہ تم کچھ دن اور میری راہ دیکھتے؛ تنہا (اکیلے) کیوں چلے گئے — اب کچھ دن اور تنہا ہی رہو (ٹھہرو)۔ مرنے والے (عارف) سے خطاب: تمہیں میرا انتظار کرنا تھا، اتنی جلدی نہ جانا تھا؛ اب ذرا ٹھہرو، میں بھی آتا ہوں۔ مرثیے کا مطلع۔",
+   "words": {
+    "en": [
+     [
+      "lazim",
+      "incumbent, fitting"
+     ],
+     [
+      "rasta dekhna",
+      "to await, watch the road"
+     ],
+     [
+      "tanha",
+      "alone"
+     ]
+    ],
+    "hi": [
+     [
+      "लाज़िम",
+      "ज़रूरी, मुनासिब"
+     ],
+     [
+      "रस्ता देखना",
+      "इंतज़ार करना"
+     ],
+     [
+      "तन्हा",
+      "अकेला"
+     ]
+    ],
+    "ur": [
+     [
+      "لازم",
+      "ضروری، مناسب"
+     ],
+     [
+      "رستہ دیکھنا",
+      "انتظار کرنا"
+     ],
+     [
+      "تنہا",
+      "اکیلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My head will wear away even if your threshold-stone does not; I am here, rubbing my forehead at your door, a few days more. He will go on prostrating at the grave's stone until his own head is ground to nothing.",
+   "hi": "सर घिस-घिसकर मिट जाएगा, पर तेरा पत्थर (संग-ए-आस्ताँ) न घिसेगा; मैं तेरे दर पर नासिया-फ़रसा (माथा रगड़ता) हूँ कुछ दिन और। वो क़ब्र के पत्थर पर सज्दे करते रहेंगे, यहाँ तक कि उनका अपना सर घिसकर मिट जाए।",
+   "ur": "سر گھس گھس کر مٹ جائے گا، پر تیرا پتھر (سنگِ آستاں) نہ گھسے گا؛ میں تیرے در پر ناصیہ فرسا (ماتھا رگڑتا) ہوں کچھ دن اور۔ وہ قبر کے پتھر پر سجدے کرتے رہیں گے، یہاں تک کہ ان کا اپنا سر گھس کر مٹ جائے۔",
+   "words": {
+    "en": [
+     [
+      "sar",
+      "the head"
+     ],
+     [
+      "nasiya-farsa",
+      "rubbing the forehead (in homage)"
+     ]
+    ],
+    "hi": [
+     [
+      "सर",
+      "सिर"
+     ],
+     [
+      "नासिया-फ़रसा",
+      "माथा रगड़ने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "سر",
+      "سر"
+     ],
+     [
+      "ناصیہ فرسا",
+      "ماتھا رگڑنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You came only yesterday, and today you already say 'let me go'; granted that forever is not good — but stay a few days more. A reproach to the one taken so soon: you arrived only just now, why leave already — not for ever, only a little longer.",
+   "hi": "कल ही तो आए थे और आज ही कहते हो कि चला जाऊँ; माना कि हमेशा (रहना) अच्छा नहीं — पर कुछ दिन और (रुको)। जल्दी रुख़्सत होने वाले से गिला: अभी तो आए थे, इतनी जल्दी क्यों जाना — हमेशा नहीं, बस थोड़ा और।",
+   "ur": "کل ہی تو آئے تھے اور آج ہی کہتے ہو کہ چلا جاؤں؛ مانا کہ ہمیشہ (رہنا) اچھا نہیں — پر کچھ دن اور (رکو)۔ جلدی رخصت ہونے والے سے گلہ: ابھی تو آئے تھے، اتنی جلدی کیوں جانا — ہمیشہ نہیں، بس تھوڑا اور۔",
+   "words": {
+    "en": [
+     [
+      "kal",
+      "yesterday"
+     ],
+     [
+      "hamesha",
+      "forever, always"
+     ]
+    ],
+    "hi": [
+     [
+      "कल",
+      "बीता कल"
+     ],
+     [
+      "हमेशा",
+      "सदा, हमेशा"
+     ]
+    ],
+    "ur": [
+     [
+      "کل",
+      "گزرا کل"
+     ],
+     [
+      "ہمیشہ",
+      "سدا، ہمیشہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "As you leave, you say 'we'll meet on Doomsday' — how splendid! as though Doomsday were just some other near day. Bitter irony: his 'see you at the Resurrection' treats that unimaginably distant day as if it were merely a little while away.",
+   "hi": "जाते हुए कहते हो ‘क़यामत को मिलेंगे’; क्या ख़ूब — गोया क़यामत भी बस कोई (नज़दीकी) दिन और है! तल्ख़ तंज़: ‘हश्र के दिन मिलेंगे’ — जैसे वो बे-इंतिहा दूर दिन महज़ ‘कुछ दिन और’ हो।",
+   "ur": "جاتے ہوئے کہتے ہو ‘قیامت کو ملیں گے’؛ کیا خوب — گویا قیامت بھی بس کوئی (نزدیکی) دن اور ہے! تلخ طنز: ‘حشر کے دن ملیں گے’ — جیسے وہ بے انتہا دور دن محض ‘کچھ دن اور’ ہو۔",
+   "words": {
+    "en": [
+     [
+      "qayamat",
+      "Doomsday, the Resurrection"
+     ],
+     [
+      "goya",
+      "as if, as though"
+     ]
+    ],
+    "hi": [
+     [
+      "क़यामत",
+      "हश्र, महाप्रलय"
+     ],
+     [
+      "गोया",
+      "मानो, जैसे"
+     ]
+    ],
+    "ur": [
+     [
+      "قیامت",
+      "حشر، قیامت"
+     ],
+     [
+      "گویا",
+      "مانو، جیسے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Yes, O aged heaven — Arif was still young; what would it have cost you had he not died for a few days more? Naming the dead boy at last: he was so young — would it have harmed the old, cruel sky to grant him even a little more life? A verse of piercing grief.",
+   "hi": "हाँ, ऐ फ़लक-ए-पीर (बूढ़े आसमान) — आरिफ़ अभी जवान था; तेरा क्या बिगड़ जाता जो वो कुछ दिन और न मरता? आख़िर आरिफ़ का नाम: वो इतना कम-उम्र था — बूढ़े, ज़ालिम आसमान का क्या घटता जो उसे ज़रा और जीने देता? दर्द से भरा शेर।",
+   "ur": "ہاں، اے فلکِ پیر (بوڑھے آسمان) — عارف ابھی جوان تھا؛ تیرا کیا بگڑ جاتا جو وہ کچھ دن اور نہ مرتا؟ آخر عارف کا نام: وہ اتنا کم عمر تھا — بوڑھے، ظالم آسمان کا کیا گھٹتا جو اسے ذرا اور جینے دیتا؟ درد سے بھرا شعر۔",
+   "words": {
+    "en": [
+     [
+      "falak-e-pir",
+      "the aged heaven/sky"
+     ],
+     [
+      "javan",
+      "young"
+     ],
+     [
+      "arif",
+      "Arif, the poet's young kinsman"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़लक-ए-पीर",
+      "बूढ़ा आसमान"
+     ],
+     [
+      "जवाँ",
+      "जवान, नौजवान"
+     ],
+     [
+      "आरिफ़",
+      "आरिफ़ (ग़ालिब का नौजवान अज़ीज़)"
+     ]
+    ],
+    "ur": [
+     [
+      "فلکِ پیر",
+      "بوڑھا آسمان"
+     ],
+     [
+      "جواں",
+      "جوان، نوجوان"
+     ],
+     [
+      "عارف",
+      "عارف (غالب کا نوجوان عزیز)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You were the full moon of the fourteenth night to my house; then why did that look of the house not last a few days more? Arif was the radiant full moon lighting his home — and the poet asks why that brightness could not remain even a little longer.",
+   "hi": "तुम मेरे घर के माह-ए-शब-ए-चार-दहुम (चौदहवीं रात के चाँद) थे; फिर घर का वो नक़्शा (रौनक़) कुछ दिन और क्यों न रहा? आरिफ़ घर को रौशन करता पूरा चाँद था; वो चमक ज़रा और क्यों न ठहरी?",
+   "ur": "تم میرے گھر کے ماہِ شبِ چاردہم (چودھویں رات کے چاند) تھے؛ پھر گھر کا وہ نقشہ (رونق) کچھ دن اور کیوں نہ رہا؟ عارف گھر کو روشن کرتا پورا چاند تھا؛ وہ چمک ذرا اور کیوں نہ ٹھہری؟",
+   "words": {
+    "en": [
+     [
+      "mah-e-shab-e-char-dahum",
+      "the moon of the fourteenth night (the full moon)"
+     ],
+     [
+      "naqsha",
+      "look, aspect, appearance"
+     ]
+    ],
+    "hi": [
+     [
+      "माह-ए-शब-ए-चार-दहुम",
+      "चौदहवीं रात का (पूरा) चाँद"
+     ],
+     [
+      "नक़्शा",
+      "रूप, रौनक़, नक़्शा"
+     ]
+    ],
+    "ur": [
+     [
+      "ماہِ شبِ چاردہم",
+      "چودھویں رات کا (پورا) چاند"
+     ],
+     [
+      "نقشہ",
+      "روپ، رونق، نقشہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What strict accounts of give-and-take did you have, that the Angel of Death had to press the claim now — he could have waited a few days more? Why was Death in such haste to collect him, as if dunning an urgent debt that could not wait?",
+   "hi": "तुम्हारे ऐसे कौन-से खरे दाद-ओ-सितद (लेन-देन के पक्के हिसाब) थे, कि मलक-उल-मौत (मौत का फ़रिश्ता) कुछ दिन और ठहरकर तक़ाज़ा (वसूली) करता? मौत को उसे ले जाने की इतनी क्या जल्दी थी, गोया कोई फ़ौरी क़र्ज़ वसूलना हो?",
+   "ur": "تمہارے ایسے کون سے کھرے داد و ستد (لین دین کے پکے حساب) تھے، کہ ملک الموت (موت کا فرشتہ) کچھ دن اور ٹھہر کر تقاضا (وصولی) کرتا؟ موت کو اسے لے جانے کی اتنی کیا جلدی تھی، گویا کوئی فوری قرض وصولنا ہو؟",
+   "words": {
+    "en": [
+     [
+      "khara",
+      "exacting, strict"
+     ],
+     [
+      "dad-o-sitad",
+      "give and take, dealings"
+     ],
+     [
+      "malak-ul-maut",
+      "the Angel of Death"
+     ],
+     [
+      "taqaza",
+      "a demand, dunning"
+     ]
+    ],
+    "hi": [
+     [
+      "खरा",
+      "पक्का, सख़्त"
+     ],
+     [
+      "दाद-ओ-सितद",
+      "लेन-देन"
+     ],
+     [
+      "मलक-उल-मौत",
+      "मौत का फ़रिश्ता"
+     ],
+     [
+      "तक़ाज़ा",
+      "वसूली, माँग"
+     ]
+    ],
+    "ur": [
+     [
+      "کھرا",
+      "پکا، سخت"
+     ],
+     [
+      "داد و ستد",
+      "لین دین"
+     ],
+     [
+      "ملک الموت",
+      "موت کا فرشتہ"
+     ],
+     [
+      "تقاضا",
+      "وصولی، مانگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted you hated me and had a quarrel with Nayyar — but could you not have watched the children's play even a few days more? Arif left young sons behind; the poet asks fate: even if you loathed me, why not let him enjoy watching his children a little longer?",
+   "hi": "माना मुझ से तुझे नफ़रत थी और नय्यर से लड़ाई — पर बच्चों का तमाशा (खेल) भी कुछ दिन और न देखा? आरिफ़ पीछे नन्हे बेटे छोड़ गया; शायर तक़दीर से कहते हैं: मुझ से बैर सही, पर उसे अपने बच्चों को देखते रहने का थोड़ा वक़्त तो देते।",
+   "ur": "مانا مجھ سے تجھے نفرت تھی اور نیر سے لڑائی — پر بچوں کا تماشا (کھیل) بھی کچھ دن اور نہ دیکھا؟ عارف پیچھے ننھے بیٹے چھوڑ گیا؛ شاعر تقدیر سے کہتے ہیں: مجھ سے بیر سہی، پر اسے اپنے بچوں کو دیکھتے رہنے کا تھوڑا وقت تو دیتے۔",
+   "words": {
+    "en": [
+     [
+      "nafrat",
+      "hatred"
+     ],
+     [
+      "nayyar",
+      "Nayyar (a kinsman)"
+     ],
+     [
+      "bachchon ka tamasha",
+      "the children's play/doings"
+     ]
+    ],
+    "hi": [
+     [
+      "नफ़रत",
+      "घृणा, बैर"
+     ],
+     [
+      "नय्यर",
+      "नय्यर (एक अज़ीज़)"
+     ],
+     [
+      "बच्चों का तमाशा",
+      "बच्चों का खेल/चहल"
+     ]
+    ],
+    "ur": [
+     [
+      "نفرت",
+      "نفرت، بیر"
+     ],
+     [
+      "نیر",
+      "نیر (ایک عزیز)"
+     ],
+     [
+      "بچوں کا تماشا",
+      "بچوں کا کھیل/چہل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In any case this span of life passed, happy or unhappy; O you who died young, you might as well have gotten by a few days more. Life passes somehow, whatever its mix of joy and sorrow — so the young-dead one could just as well have endured it a little longer.",
+   "hi": "ये मुद्दत (ज़िंदगी का अरसा) बहरहाल गुज़री, ख़ुश हो या ना-ख़ुश; ऐ जवाँ-मर्ग (कम-उम्री में मरने वाले), कुछ दिन और गुज़ारा कर लेते। ज़िंदगी यूँ भी किसी तरह कट ही जाती है, ख़ुशी-ग़म जैसा भी हो — तो थोड़ा और निभा लेते।",
+   "ur": "یہ مدت (زندگی کا عرصہ) بہرحال گزری، خوش ہو یا ناخوش؛ اے جواں مرگ (کم عمری میں مرنے والے)، کچھ دن اور گزارا کر لیتے۔ زندگی یوں بھی کسی طرح کٹ ہی جاتی ہے، خوشی غم جیسا بھی ہو — تو تھوڑا اور نبھا لیتے۔",
+   "words": {
+    "en": [
+     [
+      "ba-har-hal",
+      "in any case"
+     ],
+     [
+      "muddat",
+      "a span, a period"
+     ],
+     [
+      "javan-marg",
+      "one who dies young"
+     ],
+     [
+      "guzara",
+      "to get by, to manage"
+     ]
+    ],
+    "hi": [
+     [
+      "ब-हर-हाल",
+      "बहरहाल, हर हाल में"
+     ],
+     [
+      "मुद्दत",
+      "अरसा, अवधि"
+     ],
+     [
+      "जवाँ-मर्ग",
+      "कम-उम्री में मरने वाला"
+     ],
+     [
+      "गुज़ारा",
+      "निभाना, काट लेना"
+     ]
+    ],
+    "ur": [
+     [
+      "بہرحال",
+      "ہر حال میں"
+     ],
+     [
+      "مدت",
+      "عرصہ، مدت"
+     ],
+     [
+      "جواں مرگ",
+      "کم عمری میں مرنے والا"
+     ],
+     [
+      "گزارا",
+      "نبھانا، کاٹ لینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You are naive if you ask why Ghalib goes on living; it is written in my fate to keep, a few days more, the longing to die. The close: do not ask why he still lives — his very lot is to go on yearning for a death that is withheld, a little longer yet.",
+   "hi": "नादान हो जो पूछते हो कि ग़ालिब क्यों जीता है; मेरी क़िस्मत में तो मरने की तमन्ना कुछ दिन और (रखना) है। मक़ता: मत पूछो कि वो अब भी क्यों ज़िंदा है — उनके नसीब में तो मौत की आरज़ू को कुछ दिन और पालना लिखा है (मौत मिलती भी नहीं)।",
+   "ur": "ناداں ہو جو پوچھتے ہو کہ غالب کیوں جیتا ہے؛ میری قسمت میں تو مرنے کی تمنا کچھ دن اور (رکھنا) ہے۔ مقطع: مت پوچھو کہ وہ اب بھی کیوں زندہ ہے — ان کے نصیب میں تو موت کی آرزو کو کچھ دن اور پالنا لکھا ہے (موت ملتی بھی نہیں)۔",
+   "words": {
+    "en": [
+     [
+      "nadan",
+      "naive, foolish"
+     ],
+     [
+      "qismat",
+      "fate"
+     ],
+     [
+      "tamanna",
+      "longing, wish"
+     ]
+    ],
+    "hi": [
+     [
+      "नादाँ",
+      "नासमझ, भोला"
+     ],
+     [
+      "क़िस्मत",
+      "भाग्य, नसीब"
+     ],
+     [
+      "तमन्ना",
+      "आरज़ू, चाह"
+     ]
+    ],
+    "ur": [
+     [
+      "ناداں",
+      "ناسمجھ، بھولا"
+     ],
+     [
+      "قسمت",
+      "قسمت، نصیب"
+     ],
+     [
+      "تمنا",
+      "آرزو، چاہ"
+     ]
+    ]
+   }
+  }
+ ],
  "213": [
   {
    "en": "In each of her gestures there lies yet another hidden sign; even when she makes love, one more suspicion arises. Her every hint carries a further layer of meaning, so that even her affection breeds fresh doubt. The opening verse.",
