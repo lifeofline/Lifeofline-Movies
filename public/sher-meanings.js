@@ -19542,6 +19542,571 @@ export const MEANINGS = {
    }
   }
  ],
+ "218": [
+  {
+   "en": "If I tell you how I feel, you say 'state what you want'; you tell me — if you talk like this, what am I even to say? When he pours out his condition, she dismisses it as angling for something, leaving him no way to speak at all. The opening verse.",
+   "hi": "मैं अपना हाल कहूँ तो तुम कहते हो ‘मुद्दआ (मतलब) कहो’; तुम्हीं बताओ, जो तुम यूँ कहो तो मैं क्या कहूँ? वो दिल का हाल सुनाते हैं तो महबूब उसे ‘कुछ माँगना’ समझकर टाल देता है; अब कहने को कुछ बचता ही नहीं। मतला।",
+   "ur": "میں اپنا حال کہوں تو تم کہتے ہو ‘مدعا (مطلب) کہو’؛ تمہی بتاؤ، جو تم یوں کہو تو میں کیا کہوں؟ وہ دل کا حال سناتے ہیں تو محبوب اسے ‘کچھ مانگنا’ سمجھ کر ٹال دیتا ہے؛ اب کہنے کو کچھ بچتا ہی نہیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "hal",
+      "condition, state"
+     ],
+     [
+      "mudda'a",
+      "purpose, demand"
+     ]
+    ],
+    "hi": [
+     [
+      "हाल",
+      "हालत, कैफ़ियत"
+     ],
+     [
+      "मुद्दआ'",
+      "मतलब, माँग"
+     ]
+    ],
+    "ur": [
+     [
+      "حال",
+      "حالت، کیفیت"
+     ],
+     [
+      "مدعا",
+      "مطلب، مانگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Then don't taunt me that I'm the one calling you a tyrant; it's my habit that whatever you say, I call it apt. He reminds her: if 'tyrant' ever passed his lips, it's only because he agrees with her every word — so she prompted it herself.",
+   "hi": "फिर ता'ने से ये मत कहना कि हम (तुम्हें) सितमगर कहते हैं; मुझे तो ख़ू (आदत) है कि जो कुछ तुम कहो, उसे बजा (ठीक) कहूँ। अगर ‘सितमगर’ कहा भी तो इसलिए कि मेरी आदत है हर बात में तुमसे हाँ मिलाना — यानी तुम्हीं ने कहलवाया।",
+   "ur": "پھر طعنے سے یہ مت کہنا کہ ہم (تمہیں) ستم گر کہتے ہیں؛ مجھے تو خو (عادت) ہے کہ جو کچھ تم کہو، اسے بجا (ٹھیک) کہوں۔ اگر ‘ستم گر’ کہا بھی تو اس لیے کہ میری عادت ہے ہر بات میں تم سے ہاں ملانا — یعنی تمہی نے کہلوایا۔",
+   "words": {
+    "en": [
+     [
+      "tana",
+      "a taunt"
+     ],
+     [
+      "sitamgar",
+      "a tyrant"
+     ],
+     [
+      "khu",
+      "a habit"
+     ],
+     [
+      "baja",
+      "apt, right"
+     ]
+    ],
+    "hi": [
+     [
+      "ता'न",
+      "ताना, उलाहना"
+     ],
+     [
+      "सितमगर",
+      "ज़ालिम"
+     ],
+     [
+      "ख़ू",
+      "आदत"
+     ],
+     [
+      "बजा",
+      "ठीक, दुरुस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "طعن",
+      "طعنہ، اولاہنا"
+     ],
+     [
+      "ستم گر",
+      "ظالم"
+     ],
+     [
+      "خو",
+      "عادت"
+     ],
+     [
+      "بجا",
+      "ٹھیک، درست"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted it is a lancet — but once it has sunk into the heart, why not call the coquettish glance an intimate friend? Her glance may be a piercing blade, yet having lodged itself deep in his heart, it is as good as an old companion.",
+   "hi": "माना वो नेश्तर (नुकीला औज़ार) है, पर जब दिल में उतर जाए, तो निगाह-ए-नाज़ (नाज़-भरी निगाह) को आश्ना (हमराज़) क्यों न कहें? उसकी निगाह तीर सही, पर दिल में धँस जाने के बाद वो अपने ही जैसी हो गई।",
+   "ur": "مانا وہ نشتر (نوکیلا اوزار) ہے، پر جب دل میں اتر جائے، تو نگاہِ ناز (ناز بھری نگاہ) کو آشنا (ہم راز) کیوں نہ کہیں؟ اس کی نگاہ تیر سہی، پر دل میں دھنس جانے کے بعد وہ اپنے ہی جیسی ہو گئی۔",
+   "words": {
+    "en": [
+     [
+      "neshtar",
+      "a lancet"
+     ],
+     [
+      "nigah-e-naz",
+      "a coquettish glance"
+     ],
+     [
+      "ashna",
+      "an intimate, an acquaintance"
+     ]
+    ],
+    "hi": [
+     [
+      "नेश्तर",
+      "नश्तर, नुकीला औज़ार"
+     ],
+     [
+      "निगाह-ए-नाज़",
+      "नाज़-भरी निगाह"
+     ],
+     [
+      "आश्ना",
+      "हमराज़, जान-पहचान का"
+     ]
+    ],
+    "ur": [
+     [
+      "نشتر",
+      "نشتر، نوکیلا اوزار"
+     ],
+     [
+      "نگاہِ ناز",
+      "ناز بھری نگاہ"
+     ],
+     [
+      "آشنا",
+      "ہم راز، جان پہچان کا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The wound of the arrowhead is no source of comfort; it is only that sword-wound which one may call heart-expanding. Not every wound delights: the arrow's gives no ease; only the beloved's sword-stroke is the joy that opens the heart.",
+   "hi": "जराहत-ए-पैकाँ (तीर की नोक का ज़ख़्म) राहत का ज़रीया नहीं; वो तो ज़ख़्म-ए-तेग़ (तलवार का घाव) है जिसे दिल-कुशा (दिल खोलने वाला) कहें। हर ज़ख़्म लज़्ज़त नहीं देता — तीर का घाव बे-राहत; सिर्फ़ महबूब की तेग़ का ज़ख़्म दिल-कुशा है।",
+   "ur": "جراحتِ پیکاں (تیر کی نوک کا زخم) راحت کا ذریعہ نہیں؛ وہ تو زخمِ تیغ (تلوار کا گھاؤ) ہے جسے دل کشا (دل کھولنے والا) کہیں۔ ہر زخم لذت نہیں دیتا — تیر کا گھاؤ بے راحت؛ صرف محبوب کی تیغ کا زخم دل کشا ہے۔",
+   "words": {
+    "en": [
+     [
+      "jarahat-e-paikan",
+      "the wound of the arrowhead"
+     ],
+     [
+      "zariya-e-rahat",
+      "a means of comfort"
+     ],
+     [
+      "zakhm-e-teg",
+      "a sword-wound"
+     ],
+     [
+      "dil-kusha",
+      "heart-expanding"
+     ]
+    ],
+    "hi": [
+     [
+      "जराहत-ए-पैकाँ",
+      "तीर की नोक का ज़ख़्म"
+     ],
+     [
+      "ज़रीया-ए-राहत",
+      "राहत का साधन"
+     ],
+     [
+      "ज़ख़्म-ए-तेग़",
+      "तलवार का घाव"
+     ],
+     [
+      "दिल-कुशा",
+      "दिल खोलने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "جراحتِ پیکاں",
+      "تیر کی نوک کا زخم"
+     ],
+     [
+      "ذریعۂ راحت",
+      "راحت کا ذریعہ"
+     ],
+     [
+      "زخمِ تیغ",
+      "تلوار کا گھاؤ"
+     ],
+     [
+      "دل کشا",
+      "دل کھولنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not become the adversary of one who becomes your adversary; one who speaks unbecomingly, do not answer him unbecomingly. A counsel of forbearance: return neither hostility for hostility, nor abuse for abuse.",
+   "hi": "जो तुम्हारा मुद्दई' (दुश्मन) बने, उसके मुद्दई' मत बनो; जो ना-सज़ा (नामुनासिब) कहे, उसे ना-सज़ा मत कहो। बुर्दबारी की नसीहत: दुश्मनी के बदले दुश्मनी और गाली के बदले गाली मत दो।",
+   "ur": "جو تمہارا مدعی (دشمن) بنے، اس کے مدعی مت بنو؛ جو ناسزا (نامناسب) کہے، اسے ناسزا مت کہو۔ بردباری کی نصیحت: دشمنی کے بدلے دشمنی اور گالی کے بدلے گالی مت دو۔",
+   "words": {
+    "en": [
+     [
+      "mudda'i",
+      "an adversary, a plaintiff"
+     ],
+     [
+      "na-saza",
+      "unbecoming, abusive"
+     ]
+    ],
+    "hi": [
+     [
+      "मुद्दई'",
+      "वादी, दुश्मन"
+     ],
+     [
+      "ना-सज़ा",
+      "नामुनासिब, अपशब्द"
+     ]
+    ],
+    "ur": [
+     [
+      "مدعی",
+      "مدعی، دشمن"
+     ],
+     [
+      "ناسزا",
+      "نامناسب، گالی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here write of the reality of the life-wasting disease; there tell of the affliction that the medicine does not agree. He catalogues his woes: the illness wears his very life away, and even the cure fails him — a double misery.",
+   "hi": "कहीं जाँ-काही-ए-मरज़ (जान घुलाने वाली बीमारी) की हक़ीक़त लिखिए; कहीं ना-साज़ी-ए-दवा (दवा के रास न आने) की मुसीबत कहिए। वो अपने दुखों की फ़ेहरिस्त बनाते हैं: मरज़ जान घुलाता है, और दवा भी रास नहीं आती — दोहरी आफ़त।",
+   "ur": "کہیں جاں کاہیِ مرض (جان گھلانے والی بیماری) کی حقیقت لکھیے؛ کہیں ناسازیِ دوا (دوا کے راس نہ آنے) کی مصیبت کہیے۔ وہ اپنے دکھوں کی فہرست بناتے ہیں: مرض جان گھلاتا ہے، اور دوا بھی راس نہیں آتی — دوہری آفت۔",
+   "words": {
+    "en": [
+     [
+      "jan-kahi",
+      "life-wasting"
+     ],
+     [
+      "maraz",
+      "disease"
+     ],
+     [
+      "na-sazi-e-dava",
+      "the medicine's failure to agree"
+     ]
+    ],
+    "hi": [
+     [
+      "जाँ-काही",
+      "जान घुलाना"
+     ],
+     [
+      "मरज़",
+      "रोग, बीमारी"
+     ],
+     [
+      "ना-साज़ी-ए-दवा",
+      "दवा का रास न आना"
+     ]
+    ],
+    "ur": [
+     [
+      "جاں کاہی",
+      "جان گھلانا"
+     ],
+     [
+      "مرض",
+      "بیماری"
+     ],
+     [
+      "ناسازیِ دوا",
+      "دوا کا راس نہ آنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Sometimes complain of the deep-seated, heavy grief; sometimes tell the tale of patience that is quick to take flight. Now bewail the sorrow lodged heavy within, now recount how his fugitive patience keeps slipping away.",
+   "hi": "कभी रंज-ए-गिराँ-नशीं (गहरे बैठे भारी ग़म) की शिकायत कीजे; कभी सब्र-ए-गुरेज़-पा (भागने को तैयार सब्र) की हिकायत (कहानी) कहिए। कभी अंदर जमे भारी ग़म का गिला, कभी उस सब्र की दास्तान जो पल-पल फिसलता है।",
+   "ur": "کبھی رنجِ گراں نشیں (گہرے بیٹھے بھاری غم) کی شکایت کیجے؛ کبھی صبرِ گریز پا (بھاگنے کو تیار صبر) کی حکایت (کہانی) کہیے۔ کبھی اندر جمے بھاری غم کا گلہ، کبھی اس صبر کی داستان جو پل پل پھسلتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "ranj-e-giran-nashin",
+      "deep-seated, heavy grief"
+     ],
+     [
+      "hikayat",
+      "a tale"
+     ],
+     [
+      "sabr-e-gurez-pa",
+      "fleet-footed, fleeting patience"
+     ]
+    ],
+    "hi": [
+     [
+      "रंज-ए-गिराँ-नशीं",
+      "गहरे बैठा भारी ग़म"
+     ],
+     [
+      "हिकायत",
+      "किस्सा, कहानी"
+     ],
+     [
+      "सब्र-ए-गुरेज़-पा",
+      "भागने वाला सब्र"
+     ]
+    ],
+    "ur": [
+     [
+      "رنجِ گراں نشیں",
+      "گہرے بیٹھا بھاری غم"
+     ],
+     [
+      "حکایت",
+      "قصہ، کہانی"
+     ],
+     [
+      "صبرِ گریز پا",
+      "بھاگنے والا صبر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If life does not remain, give the killer the blood-money; if the tongue is cut off, say 'welcome!' to the dagger. Devotion carried to its extreme: pay your own murderer, bless the blade — accept the beloved's violence with gratitude.",
+   "hi": "जान न रहे तो क़ातिल को ख़ूँ-बहा (ख़ून की क़ीमत) दीजे; ज़बान कट जाए तो ख़ंजर को ‘मर्हबा’ (ख़ुशआमदीद) कहिए। इश्क़ की इंतिहा: अपने क़ातिल को मुआवज़ा दो, ख़ंजर को सराहो — महबूब के सितम को शुक्रिये के साथ क़बूल करो।",
+   "ur": "جان نہ رہے تو قاتل کو خوں بہا (خون کی قیمت) دیجے؛ زبان کٹ جائے تو خنجر کو ‘مرحبا’ (خوش آمدید) کہیے۔ عشق کی انتہا: اپنے قاتل کو معاوضہ دو، خنجر کو سراہو — محبوب کے ستم کو شکریے کے ساتھ قبول کرو۔",
+   "words": {
+    "en": [
+     [
+      "khun-baha",
+      "blood-money"
+     ],
+     [
+      "khanjar",
+      "a dagger"
+     ],
+     [
+      "marhaba",
+      "welcome, bravo"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ूँ-बहा",
+      "ख़ून की क़ीमत"
+     ],
+     [
+      "ख़ंजर",
+      "ख़ंजर"
+     ],
+     [
+      "मर्हबा",
+      "ख़ुशआमदीद, वाह"
+     ]
+    ],
+    "ur": [
+     [
+      "خوں بہا",
+      "خون کی قیمت"
+     ],
+     [
+      "خنجر",
+      "خنجر"
+     ],
+     [
+      "مرحبا",
+      "خوش آمدید، واہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the beloved has no love for me — she is not merely that; speak instead of the flow of her gait and the intoxication of her every grace. Even without her love, she exists as sheer beauty: her gliding walk and heady manner are joys in themselves.",
+   "hi": "निगार (महबूब) को उल्फ़त (मोहब्बत) नहीं, तो न हो — पर निगार तो है; उसकी रवानी-ए-रविश (चाल की रवानी) और मस्ती-ए-अदा (अदा की मस्ती) की बात कीजे। उसका इश्क़ न सही, उसका हुस्न तो है — उसकी बहती चाल और नशीली अदा ख़ुद एक लुत्फ़।",
+   "ur": "نگار (محبوب) کو الفت (محبت) نہیں، تو نہ ہو — پر نگار تو ہے؛ اس کی روانیِ روش (چال کی روانی) اور مستیِ ادا (ادا کی مستی) کی بات کیجے۔ اس کا عشق نہ سہی، اس کا حسن تو ہے — اس کی بہتی چال اور نشیلی ادا خود ایک لطف۔",
+   "words": {
+    "en": [
+     [
+      "nigar",
+      "the beloved"
+     ],
+     [
+      "ulfat",
+      "love, affection"
+     ],
+     [
+      "ravani-e-ravish",
+      "the flow of (her) gait"
+     ],
+     [
+      "masti-e-ada",
+      "the intoxication of (her) manner"
+     ]
+    ],
+    "hi": [
+     [
+      "निगार",
+      "महबूब"
+     ],
+     [
+      "उल्फ़त",
+      "मोहब्बत"
+     ],
+     [
+      "रवानी-ए-रविश",
+      "चाल की रवानी"
+     ],
+     [
+      "मस्ती-ए-अदा",
+      "अदा की मस्ती"
+     ]
+    ],
+    "ur": [
+     [
+      "نگار",
+      "محبوب"
+     ],
+     [
+      "الفت",
+      "محبت"
+     ],
+     [
+      "روانیِ روش",
+      "چال کی روانی"
+     ],
+     [
+      "مستیِ ادا",
+      "ادا کی مستی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If spring has no leisure for me — spring still exists; speak of the freshness of the garden and the fineness of the air. As with the beloved, so with the season: even if spring pays him no heed, its mere being — the garden's dew-freshness, the lovely breeze — is a delight.",
+   "hi": "बहार को फ़ुर्सत नहीं, तो न हो — पर बहार तो है; तरावत-ए-चमन (चमन की ताज़गी) और ख़ूबी-ए-हवा (हवा की ख़ूबी) की बात कीजे। महबूब की तरह मौसम भी: बहार तवज्जोह न दे तो क्या, उसका होना ही — चमन की ताज़गी, ख़ुशगवार हवा — एक लुत्फ़ है।",
+   "ur": "بہار کو فرصت نہیں، تو نہ ہو — پر بہار تو ہے؛ طراوتِ چمن (چمن کی تازگی) اور خوبیِ ہوا (ہوا کی خوبی) کی بات کیجے۔ محبوب کی طرح موسم بھی: بہار توجہ نہ دے تو کیا، اس کا ہونا ہی — چمن کی تازگی، خوشگوار ہوا — ایک لطف ہے۔",
+   "words": {
+    "en": [
+     [
+      "fursat",
+      "leisure"
+     ],
+     [
+      "tarawat-e-chaman",
+      "the freshness of the garden"
+     ],
+     [
+      "khubi-e-hava",
+      "the fineness of the air"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ुर्सत",
+      "फ़ुरसत, अवकाश"
+     ],
+     [
+      "तरावत-ए-चमन",
+      "चमन की ताज़गी"
+     ],
+     [
+      "ख़ूबी-ए-हवा",
+      "हवा की ख़ूबी"
+     ]
+    ],
+    "ur": [
+     [
+      "فرصت",
+      "فرصت، فراغت"
+     ],
+     [
+      "طراوتِ چمن",
+      "چمن کی تازگی"
+     ],
+     [
+      "خوبیِ ہوا",
+      "ہوا کی خوبی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Once the boat has already come to rest at the shore, Ghalib, why complain to God of the cruelty and tyranny of the boatman? The closing verse: with the crossing safely over, there is no point in grieving to God about the harsh captain — the ordeal is behind him.",
+   "hi": "जब सफ़ीना (कश्ती) किनारे आ ही लगी, ग़ालिब, तो ख़ुदा से ना-ख़ुदा (मल्लाह) के सितम-ओ-जौर का क्या गिला करें? मक़ता: दरिया पार होकर किनारे लग गए, तो अब ख़ुदा से मल्लाह की सख़्ती का शिकवा बेकार — आज़माइश ख़त्म।",
+   "ur": "جب سفینہ (کشتی) کنارے آ ہی لگی، غالب، تو خدا سے ناخدا (ملاح) کے ستم و جور کا کیا گلہ کریں؟ مقطع: دریا پار ہو کر کنارے لگ گئے، تو اب خدا سے ملاح کی سختی کا شکوہ بے کار — آزمائش ختم۔",
+   "words": {
+    "en": [
+     [
+      "safina",
+      "a boat"
+     ],
+     [
+      "kinara",
+      "the shore"
+     ],
+     [
+      "sitam-o-jaur",
+      "cruelty and tyranny"
+     ],
+     [
+      "na-khuda",
+      "the boatman, the captain"
+     ]
+    ],
+    "hi": [
+     [
+      "सफ़ीना",
+      "कश्ती, नाव"
+     ],
+     [
+      "किनारा",
+      "तट"
+     ],
+     [
+      "सितम-ओ-जौर",
+      "सितम और ज़ुल्म"
+     ],
+     [
+      "ना-ख़ुदा",
+      "मल्लाह, नाविक"
+     ]
+    ],
+    "ur": [
+     [
+      "سفینہ",
+      "کشتی، ناؤ"
+     ],
+     [
+      "کنارہ",
+      "کنارہ"
+     ],
+     [
+      "ستم و جور",
+      "ستم اور ظلم"
+     ],
+     [
+      "ناخدا",
+      "ملاح، ناخدا"
+     ]
+    ]
+   }
+  }
+ ],
  "219": [
   {
    "en": "Those days are gone when even talking was possible — so how could there be conversation now? Speaking never changed anything before; if I speak again, how would it help? The bond has decayed past the point where words can mend it.",
@@ -22989,6 +23554,351 @@ export const MEANINGS = {
      [
       "مہرباں",
       "مہربان، شفیق"
+     ]
+    ]
+   }
+  }
+ ],
+ "231": [
+  {
+   "en": "It is not that I have no belief in Doomsday — it is that the Day of Judgment is no greater than one night of separation. He does believe in the Resurrection; but all its terror is nothing beside a single night of parting from the beloved. The opening verse.",
+   "hi": "ऐसा नहीं कि मुझे क़यामत का ए'तिक़ाद (यक़ीन) नहीं; बात ये है कि रोज़-ए-जज़ा (हश्र का दिन) शब-ए-फ़िराक़ (जुदाई की रात) से ज़्यादा (भारी) नहीं। वो क़यामत पर यक़ीन रखते हैं, पर उसकी सारी दहशत एक रात की जुदाई के आगे कुछ नहीं। मतला।",
+   "ur": "ایسا نہیں کہ مجھے قیامت کا اعتقاد (یقین) نہیں؛ بات یہ ہے کہ روزِ جزا (حشر کا دن) شبِ فراق (جدائی کی رات) سے زیادہ (بھاری) نہیں۔ وہ قیامت پر یقین رکھتے ہیں، پر اس کی ساری دہشت ایک رات کی جدائی کے آگے کچھ نہیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "etiqad",
+      "belief, conviction"
+     ],
+     [
+      "shab-e-firaq",
+      "the night of separation"
+     ],
+     [
+      "roz-e-jaza",
+      "the Day of Recompense"
+     ],
+     [
+      "ziyad",
+      "more, greater"
+     ]
+    ],
+    "hi": [
+     [
+      "ए'तिक़ाद",
+      "यक़ीन, आस्था"
+     ],
+     [
+      "शब-ए-फ़िराक़",
+      "जुदाई की रात"
+     ],
+     [
+      "रोज़-ए-जज़ा",
+      "हश्र/बदले का दिन"
+     ],
+     [
+      "ज़ियाद",
+      "ज़्यादा, बढ़कर"
+     ]
+    ],
+    "ur": [
+     [
+      "اعتقاد",
+      "یقین، اعتقاد"
+     ],
+     [
+      "شبِ فراق",
+      "جدائی کی رات"
+     ],
+     [
+      "روزِ جزا",
+      "حشر/بدلے کا دن"
+     ],
+     [
+      "زیاد",
+      "زیادہ، بڑھ کر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Someone may say, 'what harm is there in a moonlit night?' — never mind, today, if the day has no cloud and no breeze. Let another praise the fine, clear night; in his grief he is indifferent even to a flawless, cloudless, windless day — nothing can cheer him.",
+   "hi": "कोई कहे कि शब-ए-मह (चाँदनी रात) में क्या बुराई है — बला से, आज अगर दिन को अब्र-ओ-बाद (बादल और हवा) नहीं। कोई चाँदनी रात सराहे; ग़म में उन्हें साफ़, बे-बादल, बे-हवा दिन की भी परवाह नहीं — कुछ भी नहीं भाता।",
+   "ur": "کوئی کہے کہ شبِ مہ (چاندنی رات) میں کیا برائی ہے — بلا سے، آج اگر دن کو ابر و باد (بادل اور ہوا) نہیں۔ کوئی چاندنی رات سراہے؛ غم میں انہیں صاف، بے بادل، بے ہوا دن کی بھی پروا نہیں — کچھ بھی نہیں بھاتا۔",
+   "words": {
+    "en": [
+     [
+      "shab-e-mah",
+      "a moonlit night"
+     ],
+     [
+      "bala se",
+      "who cares, never mind"
+     ],
+     [
+      "abr-o-bad",
+      "cloud and wind"
+     ]
+    ],
+    "hi": [
+     [
+      "शब-ए-मह",
+      "चाँदनी रात"
+     ],
+     [
+      "बला से",
+      "परवाह नहीं, जाए भाड़ में"
+     ],
+     [
+      "अब्र ओ बाद",
+      "बादल और हवा"
+     ]
+    ],
+    "ur": [
+     [
+      "شبِ مہ",
+      "چاندنی رات"
+     ],
+     [
+      "بلا سے",
+      "پروا نہیں، جائے بھاڑ میں"
+     ],
+     [
+      "ابر و باد",
+      "بادل اور ہوا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When I come before her, she won't say 'welcome'; and when I leave there for somewhere, there's not even a 'farewell.' Her indifference is complete — neither a greeting on his arrival nor a send-off on his departure.",
+   "hi": "जो मैं उनके सामने आऊँ तो ‘मर्हबा’ (ख़ुशआमदीद) न कहें; जो वहाँ से कहीं जाऊँ तो ‘ख़ैर-बाद’ (अलविदा) भी नहीं। उनकी बे-एतिनाई मुकम्मल: न आने पर ख़ैर-मक़दम, न जाने पर रुख़्सती का एक लफ़्ज़।",
+   "ur": "جو میں ان کے سامنے آؤں تو ‘مرحبا’ (خوش آمدید) نہ کہیں؛ جو وہاں سے کہیں جاؤں تو ‘خیر باد’ (الوداع) بھی نہیں۔ ان کی بے اعتنائی مکمل: نہ آنے پر خیر مقدم، نہ جانے پر رخصتی کا ایک لفظ۔",
+   "words": {
+    "en": [
+     [
+      "marhaba",
+      "welcome"
+     ],
+     [
+      "khair-bad",
+      "farewell, goodbye"
+     ]
+    ],
+    "hi": [
+     [
+      "मर्हबा",
+      "ख़ुशआमदीद, स्वागत"
+     ],
+     [
+      "ख़ैर-बाद",
+      "अलविदा"
+     ]
+    ],
+    "ur": [
+     [
+      "مرحبا",
+      "خوش آمدید"
+     ],
+     [
+      "خیر باد",
+      "الوداع"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If ever I even come to her mind, she remarks: 'there's no mischief or disturbance in the gathering today.' He is remembered only as a troublemaker — his very absence noted as 'no commotion today.'",
+   "hi": "कभी अगर मैं याद भी आता हूँ तो कहती हैं: ‘आज बज़्म (महफ़िल) में कुछ फ़ित्ना-ओ-फ़साद (हंगामा) नहीं।’ उन्हें वो सिर्फ़ फ़साद के हवाले से याद — ग़ैर-हाज़िरी भी यूँ कि ‘आज कोई हंगामा नहीं’।",
+   "ur": "کبھی اگر میں یاد بھی آتا ہوں تو کہتی ہیں: ‘آج بزم (محفل) میں کچھ فتنہ و فساد (ہنگامہ) نہیں۔’ انہیں وہ صرف فساد کے حوالے سے یاد — غیر حاضری بھی یوں کہ ‘آج کوئی ہنگامہ نہیں’۔",
+   "words": {
+    "en": [
+     [
+      "bazm",
+      "a gathering"
+     ],
+     [
+      "fitna-o-fasad",
+      "mischief and disturbance"
+     ]
+    ],
+    "hi": [
+     [
+      "बज़्म",
+      "महफ़िल, सभा"
+     ],
+     [
+      "फ़ित्ना-ओ-फ़साद",
+      "फ़साद और हंगामा"
+     ]
+    ],
+    "ur": [
+     [
+      "بزم",
+      "محفل، مجلس"
+     ],
+     [
+      "فتنہ و فساد",
+      "فساد اور ہنگامہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Besides Eid, wine is to be had on other days too; the beggar of the tavern-lane is never left unfulfilled. Unlike the one who waits for a festival, the devotee of the wine-house gets his wine any day — his longing is never disappointed.",
+   "hi": "ईद के अलावा और दिनों में भी शराब मिल जाती है; गदा-ए-कूच-ए-मय-ख़ाना (मय-ख़ाने की गली का भिखारी) ना-मुराद (महरूम) नहीं रहता। जो ईद का मोहताज नहीं, वो मय-ख़ाने का गदा हर रोज़ मय पाता है — उसकी मुराद कभी अधूरी नहीं।",
+   "ur": "عید کے علاوہ اور دنوں میں بھی شراب مل جاتی ہے؛ گدائے کوچۂ مے خانہ (مے خانے کی گلی کا بھکاری) نامراد (محروم) نہیں رہتا۔ جو عید کا محتاج نہیں، وہ مے خانے کا گدا ہر روز مے پاتا ہے — اس کی مراد کبھی ادھوری نہیں۔",
+   "words": {
+    "en": [
+     [
+      "ilava",
+      "besides, apart from"
+     ],
+     [
+      "gada",
+      "a beggar"
+     ],
+     [
+      "kucha-e-mai-khana",
+      "the tavern lane"
+     ],
+     [
+      "na-murad",
+      "disappointed, unfulfilled"
+     ]
+    ],
+    "hi": [
+     [
+      "अलावा",
+      "सिवा, के अलावा"
+     ],
+     [
+      "गदा",
+      "भिखारी"
+     ],
+     [
+      "कूच-ए-मय-ख़ाना",
+      "मय-ख़ाने की गली"
+     ],
+     [
+      "ना-मुराद",
+      "महरूम, निराश"
+     ]
+    ],
+    "ur": [
+     [
+      "علاوہ",
+      "سوا، کے علاوہ"
+     ],
+     [
+      "گدا",
+      "بھکاری"
+     ],
+     [
+      "کوچۂ مے خانہ",
+      "مے خانے کی گلی"
+     ],
+     [
+      "نامراد",
+      "محروم، ناکام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What have I to do with the world, where grief and joy are mingled together? God has given me such a heart that it is simply never glad. He stands apart from the world's blend of sorrow and delight — his heart is, by its very making, joyless, so neither can move it.",
+   "hi": "दुनिया में ग़म-ओ-शादी (ग़म और ख़ुशी) आपस में घुले हों, हमें क्या? ख़ुदा ने हमें वो दिल दिया है जो शाद (ख़ुश) ही नहीं होता। वो दुनिया की ग़म-ख़ुशी की आमेज़िश से परे — दिल ही ऐसा जो कभी ख़ुश नहीं होता, सो दोनों बे-असर।",
+   "ur": "دنیا میں غم و شادی (غم اور خوشی) آپس میں گھلے ہوں، ہمیں کیا؟ خدا نے ہمیں وہ دل دیا ہے جو شاد (خوش) ہی نہیں ہوتا۔ وہ دنیا کی غم خوشی کی آمیزش سے پرے — دل ہی ایسا جو کبھی خوش نہیں ہوتا، سو دونوں بے اثر۔",
+   "words": {
+    "en": [
+     [
+      "gham-o-shadi",
+      "grief and joy"
+     ],
+     [
+      "baham",
+      "together, mingled"
+     ],
+     [
+      "shad",
+      "glad, happy"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म-ओ-शादी",
+      "ग़म और ख़ुशी"
+     ],
+     [
+      "बहम",
+      "आपस में, मिला हुआ"
+     ],
+     [
+      "शाद",
+      "ख़ुश, प्रसन्न"
+     ]
+    ],
+    "ur": [
+     [
+      "غم و شادی",
+      "غم اور خوشی"
+     ],
+     [
+      "بہم",
+      "آپس میں، ملا ہوا"
+     ],
+     [
+      "شاد",
+      "خوش، مسرور"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why do you even mention her promise to her, Ghalib? What is the use — you remind her, and she says, 'I don't remember.' The closing verse: do not bring up her broken promise; she will only claim to have forgotten it.",
+   "hi": "तुम उनके वा'दे का ज़िक्र उन्हीं से क्यों करते हो, ग़ालिब? ये क्या कि तुम याद दिलाओ और वो कहें ‘याद नहीं’। मक़ता: उसके टूटे वादे को मत छेड़ो; वो बस भूल जाने का बहाना कर देगी।",
+   "ur": "تم ان کے وعدے کا ذکر انہی سے کیوں کرتے ہو، غالب؟ یہ کیا کہ تم یاد دلاؤ اور وہ کہیں ‘یاد نہیں’۔ مقطع: اس کے ٹوٹے وعدے کو مت چھیڑو؛ وہ بس بھول جانے کا بہانہ کر دے گی۔",
+   "words": {
+    "en": [
+     [
+      "vaada",
+      "a promise"
+     ],
+     [
+      "zikr",
+      "mention"
+     ],
+     [
+      "yaad nahin",
+      "do not remember"
+     ]
+    ],
+    "hi": [
+     [
+      "वा'दा",
+      "वादा, क़ौल"
+     ],
+     [
+      "ज़िक्र",
+      "चर्चा, ज़िक्र"
+     ],
+     [
+      "याद नहीं",
+      "याद नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "وعدہ",
+      "وعدہ، قول"
+     ],
+     [
+      "ذکر",
+      "ذکر، چرچا"
+     ],
+     [
+      "یاد نہیں",
+      "یاد نہیں"
      ]
     ]
    }
