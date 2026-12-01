@@ -11810,6 +11810,609 @@ export const MEANINGS = {
    }
   }
  ],
+ "186": [
+  {
+   "en": "Mention of that fairy-faced one, and then my own eloquence in telling it — in the end my confidant, who knew my secret, became my rival. He spoke of the beloved so alluringly that the very friend who shared his secret fell for her and turned into a rival. The opening verse.",
+   "hi": "उस परी-वश (परी-जैसी) का ज़िक्र, और फिर मेरा अपना बयान (कहने का अंदाज़) — आख़िर जो मेरा राज़-दाँ था, वही रक़ीब बन गया। उसने महबूब का ज़िक्र इतने दिलकश अंदाज़ में किया कि उसका राज़दार दोस्त ही उस पर रीझकर रक़ीब बन गया। मतला।",
+   "ur": "اس پری وش (پری جیسی) کا ذکر، اور پھر میرا اپنا بیان (کہنے کا انداز) — آخر جو میرا راز داں تھا، وہی رقیب بن گیا۔ اس نے محبوب کا ذکر اتنے دلکش انداز میں کیا کہ اس کا رازدار دوست ہی اس پر ریجھ کر رقیب بن گیا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "pari-wash",
+      "fairy-faced"
+     ],
+     [
+      "bayan",
+      "one's manner of telling, eloquence"
+     ],
+     [
+      "raz-dan",
+      "a confidant"
+     ]
+    ],
+    "hi": [
+     [
+      "परी-वश",
+      "परी जैसी"
+     ],
+     [
+      "बयाँ",
+      "कहने का अंदाज़"
+     ],
+     [
+      "राज़-दाँ",
+      "राज़दार"
+     ]
+    ],
+    "ur": [
+     [
+      "پری وش",
+      "پری جیسی"
+     ],
+     [
+      "بیاں",
+      "کہنے کا انداز"
+     ],
+     [
+      "راز داں",
+      "رازدار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why, O Lord, would she drink so much wine in the rival's gathering — unless today she had resolved to put her own self to the test? Jealous bewilderment: why did she drink so freely at the rival's party — was she testing her own restraint, or flaunting it?",
+   "hi": "या रब, वो बज़्म-ए-ग़ैर (रक़ीब की महफ़िल) में इतनी मय क्यूँ पीते — मगर ये कि आज ही उन्हें अपना इम्तिहान मंज़ूर हुआ? जलन-भरी हैरत: रक़ीब की महफ़िल में इतनी शराब क्यों पी — शायद आज अपने ज़ब्त को आज़माने की ठानी।",
+   "ur": "یا رب، وہ بزمِ غیر (رقیب کی محفل) میں اتنی مے کیوں پیتے — مگر یہ کہ آج ہی انہیں اپنا امتحان منظور ہوا؟ جلن بھری حیرت: رقیب کی محفل میں اتنی شراب کیوں پی — شاید آج اپنے ضبط کو آزمانے کی ٹھانی۔",
+   "words": {
+    "en": [
+     [
+      "bazm-e-ghair",
+      "the rival's gathering"
+     ],
+     [
+      "manzur",
+      "resolved, intended"
+     ],
+     [
+      "imtihan",
+      "a test"
+     ]
+    ],
+    "hi": [
+     [
+      "बज़्म-ए-ग़ैर",
+      "रक़ीब की महफ़िल"
+     ],
+     [
+      "मंज़ूर",
+      "तय, क़बूल"
+     ],
+     [
+      "इम्तिहाँ",
+      "परीक्षा, आज़माइश"
+     ]
+    ],
+    "ur": [
+     [
+      "بزمِ غیر",
+      "رقیب کی محفل"
+     ],
+     [
+      "منظور",
+      "طے، قبول"
+     ],
+     [
+      "امتحاں",
+      "امتحان، آزمائش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I could have raised my viewing-place higher still — would that my dwelling lay somewhere beyond the very Throne of God! Grand restlessness: no height contents him; he wishes his abode were set even past the divine Throne, to command a loftier view.",
+   "hi": "मैं अपना मंज़र (नज़ारागाह) और ऊँचाई पर बना सकता था — काश मेरा मकान अर्श (ख़ुदा के तख़्त) से भी उधर (परे) होता! बुलंद बेक़रारी: कोई ऊँचाई काफ़ी नहीं; चाहते हैं कि उनका ठिकाना अर्श से भी परे हो, ताकि और ऊँचा नज़ारा मिले।",
+   "ur": "میں اپنا منظر (نظارہ گاہ) اور اونچائی پر بنا سکتا تھا — کاش میرا مکان عرش (خدا کے تخت) سے بھی ادھر (پرے) ہوتا! بلند بے قراری: کوئی اونچائی کافی نہیں؛ چاہتے ہیں کہ ان کا ٹھکانہ عرش سے بھی پرے ہو، تاکہ اور اونچا نظارہ ملے۔",
+   "words": {
+    "en": [
+     [
+      "manzar",
+      "a viewing-place, a prospect"
+     ],
+     [
+      "arsh",
+      "the divine throne"
+     ],
+     [
+      "makan",
+      "a dwelling"
+     ]
+    ],
+    "hi": [
+     [
+      "मंज़र",
+      "नज़ारागाह, दृश्य"
+     ],
+     [
+      "अर्श",
+      "ख़ुदा का तख़्त"
+     ],
+     [
+      "मकाँ",
+      "घर, ठिकाना"
+     ]
+    ],
+    "ur": [
+     [
+      "منظر",
+      "نظارہ گاہ، منظر"
+     ],
+     [
+      "عرش",
+      "خدا کا تخت"
+     ],
+     [
+      "مکاں",
+      "گھر، ٹھکانہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "However much humiliation she heaps on me, I'll laugh it off; at least her doorkeeper has turned out to be an acquaintance of mine. He will shrug off her insults good-humouredly, consoled by one small gain — that her gatekeeper is a friend who lets him in.",
+   "hi": "वो जितनी भी ज़िल्लत दे, हम हँसी में टाल देंगे; बारे (आख़िरकार) उनका पासबाँ (दरबान) हमारा आश्ना (जान-पहचान का) निकला। वो उसके अपमान को ख़ुशदिली से टाल देंगे — तसल्ली बस इतनी कि उसका दरबान जानकार है, सो राह मिल जाती है।",
+   "ur": "وہ جتنی بھی ذلت دے، ہم ہنسی میں ٹال دیں گے؛ بارے (آخرکار) ان کا پاسباں (دربان) ہمارا آشنا (جان پہچان کا) نکلا۔ وہ اس کے اپمان کو خوش دلی سے ٹال دیں گے — تسلی بس اتنی کہ اس کا دربان جان کار ہے، سو راہ مل جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "zillat",
+      "humiliation"
+     ],
+     [
+      "hansi mein talna",
+      "to laugh (something) off"
+     ],
+     [
+      "ashna",
+      "an acquaintance"
+     ],
+     [
+      "pasban",
+      "a doorkeeper"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़िल्लत",
+      "अपमान"
+     ],
+     [
+      "हँसी में टालना",
+      "मज़ाक़ में टाल देना"
+     ],
+     [
+      "आश्ना",
+      "जान-पहचान का"
+     ],
+     [
+      "पासबाँ",
+      "दरबान"
+     ]
+    ],
+    "ur": [
+     [
+      "ذلت",
+      "ذلت، اپمان"
+     ],
+     [
+      "ہنسی میں ٹالنا",
+      "مذاق میں ٹال دینا"
+     ],
+     [
+      "آشنا",
+      "جان پہچان کا"
+     ],
+     [
+      "پاسباں",
+      "دربان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "How long shall I keep writing of my heart's pain? Let me go and show her — my wounded fingers, my blood-dripping pen. Rather than endlessly describe his suffering, he will present the proof itself: fingers torn raw, a pen that drips blood from writing in heart's blood.",
+   "hi": "दर्द-ए-दिल कब तक लिखूँ? जाकर उन्हें दिखा ही दूँ — अपनी फ़िगार (ज़ख़्मी) उँगलियाँ और अपना ख़ूँ-चकाँ (ख़ून टपकाता) ख़ामा (क़लम)। लिखने के बजाय सबूत सामने रख दूँ: चूर उँगलियाँ और लहू टपकाता क़लम।",
+   "ur": "دردِ دل کب تک لکھوں؟ جا کر انہیں دکھا ہی دوں — اپنی فگار (زخمی) انگلیاں اور اپنا خوں چکاں (خون ٹپکاتا) خامہ (قلم)۔ لکھنے کے بجائے ثبوت سامنے رکھ دوں: چور انگلیاں اور لہو ٹپکاتا قلم۔",
+   "words": {
+    "en": [
+     [
+      "dard-e-dil",
+      "the pain of the heart"
+     ],
+     [
+      "figar",
+      "wounded"
+     ],
+     [
+      "khama",
+      "a pen"
+     ],
+     [
+      "khun-chakan",
+      "dripping blood"
+     ]
+    ],
+    "hi": [
+     [
+      "दर्द-ए-दिल",
+      "दिल का दर्द"
+     ],
+     [
+      "फ़िगार",
+      "ज़ख़्मी"
+     ],
+     [
+      "ख़ामा",
+      "क़लम"
+     ],
+     [
+      "ख़ूँ-चकाँ",
+      "ख़ून टपकाता"
+     ]
+    ],
+    "ur": [
+     [
+      "دردِ دل",
+      "دل کا درد"
+     ],
+     [
+      "فگار",
+      "زخمی"
+     ],
+     [
+      "خامہ",
+      "قلم"
+     ],
+     [
+      "خوں چکاں",
+      "خون ٹپکاتا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It would have worn clean away, rubbed down bit by bit; you changed it for nothing — my prostrations had all but erased your threshold-stone. His constant bowing was wearing the doorstep down to nothing; she needlessly replaced the stone, which was destined to vanish anyway.",
+   "hi": "घिसते-घिसते वो मिट ही जाता; आपने बेकार (अबस) बदल दिया — मेरे सज्दों की रगड़ से तुम्हारा संग-ए-आस्ताँ (दहलीज़ का पत्थर) ख़त्म होने ही वाला था। उसके लगातार सज्दे दहलीज़ का पत्थर घिसा रहे थे; महबूब ने बे-वजह बदल दिया, वो तो यूँ भी घिस जाता।",
+   "ur": "گھستے گھستے وہ مٹ ہی جاتا؛ آپ نے بے کار (عبث) بدل دیا — میرے سجدوں کی رگڑ سے تمہارا سنگِ آستاں (دہلیز کا پتھر) ختم ہونے ہی والا تھا۔ اس کے مسلسل سجدے دہلیز کا پتھر گھسا رہے تھے؛ محبوب نے بے وجہ بدل دیا، وہ تو یوں بھی گھس جاتا۔",
+   "words": {
+    "en": [
+     [
+      "ghiste ghiste",
+      "by constant rubbing/wearing"
+     ],
+     [
+      "abas",
+      "needlessly, in vain"
+     ],
+     [
+      "nang-e-sajda",
+      "the mark/shame of prostration"
+     ],
+     [
+      "sang-e-astan",
+      "the threshold-stone"
+     ]
+    ],
+    "hi": [
+     [
+      "घिसते घिसते",
+      "रगड़ते-रगड़ते"
+     ],
+     [
+      "अबस",
+      "बेकार, व्यर्थ"
+     ],
+     [
+      "नंग-ए-सज्दा",
+      "सज्दे की रगड़/निशान"
+     ],
+     [
+      "संग-ए-आस्ताँ",
+      "दहलीज़ का पत्थर"
+     ]
+    ],
+    "ur": [
+     [
+      "گھستے گھستے",
+      "رگڑتے رگڑتے"
+     ],
+     [
+      "عبث",
+      "بے کار، فضول"
+     ],
+     [
+      "ننگِ سجدہ",
+      "سجدے کی رگڑ/نشان"
+     ],
+     [
+      "سنگِ آستاں",
+      "دہلیز کا پتھر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "So that he might not carry tales, I have made the enemy my own fellow-complainer against the friend. To stop the rival from informing on him, he has co-opted that very enemy as his ally in grumbling about the beloved.",
+   "hi": "ता कि वो ग़म्माज़ी (चुग़लख़ोरी) न करे, मैंने दुश्मन ही को — दोस्त (महबूब) की शिकायत में — अपना हम-ज़बाँ (हमराज़) बना लिया है। रक़ीब मुख़बिरी न करे, इसलिए उसी को महबूब की शिकायत में अपना साथी बना लिया।",
+   "ur": "تاکہ وہ غمازی (چغل خوری) نہ کرے، میں نے دشمن ہی کو — دوست (محبوب) کی شکایت میں — اپنا ہم زباں (ہم راز) بنا لیا ہے۔ رقیب مخبری نہ کرے، اس لیے اسی کو محبوب کی شکایت میں اپنا ساتھی بنا لیا۔",
+   "words": {
+    "en": [
+     [
+      "ghammazi",
+      "tale-bearing, informing"
+     ],
+     [
+      "dost",
+      "the friend (here, the beloved)"
+     ],
+     [
+      "ham-zaban",
+      "of one tongue, an ally/confidant"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म्माज़ी",
+      "चुग़लख़ोरी, मुख़बिरी"
+     ],
+     [
+      "दोस्त",
+      "दोस्त (यहाँ महबूब)"
+     ],
+     [
+      "हम-ज़बाँ",
+      "हमराज़, साथी"
+     ]
+    ],
+    "ur": [
+     [
+      "غمازی",
+      "چغل خوری، مخبری"
+     ],
+     [
+      "دوست",
+      "دوست (یہاں محبوب)"
+     ],
+     [
+      "ہم زباں",
+      "ہم راز، ساتھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What sort of sage was I, in what art was I so peerless? For no reason at all, Ghalib, the heavens turned into my enemy. A self-deprecating close: he was no great wise man, no matchless master — so why has fate turned hostile to him without any cause?",
+   "hi": "हम कहाँ के दाना (अक़्लमंद) थे, किस हुनर में यकता (बेमिसाल) थे? बे-सबब (बेवजह), ग़ालिब, आसमान हमारा दुश्मन हो गया। ख़ुद पर तंज़: न वो कोई बड़े दानिश्वर थे, न किसी फ़न में लासानी — फिर भी तक़दीर (आसमान) बे-वजह ख़िलाफ़ हो गई। मक़ता।",
+   "ur": "ہم کہاں کے دانا (عقل مند) تھے، کس ہنر میں یکتا (بے مثال) تھے؟ بے سبب (بے وجہ)، غالب، آسمان ہمارا دشمن ہو گیا۔ خود پر طنز: نہ وہ کوئی بڑے دانشور تھے، نہ کسی فن میں لاثانی — پھر بھی تقدیر (آسمان) بے وجہ خلاف ہو گئی۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "dana",
+      "wise, a sage"
+     ],
+     [
+      "yakta",
+      "unique, peerless"
+     ],
+     [
+      "be-sabab",
+      "without cause"
+     ],
+     [
+      "asman",
+      "the sky, fate"
+     ]
+    ],
+    "hi": [
+     [
+      "दाना",
+      "बुद्धिमान, दानिश्वर"
+     ],
+     [
+      "यकता",
+      "अद्वितीय, बेमिसाल"
+     ],
+     [
+      "बे-सबब",
+      "बेवजह"
+     ],
+     [
+      "आसमाँ",
+      "आसमान, तक़दीर"
+     ]
+    ],
+    "ur": [
+     [
+      "دانا",
+      "عقل مند، دانا"
+     ],
+     [
+      "یکتا",
+      "بے مثال، یکتا"
+     ],
+     [
+      "بے سبب",
+      "بے وجہ"
+     ],
+     [
+      "آسماں",
+      "آسمان، تقدیر"
+     ]
+    ]
+   }
+  }
+ ],
+ "189": [
+  {
+   "en": "Even had we not wept, our house would still have lain desolate; if the sea were not a sea, it would be a desert. His ruin was fated, tears or no tears — just as the ocean, were it not water, would simply be a wasteland. The opening verse.",
+   "hi": "हम रोते न भी तो हमारा घर वीरान ही होता; समंदर अगर समंदर न होता तो बयाबान (रेगिस्तान) होता। उसकी बर्बादी मुक़द्दर थी, आँसू हों या न हों — जैसे समंदर पानी न होता तो वीराना ही होता। मतला।",
+   "ur": "ہم روتے نہ بھی تو ہمارا گھر ویران ہی ہوتا؛ سمندر اگر سمندر نہ ہوتا تو بیابان (ریگستان) ہوتا۔ اس کی بربادی مقدر تھی، آنسو ہوں یا نہ ہوں — جیسے سمندر پانی نہ ہوتا تو ویرانہ ہی ہوتا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "viran",
+      "desolate, ruined"
+     ],
+     [
+      "bahr",
+      "the sea"
+     ],
+     [
+      "bayaban",
+      "a desert, a wilderness"
+     ]
+    ],
+    "hi": [
+     [
+      "वीराँ",
+      "उजाड़, वीरान"
+     ],
+     [
+      "बहर",
+      "समंदर"
+     ],
+     [
+      "बयाबाँ",
+      "वीराना, रेगिस्तान"
+     ]
+    ],
+    "ur": [
+     [
+      "ویراں",
+      "اجاڑ، ویران"
+     ],
+     [
+      "بحر",
+      "سمندر"
+     ],
+     [
+      "بیاباں",
+      "ویرانہ، ریگستان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What use complaining of the heart's constriction? This is such a perverse, infidel heart that, had it not been cramped, it would have been distraught instead. There is no satisfying it: hemmed in by grief it aches, and free of grief it would only be scattered and restless.",
+   "hi": "तंगी-ए-दिल (दिल की घुटन) का गिला क्या? ये तो ऐसा काफ़िर-दिल है कि अगर तंग न होता तो परेशान होता। इस ज़िद्दी दिल को कुछ रास नहीं आता: ग़म से तंग हो तो दुखता है, और तंग न हो तो यूँ ही बिखरा-परेशान रहता।",
+   "ur": "تنگیِ دل (دل کی گھٹن) کا گلہ کیا؟ یہ تو ایسا کافر دل ہے کہ اگر تنگ نہ ہوتا تو پریشان ہوتا۔ اس ضدی دل کو کچھ راس نہیں آتا: غم سے تنگ ہو تو دکھتا ہے، اور تنگ نہ ہو تو یوں ہی بکھرا پریشان رہتا۔",
+   "words": {
+    "en": [
+     [
+      "tangi-e-dil",
+      "constriction/anguish of the heart"
+     ],
+     [
+      "kafir-dil",
+      "an infidel/perverse heart"
+     ],
+     [
+      "pareshan",
+      "scattered, distraught"
+     ]
+    ],
+    "hi": [
+     [
+      "तंगी-ए-दिल",
+      "दिल की घुटन/तंगी"
+     ],
+     [
+      "काफ़िर-दिल",
+      "ज़िद्दी, काफ़िर दिल"
+     ],
+     [
+      "परेशाँ",
+      "बिखरा, व्याकुल"
+     ]
+    ],
+    "ur": [
+     [
+      "تنگیِ دل",
+      "دل کی گھٹن/تنگی"
+     ],
+     [
+      "کافر دل",
+      "ضدی، کافر دل"
+     ],
+     [
+      "پریشاں",
+      "بکھرا، بے چین"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "After a whole lifetime of piety, he would at least have granted me admittance — would that Rizwan himself had been the keeper of the beloved's door! If paradise's gatekeeper guarded her threshold, a life of abstinence would earn entry; but her own doorkeeper grants none. The closing verse.",
+   "hi": "एक उम्र की परहेज़गारी के बाद कम-से-कम बार (रसाई) तो देता — काश रिज़वाँ ही यार के दर का दरबान होता! अगर जन्नत का दरबान रिज़वाँ महबूब की दहलीज़ पर होता, तो ज़िंदगी भर की इबादत कम-अज़-कम दाख़िले का सबब बनती; पर उसका अपना दरबान तो राह ही नहीं देता। मक़ता।",
+   "ur": "ایک عمر کی پرہیزگاری کے بعد کم از کم بار (رسائی) تو دیتا — کاش رضواں ہی یار کے در کا دربان ہوتا! اگر جنت کا دربان رضواں محبوب کی دہلیز پر ہوتا، تو زندگی بھر کی عبادت کم از کم داخلے کا سبب بنتی؛ پر اس کا اپنا دربان تو راہ ہی نہیں دیتا۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "yak-umr-e-wara",
+      "a lifetime of piety/abstinence"
+     ],
+     [
+      "bar",
+      "admittance"
+     ],
+     [
+      "rizvan",
+      "Rizwan, the keeper of paradise"
+     ],
+     [
+      "darban",
+      "a doorkeeper"
+     ]
+    ],
+    "hi": [
+     [
+      "यक-उम्र-ए-वरा'",
+      "उम्र भर की परहेज़गारी"
+     ],
+     [
+      "बार",
+      "रसाई, दाख़िला"
+     ],
+     [
+      "रिज़वाँ",
+      "जन्नत का दरबान रिज़वान"
+     ],
+     [
+      "दरबाँ",
+      "दरबान"
+     ]
+    ],
+    "ur": [
+     [
+      "یک عمرِ ورع",
+      "عمر بھر کی پرہیزگاری"
+     ],
+     [
+      "بار",
+      "رسائی، داخلہ"
+     ],
+     [
+      "رضواں",
+      "جنت کا دربان رضوان"
+     ],
+     [
+      "درباں",
+      "دربان"
+     ]
+    ]
+   }
+  }
+ ],
  "190": [
   {
    "en": "That I might tease her and she would say nothing back — things would have gone somewhere, had she only been drunk on wine. If she had taken wine and loosened up, his teasing might have met no rebuff and actually led somewhere. The opening verse.",
