@@ -12252,6 +12252,705 @@ export const MEANINGS = {
    }
   }
  ],
+ "188": [
+  {
+   "en": "At the mere word 'complaint' the unkind one takes offence; so don't even say, 'if one speaks, it turns into a grievance.' The cold beloved bristles at the very idea of a complaint, so he cannot even remark that to speak at all would look like complaining. The opening verse.",
+   "hi": "‘शिकवे’ के नाम भर से बे-मेहर (बे-मुरव्वत) ख़फ़ा हो जाता है; ये भी मत कह कि जो कहिए तो गिला (शिकायत) बन जाता है। संगदिल महबूब शिकायत के ख़याल से ही चिढ़ जाता है, सो ये कहना भी मना कि बोलना भी शिकायत-सा लगेगा। मतला।",
+   "ur": "‘شکوے’ کے نام بھر سے بے مہر (بے مروت) خفا ہو جاتا ہے؛ یہ بھی مت کہہ کہ جو کہیے تو گلہ (شکایت) بن جاتا ہے۔ سنگ دل محبوب شکایت کے خیال سے ہی چڑ جاتا ہے، سو یہ کہنا بھی منع کہ بولنا بھی شکایت سا لگے گا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "shikwa",
+      "a complaint"
+     ],
+     [
+      "be-mehr",
+      "unkind, loveless"
+     ],
+     [
+      "khafa",
+      "displeased"
+     ],
+     [
+      "gila",
+      "a grievance"
+     ]
+    ],
+    "hi": [
+     [
+      "शिकवा",
+      "शिकायत"
+     ],
+     [
+      "बे-मेहर",
+      "बे-मुरव्वत, निर्मोही"
+     ],
+     [
+      "ख़फ़ा",
+      "नाराज़"
+     ],
+     [
+      "गिला",
+      "उलाहना"
+     ]
+    ],
+    "ur": [
+     [
+      "شکوہ",
+      "شکایت"
+     ],
+     [
+      "بے مہر",
+      "بے مروت، سنگ دل"
+     ],
+     [
+      "خفا",
+      "ناراض"
+     ],
+     [
+      "گلہ",
+      "اولاہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am as full of complaint as an instrument is full of melody; just touch me a little, then see what happens. He is brimming with grievances like a loaded instrument; the slightest provocation will set them all pouring out.",
+   "hi": "मैं शिकवे से यूँ भरा हूँ जैसे बाजा राग से; ज़रा-सा छेड़िए, फिर देखिए क्या होता है। वो शिकायतों से लबरेज़, किसी साज़ की तरह; एक हल्की-सी छेड़ और सब फूट पड़ेगा।",
+   "ur": "میں شکوے سے یوں بھرا ہوں جیسے باجا راگ سے؛ ذرا سا چھیڑیے، پھر دیکھیے کیا ہوتا ہے۔ وہ شکایتوں سے لبریز، کسی ساز کی طرح؛ ایک ہلکی سی چھیڑ اور سب پھوٹ پڑے گا۔",
+   "words": {
+    "en": [
+     [
+      "pur",
+      "full, brimming"
+     ],
+     [
+      "raag",
+      "a melody"
+     ],
+     [
+      "chhedna",
+      "to pluck, to provoke"
+     ]
+    ],
+    "hi": [
+     [
+      "पुर",
+      "भरा हुआ"
+     ],
+     [
+      "राग",
+      "धुन, राग"
+     ],
+     [
+      "छेड़ना",
+      "छेड़ना, बजाना"
+     ]
+    ],
+    "ur": [
+     [
+      "پر",
+      "بھرا ہوا"
+     ],
+     [
+      "راگ",
+      "دھن، راگ"
+     ],
+     [
+      "چھیڑنا",
+      "چھیڑنا، بجانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though she doesn't understand, see the fine 'recompense' of it: at my complaint of cruelty she grows the more zealous in cruelty. An ironic payback — his grievance about her tyranny only spurs her to fresh tyranny.",
+   "hi": "गो वो समझती नहीं, पर हुस्न-ए-तलाफ़ी (तलाफ़ी की ख़ूबी) देखो: शिकवा-ए-जौर (सितम की शिकायत) पर वो सरगर्म-ए-जफ़ा (सितम में और तेज़) हो जाती है। तंज़िया ‘हरजाना’: ज़ुल्म की शिकायत उसे और ज़ुल्म पर उकसा देती है।",
+   "ur": "گو وہ سمجھتی نہیں، پر حسنِ تلافی (تلافی کی خوبی) دیکھو: شکوۂ جور (ستم کی شکایت) پر وہ سرگرمِ جفا (ستم میں اور تیز) ہو جاتی ہے۔ طنزیہ ‘ہرجانہ’: ظلم کی شکایت اسے اور ظلم پر اکسا دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "husn-e-talafi",
+      "the excellence of (one's) recompense"
+     ],
+     [
+      "shikwa-e-jaur",
+      "a complaint of cruelty"
+     ],
+     [
+      "sargarm-e-jafa",
+      "zealous in tyranny"
+     ]
+    ],
+    "hi": [
+     [
+      "हुस्न-ए-तलाफ़ी",
+      "तलाफ़ी/हरजाने की ख़ूबी"
+     ],
+     [
+      "शिकवा-ए-जौर",
+      "सितम की शिकायत"
+     ],
+     [
+      "सरगर्म-ए-जफ़ा",
+      "सितम में सरगर्म"
+     ]
+    ],
+    "ur": [
+     [
+      "حسنِ تلافی",
+      "تلافی کی خوبی"
+     ],
+     [
+      "شکوۂ جور",
+      "ستم کی شکایت"
+     ],
+     [
+      "سرگرمِ جفا",
+      "ستم میں سرگرم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "On the road of love the star-studded sky moves at such a pace — slow-footed, like one whose feet are blistered. Even the revolving heaven crawls along love's path like a traveller footsore and blistered: love's road slows all things.",
+   "hi": "इश्क़ की राह में चर्ख़-ए-मकोकब (सितारों से भरे आसमान) की वो चाल है — सुस्त-रौ (धीमी), जैसे किसी के पाँव आबला-पा (छालों भरे) हों। गर्दिश करता आसमान भी इश्क़ की राह पर छालों वाले राही-सा धीरे चलता है।",
+   "ur": "عشق کی راہ میں چرخِ مکوکب (ستاروں سے بھرے آسمان) کی وہ چال ہے — سست رو (دھیمی)، جیسے کسی کے پاؤں آبلہ پا (چھالوں بھرے) ہوں۔ گردش کرتا آسمان بھی عشق کی راہ پر چھالوں والے راہی سا دھیرے چلتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "charkh-e-makaukab",
+      "the star-studded sky"
+     ],
+     [
+      "sust-rau",
+      "slow-moving"
+     ],
+     [
+      "abla-pa",
+      "blister-footed"
+     ]
+    ],
+    "hi": [
+     [
+      "चर्ख़-ए-मकोकब",
+      "सितारों भरा आसमान"
+     ],
+     [
+      "सुस्त-रौ",
+      "धीमी चाल वाला"
+     ],
+     [
+      "आबला-पा",
+      "छालों भरे पाँव"
+     ]
+    ],
+    "ur": [
+     [
+      "چرخِ مکوکب",
+      "ستاروں بھرا آسمان"
+     ],
+     [
+      "سست رو",
+      "دھیمی چال والا"
+     ],
+     [
+      "آبلہ پا",
+      "چھالوں بھرے پاؤں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why should I not remain the target of the arrow of cruelty — when I myself go and fetch the arrow if ever it misses? So willing a target of her tyranny is he that he retrieves any stray arrow, to be struck by it again.",
+   "hi": "मैं हदफ़-ए-नावक-ए-बेदाद (सितम के तीर का निशाना) क्यों न ठहरूँ, जब तीर ख़ता हो जाए तो मैं ख़ुद उठा लाता हूँ? वो उसके सितम के तीरों का ऐसा राज़ी निशाना कि चूका तीर भी ख़ुद उठा लाते हैं — फिर ज़ख़्म खाने को।",
+   "ur": "میں ہدفِ ناوکِ بے داد (ستم کے تیر کا نشانہ) کیوں نہ ٹھہروں، جب تیر خطا ہو جائے تو میں خود اٹھا لاتا ہوں؟ وہ اس کے ستم کے تیروں کا ایسا راضی نشانہ کہ چوکا تیر بھی خود اٹھا لاتے ہیں — پھر زخم کھانے کو۔",
+   "words": {
+    "en": [
+     [
+      "hadaf",
+      "a target"
+     ],
+     [
+      "navak-e-bedad",
+      "the arrow of cruelty"
+     ],
+     [
+      "khata",
+      "a miss"
+     ]
+    ],
+    "hi": [
+     [
+      "हदफ़",
+      "निशाना"
+     ],
+     [
+      "नावक-ए-बेदाद",
+      "सितम का तीर"
+     ],
+     [
+      "ख़ता",
+      "चूक, निशाना चूकना"
+     ]
+    ],
+    "ur": [
+     [
+      "ہدف",
+      "نشانہ"
+     ],
+     [
+      "ناوکِ بے داد",
+      "ستم کا تیر"
+     ],
+     [
+      "خطا",
+      "چوک، نشانہ چوکنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It would have been better had I been my own ill-wisher from the start — for I wish myself well, and only ill befalls me. Since wishing himself well brings nothing but harm, he reasons he'd have fared better wishing himself ill.",
+   "hi": "ख़ूब होता अगर मैं पहले ही से अपना बद-ख़्वाह (बुरा चाहने वाला) होता — कि मैं भला चाहता हूँ और बुरा होता है। अपनी भलाई चाहने से जब बुरा ही होता है, तो बेहतर था शुरू से अपना बुरा ही चाहता।",
+   "ur": "خوب ہوتا اگر میں پہلے ہی سے اپنا بد خواہ (برا چاہنے والا) ہوتا — کہ میں بھلا چاہتا ہوں اور برا ہوتا ہے۔ اپنی بھلائی چاہنے سے جب برا ہی ہوتا ہے، تو بہتر تھا شروع سے اپنا برا ہی چاہتا۔",
+   "words": {
+    "en": [
+     [
+      "bad-khwah",
+      "an ill-wisher"
+     ],
+     [
+      "bhala chahna",
+      "to wish well"
+     ]
+    ],
+    "hi": [
+     [
+      "बद-ख़्वाह",
+      "बुरा चाहने वाला"
+     ],
+     [
+      "भला चाहना",
+      "भलाई चाहना"
+     ]
+    ],
+    "ur": [
+     [
+      "بد خواہ",
+      "برا چاہنے والا"
+     ],
+     [
+      "بھلا چاہنا",
+      "بھلائی چاہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My lament used to travel beyond the very Throne; and now, if it is 'so effective,' it barely reaches my lips. Ironic measure of his decline: once his cry pierced past heaven, and now his 'far-reaching' wail scarcely rises to his own mouth.",
+   "hi": "मेरा नाला पहले अर्श (ख़ुदा के तख़्त) से परे जाता था, और अब — अगर वही ‘रसा’ (पहुँचने वाला) है — तो बस लब तक आता है। ज़वाल का तंज़: कभी फ़रियाद अर्श के पार जाती थी, अब ‘रसाई वाली’ आह बमुश्किल होंठ तक पहुँचती है।",
+   "ur": "میرا نالہ پہلے عرش (خدا کے تخت) سے پرے جاتا تھا، اور اب — اگر وہی ‘رسا’ (پہنچنے والا) ہے — تو بس لب تک آتا ہے۔ زوال کا طنز: کبھی فریاد عرش کے پار جاتی تھی، اب ‘رسائی والی’ آہ بمشکل ہونٹ تک پہنچتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "nala",
+      "a lament"
+     ],
+     [
+      "arsh",
+      "the divine throne"
+     ],
+     [
+      "rasa",
+      "reaching, far-carrying"
+     ]
+    ],
+    "hi": [
+     [
+      "नाला",
+      "फ़रियाद, कराह"
+     ],
+     [
+      "अर्श",
+      "ख़ुदा का तख़्त"
+     ],
+     [
+      "रसा",
+      "पहुँचने वाला, असरदार"
+     ]
+    ],
+    "ur": [
+     [
+      "نالہ",
+      "فریاد، کراہ"
+     ],
+     [
+      "عرش",
+      "خدا کا تخت"
+     ],
+     [
+      "رسا",
+      "پہنچنے والا، اثر دار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My pen — which is the Barbad of the assembly of verse — sings out thus in praise of the King. The turn to panegyric: his pen, like the legendary court-minstrel Barbad, breaks into song in the King's honour.",
+   "hi": "मेरा ख़ामा (क़लम), जो बज़्म-ए-सुख़न (शायरी की महफ़िल) का बारबुद (उस्ताद मौसीक़ार) है, शाह की मद्ह (तारीफ़) में यूँ नग़्मा-सरा (गाने वाला) होता है। मद्ह की ओर मोड़: उनका क़लम, उस्ताद बारबुद की तरह, बादशाह की ता'रीफ़ में गा उठता है।",
+   "ur": "میرا خامہ (قلم)، جو بزمِ سخن (شاعری کی محفل) کا باربد (استاد موسیقار) ہے، شاہ کی مدح (تعریف) میں یوں نغمہ سرا (گانے والا) ہوتا ہے۔ مدح کی اور موڑ: ان کا قلم، استاد باربد کی طرح، بادشاہ کی تعریف میں گا اٹھتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "khama",
+      "a pen"
+     ],
+     [
+      "barbad",
+      "the famed court-musician of Khusrau Parvez"
+     ],
+     [
+      "bazm-e-sukhan",
+      "the assembly of verse"
+     ],
+     [
+      "naghma-sara",
+      "singing"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ामा",
+      "क़लम"
+     ],
+     [
+      "बारबुद",
+      "ख़ुसरौ परवेज़ का मशहूर मौसीक़ार"
+     ],
+     [
+      "बज़्म-ए-सुख़न",
+      "शायरी की महफ़िल"
+     ],
+     [
+      "नग़्मा-सरा",
+      "गाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "خامہ",
+      "قلم"
+     ],
+     [
+      "باربد",
+      "خسرو پرویز کا مشہور موسیقار"
+     ],
+     [
+      "بزمِ سخن",
+      "شاعری کی محفل"
+     ],
+     [
+      "نغمہ سرا",
+      "گانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O Emperor whose armies are the stars and whose banner is the sun — by whom could the due of your bounty ever be repaid? In praise of the King: his hosts are the constellations, his standard the sun, and no one can discharge the debt of his generosity.",
+   "hi": "ऐ शहंशाह-ए-कवाकिब-सिपह (सितारों की फ़ौज वाले) और मेहर-अलम (सूरज जिसका परचम है) — तेरे इकराम (इनायत) का हक़ किससे अदा हो? बादशाह की मद्ह: लश्कर सितारे, परचम सूरज; तेरी सख़ावत का क़र्ज़ कोई नहीं चुका सकता।",
+   "ur": "اے شہنشاہِ کواکب سپہ (ستاروں کی فوج والے) اور مہر علم (سورج جس کا پرچم ہے) — تیرے اکرام (عنایت) کا حق کس سے ادا ہو؟ بادشاہ کی مدح: لشکر ستارے، پرچم سورج؛ تیری سخاوت کا قرض کوئی نہیں چکا سکتا۔",
+   "words": {
+    "en": [
+     [
+      "shahanshah",
+      "emperor"
+     ],
+     [
+      "kavakib",
+      "stars"
+     ],
+     [
+      "sipah",
+      "army"
+     ],
+     [
+      "mehr-alam",
+      "sun-bannered"
+     ],
+     [
+      "ikram",
+      "bounty, honour"
+     ]
+    ],
+    "hi": [
+     [
+      "शहंशाह",
+      "बादशाहों का बादशाह"
+     ],
+     [
+      "कवाकिब",
+      "सितारे"
+     ],
+     [
+      "सिपह",
+      "फ़ौज"
+     ],
+     [
+      "मेहर-अलम",
+      "सूरज का परचम"
+     ],
+     [
+      "इकराम",
+      "इनायत, सम्मान"
+     ]
+    ],
+    "ur": [
+     [
+      "شہنشاہ",
+      "بادشاہوں کا بادشاہ"
+     ],
+     [
+      "کواکب",
+      "ستارے"
+     ],
+     [
+      "سپہ",
+      "فوج"
+     ],
+     [
+      "مہر علم",
+      "سورج کا پرچم"
+     ],
+     [
+      "اکرام",
+      "عنایت، اعزاز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the revenue of the seven climes were gathered together, it would come to no more than the price of the shoes of your army's horses. A hyperbole of praise: all the wealth of the whole world would barely cover the cost of shoeing the King's cavalry.",
+   "hi": "सात अक़्लीम (पूरी दुनिया) का हासिल (माल-ओ-दौलत) जो इकट्ठा किया जाए, तो वो तेरे लश्कर का नाल-बहा (घोड़ों की नाल की क़ीमत) भर होता है। मुबालग़ा-ए-मद्ह: सारी दुनिया की दौलत तेरी फ़ौज के घोड़ों की नाल की क़ीमत को ही पहुँचे।",
+   "ur": "سات اقلیم (پوری دنیا) کا حاصل (مال و دولت) جو اکٹھا کیا جائے، تو وہ تیرے لشکر کا نال بہا (گھوڑوں کی نال کی قیمت) بھر ہوتا ہے۔ مبالغۂ مدح: ساری دنیا کی دولت تیری فوج کے گھوڑوں کی نال کی قیمت کو ہی پہنچے۔",
+   "words": {
+    "en": [
+     [
+      "sat aqlim",
+      "the seven climes (the whole world)"
+     ],
+     [
+      "hasil",
+      "revenue, yield"
+     ],
+     [
+      "lashkar",
+      "army"
+     ],
+     [
+      "nal-baha",
+      "the price of horseshoes"
+     ]
+    ],
+    "hi": [
+     [
+      "सात अक़्लीम",
+      "सात इक़लीम (पूरी दुनिया)"
+     ],
+     [
+      "हासिल",
+      "आमदनी, हासिल"
+     ],
+     [
+      "लश्कर",
+      "फ़ौज"
+     ],
+     [
+      "नाल-बहा",
+      "घोड़े की नाल की क़ीमत"
+     ]
+    ],
+    "ur": [
+     [
+      "سات اقلیم",
+      "سات اقلیم (پوری دنیا)"
+     ],
+     [
+      "حاصل",
+      "آمدنی، حاصل"
+     ],
+     [
+      "لشکر",
+      "فوج"
+     ],
+     [
+      "نال بہا",
+      "گھوڑے کی نال کی قیمت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Each month, when the full moon dwindles to a crescent, it is the moon rubbing its brow in homage upon your threshold. The waning of the moon is imagined as its wearing itself thin from bowing, month after month, at the King's door.",
+   "hi": "हर महीने जब बद्र (पूरा चाँद) घटकर हिलाल (नया चाँद) हो जाता है, तो ये चाँद तेरी आस्ताँ (दहलीज़) पर नासिया (माथा) रगड़ता है। चाँद का घटना यूँ कि वो हर महीने बादशाह के दर पर सज्दा करते-करते घिस जाता है।",
+   "ur": "ہر مہینے جب بدر (پورا چاند) گھٹ کر ہلال (نیا چاند) ہو جاتا ہے، تو یہ چاند تیری آستاں (دہلیز) پر ناصیہ (ماتھا) رگڑتا ہے۔ چاند کا گھٹنا یوں کہ وہ ہر مہینے بادشاہ کے در پر سجدہ کرتے کرتے گھس جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "badr",
+      "the full moon"
+     ],
+     [
+      "hilal",
+      "the crescent moon"
+     ],
+     [
+      "astan",
+      "threshold"
+     ],
+     [
+      "nasiya",
+      "the forehead, brow"
+     ]
+    ],
+    "hi": [
+     [
+      "बद्र",
+      "पूरा चाँद"
+     ],
+     [
+      "हिलाल",
+      "नया चाँद, अर्धचंद्र"
+     ],
+     [
+      "आस्ताँ",
+      "दहलीज़"
+     ],
+     [
+      "नासिया",
+      "माथा, ललाट"
+     ]
+    ],
+    "ur": [
+     [
+      "بدر",
+      "پورا چاند"
+     ],
+     [
+      "ہلال",
+      "نیا چاند، ہلال"
+     ],
+     [
+      "آستاں",
+      "دہلیز"
+     ],
+     [
+      "ناصیہ",
+      "ماتھا، پیشانی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If I am bold in the etiquette of ghazal-singing, this too is your bounty, which only heightens my relish. Even his daring departures from poetic convention, he says, are a gift of the King's favour, which emboldens and sharpens his art.",
+   "hi": "मैं जो ग़ज़ल-ख़्वानी (ग़ज़ल कहने) के आईन (आदाब) में गुस्ताख़ हूँ, ये भी तेरा ही करम है जो ज़ौक़-फ़ज़ा (ज़ौक़ बढ़ाने वाला) है। ग़ज़ल के रस्मी आदाब से उनकी बेबाकी भी बादशाह की इनायत का सदक़ा, जो उनके फ़न को उभारती है।",
+   "ur": "میں جو غزل خوانی (غزل کہنے) کے آئین (آداب) میں گستاخ ہوں، یہ بھی تیرا ہی کرم ہے جو ذوق فزا (ذوق بڑھانے والا) ہے۔ غزل کے رسمی آداب سے ان کی بے باکی بھی بادشاہ کی عنایت کا صدقہ، جو ان کے فن کو ابھارتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "gustakh",
+      "bold, presumptuous"
+     ],
+     [
+      "aa'in",
+      "code, etiquette"
+     ],
+     [
+      "zauq-faza",
+      "taste-enhancing"
+     ]
+    ],
+    "hi": [
+     [
+      "गुस्ताख़",
+      "धृष्ट, बेबाक"
+     ],
+     [
+      "आईन",
+      "आदाब, नियम"
+     ],
+     [
+      "ज़ौक़-फ़ज़ा",
+      "ज़ौक़ बढ़ाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "گستاخ",
+      "گستاخ، بے باک"
+     ],
+     [
+      "آئین",
+      "آداب، اصول"
+     ],
+     [
+      "ذوق فزا",
+      "ذوق بڑھانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Keep me excused, Ghalib, for this bitter-voiced tone; today there is somewhat more pain than usual in my heart. The closing verse: he begs pardon for the bitter notes that crept into the praise — today his heart aches more than it is wont to.",
+   "hi": "ग़ालिब, इस तल्ख़-नवाई (कड़वे लहजे) में मुझे मुआफ़ रखना; आज मेरे दिल में कुछ दर्द सिवा (ज़्यादा) होता है। मक़ता: मद्ह के बीच आई तल्ख़ी के लिए माफ़ी — आज दिल मामूल से ज़्यादा दुखता है।",
+   "ur": "غالب، اس تلخ نوائی (کڑوے لہجے) میں مجھے معاف رکھنا؛ آج میرے دل میں کچھ درد سوا (زیادہ) ہوتا ہے۔ مقطع: مدح کے بیچ آئی تلخی کے لیے معافی — آج دل معمول سے زیادہ دکھتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "talkh-nawai",
+      "bitter-voicedness"
+     ],
+     [
+      "muaf",
+      "excused, pardoned"
+     ],
+     [
+      "siva",
+      "more, in excess"
+     ]
+    ],
+    "hi": [
+     [
+      "तल्ख़-नवाई",
+      "कड़वा लहजा"
+     ],
+     [
+      "मुआ'फ़",
+      "माफ़, क्षमा"
+     ],
+     [
+      "सिवा",
+      "ज़्यादा, बढ़कर"
+     ]
+    ],
+    "ur": [
+     [
+      "تلخ نوائی",
+      "کڑوا لہجہ"
+     ],
+     [
+      "معاف",
+      "معاف، درگزر"
+     ],
+     [
+      "سوا",
+      "زیادہ، بڑھ کر"
+     ]
+    ]
+   }
+  }
+ ],
  "189": [
   {
    "en": "Even had we not wept, our house would still have lain desolate; if the sea were not a sea, it would be a desert. His ruin was fated, tears or no tears — just as the ocean, were it not water, would simply be a wasteland. The opening verse.",
