@@ -4693,6 +4693,351 @@ export const MEANINGS = {
    }
   }
  ],
+ "149": [
+  {
+   "en": "Love is not without hope of taking effect; to lay down one's life in love is not barren like the willow tree. Love does bear fruit, and self-sacrifice in it is not fruitless the way the willow, proverbially, gives no fruit. The opening verse.",
+   "hi": "इश्क़ अपने असर से नाउम्मीद नहीं; इश्क़ में जान देना बेद (विलो) के पेड़ की तरह बे-फल नहीं। इश्क़ का असर ज़रूर होता है, और उसमें जान-निसारी बेकार नहीं — बेद की तरह, जो फल नहीं देता। मतला।",
+   "ur": "عشق اپنے اثر سے ناامید نہیں؛ عشق میں جان دینا بید (ولو) کے پیڑ کی طرح بے پھل نہیں۔ عشق کا اثر ضرور ہوتا ہے، اور اس میں جان نثاری بے کار نہیں — بید کی طرح، جو پھل نہیں دیتا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "tasir",
+      "effect, efficacy"
+     ],
+     [
+      "naumed",
+      "hopeless, despairing"
+     ],
+     [
+      "jaan-sipari",
+      "laying down one's life"
+     ],
+     [
+      "shajar-e-bed",
+      "the willow tree (proverbially fruitless)"
+     ]
+    ],
+    "hi": [
+     [
+      "तासीर",
+      "असर, प्रभाव"
+     ],
+     [
+      "नौमेद",
+      "नाउम्मीद"
+     ],
+     [
+      "जाँ-सिपारी",
+      "जान न्योछावर करना"
+     ],
+     [
+      "शजर-ए-बेद",
+      "बेद/विलो का पेड़ (बे-फल)"
+     ]
+    ],
+    "ur": [
+     [
+      "تاثیر",
+      "اثر، تاثیر"
+     ],
+     [
+      "نومید",
+      "ناامید"
+     ],
+     [
+      "جاں سپاری",
+      "جان نثار کرنا"
+     ],
+     [
+      "شجرِ بید",
+      "بید/ولو کا پیڑ (بے پھل)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Kingship has only passed from hand to hand down the ages; the wine-cup in my grasp is not Jamshed's legendary seal of power. Dominion is a thing endlessly handed on; the real cup of wine before me is a present delight, not the fabled, vanished ring of Jamshed.",
+   "hi": "सल्तनत तो दस्त-ब-दस्त (हाथों-हाथ) चलती आई है; हाथ का जाम-ए-मय जमशेद की (अफ़सानवी) अँगूठी नहीं। बादशाहत बस एक हाथ से दूसरे में जाती रही; सामने का असली प्याला किसी गुज़री हुई शान-ओ-शौकत से बेहतर है।",
+   "ur": "سلطنت تو دست بہ دست (ہاتھوں ہاتھ) چلتی آئی ہے؛ ہاتھ کا جامِ مے جمشید کی (افسانوی) انگوٹھی نہیں۔ بادشاہت بس ایک ہاتھ سے دوسرے میں جاتی رہی؛ سامنے کا اصلی پیالہ کسی گزری ہوئی شان و شوکت سے بہتر ہے۔",
+   "words": {
+    "en": [
+     [
+      "dast-ba-dast",
+      "from hand to hand"
+     ],
+     [
+      "jam-e-mai",
+      "the cup of wine"
+     ],
+     [
+      "khatam-e-jamshed",
+      "Jamshed's seal-ring (symbol of dominion)"
+     ]
+    ],
+    "hi": [
+     [
+      "दस्त-ब-दस्त",
+      "हाथों-हाथ"
+     ],
+     [
+      "जाम-ए-मय",
+      "शराब का प्याला"
+     ],
+     [
+      "ख़ातम-ए-जमशेद",
+      "जमशेद की अँगूठी (सल्तनत का प्रतीक)"
+     ]
+    ],
+    "ur": [
+     [
+      "دست بہ دست",
+      "ہاتھوں ہاتھ"
+     ],
+     [
+      "جامِ مے",
+      "شراب کا پیالہ"
+     ],
+     [
+      "خاتمِ جمشید",
+      "جمشید کی انگوٹھی (سلطنت کی علامت)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Your effulgence is the very stuff of existence; not a single mote is seen without the beam of the sun. The beloved's (or the divine) radiance is what constitutes all being — just as no dust-speck shows without a sunbeam, nothing exists without that manifestation.",
+   "hi": "तेरी तजल्ली ही वजूद का सामान है; कोई ज़र्रा ख़ुर्शीद की किरन के बग़ैर (नज़र) नहीं आता। महबूब (या ख़ुदा) की तजल्ली ही सारी हस्ती की बुनियाद है — जैसे धूप की किरन बिना ज़र्रा नहीं दिखता, वैसे उस जल्वे बिना कुछ नहीं।",
+   "ur": "تیری تجلی ہی وجود کا سامان ہے؛ کوئی ذرہ خورشید کی کرن کے بغیر (نظر) نہیں آتا۔ محبوب (یا خدا) کی تجلی ہی ساری ہستی کی بنیاد ہے — جیسے دھوپ کی کرن بنا ذرہ نہیں دکھتا، ویسے اس جلوے بنا کچھ نہیں۔",
+   "words": {
+    "en": [
+     [
+      "tajalli",
+      "effulgence, divine manifestation"
+     ],
+     [
+      "saman-e-vujud",
+      "the material of existence"
+     ],
+     [
+      "partav-e-khurshed",
+      "the beam of the sun"
+     ]
+    ],
+    "hi": [
+     [
+      "तजल्ली",
+      "जलवा, इलाही तजल्ली"
+     ],
+     [
+      "सामान-ए-वजूद",
+      "वजूद का सामान"
+     ],
+     [
+      "परतव-ए-ख़ुर्शेद",
+      "सूरज की किरन"
+     ]
+    ],
+    "ur": [
+     [
+      "تجلی",
+      "جلوہ، الٰہی تجلی"
+     ],
+     [
+      "سامانِ وجود",
+      "وجود کا سامان"
+     ],
+     [
+      "پرتوِ خورشید",
+      "سورج کی کرن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Only lest the beloved's secret be disgraced do I hold back — otherwise there is nothing hard, no mystery, in dying. He would die in an instant; the one thing that stays him is the fear that his death might expose her secret.",
+   "hi": "बस इस डर से कि माशूक़ का राज़ रुस्वा न हो जाए — वरना मर जाने में कोई भेद (मुश्किल) नहीं। वो फ़ौरन जान दे दें; रोकती है तो सिर्फ़ ये फ़िक्र कि उनकी मौत महबूब का भेद न खोल दे।",
+   "ur": "بس اس ڈر سے کہ معشوق کا راز رسوا نہ ہو جائے — ورنہ مر جانے میں کوئی بھید (مشکل) نہیں۔ وہ فوراً جان دے دیں؛ روکتی ہے تو صرف یہ فکر کہ ان کی موت محبوب کا بھید نہ کھول دے۔",
+   "words": {
+    "en": [
+     [
+      "raz-e-mashuq",
+      "the beloved's secret"
+     ],
+     [
+      "rusva",
+      "disgraced, exposed"
+     ],
+     [
+      "bhed",
+      "a mystery, a difficulty"
+     ]
+    ],
+    "hi": [
+     [
+      "राज़-ए-माशूक़",
+      "महबूब का राज़"
+     ],
+     [
+      "रुस्वा",
+      "बदनाम, ज़ाहिर"
+     ],
+     [
+      "भेद",
+      "रहस्य, मुश्किल"
+     ]
+    ],
+    "ur": [
+     [
+      "رازِ معشوق",
+      "محبوب کا راز"
+     ],
+     [
+      "رسوا",
+      "بدنام، ظاہر"
+     ],
+     [
+      "بھید",
+      "راز، مشکل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My fear is of the wheeling-away of the colour of joy — not the grief of being deprived for ever. What he dreads is the transience of pleasure, the way happiness revolves and passes, rather than the sorrow of never having it at all.",
+   "hi": "मुझे तो तरब (ख़ुशी) के रंग की गर्दिश (बदल जाने) का डर है; जावेद (हमेशा की) महरूमी का ग़म नहीं। डर इस बात का कि ख़ुशी पल में फिर जाती है — न कि इस का कि वो कभी मिली ही नहीं।",
+   "ur": "مجھے تو طرب (خوشی) کے رنگ کی گردش (بدل جانے) کا ڈر ہے؛ جاوید (ہمیشہ کی) محرومی کا غم نہیں۔ ڈر اس بات کا کہ خوشی پل میں پھر جاتی ہے — نہ کہ اس کا کہ وہ کبھی ملی ہی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "gardish",
+      "turning, revolving (of fortune)"
+     ],
+     [
+      "rang-e-tarab",
+      "the colour of joy"
+     ],
+     [
+      "mahrumi-e-javed",
+      "eternal deprivation"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्दिश",
+      "फिरना, चक्र (क़िस्मत का)"
+     ],
+     [
+      "रंग-ए-तरब",
+      "ख़ुशी का रंग"
+     ],
+     [
+      "महरूमी-ए-जावेद",
+      "हमेशा की महरूमी"
+     ]
+    ],
+    "ur": [
+     [
+      "گردش",
+      "پھرنا، چکر (قسمت کا)"
+     ],
+     [
+      "رنگِ طرب",
+      "خوشی کا رنگ"
+     ],
+     [
+      "محرومیِ جاوید",
+      "ہمیشہ کی محرومی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "They say people live on hope — but I don't even have the hope of living. A famous verse: where others survive on expectation, he lacks even the expectation of life itself.",
+   "hi": "कहते हैं कि लोग उम्मीद पर जीते हैं — पर मुझे तो जीने की भी उम्मीद नहीं। एक मशहूर शेर: जहाँ और लोग आस के सहारे जीते हैं, वहाँ उन्हें ज़िंदा रहने की आस तक नहीं।",
+   "ur": "کہتے ہیں کہ لوگ امید پر جیتے ہیں — پر مجھے تو جینے کی بھی امید نہیں۔ ایک مشہور شعر: جہاں اور لوگ آس کے سہارے جیتے ہیں، وہاں انہیں زندہ رہنے کی آس تک نہیں۔",
+   "words": {
+    "en": [
+     [
+      "ummeed",
+      "hope, expectation"
+     ]
+    ],
+    "hi": [
+     [
+      "उम्मेद",
+      "आशा, उम्मीद"
+     ]
+    ],
+    "ur": [
+     [
+      "امید",
+      "آس، امید"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not suppose wine-drinking to be fruitless — wine, Ghalib, is not some insipid willow-water. Drinking is not without worth; wine is no bland, worthless distillation of willow. The closing verse.",
+   "hi": "मय-कशी को बे-हासिल मत समझ — बादा (शराब), ग़ालिब, अरक़-ए-बेद (बेद का फीका अर्क़) नहीं है। पीना बेकार नहीं; शराब कोई मामूली, फीका बेद का अर्क़ नहीं। मक़ता।",
+   "ur": "مے کشی کو بے حاصل مت سمجھ — بادہ (شراب)، غالب، عرقِ بید (بید کا پھیکا عرق) نہیں ہے۔ پینا بے کار نہیں؛ شراب کوئی معمولی، پھیکا بید کا عرق نہیں۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "mai-kashi",
+      "wine-drinking"
+     ],
+     [
+      "be-hasil",
+      "fruitless, profitless"
+     ],
+     [
+      "bada",
+      "wine"
+     ],
+     [
+      "araq-e-bed",
+      "willow distillate (insipid, worthless)"
+     ]
+    ],
+    "hi": [
+     [
+      "मय-कशी",
+      "शराब-नोशी"
+     ],
+     [
+      "बे-हासिल",
+      "बेकार, निष्फल"
+     ],
+     [
+      "बादा",
+      "शराब"
+     ],
+     [
+      "अरक़-ए-बेद",
+      "बेद का अर्क़ (फीका, बेकार)"
+     ]
+    ],
+    "ur": [
+     [
+      "مے کشی",
+      "شراب نوشی"
+     ],
+     [
+      "بے حاصل",
+      "بے کار، بے فائدہ"
+     ],
+     [
+      "بادہ",
+      "شراب"
+     ],
+     [
+      "عرقِ بید",
+      "بید کا عرق (پھیکا، بے کار)"
+     ]
+    ]
+   }
+  }
+ ],
  "153": [
   {
    "en": "Out of sheer madness there isn't even an infidel's thread left on my shoulder — meaning, in the collar of my shirt there isn't a single thread at all. His frenzy has torn his garment to shreds; not a thread remains, let alone the sacred cord.",
@@ -8639,6 +8984,438 @@ export const MEANINGS = {
      [
       "شرم",
       "لاج، حیا"
+     ]
+    ]
+   }
+  }
+ ],
+ "204": [
+  {
+   "en": "I'm bewildered whether to weep for my heart or beat my breast over the liver; if I could afford it, I'd keep a hired mourner by my side. Grief is so vast he can't manage the mourning alone — he'd engage a professional wailer if means allowed. The opening verse.",
+   "hi": "हैरान हूँ कि दिल को रोऊँ या जिगर को पीटूँ; अगर मक़्दूर (बिसात) हो तो एक नौहागर (मातम करने वाला) साथ रखूँ। ग़म इतना बड़ा कि अकेले मातम न हो पाए — वस की होती तो किराए का रोने वाला रख लेते। मतला।",
+   "ur": "حیران ہوں کہ دل کو روؤں یا جگر کو پیٹوں؛ اگر مقدور (بساط) ہو تو ایک نوحہ گر (ماتم کرنے والا) ساتھ رکھوں۔ غم اتنا بڑا کہ اکیلے ماتم نہ ہو پائے — وس کی ہوتی تو کرائے کا رونے والا رکھ لیتے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "maqdur",
+      "means, capacity"
+     ],
+     [
+      "nauhagar",
+      "a professional mourner"
+     ]
+    ],
+    "hi": [
+     [
+      "मक़्दूर",
+      "बिसात, सामर्थ्य"
+     ],
+     [
+      "नौहागर",
+      "मातम/नौहा करने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "مقدور",
+      "بساط، استطاعت"
+     ],
+     [
+      "نوحہ گر",
+      "ماتم/نوحہ کرنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Jealousy would not let me even name your house aloud — so I go asking everyone which way I should turn. His possessive secrecy forbids him to utter her address, so he wanders, vaguely asking strangers for directions.",
+   "hi": "रश्क ने इतना भी न छोड़ा कि तेरे घर का नाम लूँ — सो हर किसी से पूछता फिरता हूँ कि किधर जाऊँ। ग़ैरत/जलन उसे महबूब का पता ज़बान पर लाने नहीं देती, सो वो यूँ ही सबसे राह पूछता भटकता है।",
+   "ur": "رشک نے اتنا بھی نہ چھوڑا کہ تیرے گھر کا نام لوں — سو ہر کسی سے پوچھتا پھرتا ہوں کہ کدھر جاؤں۔ غیرت/جلن اسے محبوب کا پتا زبان پر لانے نہیں دیتی، سو وہ یوں ہی سب سے راہ پوچھتا بھٹکتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "rashk",
+      "jealousy, envy"
+     ],
+     [
+      "kidhar",
+      "which way"
+     ]
+    ],
+    "hi": [
+     [
+      "रश्क",
+      "जलन, ईर्ष्या"
+     ],
+     [
+      "किधर",
+      "किस ओर"
+     ]
+    ],
+    "ur": [
+     [
+      "رشک",
+      "جلن، حسد"
+     ],
+     [
+      "کدھر",
+      "کس اور"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I had to go to the rival's door a thousand times — would that I had never known the road to you! Because her street runs past his, the search for her kept dragging him to the rival's door; he rues ever learning her path.",
+   "hi": "रक़ीब के दर पर हज़ार बार जाना पड़ा — काश मैं तेरी रहगुज़र (रास्ता) जानता ही न! महबूब की गली रक़ीब के पास थी, सो उसे ढूँढते हुए बार-बार रक़ीब के दरवाज़े जाना पड़ा; अब उस राह को जानने पर अफ़सोस है।",
+   "ur": "رقیب کے در پر ہزار بار جانا پڑا — کاش میں تیری رہگزر (راستہ) جانتا ہی نہ! محبوب کی گلی رقیب کے پاس تھی، سو اسے ڈھونڈتے ہوئے بار بار رقیب کے دروازے جانا پڑا؛ اب اس راہ کو جاننے پر افسوس ہے۔",
+   "words": {
+    "en": [
+     [
+      "raqib",
+      "the rival"
+     ],
+     [
+      "rah-guzar",
+      "a pathway, the road one takes"
+     ]
+    ],
+    "hi": [
+     [
+      "रक़ीब",
+      "प्रतिद्वंद्वी"
+     ],
+     [
+      "रह-गुज़र",
+      "रास्ता, गुज़रगाह"
+     ]
+    ],
+    "ur": [
+     [
+      "رقیب",
+      "حریف"
+     ],
+     [
+      "رہگزر",
+      "راستہ، گزرگاہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What is it, really, that — bound up so tight — should put me in awe? As though I don't already know your waist! A teasing, playful verse: her waist is proverbially so slender as to be almost nothing, so its being girded impresses him not at all.",
+   "hi": "ऐसा क्या है जो कस के बाँध दिया जाए तो मेरी बला डरे — क्या मैं तुम्हारी कमर को जानता नहीं? एक शरारती शेर: उसकी कमर इतनी बारीक (मशहूरन ‘न के बराबर’) कि उसके कसे जाने से उसे कोई रौब नहीं।",
+   "ur": "ایسا کیا ہے جو کس کے باندھ دیا جائے تو میری بلا ڈرے — کیا میں تمہاری کمر کو جانتا نہیں؟ ایک شرارتی شعر: اس کی کمر اتنی باریک (مشہوراً ‘نہ کے برابر’) کہ اس کے کسے جانے سے اسے کوئی رعب نہیں۔",
+   "words": {
+    "en": [
+     [
+      "kas ke bandhna",
+      "to bind tightly"
+     ],
+     [
+      "bala",
+      "a calamity; here 'as if I care'"
+     ],
+     [
+      "kamar",
+      "the waist"
+     ]
+    ],
+    "hi": [
+     [
+      "कस के बाँधना",
+      "कसकर बाँधना"
+     ],
+     [
+      "बला",
+      "आफ़त; यहाँ ‘मेरी बला से’"
+     ],
+     [
+      "कमर",
+      "कमर"
+     ]
+    ],
+    "ur": [
+     [
+      "کس کے باندھنا",
+      "کس کر باندھنا"
+     ],
+     [
+      "بلا",
+      "آفت؛ یہاں ‘میری بلا سے’"
+     ],
+     [
+      "کمر",
+      "کمر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Now even she says this man is without honour or name — had I known this, I would never have squandered my home. Even the beloved now calls him disreputable; had he foreseen such disgrace, he'd not have ruined himself for love.",
+   "hi": "लो, अब वो भी कहती हैं कि ये बे-नंग-ओ-नाम (बे-इज़्ज़त) है — ये जानता तो घर न लुटाता। अब महबूब तक उसे बेआबरू कहता है; अगर पहले से मालूम होता कि इश्क़ ऐसी रुस्वाई लाएगा, तो अपना घर बर्बाद न करता।",
+   "ur": "لو، اب وہ بھی کہتی ہیں کہ یہ بے ننگ و نام (بے عزت) ہے — یہ جانتا تو گھر نہ لٹاتا۔ اب محبوب تک اسے بے آبرو کہتا ہے؛ اگر پہلے سے معلوم ہوتا کہ عشق ایسی رسوائی لائے گا، تو اپنا گھر برباد نہ کرتا۔",
+   "words": {
+    "en": [
+     [
+      "be-nang-o-nam",
+      "without honour or name"
+     ],
+     [
+      "lutana",
+      "to squander, to ruin"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-नंग-ओ-नाम",
+      "बे-इज़्ज़त, बदनाम"
+     ],
+     [
+      "लुटाना",
+      "बर्बाद करना, गँवाना"
+     ]
+    ],
+    "ur": [
+     [
+      "بے ننگ و نام",
+      "بے عزت، بدنام"
+     ],
+     [
+      "لٹانا",
+      "برباد کرنا، گنوانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I walk a little way with every swift-footed traveller; I still haven't recognised my true guide. Rudderless, he keeps falling in behind anyone who moves fast, never yet having found the real guide to follow.",
+   "hi": "मैं हर तेज़-रौ (तेज़ चलने वाले) के साथ थोड़ी दूर चल पड़ता हूँ; अभी तक अपने राहबर (रहनुमा) को पहचाना नहीं। बे-समत होकर हर तेज़ चलने वाले के पीछे कुछ दूर हो लेता है, क्योंकि सच्चा रहनुमा अब तक नहीं मिला।",
+   "ur": "میں ہر تیز رو (تیز چلنے والے) کے ساتھ تھوڑی دور چل پڑتا ہوں؛ ابھی تک اپنے راہبر (رہنما) کو پہچانا نہیں۔ بے سمت ہو کر ہر تیز چلنے والے کے پیچھے کچھ دور ہو لیتا ہے، کیونکہ سچا رہنما اب تک نہیں ملا۔",
+   "words": {
+    "en": [
+     [
+      "tez-rau",
+      "fast-moving, swift-footed"
+     ],
+     [
+      "rahbar",
+      "a guide, a leader"
+     ]
+    ],
+    "hi": [
+     [
+      "तेज़-रौ",
+      "तेज़ चलने वाला"
+     ],
+     [
+      "राहबर",
+      "रहनुमा, मार्गदर्शक"
+     ]
+    ],
+    "ur": [
+     [
+      "تیز رو",
+      "تیز چلنے والا"
+     ],
+     [
+      "راہبر",
+      "رہنما، رہبر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Fools have declared my desire to be worship — do I really worship that tyrant idol? He rejects the charge of idolatry: his longing for the cruel beloved is not devotion of that kind.",
+   "hi": "अहमक़ों ने (मेरी) ख़्वाहिश को परस्तिश (पूजा) क़रार दे दिया — क्या मैं उस बुत-ए-बेदादगर (ज़ालिम सनम) को पूजता हूँ? वो बुत-परस्ती के इल्ज़ाम को रद करते हैं: उस ज़ालिम महबूब की चाहत कोई इबादत नहीं।",
+   "ur": "احمقوں نے (میری) خواہش کو پرستش (پوجا) قرار دے دیا — کیا میں اس بتِ بے داد گر (ظالم صنم) کو پوجتا ہوں؟ وہ بت پرستی کے الزام کو رد کرتے ہیں: اس ظالم محبوب کی چاہت کوئی عبادت نہیں۔",
+   "words": {
+    "en": [
+     [
+      "khwahish",
+      "desire"
+     ],
+     [
+      "parastish",
+      "worship"
+     ],
+     [
+      "but-e-bedad-gar",
+      "the tyrant idol (the cruel beloved)"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़्वाहिश",
+      "चाह, इच्छा"
+     ],
+     [
+      "परस्तिश",
+      "पूजा, इबादत"
+     ],
+     [
+      "बुत-ए-बेदाद-गर",
+      "ज़ालिम सनम (महबूब)"
+     ]
+    ],
+    "ur": [
+     [
+      "خواہش",
+      "چاہ، آرزو"
+     ],
+     [
+      "پرستش",
+      "پوجا، عبادت"
+     ],
+     [
+      "بتِ بے داد گر",
+      "ظالم صنم (محبوب)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again, lost in self-oblivion, I forgot the way to the beloved's lane — otherwise one day I'd have gone there to get news of my own self. His self lies in her street; in his ecstatic self-loss he forgot the path, or he'd have gone to recover himself.",
+   "hi": "फिर बे-ख़ुदी में यार के कूचे की राह भूल गया — वरना एक दिन अपनी ख़बर लेने (अपने आप को ढूँढने) ज़रूर जाता। उसका अपना आप महबूब की गली में है; बे-ख़ुदी में राह भूल गया, वरना ख़ुद को पाने वहीं जाता।",
+   "ur": "پھر بے خودی میں یار کے کوچے کی راہ بھول گیا — ورنہ ایک دن اپنی خبر لینے (اپنے آپ کو ڈھونڈنے) ضرور جاتا۔ اس کا اپنا آپ محبوب کی گلی میں ہے؛ بے خودی میں راہ بھول گیا، ورنہ خود کو پانے وہیں جاتا۔",
+   "words": {
+    "en": [
+     [
+      "be-khudi",
+      "self-oblivion, ecstasy"
+     ],
+     [
+      "rah-e-ku-e-yar",
+      "the way to the beloved's lane"
+     ],
+     [
+      "apni khabar",
+      "news of one's own self"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-ख़ुदी",
+      "आत्म-विस्मृति, मस्ती"
+     ],
+     [
+      "राह-ए-कू-ए-यार",
+      "महबूब की गली की राह"
+     ],
+     [
+      "अपनी ख़बर",
+      "अपने आप की ख़बर"
+     ]
+    ],
+    "ur": [
+     [
+      "بے خودی",
+      "خود فراموشی، مستی"
+     ],
+     [
+      "راہِ کوئے یار",
+      "محبوب کی گلی کی راہ"
+     ],
+     [
+      "اپنی خبر",
+      "اپنے آپ کی خبر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am judging the people of the world by my own measure — I have taken the wares of art to be something the heart prizes. He wrongly gauges the worldly by himself, supposing that they, like him, treasure the merchandise of talent (when they do not).",
+   "hi": "अहल-ए-दहर (दुनिया वालों) का क़यास मैं अपने ऊपर कर रहा हूँ — मता-ए-हुनर (फ़न की पूँजी) को दिल-पज़ीर (पसंदीदा) समझ बैठा हूँ। वो दुनियादारों को अपने पैमाने से नापते हैं, ये मानकर कि उन्हें भी हुनर की क़द्र है — जो नहीं है।",
+   "ur": "اہلِ دہر (دنیا والوں) کا قیاس میں اپنے اوپر کر رہا ہوں — متاعِ ہنر (فن کی پونجی) کو دل پذیر (پسندیدہ) سمجھ بیٹھا ہوں۔ وہ دنیا داروں کو اپنے پیمانے سے ناپتے ہیں، یہ مان کر کہ انہیں بھی ہنر کی قدر ہے — جو نہیں ہے۔",
+   "words": {
+    "en": [
+     [
+      "qayas",
+      "to judge, to measure by analogy"
+     ],
+     [
+      "ahl-e-dahr",
+      "the people of the world"
+     ],
+     [
+      "mata-e-hunar",
+      "the merchandise of art/skill"
+     ],
+     [
+      "dil-pazir",
+      "heart-pleasing, prized"
+     ]
+    ],
+    "hi": [
+     [
+      "क़यास",
+      "अंदाज़ा, अपने से नापना"
+     ],
+     [
+      "अहल-ए-दहर",
+      "दुनिया वाले"
+     ],
+     [
+      "मता-ए-हुनर",
+      "फ़न/हुनर की पूँजी"
+     ],
+     [
+      "दिल-पज़ीर",
+      "दिल को भाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "قیاس",
+      "اندازہ، اپنے سے ناپنا"
+     ],
+     [
+      "اہلِ دہر",
+      "دنیا والے"
+     ],
+     [
+      "متاعِ ہنر",
+      "فن/ہنر کی پونجی"
+     ],
+     [
+      "دل پذیر",
+      "دل کو بھانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib, God grant that I may behold Ali Bahadur of noble lineage, mounted upon the steed of grace. A closing verse of praise, wishing to see his patron, Nawab Ali Bahadur, riding in splendour.",
+   "hi": "ग़ालिब, ख़ुदा करे कि मैं अली बहादुर-ए-आली-गुहर (ऊँचे ख़ानदान वाले) को समंद-ए-नाज़ (नाज़ के घोड़े) पर सवार देखूँ। एक मक़ता जो उनके मम्दूह (सरपरस्त) नवाब अली बहादुर को शान से सवार देखने की तमन्ना करता है।",
+   "ur": "غالب، خدا کرے کہ میں علی بہادرِ عالی گہر (اونچے خاندان والے) کو سمندِ ناز (ناز کے گھوڑے) پر سوار دیکھوں۔ ایک مقطع جو ان کے ممدوح (سرپرست) نواب علی بہادر کو شان سے سوار دیکھنے کی تمنا کرتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "savar-e-samand-naz",
+      "mounted on the steed of grace/pride"
+     ],
+     [
+      "ali-guhar",
+      "of noble essence/lineage"
+     ]
+    ],
+    "hi": [
+     [
+      "सवार-ए-समंद-नाज़",
+      "नाज़ के घोड़े पर सवार"
+     ],
+     [
+      "आली-गुहर",
+      "ऊँचे ख़ानदान/गौहर वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "سوارِ سمندِ ناز",
+      "ناز کے گھوڑے پر سوار"
+     ],
+     [
+      "عالی گہر",
+      "اونچے خاندان/گوہر والا"
      ]
     ]
    }
