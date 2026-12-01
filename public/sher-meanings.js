@@ -6287,6 +6287,1353 @@ export const MEANINGS = {
    }
   }
  ],
+ "14": [
+  {
+   "en": "In the state of composure and self-restraint, union itself feels like separation; love needs a playful beloved and a mad lover. Where both parties stay dignified and reserved, even being together is as cold as being apart — passion comes alive only with a pert beloved and a crazed lover. The opening verse.",
+   "hi": "तमकीन (वक़ार) और ज़ब्त (संयम) के आलम में वस्ल भी हिज्र है; (सो) माशूक़-ए-शोख़ (चंचल महबूब) और आशिक़-ए-दीवाना चाहिए। जहाँ दोनों संजीदा-ओ-ज़ब्त में हों, वहाँ मिलन भी जुदाई-सा; इश्क़ को तो शोख़ महबूब और दीवाना आशिक़ चाहिए। मतला।",
+   "ur": "تمکین (وقار) اور ضبط (ضبط) کے عالم میں وصل بھی ہجر ہے؛ (سو) معشوقِ شوخ (چنچل محبوب) اور عاشقِ دیوانہ چاہیے۔ جہاں دونوں سنجیدہ و ضبط میں ہوں، وہاں ملن بھی جدائی سا؛ عشق کو تو شوخ محبوب اور دیوانہ عاشق چاہیے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "vasl",
+      "union"
+     ],
+     [
+      "hijr",
+      "separation"
+     ],
+     [
+      "tamkin",
+      "composure, dignity"
+     ],
+     [
+      "zabt",
+      "self-restraint"
+     ],
+     [
+      "mashuq-e-shokh",
+      "a playful beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "वस्ल",
+      "मिलन"
+     ],
+     [
+      "हिज्र",
+      "जुदाई"
+     ],
+     [
+      "तमकीन",
+      "वक़ार, धीरज"
+     ],
+     [
+      "ज़ब्त",
+      "संयम"
+     ],
+     [
+      "माशूक़-ए-शोख़",
+      "चंचल महबूब"
+     ]
+    ],
+    "ur": [
+     [
+      "وصل",
+      "ملن"
+     ],
+     [
+      "ہجر",
+      "جدائی"
+     ],
+     [
+      "تمکین",
+      "وقار"
+     ],
+     [
+      "ضبط",
+      "ضبط"
+     ],
+     [
+      "معشوقِ شوخ",
+      "چنچل محبوب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A kiss from those lips will surely be had some day — yes; but it takes extravagant longing and a rake's reckless daring. He will get the kiss eventually, but only through excessive desire and bold, carefree nerve.",
+   "hi": "उस लब से बोसा कभी तो मिल ही जाएगा — हाँ; (पर) शौक़-ए-फ़ुज़ूल (हद से ज़्यादा चाह) और जुरअत-ए-रिंदाना (रिंद की बेबाक हिम्मत) चाहिए। बोसा आख़िर मिल रहेगा, मगर बे-पनाह चाह और बाँकी, बेबाक जुरअत से।",
+   "ur": "اس لب سے بوسہ کبھی تو مل ہی جائے گا — ہاں؛ (پر) شوقِ فضول (حد سے زیادہ چاہ) اور جرأتِ رندانہ (رند کی بے باک ہمت) چاہیے۔ بوسہ آخر مل رہے گا، مگر بے پناہ چاہ اور بانکی، بے باک جرأت سے۔",
+   "words": {
+    "en": [
+     [
+      "bosa",
+      "a kiss"
+     ],
+     [
+      "shauq-e-fuzul",
+      "excessive/extravagant longing"
+     ],
+     [
+      "jurat-e-rindana",
+      "a rake's daring"
+     ]
+    ],
+    "hi": [
+     [
+      "बोसा",
+      "चुंबन"
+     ],
+     [
+      "शौक़-ए-फ़ुज़ूल",
+      "हद से ज़्यादा चाह"
+     ],
+     [
+      "जुरअत-ए-रिंदाना",
+      "रिंद की बेबाक हिम्मत"
+     ]
+    ],
+    "ur": [
+     [
+      "بوسہ",
+      "بوسہ"
+     ],
+     [
+      "شوقِ فضول",
+      "حد سے زیادہ چاہ"
+     ],
+     [
+      "جرأتِ رندانہ",
+      "رند کی بے باک ہمت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The lover should be the veil through which the beloved's splendour shows, as a candle's lantern-shade needs the moth's wing. Just as the glass shade completes and screens the candle's flame, the lover's self is the fitting screen for the beloved's manifestation. The title verse.",
+   "hi": "आशिक़ को जल्वा-ए-जानाना (महबूब की तजल्ली) का नक़ाब (पर्दा) होना चाहिए; फ़ानूस-ए-शम्अ' (शमा के शीशे) को पर-ए-परवाना (परवाने का पर) चाहिए। जैसे शमा की लौ को शीशा थामता-ढाँपता है, वैसे आशिक़ का वुजूद महबूब के जल्वे का मुनासिब पर्दा है। उन्वानी शेर।",
+   "ur": "عاشق کو جلوۂ جانانہ (محبوب کی تجلی) کا نقاب (پردہ) ہونا چاہیے؛ فانوسِ شمع (شمع کے شیشے) کو پرِ پروانہ (پروانے کا پر) چاہیے۔ جیسے شمع کی لو کو شیشہ تھامتا ڈھانپتا ہے، ویسے عاشق کا وجود محبوب کے جلوے کا مناسب پردہ ہے۔ عنوانی شعر۔",
+   "words": {
+    "en": [
+     [
+      "naqab",
+      "a veil"
+     ],
+     [
+      "jalwa-e-janana",
+      "the beloved's manifestation"
+     ],
+     [
+      "fanus-e-sham",
+      "a candle's lantern-globe"
+     ],
+     [
+      "par-e-parwana",
+      "the moth's wing"
+     ]
+    ],
+    "hi": [
+     [
+      "नाक़ाब",
+      "पर्दा, नक़ाब"
+     ],
+     [
+      "जल्वा-ए-जानाना",
+      "महबूब की तजल्ली"
+     ],
+     [
+      "फ़ानूस-ए-शम्अ'",
+      "शमा का शीशा"
+     ],
+     [
+      "पर-ए-परवाना",
+      "परवाने का पर"
+     ]
+    ],
+    "ur": [
+     [
+      "نقاب",
+      "پردہ، نقاب"
+     ],
+     [
+      "جلوۂ جانانہ",
+      "محبوب کی تجلی"
+     ],
+     [
+      "فانوسِ شمع",
+      "شمع کا شیشہ"
+     ],
+     [
+      "پرِ پروانہ",
+      "پروانے کا پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let them cultivate a taste for the spectacle of cypress and rose; those who bear longing need no goblet and flask. The yearning ones require no wine — let them develop a relish for the garden's show instead, for longing is its own intoxication.",
+   "hi": "सर्व-ओ-गुल (सरो और गुल) के तमाशे का दिमाग़ (ज़ौक़) पैदा करें; हसरत-कशों (आरज़ू उठाने वालों) को साग़र-ओ-मीना (जाम-ओ-सुराही) न चाहिए। आरज़ूमंदों को मय की हाजत नहीं; वो चमन के नज़ारे का चाव पैदा करें — हसरत ख़ुद एक नशा है।",
+   "ur": "سرو و گل (سرو اور گل) کے تماشے کا دماغ (ذوق) پیدا کریں؛ حسرت کشوں (آرزو اٹھانے والوں) کو ساغر و مینا (جام و صراحی) نہ چاہیے۔ آرزومندوں کو مے کی حاجت نہیں؛ وہ چمن کے نظارے کا چاؤ پیدا کریں — حسرت خود ایک نشہ ہے۔",
+   "words": {
+    "en": [
+     [
+      "dimagh",
+      "relish, taste"
+     ],
+     [
+      "tamasha-e-sarv-o-gul",
+      "the spectacle of cypress and rose"
+     ],
+     [
+      "hasrat-kash",
+      "bearers of longing"
+     ],
+     [
+      "saghar-o-mina",
+      "goblet and flask"
+     ]
+    ],
+    "hi": [
+     [
+      "दिमाग़",
+      "ज़ौक़, रुचि"
+     ],
+     [
+      "तमाशा-ए-सर्व-ओ-गुल",
+      "सरो-गुल का नज़ारा"
+     ],
+     [
+      "हसरत-कश",
+      "आरज़ू उठाने वाले"
+     ],
+     [
+      "साग़र-ओ-मीना",
+      "जाम और सुराही"
+     ]
+    ],
+    "ur": [
+     [
+      "دماغ",
+      "ذوق، رغبت"
+     ],
+     [
+      "تماشائے سرو و گل",
+      "سرو گل کا نظارہ"
+     ],
+     [
+      "حسرت کش",
+      "آرزو اٹھانے والے"
+     ],
+     [
+      "ساغر و مینا",
+      "جام اور صراحی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The mad are the bearers of love's hidden secret; O undiscerning one, a treasure needs a wilderness. The crazed carry love's concealed treasure — and don't you know, fool, that treasure is always hidden in a ruin? So the ruined are its fit guardians.",
+   "hi": "दीवाने ही राज़-ए-निहान-ए-इश्क़ (इश्क़ के छुपे राज़) के हामिल (उठाने वाले) हैं; ऐ बे-तमीज़, गंज (ख़ज़ाने) को वीराना चाहिए। दीवाने इश्क़ का पोशीदा ख़ज़ाना उठाए हैं; नादान, ख़ज़ाना तो वीराने में छुपता है — सो उजड़े ही उसके निगहबान।",
+   "ur": "دیوانے ہی رازِ نہانِ عشق (عشق کے چھپے راز) کے حامل (اٹھانے والے) ہیں؛ اے بے تمیز، گنج (خزانے) کو ویرانہ چاہیے۔ دیوانے عشق کا پوشیدہ خزانہ اٹھائے ہیں؛ نادان، خزانہ تو ویرانے میں چھپتا ہے — سو اجڑے ہی اس کے نگہبان۔",
+   "words": {
+    "en": [
+     [
+      "divangan",
+      "the mad"
+     ],
+     [
+      "hamil",
+      "a bearer"
+     ],
+     [
+      "raz-e-nihan-e-ishq",
+      "love's hidden secret"
+     ],
+     [
+      "be-tamiz",
+      "undiscerning"
+     ],
+     [
+      "ganj",
+      "a treasure"
+     ],
+     [
+      "virana",
+      "a wilderness, a ruin"
+     ]
+    ],
+    "hi": [
+     [
+      "दीवानगाँ",
+      "दीवाने"
+     ],
+     [
+      "हामिल",
+      "उठाने वाला"
+     ],
+     [
+      "राज़-ए-निहान-ए-इश्क़",
+      "इश्क़ का छुपा राज़"
+     ],
+     [
+      "बे-तमीज़",
+      "नासमझ"
+     ],
+     [
+      "गंज",
+      "ख़ज़ाना"
+     ],
+     [
+      "वीराना",
+      "उजाड़"
+     ]
+    ],
+    "ur": [
+     [
+      "دیوانگاں",
+      "دیوانے"
+     ],
+     [
+      "حامل",
+      "اٹھانے والا"
+     ],
+     [
+      "رازِ نہانِ عشق",
+      "عشق کا چھپا راز"
+     ],
+     [
+      "بے تمیز",
+      "ناسمجھ"
+     ],
+     [
+      "گنج",
+      "خزانہ"
+     ],
+     [
+      "ویرانہ",
+      "اجاڑ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Cup-bearer, the bloom of the rose-season gives rapture; we have passed beyond vows — now a goblet is what's wanted. Spring's joy calls for wine; done with pledges of abstinence, he asks for the cup. A pun on paiman (vow) and paimana (goblet).",
+   "hi": "साक़ी, गुल के मौसम की बहार सुरूर-बख़्श (मस्ती देने वाली) है; हम पैमाँ (अहद) से गुज़र गए, (अब) पैमाना (जाम) चाहिए। बहार की ख़ुशी मय माँगती है; तर्क की क़सम से आगे निकल आए — अब प्याला लाओ। ‘पैमाँ/पैमाना’ पर मा'नी-ख़ेज़ी।",
+   "ur": "ساقی، گل کے موسم کی بہار سرور بخش (مستی دینے والی) ہے؛ ہم پیماں (عہد) سے گزر گئے، (اب) پیمانہ (جام) چاہیے۔ بہار کی خوشی مے مانگتی ہے؛ ترک کی قسم سے آگے نکل آئے — اب پیالہ لاؤ۔ ‘پیماں/پیمانہ’ پر معنی خیزی۔",
+   "words": {
+    "en": [
+     [
+      "saqi",
+      "the cup-bearer"
+     ],
+     [
+      "surur-bakhsh",
+      "rapture-giving"
+     ],
+     [
+      "paiman",
+      "a vow"
+     ],
+     [
+      "paimana",
+      "a goblet"
+     ]
+    ],
+    "hi": [
+     [
+      "साक़ी",
+      "साक़ी"
+     ],
+     [
+      "सुरूर-बख़्श",
+      "मस्ती देने वाली"
+     ],
+     [
+      "पैमाँ",
+      "अहद, वादा"
+     ],
+     [
+      "पैमाना",
+      "जाम, प्याला"
+     ]
+    ],
+    "ur": [
+     [
+      "ساقی",
+      "ساقی"
+     ],
+     [
+      "سرور بخش",
+      "مستی دینے والی"
+     ],
+     [
+      "پیماں",
+      "عہد، وعدہ"
+     ],
+     [
+      "پیمانہ",
+      "جام، پیالہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The beloved's manner of conversation is itself the road, Asad; here there is nothing but enchantment, if it's a tale you want. Her way of speaking is the very path to follow — and if you come seeking a 'story' in it, you find only magic. The closing verse.",
+   "hi": "यार की रविश-ए-गुफ़्तुगू (बात करने का अंदाज़) ही जादा (रास्ता) है, असद; यहाँ अगर अफ़्साना (कहानी) चाहिए तो फ़ुसूँ (जादू) के सिवा कुछ नहीं। महबूब के बोलने का ढंग ही राह है; और अगर उसमें ‘कहानी’ ढूँढो तो वो महज़ जादू है। मक़ता।",
+   "ur": "یار کی روشِ گفتگو (بات کرنے کا انداز) ہی جادہ (راستہ) ہے، اسد؛ یہاں اگر افسانہ (کہانی) چاہیے تو فسوں (جادو) کے سوا کچھ نہیں۔ محبوب کے بولنے کا ڈھنگ ہی راہ ہے؛ اور اگر اس میں ‘کہانی’ ڈھونڈو تو وہ محض جادو ہے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "jada",
+      "a road, a path"
+     ],
+     [
+      "ravish-e-guftugu",
+      "the manner of conversation"
+     ],
+     [
+      "juz",
+      "except"
+     ],
+     [
+      "fusun",
+      "magic, a spell"
+     ],
+     [
+      "afsana",
+      "a tale"
+     ]
+    ],
+    "hi": [
+     [
+      "जादा",
+      "रास्ता, राह"
+     ],
+     [
+      "रविश-ए-गुफ़्तुगू",
+      "बात करने का अंदाज़"
+     ],
+     [
+      "जुज़",
+      "सिवाय"
+     ],
+     [
+      "फ़ुसूँ",
+      "जादू"
+     ],
+     [
+      "अफ़्साना",
+      "कहानी"
+     ]
+    ],
+    "ur": [
+     [
+      "جادہ",
+      "راستہ، راہ"
+     ],
+     [
+      "روشِ گفتگو",
+      "بات کرنے کا انداز"
+     ],
+     [
+      "جز",
+      "سوائے"
+     ],
+     [
+      "فسوں",
+      "جادو"
+     ],
+     [
+      "افسانہ",
+      "کہانی"
+     ]
+    ]
+   }
+  }
+ ],
+ "15": [
+  {
+   "en": "The coquettish flash of the teeth is displayed for the sake of a smile; but the claim that friends are ever truly gathered together is a thing to laugh at. A smile shows the teeth — yet the very notion of lasting union among friends is laughable. The opening verse, on existence's hollowness.",
+   "hi": "दंदाँ (दाँतों) की शोख़ी का नाज़ ख़ंदा (हँसी) के लिए दिखाया जाता है; पर अहबाब (दोस्तों) के जम'इय्यत (इकट्ठा होने) का दावा जा-ए-ख़ंदा (हँसी की बात) है। हँसी में दाँत चमकते हैं — पर ये दावा कि दोस्त कभी सच में जमा रहते हैं, महज़ मज़ाक़। मतला, हस्ती के खोखलेपन पर।",
+   "ur": "دنداں (دانتوں) کی شوخی کا ناز خندہ (ہنسی) کے لیے دکھایا جاتا ہے؛ پر احباب (دوستوں) کے جمعیت (اکٹھا ہونے) کا دعوی جائے خندہ (ہنسی کی بات) ہے۔ ہنسی میں دانت چمکتے ہیں — پر یہ دعوی کہ دوست کبھی سچ میں جمع رہتے ہیں، محض مذاق۔ مطلع، ہستی کے کھوکھلے پن پر۔",
+   "words": {
+    "en": [
+     [
+      "naz-e-shokhi-e-dandan",
+      "the coquetry of the teeth (in smiling)"
+     ],
+     [
+      "barae-khanda",
+      "for the sake of a smile"
+     ],
+     [
+      "jam'iyyat-e-ahbab",
+      "the togetherness of friends"
+     ],
+     [
+      "ja-e-khanda",
+      "an occasion for laughter"
+     ]
+    ],
+    "hi": [
+     [
+      "नाज़-ए-शोख़ी-ए-दंदाँ",
+      "दाँतों की शोख़ी"
+     ],
+     [
+      "बराए-ख़ंदा",
+      "हँसी के लिए"
+     ],
+     [
+      "जम'इय्यत-ए-अहबाब",
+      "दोस्तों का जमघट"
+     ],
+     [
+      "जा-ए-ख़ंदा",
+      "हँसी की बात"
+     ]
+    ],
+    "ur": [
+     [
+      "نازِ شوخیِ دنداں",
+      "دانتوں کی شوخی"
+     ],
+     [
+      "برائے خندہ",
+      "ہنسی کے لیے"
+     ],
+     [
+      "جمعیتِ احباب",
+      "دوستوں کا جمگھٹ"
+     ],
+     [
+      "جائے خندہ",
+      "ہنسی کی بات"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even in non-existence the bud is absorbed in the cautionary lesson of the rose's end; a whole world of knee-bent contemplation sits behind the smile. The bud, before it even opens, broods on how the full rose withers — so behind every smile (every bloom) lies a world of thought about its own passing.",
+   "hi": "अदम (नेस्ती) में भी ग़ुंचा (कली) अंजाम-ए-गुल (गुल के अंजाम) की इबरत में महव (गुम) है; ख़ंदा (हँसी/खिलने) के पीछे एक जहान ज़ानू-ब-ज़ानू तअम्मुल (ग़ौर) है। कली खिलने से पहले ही सोचती है कि भरा गुल कैसे मुरझाता है — सो हर मुस्कान के पीछे अपने ज़वाल पर फ़िक्र का एक जहान।",
+   "ur": "عدم (نیستی) میں بھی غنچہ (کلی) انجامِ گل (گل کے انجام) کی عبرت میں محو (گم) ہے؛ خندہ (ہنسی/کھلنے) کے پیچھے ایک جہان زانو بہ زانو تامل (غور) ہے۔ کلی کھلنے سے پہلے ہی سوچتی ہے کہ بھرا گل کیسے مرجھاتا ہے — سو ہر مسکان کے پیچھے اپنے زوال پر فکر کا ایک جہان۔",
+   "words": {
+    "en": [
+     [
+      "adam",
+      "non-existence"
+     ],
+     [
+      "ghuncha",
+      "a bud"
+     ],
+     [
+      "ibrat",
+      "an admonitory lesson"
+     ],
+     [
+      "anjam-e-gul",
+      "the rose's end"
+     ],
+     [
+      "taammul",
+      "contemplation"
+     ]
+    ],
+    "hi": [
+     [
+      "अदम",
+      "नेस्ती"
+     ],
+     [
+      "ग़ुंचा",
+      "कली"
+     ],
+     [
+      "इबरत",
+      "सीख, नसीहत"
+     ],
+     [
+      "अंजाम-ए-गुल",
+      "गुल का अंजाम"
+     ],
+     [
+      "तअम्मुल",
+      "ग़ौर, सोच"
+     ]
+    ],
+    "ur": [
+     [
+      "عدم",
+      "نیستی"
+     ],
+     [
+      "غنچہ",
+      "کلی"
+     ],
+     [
+      "عبرت",
+      "سیکھ، نصیحت"
+     ],
+     [
+      "انجامِ گل",
+      "گل کا انجام"
+     ],
+     [
+      "تامل",
+      "غور، سوچ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To the gloom of dejection the pleasure of restlessness is forbidden; otherwise, to clench the teeth into the heart is the very foundation of a smile. The withered and gloomy are denied even restlessness — yet biting down on the heart in anguish is itself the base from which a (bitter) smile is built.",
+   "hi": "कुल्फ़त-ए-अफ़्सुर्दगी (मायूसी की घुटन) को ऐश-ए-बेताबी (बेक़रारी का लुत्फ़) हराम है; वरना दंदाँ दर दिल अफ़्शुर्दन (दाँत दिल में गाड़ना) ख़ंदा (हँसी) की बुनियाद है। उदास-मुरझाए को बेक़रारी तक मना; वरना दर्द में दिल पर दाँत भींचना ही (तल्ख़) हँसी की बुनियाद है।",
+   "ur": "کلفتِ افسردگی (مایوسی کی گھٹن) کو عیشِ بے تابی (بے قراری کا لطف) حرام ہے؛ ورنہ دنداں در دل افشردن (دانت دل میں گاڑنا) خندہ (ہنسی) کی بنیاد ہے۔ اداس مرجھائے کو بے قراری تک منع؛ ورنہ درد میں دل پر دانت بھینچنا ہی (تلخ) ہنسی کی بنیاد ہے۔",
+   "words": {
+    "en": [
+     [
+      "kulfat",
+      "distress"
+     ],
+     [
+      "afsurdagi",
+      "dejection"
+     ],
+     [
+      "aish-e-betabi",
+      "the pleasure of restlessness"
+     ],
+     [
+      "dandan dar dil afshurdan",
+      "to clench the teeth into the heart"
+     ],
+     [
+      "bina",
+      "foundation"
+     ]
+    ],
+    "hi": [
+     [
+      "कुल्फ़त",
+      "घुटन, रंज"
+     ],
+     [
+      "अफ़्सुर्दगी",
+      "मायूसी"
+     ],
+     [
+      "ऐश-ए-बेताबी",
+      "बेक़रारी का लुत्फ़"
+     ],
+     [
+      "दंदाँ दर दिल अफ़्शुर्दन",
+      "दिल में दाँत गाड़ना"
+     ],
+     [
+      "बिना",
+      "बुनियाद"
+     ]
+    ],
+    "ur": [
+     [
+      "کلفت",
+      "گھٹن، رنج"
+     ],
+     [
+      "افسردگی",
+      "مایوسی"
+     ],
+     [
+      "عیشِ بے تابی",
+      "بے قراری کا لطف"
+     ],
+     [
+      "دنداں در دل افشردن",
+      "دل میں دانت گاڑنا"
+     ],
+     [
+      "بنا",
+      "بنیاد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Friends deny the tumult within; otherwise, here the heart is an ocean of weeping while the lip is on familiar terms with the smile. People refuse to believe his inner storm, because on the surface the lip smiles even as the heart drowns in tears.",
+   "hi": "शोरिश-ए-बातिन (अंदर के तूफ़ान) के अहबाब मुंकिर (इनकारी) हैं; वरना यहाँ दिल मुहीत-ए-गिर्या (रोने का समंदर) और लब आश्ना-ए-ख़ंदा (हँसी से वाक़िफ़) है। लोग उनके अंदरूनी तूफ़ान को नहीं मानते, क्योंकि ऊपर लब मुस्कुराते हैं जबकि दिल आँसुओं में डूबा है।",
+   "ur": "شورشِ باطن (اندر کے طوفان) کے احباب منکر (انکاری) ہیں؛ ورنہ یہاں دل محیطِ گریہ (رونے کا سمندر) اور لب آشنائے خندہ (ہنسی سے واقف) ہے۔ لوگ ان کے اندرونی طوفان کو نہیں مانتے، کیونکہ اوپر لب مسکراتے ہیں جبکہ دل آنسوؤں میں ڈوبا ہے۔",
+   "words": {
+    "en": [
+     [
+      "shorish-e-batin",
+      "inner tumult"
+     ],
+     [
+      "munkir",
+      "deniers"
+     ],
+     [
+      "muhit-e-girya",
+      "an ocean of weeping"
+     ],
+     [
+      "ashna-e-khanda",
+      "acquainted with the smile"
+     ]
+    ],
+    "hi": [
+     [
+      "शोरिश-ए-बातिन",
+      "अंदर का तूफ़ान"
+     ],
+     [
+      "मुंकिर",
+      "इनकार करने वाले"
+     ],
+     [
+      "मुहीत-ए-गिर्या",
+      "रोने का समंदर"
+     ],
+     [
+      "आश्ना-ए-ख़ंदा",
+      "हँसी से वाक़िफ़"
+     ]
+    ],
+    "ur": [
+     [
+      "شورشِ باطن",
+      "اندر کا طوفان"
+     ],
+     [
+      "منکر",
+      "انکار کرنے والے"
+     ],
+     [
+      "محیطِ گریہ",
+      "رونے کا سمندر"
+     ],
+     [
+      "آشنائے خندہ",
+      "ہنسی سے واقف"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "So laughable are the self-sellings of existence that in every fall of the heart's price there rings the sound of laughter. Life keeps ludicrously selling itself off cheap; each time the heart's worth is knocked down, a bitter laughter sounds out.",
+   "hi": "हस्ती की ख़ुद-फ़रोशियाँ (अपने को बेचना) इतनी जा-ए-ख़ंदा (हँसी की बात) हैं कि दिल की क़ीमत की हर शिकस्त (गिरावट) में सदा-ए-ख़ंदा (हँसी की आवाज़) है। ज़िंदगी बार-बार ख़ुद को सस्ते दाम बेचती है; जब-जब दिल का मोल गिरता है, एक तल्ख़ हँसी गूँजती है।",
+   "ur": "ہستی کی خود فروشیاں (اپنے کو بیچنا) اتنی جائے خندہ (ہنسی کی بات) ہیں کہ دل کی قیمت کی ہر شکست (گراوٹ) میں صدائے خندہ (ہنسی کی آواز) ہے۔ زندگی بار بار خود کو سستے دام بیچتی ہے؛ جب جب دل کا مول گرتا ہے، ایک تلخ ہنسی گونجتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "khud-faroshi",
+      "selling oneself"
+     ],
+     [
+      "hasti",
+      "existence"
+     ],
+     [
+      "shikast-e-qimat",
+      "a fall in price"
+     ],
+     [
+      "sada-e-khanda",
+      "the sound of laughter"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुद-फ़रोशी",
+      "अपने को बेचना"
+     ],
+     [
+      "हस्ती",
+      "वजूद"
+     ],
+     [
+      "शिकस्त-ए-क़ीमत",
+      "क़ीमत की गिरावट"
+     ],
+     [
+      "सदा-ए-ख़ंदा",
+      "हँसी की आवाज़"
+     ]
+    ],
+    "ur": [
+     [
+      "خود فروشی",
+      "اپنے کو بیچنا"
+     ],
+     [
+      "ہستی",
+      "وجود"
+     ],
+     [
+      "شکستِ قیمت",
+      "قیمت کی گراوٹ"
+     ],
+     [
+      "صدائے خندہ",
+      "ہنسی کی آواز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whether the sobering image is before the eye or ready pleasure is spread on the board, the expanse of both worlds is only as wide as the space of a single smile. Dwell on admonition or on pleasure as you will — the two worlds together are no bigger than the breadth of one smile.",
+   "hi": "नज़र में नक़्श-ए-इबरत (इबरत का नक़्श) हो या बिसात पर नक़्द-ए-इशरत (ऐश की नक़दी), दो-जहाँ की वुसअ'त (फैलाव) महज़ यक-फ़ज़ा-ए-ख़ंदा (एक हँसी की जगह) के बराबर है। इबरत पर ग़ौर करो या ऐश पर, दोनों जहान मिलकर भी एक मुस्कान की चौड़ाई भर।",
+   "ur": "نظر میں نقشِ عبرت (عبرت کا نقش) ہو یا بساط پر نقدِ عشرت (عیش کی نقدی)، دو جہاں کی وسعت (پھیلاؤ) محض یک فضائے خندہ (ایک ہنسی کی جگہ) کے برابر ہے۔ عبرت پر غور کرو یا عیش پر، دونوں جہان مل کر بھی ایک مسکان کی چوڑائی بھر۔",
+   "words": {
+    "en": [
+     [
+      "naqsh-e-ibrat",
+      "the image of admonition"
+     ],
+     [
+      "naqd-e-ishrat",
+      "the ready coin of pleasure"
+     ],
+     [
+      "bisat",
+      "the spread, the board"
+     ],
+     [
+      "vus'at",
+      "expanse"
+     ],
+     [
+      "yak-faza-e-khanda",
+      "the space of a single smile"
+     ]
+    ],
+    "hi": [
+     [
+      "नक़्श-ए-इबरत",
+      "इबरत का नक़्श"
+     ],
+     [
+      "नक़्द-ए-इशरत",
+      "ऐश की नक़दी"
+     ],
+     [
+      "बिसात",
+      "बिछावन, बिसात"
+     ],
+     [
+      "वुसअ'त",
+      "फैलाव"
+     ],
+     [
+      "यक-फ़ज़ा-ए-ख़ंदा",
+      "एक हँसी की जगह"
+     ]
+    ],
+    "ur": [
+     [
+      "نقشِ عبرت",
+      "عبرت کا نقش"
+     ],
+     [
+      "نقدِ عشرت",
+      "عیش کی نقدی"
+     ],
+     [
+      "بساط",
+      "بساط، بچھاون"
+     ],
+     [
+      "وسعت",
+      "پھیلاؤ"
+     ],
+     [
+      "یک فضائے خندہ",
+      "ایک ہنسی کی جگہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To chase pleasure in existence is a thing for mockery, Asad; like the dawn and the dew, a smile's whole span of blooming is that brief. Pleasure-seeking in life is laughable: a smile flowers and is gone as quickly as morning and dewdrops vanish. The closing verse.",
+   "hi": "हस्ती की इशरत-कोशी (ऐश की तलाश) जा-ए-इस्तिहज़ा (मज़ाक़ की बात) है, असद; सुब्ह ओ शबनम (भोर और ओस) की तरह ख़ंदा के नश्व-ओ-नुमा (खिलने) की फ़ुर्सत इतनी ही है। ज़िंदगी में ऐश ढूँढना हँसी की बात; मुस्कान खिलकर यूँ मिटती है जैसे सुबह और ओस पल में ग़ायब। मक़ता।",
+   "ur": "ہستی کی عشرت کوشی (عیش کی تلاش) جائے استہزا (مذاق کی بات) ہے، اسد؛ صبح و شبنم (صبح اور اوس) کی طرح خندہ کے نشو و نما (کھلنے) کی فرصت اتنی ہی ہے۔ زندگی میں عیش ڈھونڈنا ہنسی کی بات؛ مسکان کھل کر یوں مٹتی ہے جیسے صبح اور اوس پل میں غائب۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "ja-e-istihza",
+      "an occasion for mockery"
+     ],
+     [
+      "ishrat-koshi",
+      "pleasure-seeking"
+     ],
+     [
+      "subh-o-shabnam",
+      "dawn and dew"
+     ],
+     [
+      "nashv-o-numa",
+      "growth, flourishing"
+     ]
+    ],
+    "hi": [
+     [
+      "जा-ए-इस्तिहज़ा",
+      "मज़ाक़ की बात"
+     ],
+     [
+      "इशरत-कोशी",
+      "ऐश की तलाश"
+     ],
+     [
+      "सुब्ह ओ शबनम",
+      "भोर और ओस"
+     ],
+     [
+      "नश्व-ओ-नुमा",
+      "खिलना, बढ़ना"
+     ]
+    ],
+    "ur": [
+     [
+      "جائے استہزا",
+      "مذاق کی بات"
+     ],
+     [
+      "عشرت کوشی",
+      "عیش کی تلاش"
+     ],
+     [
+      "صبح و شبنم",
+      "صبح اور اوس"
+     ],
+     [
+      "نشو و نما",
+      "کھلنا، بڑھنا"
+     ]
+    ]
+   }
+  }
+ ],
+ "16": [
+  {
+   "en": "The quicksilver backing lends the mirror its sheen; and we, with our restless hearts, are left dazzled and bewildered. As the mercury behind the glass gives the mirror its brightness, our unquiet hearts leave us in a trembling daze, like a dazzled mirror. (The wording of this opening verse is textually uncertain; this is the best-supported reading.)",
+   "hi": "सीमाब-पुश्त (पारे की पुश्त) आईने को गर्मी-ओ-चमक देती है; और हम, दिल-ए-बे-क़रार (बेचैन दिल) वाले, हैरान किए हुए हैं। जैसे शीशे के पीछे का पारा आईने को चमक देता है, वैसे हमारे बेक़रार दिल हमें लरज़ती हैरत में छोड़ देते हैं। (इस मतले के अलफ़ाज़ नुस्ख़ों में मुख़्तलिफ़ हैं; यही सबसे क़ाबिल-ए-क़ुबूल मा'नी।)",
+   "ur": "سیماب پشت (پارے کی پشت) آئینے کو گرمی و چمک دیتی ہے؛ اور ہم، دلِ بے قرار (بے چین دل) والے، حیران کیے ہوئے ہیں۔ جیسے شیشے کے پیچھے کا پارہ آئینے کو چمک دیتا ہے، ویسے ہمارے بے قرار دل ہمیں لرزتی حیرت میں چھوڑ دیتے ہیں۔ (اس مطلع کے الفاظ نسخوں میں مختلف ہیں؛ یہی سب سے قابلِ قبول معنی۔)",
+   "words": {
+    "en": [
+     [
+      "simab-pusht",
+      "quicksilver-backed (a mirror)"
+     ],
+     [
+      "garmi-e-aaina",
+      "the sheen/heat of the mirror"
+     ],
+     [
+      "hairan",
+      "bewildered, dazzled"
+     ],
+     [
+      "dil-e-be-qarar",
+      "the restless heart"
+     ]
+    ],
+    "hi": [
+     [
+      "सीमाब-पुश्त",
+      "पारे की पुश्त वाला (आईना)"
+     ],
+     [
+      "गर्मी-ए-आईना",
+      "आईने की चमक"
+     ],
+     [
+      "हैराँ",
+      "हैरान"
+     ],
+     [
+      "दिल-ए-बे-क़रार",
+      "बेचैन दिल"
+     ]
+    ],
+    "ur": [
+     [
+      "سیماب پشت",
+      "پارے کی پشت والا (آئینہ)"
+     ],
+     [
+      "گرمیِ آئینہ",
+      "آئینے کی چمک"
+     ],
+     [
+      "حیراں",
+      "حیران"
+     ],
+     [
+      "دلِ بے قرار",
+      "بے چین دل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The rose's embrace has opened only to bid farewell; O nightingale, come away — the days of spring are leaving. The rose spreads its petals as if for a last goodbye, so the nightingale had best depart: spring is ending.",
+   "hi": "आग़ोश-ए-गुल (गुल की गोद) विदा के लिए कुशूदा (खुली) है; ऐ 'अंदलीब (बुलबुल) चल, कि बहार के दिन चले। गुल अपनी पंखुड़ियाँ गोया आख़िरी अलविदा को खोलता है; सो बुलबुल चल पड़े — बहार ख़त्म हो रही है।",
+   "ur": "آغوشِ گل (گل کی گود) وداع کے لیے کشودہ (کھلی) ہے؛ اے عندلیب (بلبل) چل، کہ بہار کے دن چلے۔ گل اپنی پنکھڑیاں گویا آخری الوداع کو کھولتا ہے؛ سو بلبل چل پڑے — بہار ختم ہو رہی ہے۔",
+   "words": {
+    "en": [
+     [
+      "aghosh-e-gul",
+      "the embrace of the rose"
+     ],
+     [
+      "kushuda",
+      "opened"
+     ],
+     [
+      "barae-vida",
+      "for farewell"
+     ],
+     [
+      "andalib",
+      "a nightingale"
+     ]
+    ],
+    "hi": [
+     [
+      "आग़ोश-ए-गुल",
+      "गुल की गोद"
+     ],
+     [
+      "कुशूदा",
+      "खुली हुई"
+     ],
+     [
+      "बरा-ए-विदा",
+      "विदा के लिए"
+     ],
+     [
+      "'अंदलीब",
+      "बुलबुल"
+     ]
+    ],
+    "ur": [
+     [
+      "آغوشِ گل",
+      "گل کی گود"
+     ],
+     [
+      "کشودہ",
+      "کھلی ہوئی"
+     ],
+     [
+      "برائے وداع",
+      "وداع کے لیے"
+     ],
+     [
+      "عندلیب",
+      "بلبل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Thus, having held back my tears, I circle round the beloved — as one pours water over a loved one's head in sacrifice and then drinks it. Restraining his weeping, he goes round her in devotion, the way one circles water over a dear one to ward off harm, then drinks it down. The title verse.",
+   "hi": "यूँ बाद-ए-ज़ब्त-ए-अश्क (आँसू रोककर) मैं यार के गिर्द फिरता हूँ — जैसे कोई किसी पर पानी वार कर पी जाए। आँसू थामकर वो महबूब के गिर्द यूँ घूमते हैं जैसे किसी अज़ीज़ के सर पर पानी वारकर (बला टालने को) ख़ुद पी लिया जाए — एक नज़्र-ओ-नियाज़।",
+   "ur": "یوں بعدِ ضبطِ اشک (آنسو روک کر) میں یار کے گرد پھرتا ہوں — جیسے کوئی کسی پر پانی وار کر پی جائے۔ آنسو تھام کر وہ محبوب کے گرد یوں گھومتے ہیں جیسے کسی عزیز کے سر پر پانی وار کر (بلا ٹالنے کو) خود پی لیا جائے — ایک نذر و نیاز۔",
+   "words": {
+    "en": [
+     [
+      "bad-az-zabt-e-ashk",
+      "after restraining tears"
+     ],
+     [
+      "gird",
+      "around"
+     ],
+     [
+      "pani vaar ke peena",
+      "to pour water over someone (in sacrifice) and drink it"
+     ]
+    ],
+    "hi": [
+     [
+      "बाद-ए-ज़ब्त-ए-अश्क",
+      "आँसू रोककर"
+     ],
+     [
+      "गिर्द",
+      "चारों ओर"
+     ],
+     [
+      "पानी वार के पीना",
+      "किसी पर पानी वारकर पी लेना (नज़्र)"
+     ]
+    ],
+    "ur": [
+     [
+      "بعدِ ضبطِ اشک",
+      "آنسو روک کر"
+     ],
+     [
+      "گرد",
+      "گرد، چاروں اور"
+     ],
+     [
+      "پانی وار کے پینا",
+      "کسی پر پانی وار کر پی لینا (نذر)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "After the beloved's farewell we writhe in blood; we are the very footprints left by the sole of her foot. Her going leaves them thrashing in their own blood — flattened and bloodied, they are nothing but the imprints her departing feet pressed into the dust.",
+   "hi": "बाद-अज़-विदा-ए-यार (यार की विदा के बाद) हम ब-ख़ूँ दर तपीदा (ख़ून में तड़पते) हैं; हम निगार के कफ़-ए-पा (तलवे) के नक़्श-ए-क़दम हैं। उसके जाने पर वो अपने ही ख़ून में तड़पते हैं — कुचले, लहूलुहान — गोया उसके जाते क़दमों के छोड़े निशान भर।",
+   "ur": "بعد از وداعِ یار (یار کی وداع کے بعد) ہم بہ خوں در تپیدہ (خون میں تڑپتے) ہیں؛ ہم نگار کے کفِ پا (تلوے) کے نقشِ قدم ہیں۔ اس کے جانے پر وہ اپنے ہی خون میں تڑپتے ہیں — کچلے، لہولہان — گویا اس کے جاتے قدموں کے چھوڑے نشان بھر۔",
+   "words": {
+    "en": [
+     [
+      "bad-az-vida",
+      "after the farewell"
+     ],
+     [
+      "ba-khun dar tapida",
+      "writhing in blood"
+     ],
+     [
+      "naqsh-e-qadam",
+      "a footprint"
+     ],
+     [
+      "kaf-e-pa-e-nigar",
+      "the sole of the beloved's foot"
+     ]
+    ],
+    "hi": [
+     [
+      "बाद-अज़-विदा",
+      "विदा के बाद"
+     ],
+     [
+      "ब-ख़ूँ दर तपीदा",
+      "ख़ून में तड़पते"
+     ],
+     [
+      "नक़्श-ए-क़दम",
+      "क़दम का निशान"
+     ],
+     [
+      "कफ़-ए-पा-ए-निगार",
+      "महबूब का तलवा"
+     ]
+    ],
+    "ur": [
+     [
+      "بعد از وداع",
+      "وداع کے بعد"
+     ],
+     [
+      "بہ خوں در تپیدہ",
+      "خون میں تڑپتے"
+     ],
+     [
+      "نقشِ قدم",
+      "قدم کا نشان"
+     ],
+     [
+      "کفِ پائے نگار",
+      "محبوب کا تلوا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The distress of our black-day fortune shows plainly on us; it is as if we were the practice-slate for the faint 'dust-script.' Our wretched luck is written on us as legibly as practice-writing on a tablet — we are the board on which misfortune's fine, ghostly hand is rehearsed.",
+   "hi": "हमसे बख़्त-ए-सियाह-रोज़ (काले दिन की क़िस्मत) की कुल्फ़त (रंज) ज़ाहिर है; गोया हम ख़त-ए-ग़ुबार (ग़ुबार ख़त, महीन लिखावट) के तख़्ता-ए-मश्क़ (मश्क़ की तख़्ती) हैं। हमारी मनहूस क़िस्मत हम पर यूँ साफ़ लिखी है जैसे तख़्ती पर मश्क़ — हम वो तख़्ती जिस पर बदनसीबी की बारीक लिखावट की मश्क़ होती है।",
+   "ur": "ہم سے بختِ سیاہ روز (کالے دن کی قسمت) کی کلفت (رنج) ظاہر ہے؛ گویا ہم خطِ غبار (غبار خط، مہین لکھاوٹ) کے تختۂ مشق (مشق کی تختی) ہیں۔ ہماری منحوس قسمت ہم پر یوں صاف لکھی ہے جیسے تختی پر مشق — ہم وہ تختی جس پر بدنصیبی کی باریک لکھاوٹ کی مشق ہوتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "bakht-e-siyah-roz",
+      "black-day fortune"
+     ],
+     [
+      "kulfat",
+      "distress"
+     ],
+     [
+      "takhta-e-mashq",
+      "a practice writing-board"
+     ],
+     [
+      "khat-e-ghubar",
+      "ghubar script (a very fine, faint hand)"
+     ]
+    ],
+    "hi": [
+     [
+      "बख़्त-ए-सियाह-रोज़",
+      "काले दिन की क़िस्मत"
+     ],
+     [
+      "कुल्फ़त",
+      "रंज, घुटन"
+     ],
+     [
+      "तख़्ता-ए-मश्क़",
+      "मश्क़ की तख़्ती"
+     ],
+     [
+      "ख़त-ए-ग़ुबार",
+      "ग़ुबार ख़त (महीन लिखावट)"
+     ]
+    ],
+    "ur": [
+     [
+      "بختِ سیاہ روز",
+      "کالے دن کی قسمت"
+     ],
+     [
+      "کلفت",
+      "رنج، گھٹن"
+     ],
+     [
+      "تختۂ مشق",
+      "مشق کی تختی"
+     ],
+     [
+      "خطِ غبار",
+      "غبار خط (مہین لکھاوٹ)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "We keep gazing with longing at the lustre and colour of the rose; our tears are like dew on the eyelashes of the thorn. Deprived, they watch the rose's freshness yearningly — and their tears hang like dewdrops on the thorn's 'lashes,' the thorn weeping at a beauty it cannot have.",
+   "hi": "हम हसरत से गुल के आब-ओ-रंग (ताज़गी-ओ-रंगत) को देखते रहते हैं; हमारे अश्क (आँसू) मिज़गान-ए-ख़ार (काँटे की पलकों) पर शबनम (ओस) की तरह हैं। महरूम होकर वो गुल की ताज़गी हसरत से ताकते हैं; और उनके आँसू काँटे की पलकों पर ओस-से — काँटा जो हुस्न पर रोए जो उसे नसीब नहीं।",
+   "ur": "ہم حسرت سے گل کے آب و رنگ (تازگی و رنگت) کو دیکھتے رہتے ہیں؛ ہمارے اشک (آنسو) مژگانِ خار (کانٹے کی پلکوں) پر شبنم (اوس) کی طرح ہیں۔ محروم ہو کر وہ گل کی تازگی حسرت سے تاکتے ہیں؛ اور ان کے آنسو کانٹے کی پلکوں پر اوس سے — کانٹا جو حسن پر روئے جو اسے نصیب نہیں۔",
+   "words": {
+    "en": [
+     [
+      "hasrat",
+      "longing"
+     ],
+     [
+      "aab-o-rang-e-gul",
+      "the lustre and colour of the rose"
+     ],
+     [
+      "manind-e-shabnam",
+      "like dew"
+     ],
+     [
+      "mizhgan-e-khar",
+      "the eyelashes of the thorn"
+     ]
+    ],
+    "hi": [
+     [
+      "हसरत",
+      "आरज़ू"
+     ],
+     [
+      "आब-ओ-रंग-ए-गुल",
+      "गुल की ताज़गी-ओ-रंगत"
+     ],
+     [
+      "मानिंद-ए-शबनम",
+      "ओस की तरह"
+     ],
+     [
+      "मिज़गान-ए-ख़ार",
+      "काँटे की पलकें"
+     ]
+    ],
+    "ur": [
+     [
+      "حسرت",
+      "آرزو"
+     ],
+     [
+      "آب و رنگِ گل",
+      "گل کی تازگی و رنگت"
+     ],
+     [
+      "مانندِ شبنم",
+      "اوس کی طرح"
+     ],
+     [
+      "مژگانِ خار",
+      "کانٹے کی پلکیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From the constant exercise of longing for union and grieving at separation, Asad, we are no longer fit for the cares of the world. So wholly given to love's double drill — the hope of union, the sorrow of parting — that he has grown useless for ordinary worldly concerns. The closing verse.",
+   "hi": "वस्ल के ख़याल और हिज्र के ग़म की मश्क़ (मुसलसल अभ्यास) से, असद, हम ग़म-ए-रोज़गार (दुनिया के झंझट) के लायक़ नहीं रहे। मिलन की आस और जुदाई के ग़म की इसी मश्क़ में इतने डूबे कि दुनियावी फ़िक्रों के क़ाबिल ही न रहे। मक़ता।",
+   "ur": "وصل کے خیال اور ہجر کے غم کی مشق (مسلسل مشق) سے، اسد، ہم غمِ روزگار (دنیا کے جھنجھٹ) کے لائق نہیں رہے۔ ملن کی آس اور جدائی کے غم کی اسی مشق میں اتنے ڈوبے کہ دنیاوی فکروں کے قابل ہی نہ رہے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "mashq",
+      "practice, constant exercise"
+     ],
+     [
+      "fikr-e-vasl",
+      "the thought of union"
+     ],
+     [
+      "gham-e-hijr",
+      "the grief of separation"
+     ],
+     [
+      "gham-e-rozgar",
+      "the cares of the world/livelihood"
+     ]
+    ],
+    "hi": [
+     [
+      "मश्क़",
+      "अभ्यास, मश्क़"
+     ],
+     [
+      "फ़िक्र-ए-वस्ल",
+      "मिलन का ख़याल"
+     ],
+     [
+      "ग़म-ए-हिज्र",
+      "जुदाई का ग़म"
+     ],
+     [
+      "ग़म-ए-रोज़गार",
+      "दुनिया/रोज़ी के झंझट"
+     ]
+    ],
+    "ur": [
+     [
+      "مشق",
+      "مشق، مسلسل مشق"
+     ],
+     [
+      "فکرِ وصل",
+      "ملن کا خیال"
+     ],
+     [
+      "غمِ ہجر",
+      "جدائی کا غم"
+     ],
+     [
+      "غمِ روزگار",
+      "دنیا/روزی کے جھنجھٹ"
+     ]
+    ]
+   }
+  }
+ ],
  "113": [
   {
    "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
