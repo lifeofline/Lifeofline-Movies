@@ -14893,6 +14893,783 @@ export const MEANINGS = {
    }
   }
  ],
+ "205": [
+  {
+   "en": "I am not one lying forever at your door; a curse on a life like that — I am not a stone! He resents being taken for granted, like a stone fixed at her threshold; he has feeling and self-respect. A famous opening.",
+   "hi": "मैं तेरे दर पर दाइम (हमेशा) पड़ा रहने वाला नहीं हूँ; ऐसी ज़िंदगी पर ख़ाक (लानत) — मैं कोई पत्थर तो नहीं! वो इस बात पर ख़फ़ा हैं कि उन्हें दहलीज़ के पत्थर-सा बे-एहसास समझ लिया जाए; उनमें भी ख़ुद्दारी और एहसास है। मशहूर मतला।",
+   "ur": "میں تیرے در پر دائم (ہمیشہ) پڑا رہنے والا نہیں ہوں؛ ایسی زندگی پر خاک (لعنت) — میں کوئی پتھر تو نہیں! وہ اس بات پر خفا ہیں کہ انہیں دہلیز کے پتھر سا بے احساس سمجھ لیا جائے؛ ان میں بھی خودداری اور احساس ہے۔ مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "daim",
+      "perpetually, always"
+     ],
+     [
+      "khak aisi zindagi pe",
+      "a curse (lit. dust) on such a life"
+     ]
+    ],
+    "hi": [
+     [
+      "दाइम",
+      "हमेशा, निरंतर"
+     ],
+     [
+      "ख़ाक ऐसी ज़िंदगी पे",
+      "ऐसी ज़िंदगी पर लानत"
+     ]
+    ],
+    "ur": [
+     [
+      "دائم",
+      "ہمیشہ، مسلسل"
+     ],
+     [
+      "خاک ایسی زندگی پہ",
+      "ایسی زندگی پر لعنت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why should the heart not grow weary of this ceaseless revolving? I am a human being — I am not a cup or goblet to be passed round and round. The constant churn of fortune wears him out; he is a man of feeling, not a wine-cup made to be whirled about.",
+   "hi": "गर्दिश-ए-मुदाम (लगातार चक्कर) से दिल घबरा न जाए तो क्या? मैं इंसान हूँ, कोई पियाला या साग़र (जाम) नहीं कि घुमाया जाता रहूँ। मुसलसल उथल-पुथल थका देती है; वो जज़्बे वाले इंसान हैं, घुमाए जाने वाला जाम नहीं।",
+   "ur": "گردشِ مدام (مسلسل چکر) سے دل گھبرا نہ جائے تو کیا؟ میں انسان ہوں، کوئی پیالہ یا ساغر (جام) نہیں کہ گھمایا جاتا رہوں۔ مسلسل اتھل پتھل تھکا دیتی ہے؛ وہ جذبے والے انسان ہیں، گھمائے جانے والا جام نہیں۔",
+   "words": {
+    "en": [
+     [
+      "gardish-e-mudam",
+      "perpetual revolving (of fortune)"
+     ],
+     [
+      "piyala-o-saghar",
+      "cup and goblet"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्दिश-ए-मुदाम",
+      "लगातार चक्कर/गर्दिश"
+     ],
+     [
+      "पियाला ओ साग़र",
+      "प्याला और जाम"
+     ]
+    ],
+    "ur": [
+     [
+      "گردشِ مدام",
+      "مسلسل گردش"
+     ],
+     [
+      "پیالہ و ساغر",
+      "پیالہ اور جام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O Lord, for what reason does the age keep erasing me? I am no repeated letter on the tablet of the world. He protests being wiped out: he is unique, not a redundant word to be struck from the world's slate. A famous verse.",
+   "hi": "या रब, ज़माना मुझे किसलिए मिटाता रहता है? मैं लौह-ए-जहाँ (दुनिया की तख़्ती) पर कोई हर्फ़-ए-मुकर्रर (दोहराया हुआ अक्षर) नहीं हूँ। वो मिटाए जाने पर एतराज़ करते हैं: वो बे-मिसाल हैं, कोई फ़ालतू लफ़्ज़ नहीं जिसे काट दिया जाए। मशहूर शेर।",
+   "ur": "یا رب، زمانہ مجھے کس لیے مٹاتا رہتا ہے؟ میں لوحِ جہاں (دنیا کی تختی) پر کوئی حرفِ مکرر (دہرایا ہوا حرف) نہیں ہوں۔ وہ مٹائے جانے پر اعتراض کرتے ہیں: وہ بے مثال ہیں، کوئی فالتو لفظ نہیں جسے کاٹ دیا جائے۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "lauh-e-jahan",
+      "the tablet of the world"
+     ],
+     [
+      "harf-e-mukarrar",
+      "a repeated/duplicated letter"
+     ]
+    ],
+    "hi": [
+     [
+      "लौह-ए-जहाँ",
+      "दुनिया की तख़्ती"
+     ],
+     [
+      "हर्फ़-ए-मुकर्रर",
+      "दोहराया हुआ अक्षर"
+     ]
+    ],
+    "ur": [
+     [
+      "لوحِ جہاں",
+      "دنیا کی تختی"
+     ],
+     [
+      "حرفِ مکرر",
+      "دہرایا ہوا حرف"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There ought to be a limit to the torment in punishment — after all I am a sinner, not an infidel. Even a sinner merits proportionate punishment; he is no unbeliever, to deserve endless torture.",
+   "hi": "सज़ा में उक़ूबत (अज़ाब) की भी कोई हद होनी चाहिए — आख़िर मैं गुनाहगार हूँ, काफ़िर तो नहीं। गुनाहगार को भी मुनासिब सज़ा मिले; वो कोई काफ़िर नहीं कि बे-इंतिहा अज़ाब झेले।",
+   "ur": "سزا میں عقوبت (عذاب) کی بھی کوئی حد ہونی چاہیے — آخر میں گناہ گار ہوں، کافر تو نہیں۔ گناہ گار کو بھی مناسب سزا ملے؛ وہ کوئی کافر نہیں کہ بے انتہا عذاب جھیلے۔",
+   "words": {
+    "en": [
+     [
+      "uqubat",
+      "torment, severe punishment"
+     ],
+     [
+      "gunahgar",
+      "a sinner"
+     ],
+     [
+      "kafir",
+      "an infidel, unbeliever"
+     ]
+    ],
+    "hi": [
+     [
+      "उक़ूबत",
+      "अज़ाब, कठोर दंड"
+     ],
+     [
+      "गुनाहगार",
+      "पापी"
+     ],
+     [
+      "काफ़िर",
+      "नास्तिक, अधर्मी"
+     ]
+    ],
+    "ur": [
+     [
+      "عقوبت",
+      "عذاب، سخت سزا"
+     ],
+     [
+      "گناہ گار",
+      "گناہ گار"
+     ],
+     [
+      "کافر",
+      "کافر، منکر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "For what reason do you not hold me dear? I am not a ruby, an emerald, gold or a pearl. A reproach: is he valued only by the measure of wealth? He is no jewel — and perhaps that is why the worldly do not prize him.",
+   "hi": "किस वजह से तुम मुझे अज़ीज़ (क़ीमती) नहीं जानते? मैं कोई लअ'ल, ज़मुर्रद, ज़र या गौहर तो नहीं। एक गिला: क्या सिर्फ़ दौलत से क़द्र होती है? वो जवाहर नहीं — शायद इसी से दुनियादार उन्हें नहीं सराहते।",
+   "ur": "کس وجہ سے تم مجھے عزیز (قیمتی) نہیں جانتے؟ میں کوئی لعل، زمرد، زر یا گوہر تو نہیں۔ ایک گلہ: کیا صرف دولت سے قدر ہوتی ہے؟ وہ جواہر نہیں — شاید اسی سے دنیا دار انہیں نہیں سراہتے۔",
+   "words": {
+    "en": [
+     [
+      "aziz",
+      "dear, precious"
+     ],
+     [
+      "laal",
+      "a ruby"
+     ],
+     [
+      "zumurrud",
+      "an emerald"
+     ],
+     [
+      "zar-o-gauhar",
+      "gold and pearl"
+     ]
+    ],
+    "hi": [
+     [
+      "अज़ीज़",
+      "प्यारा, क़ीमती"
+     ],
+     [
+      "लअ'ल",
+      "माणिक"
+     ],
+     [
+      "ज़मुर्रद",
+      "पन्ना"
+     ],
+     [
+      "ज़र ओ गौहर",
+      "सोना और मोती"
+     ]
+    ],
+    "ur": [
+     [
+      "عزیز",
+      "پیارا، قیمتی"
+     ],
+     [
+      "لعل",
+      "لعل، یاقوت"
+     ],
+     [
+      "زمرد",
+      "زمرد"
+     ],
+     [
+      "زر و گوہر",
+      "سونا اور موتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why do you withhold your foot from my eyes? In rank I am no lower than the sun and the moon. He begs the honour of placing her foot on his eyes; in station he is no less than the sun or moon, who are not denied her light.",
+   "hi": "तुम अपना क़दम मेरी आँखों से क्यूँ दरेग़ (वापस) रखते हो? रुत्बे में मैं महर-ओ-माह (सूरज-चाँद) से कम नहीं। वो क़दम आँखों पर रखने का शरफ़ माँगते हैं; मर्तबे में वो सूरज-चाँद से कमतर नहीं, जिन्हें ये रौशनी मयस्सर है।",
+   "ur": "تم اپنا قدم میری آنکھوں سے کیوں دریغ (واپس) رکھتے ہو؟ رتبے میں میں مہر و ماہ (سورج چاند) سے کم نہیں۔ وہ قدم آنکھوں پر رکھنے کا شرف مانگتے ہیں؛ مرتبے میں وہ سورج چاند سے کمتر نہیں، جنہیں یہ روشنی میسر ہے۔",
+   "words": {
+    "en": [
+     [
+      "daregh",
+      "withholding, grudging"
+     ],
+     [
+      "rutba",
+      "rank, station"
+     ],
+     [
+      "mehr-o-mah",
+      "sun and moon"
+     ]
+    ],
+    "hi": [
+     [
+      "दरेग़",
+      "रोक रखना, कंजूसी"
+     ],
+     [
+      "रुत्बा",
+      "मर्तबा, दर्जा"
+     ],
+     [
+      "महर-ओ-माह",
+      "सूरज और चाँद"
+     ]
+    ],
+    "ur": [
+     [
+      "دریغ",
+      "روک رکھنا، بخل"
+     ],
+     [
+      "رتبہ",
+      "مرتبہ، درجہ"
+     ],
+     [
+      "مہر و ماہ",
+      "سورج اور چاند"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why do you forbid me to kiss your feet? Am I not even the equal of the sky? He protests the ban on kissing her feet: the very sky bends low to her — is he reckoned lower than the sky?",
+   "hi": "तुम मुझे क़दम-बोसी (पाँव चूमने) से क्यूँ मनअ करते हो? क्या मैं आसमान के भी बराबर नहीं हूँ? वो पाँव चूमने की मनाही पर एतराज़ करते हैं: आसमान तक तेरे आगे झुकता है — क्या मैं उससे भी कमतर हूँ?",
+   "ur": "تم مجھے قدم بوسی (پاؤں چومنے) سے کیوں منع کرتے ہو؟ کیا میں آسمان کے بھی برابر نہیں ہوں؟ وہ پاؤں چومنے کی ممانعت پر اعتراض کرتے ہیں: آسمان تک تیرے آگے جھکتا ہے — کیا میں اس سے بھی کمتر ہوں؟",
+   "words": {
+    "en": [
+     [
+      "mana-e-qadam-bos",
+      "forbidding the kissing of feet"
+     ],
+     [
+      "asman",
+      "the sky"
+     ]
+    ],
+    "hi": [
+     [
+      "मनअ-ए-क़दम-बोस",
+      "पाँव चूमने की मनाही"
+     ],
+     [
+      "आसमान",
+      "आकाश"
+     ]
+    ],
+    "ur": [
+     [
+      "منعِ قدم بوس",
+      "پاؤں چومنے کی ممانعت"
+     ],
+     [
+      "آسمان",
+      "آسمان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib, you are a pensioner now — so pray for the King; gone are the days when you used to say 'I am no one's servant.' The closing verse, wryly: now a stipendiary of the court, he must bless the King; his old proud independence is a thing of the past.",
+   "hi": "ग़ालिब, अब तुम वज़ीफ़ा-ख़्वार (पेंशनयाफ़्ता) हो — सो शाह को दुआ दो; वो दिन गए जब कहते थे ‘मैं किसी का नौकर नहीं’। मक़ता, तंज़ के साथ: अब दरबार के वज़ीफ़े पर हैं तो बादशाह को दुआ देनी है; पुरानी ख़ुद्दार आज़ादी अब बाक़ी नहीं।",
+   "ur": "غالب، اب تم وظیفہ خوار (پنشن یافتہ) ہو — سو شاہ کو دعا دو؛ وہ دن گئے جب کہتے تھے ‘میں کسی کا نوکر نہیں’۔ مقطع، طنز کے ساتھ: اب دربار کے وظیفے پر ہیں تو بادشاہ کو دعا دینی ہے؛ پرانی خوددار آزادی اب باقی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "wazifa-khwar",
+      "a pensioner, a stipendiary"
+     ],
+     [
+      "shah",
+      "the king"
+     ],
+     [
+      "naukar",
+      "a servant"
+     ]
+    ],
+    "hi": [
+     [
+      "वज़ीफ़ा-ख़्वार",
+      "पेंशनयाफ़्ता, वज़ीफ़े वाला"
+     ],
+     [
+      "शाह",
+      "बादशाह"
+     ],
+     [
+      "नौकर",
+      "सेवक"
+     ]
+    ],
+    "ur": [
+     [
+      "وظیفہ خوار",
+      "پنشن یافتہ، وظیفے والا"
+     ],
+     [
+      "شاہ",
+      "بادشاہ"
+     ],
+     [
+      "نوکر",
+      "نوکر، خادم"
+     ]
+    ]
+   }
+  }
+ ],
+ "206": [
+  {
+   "en": "You all say, calmly, that the musk-haired idol has come; just once, let someone cry it out in a flurry — 'She's here!' He wants the news of the beloved's arrival announced not with composure but with breathless, agitated joy. The opening verse.",
+   "hi": "तुम सब कहते तो हो कि बुत-ए-ग़ालिया-मू (ख़ुशबूदार ज़ुल्फ़ों वाला सनम) आए; एक बार कोई घबराकर कहे तो, कि ‘वो आए!’ वो चाहते हैं कि महबूब के आने की ख़बर इत्मीनान से नहीं, बे-ताबी और हड़बड़ाहट में दी जाए। मतला।",
+   "ur": "تم سب کہتے تو ہو کہ بتِ غالیہ مو (خوشبودار زلفوں والا صنم) آئے؛ ایک بار کوئی گھبرا کر کہے تو، کہ ‘وہ آئے!’ وہ چاہتے ہیں کہ محبوب کے آنے کی خبر اطمینان سے نہیں، بے تابی اور ہڑبڑاہٹ میں دی جائے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "but-e-ghaliya-mu",
+      "the idol with musk-scented tresses"
+     ],
+     [
+      "yak martaba",
+      "once"
+     ],
+     [
+      "ghabra ke",
+      "in agitation, flurried"
+     ]
+    ],
+    "hi": [
+     [
+      "बुत-ए-ग़ालिया-मू",
+      "ख़ुशबूदार ज़ुल्फ़ों वाला सनम"
+     ],
+     [
+      "यक मर्तबा",
+      "एक बार"
+     ],
+     [
+      "घबरा के",
+      "घबराकर, बेताबी से"
+     ]
+    ],
+    "ur": [
+     [
+      "بتِ غالیہ مو",
+      "خوشبودار زلفوں والا صنم"
+     ],
+     [
+      "یک مرتبہ",
+      "ایک بار"
+     ],
+     [
+      "گھبرا کے",
+      "گھبرا کر، بے تابی سے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am in the tussle of the death-throes; yes, O drawing-power of love — let it be that I can say nothing, yet she comes to ask after me. Dying and speechless, he still hopes the sheer force of love will bring her to his side.",
+   "hi": "मैं नज़अ' (मौत) की कशमकश में हूँ; हाँ, ऐ जज़्ब-ए-मोहब्बत — भले कुछ कह न सकूँ, पर वो मेरे पूछने (हाल पूछने) को आ जाए। दम तोड़ते, ख़ामोश — फिर भी उम्मीद कि इश्क़ की कशिश उन्हें सिरहाने ले आए।",
+   "ur": "میں نزع (موت) کی کشمکش میں ہوں؛ ہاں، اے جذبِ محبت — بھلے کچھ کہہ نہ سکوں، پر وہ میرے پوچھنے (حال پوچھنے) کو آ جائے۔ دم توڑتے، خاموش — پھر بھی امید کہ عشق کی کشش انہیں سرہانے لے آئے۔",
+   "words": {
+    "en": [
+     [
+      "kashmakash-e-naza",
+      "the struggle of the death-throes"
+     ],
+     [
+      "jazb-e-mohabbat",
+      "the drawing-power of love"
+     ]
+    ],
+    "hi": [
+     [
+      "कशमकश-ए-नज़अ'",
+      "मौत की कशमकश"
+     ],
+     [
+      "जज़्ब-ए-मोहब्बत",
+      "मोहब्बत की कशिश"
+     ]
+    ],
+    "ur": [
+     [
+      "کشمکشِ نزع",
+      "موت کی کشمکش"
+     ],
+     [
+      "جذبِ محبت",
+      "محبت کی کشش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is a condition of lightning, flame and quicksilver; her very coming I cannot even grasp — though she does come. Her arrival is so dazzling and swift — like a thunderbolt, a flame, running mercury — that he cannot comprehend it even as it happens.",
+   "hi": "ये तो साइक़ा (बिजली), शो'ला और सीमाब (पारा) का-सा आलम है; उसका आना मेरी समझ में आता ही नहीं, गो (वो) आए। उसकी आमद इतनी चौंधियाने वाली और तेज़ — बिजली, आग, बहते पारे-सी — कि आते हुए भी पकड़ में नहीं आती।",
+   "ur": "یہ تو صاعقہ (بجلی)، شعلہ اور سیماب (پارہ) کا سا عالم ہے؛ اس کا آنا میری سمجھ میں آتا ہی نہیں، گو (وہ) آئے۔ اس کی آمد اتنی چوندھیانے والی اور تیز — بجلی، آگ، بہتے پارے سی — کہ آتے ہوئے بھی پکڑ میں نہیں آتی۔",
+   "words": {
+    "en": [
+     [
+      "saiqa",
+      "lightning, a thunderbolt"
+     ],
+     [
+      "shola",
+      "a flame"
+     ],
+     [
+      "simab",
+      "quicksilver, mercury"
+     ]
+    ],
+    "hi": [
+     [
+      "साइक़ा",
+      "बिजली, वज्र"
+     ],
+     [
+      "शो'ला",
+      "लौ, ज्वाला"
+     ],
+     [
+      "सीमाब",
+      "पारा"
+     ]
+    ],
+    "ur": [
+     [
+      "صاعقہ",
+      "بجلی، آسمانی بجلی"
+     ],
+     [
+      "شعلہ",
+      "لو، شعلہ"
+     ],
+     [
+      "سیماب",
+      "پارہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is plain the two questioning angels won't flee in alarm from me — yes, but what if the smell of last night's wine should come from my mouth! A flash of irreverent wit: the grave-angels won't recoil from him in dread, only — perhaps — at the wine still on his breath.",
+   "hi": "ज़ाहिर है कि नकीरैन (क़ब्र में सवाल करने वाले दो फ़रिश्ते) मुझ से घबराकर न भागेंगे — हाँ, मगर (क्या अजब) मुँह से बादा-ए-दोशीना (कल रात की शराब) की बू आ जाए! एक गुस्ताख़ाना तंज़: फ़रिश्ते उससे डरकर नहीं भागेंगे, हाँ शायद उसकी शराबी साँस से ज़रूर हिचकें।",
+   "ur": "ظاہر ہے کہ نکیرین (قبر میں سوال کرنے والے دو فرشتے) مجھ سے گھبرا کر نہ بھاگیں گے — ہاں، مگر (کیا عجب) منہ سے بادۂ دوشینہ (کل رات کی شراب) کی بو آ جائے! ایک گستاخانہ طنز: فرشتے اس سے ڈر کر نہیں بھاگیں گے، ہاں شاید اس کی شرابی سانس سے ضرور ہچکیں۔",
+   "words": {
+    "en": [
+     [
+      "nakirain",
+      "the two angels who question the dead"
+     ],
+     [
+      "bada-e-doshina",
+      "last night's wine"
+     ],
+     [
+      "bu",
+      "a smell, an odour"
+     ]
+    ],
+    "hi": [
+     [
+      "नकीरैन",
+      "क़ब्र के दो सवाल करने वाले फ़रिश्ते"
+     ],
+     [
+      "बादा-ए-दोशीना",
+      "कल रात की शराब"
+     ],
+     [
+      "बू",
+      "गंध, महक"
+     ]
+    ],
+    "ur": [
+     [
+      "نکیرین",
+      "قبر کے دو سوال کرنے والے فرشتے"
+     ],
+     [
+      "بادۂ دوشینہ",
+      "کل رات کی شراب"
+     ],
+     [
+      "بو",
+      "بو، مہک"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I neither fear the executioner nor quarrel with the preacher; I have recognized Him, in whatever guise and whoever comes. Beyond fear of death or dispute with the moralist, he perceives the one Divine reality behind every form that appears.",
+   "hi": "न जल्लाद से डरता हूँ, न वाइज़ से झगड़ता हूँ; मैं तो उसे पहचान चुका हूँ — जिस भेस में, जो भी आए। मौत का ख़ौफ़ न वाइज़ से बहस: वो हर सूरत के पीछे एक ही हक़ीक़त को पहचानते हैं।",
+   "ur": "نہ جلاد سے ڈرتا ہوں، نہ واعظ سے جھگڑتا ہوں؛ میں تو اسے پہچان چکا ہوں — جس بھیس میں، جو بھی آئے۔ موت کا خوف نہ واعظ سے بحث: وہ ہر صورت کے پیچھے ایک ہی حقیقت کو پہچانتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jallad",
+      "the executioner"
+     ],
+     [
+      "waiz",
+      "the preacher, moralist"
+     ],
+     [
+      "bhes",
+      "a disguise, a guise"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्लाद",
+      "वधिक, जल्लाद"
+     ],
+     [
+      "वाइ'ज़",
+      "उपदेशक, वाइज़"
+     ],
+     [
+      "भेस",
+      "वेश, रूप"
+     ]
+    ],
+    "ur": [
+     [
+      "جلاد",
+      "جلاد"
+     ],
+     [
+      "واعظ",
+      "واعظ، ناصح"
+     ],
+     [
+      "بھیس",
+      "بھیس، روپ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Yes, O seekers — who will stomach the taunt of 'not finding'? Seeing that He is not to be found, I went and lost my own self. The mystic turn: rather than endure the reproach of failing to find the Divine, the seeker annihilates the self — and that self-loss is itself the finding.",
+   "hi": "हाँ, ऐ अहल-ए-तलब (तलाश करने वालो) — ‘न मिलने’ का ताना कौन सुने? देखा कि वो मिलता नहीं, तो अपने ही आप को खो आए। सूफ़ियाना मोड़: माबूद के न मिलने के ताने सहने के बजाय तालिब ख़ुद को मिटा देता है — यही फ़ना ही पाना है।",
+   "ur": "ہاں، اے اہلِ طلب (تلاش کرنے والو) — ‘نہ ملنے’ کا طعنہ کون سنے؟ دیکھا کہ وہ ملتا نہیں، تو اپنے ہی آپ کو کھو آئے۔ صوفیانہ موڑ: معبود کے نہ ملنے کے طعنے سہنے کے بجائے طالب خود کو مٹا دیتا ہے — یہی فنا ہی پانا ہے۔",
+   "words": {
+    "en": [
+     [
+      "ahl-e-talab",
+      "the seekers"
+     ],
+     [
+      "tana-e-na-yaft",
+      "the taunt of not-finding"
+     ],
+     [
+      "apne ko kho aana",
+      "to lose one's own self"
+     ]
+    ],
+    "hi": [
+     [
+      "अहल-ए-तलब",
+      "तलाश करने वाले"
+     ],
+     [
+      "ताना-ए-ना-याफ़्त",
+      "न पाने का ताना"
+     ],
+     [
+      "अपने को खो आना",
+      "ख़ुद को खो देना"
+     ]
+    ],
+    "ur": [
+     [
+      "اہلِ طلب",
+      "تلاش کرنے والے"
+     ],
+     [
+      "طعنۂ نایافت",
+      "نہ پانے کا طعنہ"
+     ],
+     [
+      "اپنے کو کھو آنا",
+      "خود کو کھو دینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is not my way to sit idle in comfort; if there's no admittance at that door, then let me at least go round the Kaaba. Restless in devotion: denied the beloved's threshold, he turns his pilgrimage to the Kaaba — he must be found worshipping at some door.",
+   "hi": "आराम से बैठ रहना मेरा शेवा (तरीक़ा) नहीं; उस (महबूब के) दर पर बार (रसाई) न हो तो का'बे ही का तवाफ़ कर आएँ। बेक़रार बंदगी: महबूब की दहलीज़ न मिले तो का'बे की ओर रुख़ — किसी न किसी दर पर सजदा तो करना ही है।",
+   "ur": "آرام سے بیٹھ رہنا میرا شیوہ (طریقہ) نہیں؛ اس (محبوب کے) در پر بار (رسائی) نہ ہو تو کعبے ہی کا طواف کر آئیں۔ بے قرار بندگی: محبوب کی دہلیز نہ ملے تو کعبے کی اور رخ — کسی نہ کسی در پر سجدہ تو کرنا ہی ہے۔",
+   "words": {
+    "en": [
+     [
+      "shewa",
+      "a way, a habit"
+     ],
+     [
+      "bar",
+      "admittance, access"
+     ],
+     [
+      "kaaba",
+      "the Kaaba at Mecca"
+     ]
+    ],
+    "hi": [
+     [
+      "शेवा",
+      "तरीक़ा, आदत"
+     ],
+     [
+      "बार",
+      "रसाई, पहुँच"
+     ],
+     [
+      "का'बा",
+      "मक्का का का'बा"
+     ]
+    ],
+    "ur": [
+     [
+      "شیوہ",
+      "طریقہ، عادت"
+     ],
+     [
+      "بار",
+      "رسائی، باریابی"
+     ],
+     [
+      "کعبہ",
+      "مکہ کا کعبہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My companions made a fine speech about the power of my weeping; they themselves stayed dry — but they drowned me by it. His friends discoursed learnedly on the effect of his tears, untouched themselves, while their very talk only drowned him the deeper.",
+   "hi": "हम-नफ़सों (साथियों) ने मेरे गिर्या (रोने) के असर पर तक़रीर (भाषण) की; अच्छे रहे आप (ख़ुश्क रहे), मगर मुझे डुबो आए। दोस्तों ने उसके आँसुओं के असर पर इल्मी बातें कीं — ख़ुद सूखे रहे, और उनकी बातों ने उसे और गहरा डुबो दिया।",
+   "ur": "ہم نفسوں (ساتھیوں) نے میرے گریہ (رونے) کے اثر پر تقریر (بھاشن) کی؛ اچھے رہے آپ (خشک رہے)، مگر مجھے ڈبو آئے۔ دوستوں نے اس کے آنسوؤں کے اثر پر علمی باتیں کیں — خود سوکھے رہے، اور ان کی باتوں نے اسے اور گہرا ڈبو دیا۔",
+   "words": {
+    "en": [
+     [
+      "ham-nafas",
+      "a companion, an intimate"
+     ],
+     [
+      "asar-e-girya",
+      "the effect of weeping"
+     ],
+     [
+      "taqrir",
+      "a speech, a discourse"
+     ]
+    ],
+    "hi": [
+     [
+      "हम-नफ़स",
+      "हमदम, साथी"
+     ],
+     [
+      "असर-ए-गिर्या",
+      "रोने का असर"
+     ],
+     [
+      "तक़रीर",
+      "भाषण, बयान"
+     ]
+    ],
+    "ur": [
+     [
+      "ہم نفس",
+      "ہم دم، ساتھی"
+     ],
+     [
+      "اثرِ گریہ",
+      "رونے کا اثر"
+     ],
+     [
+      "تقریر",
+      "تقریر، بیان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What is there to say of that assembly of coquetry, Ghalib? I too went there — and came back weeping over your fate. The closing verse: the beloved's dazzling gathering is beyond description; he went, and returned only to shed tears over Ghalib's own ill-fortune.",
+   "hi": "उस अंजुमन-ए-नाज़ (नाज़ की महफ़िल) की क्या बात, ग़ालिब? हम भी वहाँ गए और तेरी तक़दीर को रो आए। मक़ता: महबूब की जगमगाती महफ़िल बयान से बाहर; वो गए, और लौटकर बस अपनी (ग़ालिब की) क़िस्मत पर रो दिए।",
+   "ur": "اس انجمنِ ناز (ناز کی محفل) کی کیا بات، غالب؟ ہم بھی وہاں گئے اور تیری تقدیر کو رو آئے۔ مقطع: محبوب کی جگمگاتی محفل بیان سے باہر؛ وہ گئے، اور لوٹ کر بس اپنی (غالب کی) قسمت پر رو دیے۔",
+   "words": {
+    "en": [
+     [
+      "anjuman-e-naz",
+      "the assembly of coquetry"
+     ],
+     [
+      "taqdir",
+      "fate, destiny"
+     ]
+    ],
+    "hi": [
+     [
+      "अंजुमन-ए-नाज़",
+      "नाज़ की महफ़िल"
+     ],
+     [
+      "तक़दीर",
+      "क़िस्मत, भाग्य"
+     ]
+    ],
+    "ur": [
+     [
+      "انجمنِ ناز",
+      "ناز کی محفل"
+     ],
+     [
+      "تقدیر",
+      "قسمت، نصیب"
+     ]
+    ]
+   }
+  }
+ ],
  "213": [
   {
    "en": "In each of her gestures there lies yet another hidden sign; even when she makes love, one more suspicion arises. Her every hint carries a further layer of meaning, so that even her affection breeds fresh doubt. The opening verse.",
