@@ -10,6 +10,7 @@ import { LANGS, KINDS, KIDS_OK, freeEpisode } from "./access.js";
 import { openPlayer } from "./player.js";
 import { isPoetry, fmt as tfmt } from "./shers.js";
 import { searchShers, soundKey, listenOnce, canListen, loadIndex as loadSherIndex } from "./sher-search.js";
+/* [MEANING_LAYER] */ import { meaningFor } from "./sher-meanings.js"; const MEANING_LAYER = true; /* [/MEANING_LAYER] */
 import { createHelp } from "./help-widget.js";
 import { initInstall, installCard, markEngaged, STORE_APP } from "./install.js";
 import { chapterMeta, SERIES_CHAPTERS } from "./chapters.js";
@@ -1465,21 +1466,32 @@ async function fillShers(q) {
   const eps = await ghalibEpisodes();
   if (S.sherQ !== my) return;
   const title = byId(GHALIB);
-  box.innerHTML = `<h2 class="rowh">Shers</h2>` + hits.map((h) => {
+  box.innerHTML = `<h2 class="rowh">Shers</h2>` + hits.map((h, qi) => {
     const ep = eps.find((e) => gnum(e.ghazal) === gnum(h.g) && (e.uid || e.video || e.duration));
     const at = ep ? sherTime(ep, h) : null;
     const lines = h.text.split("\n").map((l, i) => `<span class="${i === h.line ? "on" : ""}">${esc(l)}</span>`).join("");
     const where = ep ? `${esc(title?.title || "Ghalib Zinda Hai")} · Episode ${ep.n}${ep.name ? ": " + esc(ep.name) : ""}` : "Coming soon on Lifeofline";
+    /* [MEANING_LAYER] */ const mean = MEANING_LAYER ? meaningFor(h.g, h.n) : null; /* [/MEANING_LAYER] */
     return `<article class="sherhit">
       <p class="sht" lang="hi">${lines}</p>
       <p class="shm">Mirza Ghalib · ${h.n === 1 ? "opening sher (matla)" : `from the ghazal “${esc(h.title)}”`}${h.year ? " · " + esc(h.year) : ""} · sher ${h.n} of ${h.of}</p>
       <p class="shm">${where}</p>
-      ${ep ? `<div class="row"><button class="btn gold sm" data-shplay="${esc(ep.id)}" data-at="${at ?? ""}" data-nav>▶ ${at != null ? `Play from this sher (${tfmt(at)})` : "Play the ghazal"}</button><a class="btn ghost sm" href="#t/${GHALIB}" data-nav>All episodes</a></div>` : ""}
+      <div class="row">${ep ? `<button class="btn gold sm" data-shplay="${esc(ep.id)}" data-at="${at ?? ""}" data-nav>▶ ${at != null ? `Play from this sher (${tfmt(at)})` : "Play the ghazal"}</button>` : ""}${/* [MEANING_LAYER] */ mean ? `<button class="btn ghost sm" data-qmean="${qi}" aria-expanded="false">${tr("Meaning", "मतलब")}</button>` : "" /* [/MEANING_LAYER] */}<a class="btn ghost sm" href="#t/${GHALIB}" data-nav>${ep ? "All episodes" : tr("See the series", "सीरीज़ देखें")}</a></div>
+      ${/* [MEANING_LAYER] */ mean ? `<div class="shexp" id="qexp${qi}" hidden>${qMeaningHtml(mean)}</div>` : "" /* [/MEANING_LAYER] */}
     </article>`;
   }).join("");
 }
+/* [MEANING_LAYER] Meaning panel for a search hit, in the app's reading language (EN/हिं). */
+function qMeaningHtml(m) {
+  const lang = S.rlang === "hi" ? "hi" : "en";
+  const text = m[lang] || m.en || m.hi || "";
+  const ws = (m.words && (m.words[lang] || m.words.en || m.words.hi)) || [];
+  return `<div class="shexp-in"><p class="mex ${lang}"${lang === "hi" ? ' lang="hi"' : ""}>${esc(text)}</p>${ws.length ? `<p class="mwords ${lang}">${ws.map(([t, g]) => `<span><b>${esc(t)}</b> ${esc(g)}</span>`).join("")}</p>` : ""}</div>`;
+}
+/* [/MEANING_LAYER] */
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-shplay], [data-qmic], [data-qtry], [data-vsdone], [data-vsx], [data-sherday-share]"); if (!t) return;
+  const t = e.target.closest("[data-shplay], [data-qmic], [data-qtry], [data-vsdone], [data-vsx], [data-sherday-share], [data-qmean]"); if (!t) return;
+  /* [MEANING_LAYER] */ if (t.dataset.qmean !== undefined) { const p = document.getElementById("qexp" + t.dataset.qmean); if (p) { const open = p.hidden; p.hidden = !open; t.setAttribute("aria-expanded", String(open)); } return; } /* [/MEANING_LAYER] */
   /* [SHER_OF_DAY] */ if (t.hasAttribute("data-sherday-share")) { if (SHER_DAY) import("./sher-card.js").then((m) => m.shareSherCard({ text: SHER_DAY.text }, { series: "Ghalib Zinda Hai", title: SHER_DAY.title })).catch(() => {}); return; } /* [/SHER_OF_DAY] */
   if (t.hasAttribute("data-vsdone")) { S.qrec?.done(); return; }
   if (t.hasAttribute("data-vsx")) { S.qrec?.stop(); closeVoiceSheet(); return; }
