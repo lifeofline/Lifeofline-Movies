@@ -12050,6 +12050,722 @@ export const MEANINGS = {
    }
   }
  ],
+ "225": [
+  {
+   "en": "When no one else proved so fit a target for wrath and fury as I, then what is wrong in saying that no one quite like me was ever born? He is uniquely deserving of (fate's or the beloved's) anger — so the proud boast 'none like me was created' turns out, ironically, to be true. The opening verse.",
+   "hi": "जब क़हर-ओ-ग़ज़ब (ग़ुस्से) के लायक़ कोई हम-सा न निकला, तो फिर ये कहना ग़लत क्या है कि हम-सा कोई पैदा ही न हुआ? वो (तक़दीर या महबूब के) ग़ुस्से के इकलौते हक़दार हैं — सो ये फ़ख़्र कि ‘मुझ-सा कोई न जन्मा’ तंज़न सच ठहरता है। मतला।",
+   "ur": "جب قہر و غضب (غصے) کے لائق کوئی ہم سا نہ نکلا، تو پھر یہ کہنا غلط کیا ہے کہ ہم سا کوئی پیدا ہی نہ ہوا؟ وہ (تقدیر یا محبوب کے) غصے کے اکلوتے حق دار ہیں — سو یہ فخر کہ ‘مجھ سا کوئی نہ جنما’ طنزاً سچ ٹھہرتا ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "dar-khur",
+      "worthy of, fit for"
+     ],
+     [
+      "qahr-o-ghazab",
+      "wrath and fury"
+     ]
+    ],
+    "hi": [
+     [
+      "दर-ख़ुर",
+      "लायक़, योग्य"
+     ],
+     [
+      "क़हर-ओ-ग़ज़ब",
+      "क़हर और ग़ुस्सा"
+     ]
+    ],
+    "ur": [
+     [
+      "در خور",
+      "لائق، قابل"
+     ],
+     [
+      "قہر و غضب",
+      "قہر اور غصہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even in worship I am so free-spirited and self-regarding that I would turn straight back from the Kaaba's door if it did not open for me. His pride survives even his devotion: he will not wait humbly at the threshold — if the door of the Kaaba isn't already open, he walks away.",
+   "hi": "बंदगी में भी मैं इतना आज़ाद-मिज़ाज और ख़ुद-बीं हूँ कि अगर का'बे का दर न खुला तो उल्टे पाँव लौट आऊँ। इबादत में भी ग़ुरूर बरक़रार: आजिज़ी से दहलीज़ पर रुकना नहीं — का'बे का दरवाज़ा खुला न मिले तो मुड़ जाएँ।",
+   "ur": "بندگی میں بھی میں اتنا آزاد مزاج اور خود بیں ہوں کہ اگر کعبے کا در نہ کھلا تو الٹے پاؤں لوٹ آؤں۔ عبادت میں بھی غرور برقرار: عاجزی سے دہلیز پر رکنا نہیں — کعبے کا دروازہ کھلا نہ ملے تو مڑ جائیں۔",
+   "words": {
+    "en": [
+     [
+      "bandagi",
+      "worship, devotion"
+     ],
+     [
+      "azada",
+      "free-spirited, independent"
+     ],
+     [
+      "khud-bin",
+      "self-regarding, proud"
+     ],
+     [
+      "va",
+      "open"
+     ]
+    ],
+    "hi": [
+     [
+      "बंदगी",
+      "इबादत, भक्ति"
+     ],
+     [
+      "आज़ादा",
+      "आज़ाद-मिज़ाज, बेबाक"
+     ],
+     [
+      "ख़ुद-बीं",
+      "ख़ुद-पसंद, मग़रूर"
+     ],
+     [
+      "वा",
+      "खुला"
+     ]
+    ],
+    "ur": [
+     [
+      "بندگی",
+      "عبادت، بندگی"
+     ],
+     [
+      "آزادہ",
+      "آزاد مزاج، بے باک"
+     ],
+     [
+      "خود بیں",
+      "خود پسند، مغرور"
+     ],
+     [
+      "وا",
+      "کھلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Everyone accepts the claim of Your oneness; no mirror-browed idol ever stood face to face with You as an equal. The universal acceptance of God's unity rests on this: no rival 'idol', however radiant, ever appeared opposite Him as a second. A verse on divine oneness.",
+   "hi": "तेरी यकताई (एकता) का दावा सबको मक़बूल है; कोई बुत-ए-आइना-सीमा (आईने-से माथे वाला सनम) तेरे रू-ब-रू (बराबर) न हुआ। ख़ुदा की वहदत सब मानते हैं, क्योंकि कोई रौशन सनम कभी उसके मुक़ाबिल दूसरा बनकर सामने न आया।",
+   "ur": "تیری یکتائی (یگانگت) کا دعوی سب کو مقبول ہے؛ کوئی بتِ آئینہ سیما (آئینے سے ماتھے والا صنم) تیرے رو بہ رو (برابر) نہ ہوا۔ خدا کی وحدت سب مانتے ہیں، کیونکہ کوئی روشن صنم کبھی اس کے مقابل دوسرا بن کر سامنے نہ آیا۔",
+   "words": {
+    "en": [
+     [
+      "yaktai",
+      "oneness, uniqueness"
+     ],
+     [
+      "maqbul",
+      "accepted, approved"
+     ],
+     [
+      "but-e-aaina-sima",
+      "an idol with a mirror-like brow"
+     ]
+    ],
+    "hi": [
+     [
+      "यकताई",
+      "एकता, अद्वितीयता"
+     ],
+     [
+      "मक़्बूल",
+      "क़बूल, स्वीकार"
+     ],
+     [
+      "बुत-ए-आइना-सीमा",
+      "आईने-से माथे वाला सनम"
+     ]
+    ],
+    "ur": [
+     [
+      "یکتائی",
+      "یگانگت، وحدانیت"
+     ],
+     [
+      "مقبول",
+      "قبول، تسلیم"
+     ],
+     [
+      "بتِ آئینہ سیما",
+      "آئینے سے ماتھے والا صنم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is no small pride to share a name with the eye of the lovely — so what is wrong with your sick one, even if he is never cured? A play on 'bimar': it means both the ailing lover and the beloved's languid, intoxicated eye. He is proud that his sickness bears the same name as her bewitching eye — so being incurably 'bimar' is an honour, not a defect.",
+   "hi": "ख़ूबाँ (हसीनों) की चश्म (आँख) का हमनाम होना कम फ़ख़्र नहीं — सो तेरा बीमार बुरा क्या, अगर वो अच्छा न भी हो? ‘बीमार’ का दोहरा मा'नी: बीमार आशिक़ और महबूब की नशीली, बीमार (मदहोश) आँख। उन्हें नाज़ कि उनकी बीमारी का नाम उसकी आँख-सा है, सो ला-इलाज रहना ऐब नहीं, शरफ़ है।",
+   "ur": "خوباں (حسینوں) کی چشم (آنکھ) کا ہم نام ہونا کم فخر نہیں — سو تیرا بیمار برا کیا، اگر وہ اچھا نہ بھی ہو؟ ‘بیمار’ کا دوہرا معنی: بیمار عاشق اور محبوب کی نشیلی، بیمار (مدہوش) آنکھ۔ انہیں ناز کہ ان کی بیماری کا نام اس کی آنکھ سا ہے، سو لاعلاج رہنا عیب نہیں، شرف ہے۔",
+   "words": {
+    "en": [
+     [
+      "nazish",
+      "pride, boast"
+     ],
+     [
+      "hamnami",
+      "sharing a name"
+     ],
+     [
+      "chashm-e-khuban",
+      "the eye of the beautiful"
+     ],
+     [
+      "bimar",
+      "sick; also the languid/intoxicated eye"
+     ]
+    ],
+    "hi": [
+     [
+      "नाज़िश",
+      "फ़ख़्र, गर्व"
+     ],
+     [
+      "हमनामी",
+      "एक ही नाम का होना"
+     ],
+     [
+      "चश्म-ए-ख़ूबाँ",
+      "हसीनों की आँख"
+     ],
+     [
+      "बीमार",
+      "रोगी; नशीली/मदहोश आँख भी"
+     ]
+    ],
+    "ur": [
+     [
+      "نازش",
+      "فخر، ناز"
+     ],
+     [
+      "ہم نامی",
+      "ایک ہی نام کا ہونا"
+     ],
+     [
+      "چشمِ خوباں",
+      "حسینوں کی آنکھ"
+     ],
+     [
+      "بیمار",
+      "مریض؛ نشیلی/مدہوش آنکھ بھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "That lament which never reached the lips is a scar left on the breast; that drop which never became a river is but food for the dust. A sigh left unuttered festers inward as a wound; a teardrop that never flowed on to the sea is wasted, swallowed by the earth. Two parallel images of the unfulfilled.",
+   "hi": "वो नाला जो लब तक न पहुँचा, सीने का दाग़ है; वो क़तरा जो दरिया न बना, ख़ाक की ख़ुराक है। अनकही आह अंदर ही घाव बन जाती है; जो आँसू बहकर समंदर तक न गया, वो ज़ाया — मिट्टी में जज़्ब। अधूरेपन की दो तस्वीरें।",
+   "ur": "وہ نالہ جو لب تک نہ پہنچا، سینے کا داغ ہے؛ وہ قطرہ جو دریا نہ بنا، خاک کی خوراک ہے۔ ان کہی آہ اندر ہی گھاؤ بن جاتی ہے؛ جو آنسو بہہ کر سمندر تک نہ گیا، وہ زیاں — مٹی میں جذب۔ ادھورے پن کی دو تصویریں۔",
+   "words": {
+    "en": [
+     [
+      "dagh",
+      "a scar, a brand"
+     ],
+     [
+      "nala",
+      "a lament, a wail"
+     ],
+     [
+      "rizq",
+      "sustenance, food"
+     ],
+     [
+      "qatra",
+      "a drop"
+     ]
+    ],
+    "hi": [
+     [
+      "दाग़",
+      "घाव, निशान"
+     ],
+     [
+      "नाला",
+      "कराह, फ़रियाद"
+     ],
+     [
+      "रिज़्क़",
+      "ख़ुराक, रोज़ी"
+     ],
+     [
+      "क़तरा",
+      "बूँद"
+     ]
+    ],
+    "ur": [
+     [
+      "داغ",
+      "گھاؤ، نشان"
+     ],
+     [
+      "نالہ",
+      "کراہ، فریاد"
+     ],
+     [
+      "رزق",
+      "خوراک، روزی"
+     ],
+     [
+      "قطرہ",
+      "بوند"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The grief that goes by my name is one no one else was ever given; the mischief latent in my doings is one that never (fully) broke out. His sorrow is uniquely his own, and the upheaval his life was capable of stirring never actually erupted.",
+   "hi": "जो दुख मेरे नाम का है, वो किसी और को न मिला; जो फ़ित्ना मेरे काम में है, वो (पूरी तरह) बरपा न हुआ। उनका ग़म सरासर उन्हीं का; और जो हंगामा उनकी ज़िंदगी में छुपा था, वो कभी फूटा ही नहीं।",
+   "ur": "جو دکھ میرے نام کا ہے، وہ کسی اور کو نہ ملا؛ جو فتنہ میرے کام میں ہے، وہ (پوری طرح) برپا نہ ہوا۔ ان کا غم سراسر انہی کا؛ اور جو ہنگامہ ان کی زندگی میں چھپا تھا، وہ کبھی پھوٹا ہی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "fitna",
+      "mischief, turmoil, calamity"
+     ],
+     [
+      "barpa",
+      "stirred up, broken out"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ित्ना",
+      "फ़साद, हंगामा, आफ़त"
+     ],
+     [
+      "बरपा",
+      "खड़ा होना, फूट पड़ना"
+     ]
+    ],
+    "ur": [
+     [
+      "فتنہ",
+      "فساد، ہنگامہ، آفت"
+     ],
+     [
+      "برپا",
+      "کھڑا ہونا، پھوٹ پڑنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If pure blood does not drip from every root of hair at the very mention of love, then it was merely the tale of Hamza — not a true discourse of love. Real love-talk should make blood ooze from every pore; anything less is just a fanciful epic romance, not genuine passion.",
+   "hi": "ज़िक्र-ए-इश्क़ के वक़्त अगर हर बाल की जड़ से ख़ूँ-नाब (ख़ालिस ख़ून) न टपके, तो वो हम्ज़ा का क़िस्सा हुआ — इश्क़ का चर्चा न हुआ। सच्ची इश्क़ की बात हर रोंगटे से लहू टपकाए; वरना वो महज़ दास्तान-ए-अमीर हम्ज़ा जैसी कहानी है, असल इश्क़ नहीं।",
+   "ur": "ذکرِ عشق کے وقت اگر ہر بال کی جڑ سے خوں ناب (خالص خون) نہ ٹپکے، تو وہ حمزہ کا قصہ ہوا — عشق کا چرچا نہ ہوا۔ سچی عشق کی بات ہر رونگٹے سے لہو ٹپکائے؛ ورنہ وہ محض داستانِ امیر حمزہ جیسی کہانی ہے، اصل عشق نہیں۔",
+   "words": {
+    "en": [
+     [
+      "har-bun-e-mu",
+      "every root of hair, every pore"
+     ],
+     [
+      "khun-naab",
+      "pure, clear blood"
+     ],
+     [
+      "qissa-e-hamza",
+      "the epic romance of Amir Hamza (here: mere fiction)"
+     ]
+    ],
+    "hi": [
+     [
+      "हर-बुन-ए-मू",
+      "हर बाल की जड़, हर रोंगटा"
+     ],
+     [
+      "ख़ूँ-नाब",
+      "ख़ालिस, साफ़ ख़ून"
+     ],
+     [
+      "हम्ज़ा का क़िस्सा",
+      "दास्तान-ए-अमीर हम्ज़ा (यानी महज़ अफ़साना)"
+     ]
+    ],
+    "ur": [
+     [
+      "ہر بنِ مو",
+      "ہر بال کی جڑ، ہر رونگٹا"
+     ],
+     [
+      "خوں ناب",
+      "خالص، صاف خون"
+     ],
+     [
+      "حمزہ کا قصہ",
+      "داستانِ امیر حمزہ (یعنی محض افسانہ)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the Tigris is not seen in a single drop, and the whole in the part, then it is children's play — not the truly discerning eye. The perceptive eye should behold the river within the drop, the entirety within the fragment; failing that, perception is mere child's games.",
+   "hi": "अगर क़तरे में दजला (दरिया) न दिखे, और जुज़्व (हिस्से) में कुल (सब), तो वो बच्चों का खेल हुआ — दीदा-ए-बीना (देखने वाली आँख) न हुई। बसीरत वाली आँख बूँद में दरिया और हिस्से में पूरा देख लेती है; वरना ये महज़ बच्चों का खेल है, असल नज़र नहीं।",
+   "ur": "اگر قطرے میں دجلہ (دریا) نہ دکھے، اور جزو (حصے) میں کل (سب)، تو وہ بچوں کا کھیل ہوا — دیدۂ بینا (دیکھنے والی آنکھ) نہ ہوئی۔ بصیرت والی آنکھ بوند میں دریا اور حصے میں پورا دیکھ لیتی ہے؛ ورنہ یہ محض بچوں کا کھیل ہے، اصل نظر نہیں۔",
+   "words": {
+    "en": [
+     [
+      "dajla",
+      "the river Tigris"
+     ],
+     [
+      "juzv",
+      "a part, a fragment"
+     ],
+     [
+      "kull",
+      "the whole, all"
+     ],
+     [
+      "dida-e-bina",
+      "the discerning, seeing eye"
+     ]
+    ],
+    "hi": [
+     [
+      "दजला",
+      "दरिया-ए-दजला (टाइग्रिस)"
+     ],
+     [
+      "जुज़्व",
+      "हिस्सा, अंश"
+     ],
+     [
+      "कुल",
+      "समस्त, पूरा"
+     ],
+     [
+      "दीदा-ए-बीना",
+      "देखने/समझने वाली आँख"
+     ]
+    ],
+    "ur": [
+     [
+      "دجلہ",
+      "دریائے دجلہ (ٹائیگرس)"
+     ],
+     [
+      "جزو",
+      "حصہ، جز"
+     ],
+     [
+      "کل",
+      "سب، پورا"
+     ],
+     [
+      "دیدۂ بینا",
+      "دیکھنے/سمجھنے والی آنکھ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The news was hot that Ghalib would be torn to shreds — I too went along to watch, but there turned out to be no spectacle. The famous close: rumour had it he would be publicly destroyed; he went, as a spectator, to see his own undoing — and nothing happened. He splits himself, with wry detachment, into show and onlooker.",
+   "hi": "ख़बर गर्म थी कि ग़ालिब के पुर्ज़े उड़ेंगे (सरेआम तबाही होगी); देखने हम भी गए थे, पर तमाशा न हुआ। मशहूर मक़ता: अफ़वाह थी कि उसकी रुस्वाई/तबाही होगी; वो ख़ुद तमाशाई बनकर देखने गए — और कुछ न हुआ। ख़ुद को तमाशे और तमाशाई में बाँटता तंज़िया अलगाव।",
+   "ur": "خبر گرم تھی کہ غالب کے پرزے اڑیں گے (سرِ عام تباہی ہوگی)؛ دیکھنے ہم بھی گئے تھے، پر تماشا نہ ہوا۔ مشہور مقطع: افواہ تھی کہ اس کی رسوائی/تباہی ہوگی؛ وہ خود تماشائی بن کر دیکھنے گئے — اور کچھ نہ ہوا۔ خود کو تماشے اور تماشائی میں بانٹتا طنزیہ الگاؤ۔",
+   "words": {
+    "en": [
+     [
+      "khabar garm",
+      "hot/fresh news"
+     ],
+     [
+      "purze udna",
+      "to be torn to pieces"
+     ],
+     [
+      "tamasha",
+      "a spectacle, a show"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़बर गर्म",
+      "ताज़ा/गरम ख़बर"
+     ],
+     [
+      "पुर्ज़े उड़ना",
+      "टुकड़े-टुकड़े होना, तबाही"
+     ],
+     [
+      "तमाशा",
+      "नज़ारा, खेल"
+     ]
+    ],
+    "ur": [
+     [
+      "خبر گرم",
+      "تازہ/گرم خبر"
+     ],
+     [
+      "پرزے اڑنا",
+      "ٹکڑے ٹکڑے ہونا، تباہی"
+     ],
+     [
+      "تماشا",
+      "نظارہ، کھیل"
+     ]
+    ]
+   }
+  }
+ ],
+ "226": [
+  {
+   "en": "You tell me to give up suffering your cruelty — but how am I to give it up? You say, 'show me your face' — but with what face am I to show myself? Caught between her command to stop loving and her demand that he appear, he has neither the power to quit nor a face fit to be seen. The opening verse.",
+   "hi": "जौर (सितम) से बाज़ आ जाऊँ — पर बाज़ आऊँ भी तो कैसे? तुम कहती हो मुँह दिखाओ — पर इस (बेहाल) सूरत के साथ मुँह दिखाऊँ क्या? न इश्क़ छोड़ने का बस, न ऐसी हालत में सामने आने का हौसला। मतला।",
+   "ur": "جور (ستم) سے باز آ جاؤں — پر باز آؤں بھی تو کیسے؟ تم کہتی ہو منہ دکھاؤ — پر اس (بے حال) صورت کے ساتھ منہ دکھاؤں کیا؟ نہ عشق چھوڑنے کا بس، نہ ایسی حالت میں سامنے آنے کا حوصلہ۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "jaur",
+      "cruelty, tyranny"
+     ],
+     [
+      "baz aana",
+      "to desist, to give up"
+     ]
+    ],
+    "hi": [
+     [
+      "जौर",
+      "सितम, ज़ुल्म"
+     ],
+     [
+      "बाज़ आना",
+      "रुक जाना, छोड़ देना"
+     ]
+    ],
+    "ur": [
+     [
+      "جور",
+      "ستم، ظلم"
+     ],
+     [
+      "باز آنا",
+      "رک جانا، چھوڑ دینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Night and day the seven heavens keep turning; something or other is bound to come of it — so why be anxious? The cosmos revolves ceaselessly and some outcome will surely emerge; there is no use in panic. A note of fatalistic calm.",
+   "hi": "रात-दिन सातों आसमान गर्दिश में हैं; कुछ न कुछ तो हो ही रहेगा — घबराएँ क्यों? कायनात लगातार घूम रही है, कोई न कोई नतीजा निकलेगा ही; सो परेशान होने से क्या फ़ायदा। एक तक़दीर-पसंद सुकून।",
+   "ur": "رات دن ساتوں آسمان گردش میں ہیں؛ کچھ نہ کچھ تو ہو ہی رہے گا — گھبرائیں کیوں؟ کائنات مسلسل گھوم رہی ہے، کوئی نہ کوئی نتیجہ نکلے گا ہی؛ سو پریشان ہونے سے کیا فائدہ۔ ایک تقدیر پسند سکون۔",
+   "words": {
+    "en": [
+     [
+      "gardish",
+      "revolving, turning (of the heavens/fate)"
+     ],
+     [
+      "sat asman",
+      "the seven heavens"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्दिश",
+      "घूमना, चक्कर (आसमान/क़िस्मत का)"
+     ],
+     [
+      "सात आसमाँ",
+      "सातों आसमान"
+     ]
+    ],
+    "ur": [
+     [
+      "گردش",
+      "گھومنا، چکر (آسمان/قسمت کا)"
+     ],
+     [
+      "سات آسماں",
+      "ساتوں آسمان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If there were even animosity, I would read it as attachment; but when there is nothing at all, what is there even to deceive myself about? Her enmity would at least be a connection he could mistake for love — but her utter blankness leaves him not even that false comfort.",
+   "hi": "अगर (उसकी ओर से) कोई लाग (बैर) भी होती, तो मैं उसे लगाव समझ लेता; पर जब कुछ भी नहीं, तो धोखा भी किस बात का खाऊँ? उसकी दुश्मनी भी एक रिश्ता होती जिसे वो मोहब्बत समझ लेता; पर सरासर बे-तवज्जोही में तो ख़ुद को बहलाने को भी कुछ नहीं।",
+   "ur": "اگر (اس کی اور سے) کوئی لاگ (بیر) بھی ہوتی، تو میں اسے لگاؤ سمجھ لیتا؛ پر جب کچھ بھی نہیں، تو دھوکا بھی کس بات کا کھاؤں؟ اس کی دشمنی بھی ایک رشتہ ہوتی جسے وہ محبت سمجھ لیتا؛ پر سراسر بے توجہی میں تو خود کو بہلانے کو بھی کچھ نہیں۔",
+   "words": {
+    "en": [
+     [
+      "laag",
+      "animosity, a grudge"
+     ],
+     [
+      "lagav",
+      "attachment, affection"
+     ]
+    ],
+    "hi": [
+     [
+      "लाग",
+      "बैर, अदावत"
+     ],
+     [
+      "लगाव",
+      "चाहत, जुड़ाव"
+     ]
+    ],
+    "ur": [
+     [
+      "لاگ",
+      "بیر، عداوت"
+     ],
+     [
+      "لگاؤ",
+      "چاہت، جڑاؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why did I set off walking right alongside the messenger? O Lord, am I now to deliver my own letter myself? His foolish eagerness made him trail the letter-carrier, so that he seems to be delivering his own love-letter — defeating its whole purpose.",
+   "hi": "मैं नामा-बर (क़ासिद) के साथ-साथ क्यों हो लिया? या रब, अब क्या अपना ख़त मैं ख़ुद ही पहुँचाऊँ? बेसब्री में क़ासिद के पीछे चल पड़े, अब लगता है जैसे अपना ख़त ख़ुद पहुँचाने जा रहे हों — सारा मक़सद ही ख़राब।",
+   "ur": "میں نامہ بر (قاصد) کے ساتھ ساتھ کیوں ہو لیا؟ یا رب، اب کیا اپنا خط میں خود ہی پہنچاؤں؟ بے صبری میں قاصد کے پیچھے چل پڑے، اب لگتا ہے جیسے اپنا خط خود پہنچانے جا رہے ہوں — سارا مقصد ہی خراب۔",
+   "words": {
+    "en": [
+     [
+      "nama-bar",
+      "a letter-carrier, a messenger"
+     ],
+     [
+      "khat",
+      "a letter"
+     ]
+    ],
+    "hi": [
+     [
+      "नामा-बर",
+      "क़ासिद, संदेशवाहक"
+     ],
+     [
+      "ख़त",
+      "पत्र"
+     ]
+    ],
+    "ur": [
+     [
+      "نامہ بر",
+      "قاصد، پیغام بر"
+     ],
+     [
+      "خط",
+      "خط، چٹھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even if the wave of blood sweeps clean over my head, why should I ever rise and leave the beloved's threshold? Though a flood of blood — death itself — pass over him, he will not quit her doorstep. Devotion held to the very end.",
+   "hi": "ख़ून की मौज सर से गुज़र भी जाए तो क्या — मैं यार के आस्ताँ (दहलीज़) से उठ क्यों जाऊँ? लहू का सैलाब (यानी मौत) सर के ऊपर से गुज़रे तब भी वो महबूब की दहलीज़ नहीं छोड़ेंगे। आख़िरी दम तक वफ़ा।",
+   "ur": "خون کی موج سر سے گزر بھی جائے تو کیا — میں یار کے آستاں (دہلیز) سے اٹھ کیوں جاؤں؟ لہو کا سیلاب (یعنی موت) سر کے اوپر سے گزرے تب بھی وہ محبوب کی دہلیز نہیں چھوڑیں گے۔ آخری دم تک وفا۔",
+   "words": {
+    "en": [
+     [
+      "mauj-e-khun",
+      "a wave/flood of blood"
+     ],
+     [
+      "astan-e-yar",
+      "the beloved's threshold"
+     ]
+    ],
+    "hi": [
+     [
+      "मौज-ए-ख़ूँ",
+      "ख़ून की लहर/सैलाब"
+     ],
+     [
+      "आस्तान-ए-यार",
+      "महबूब की दहलीज़"
+     ]
+    ],
+    "ur": [
+     [
+      "موجِ خوں",
+      "خون کی لہر/سیلاب"
+     ],
+     [
+      "آستانِ یار",
+      "محبوب کی دہلیز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "All my life I watched the road, awaiting death; now that I have died — let's see what else there is left to show. He spent a lifetime longing for death; now, dead at last, he wonders, with grim irony, what he still has to display.",
+   "hi": "उम्र भर मरने की राह तकता रहा; अब मर गया — तो देखिए अब और दिखाने को क्या है। ज़िंदगी भर मौत का इंतज़ार किया; अब मौत आ गई, तो तंज़ के साथ सोचते हैं कि और दिखाने को बचा ही क्या।",
+   "ur": "عمر بھر مرنے کی راہ تکتا رہا؛ اب مر گیا — تو دیکھیے اب اور دکھانے کو کیا ہے۔ زندگی بھر موت کا انتظار کیا؛ اب موت آ گئی، تو طنز کے ساتھ سوچتے ہیں کہ اور دکھانے کو بچا ہی کیا۔",
+   "words": {
+    "en": [
+     [
+      "marne ki rah dekhna",
+      "to watch the road for (await) death"
+     ]
+    ],
+    "hi": [
+     [
+      "मरने की राह देखना",
+      "मौत का इंतज़ार करना"
+     ]
+    ],
+    "ur": [
+     [
+      "مرنے کی راہ دیکھنا",
+      "موت کا انتظار کرنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She asks, 'Who is this Ghalib?' — somebody tell me, what am I to tell her? The celebrated closing verse: the beloved, feigning not to know him, asks who Ghalib is — and he stands at a loss, unsure how to explain, or define, his own self.",
+   "hi": "वो पूछती हैं कि ‘ग़ालिब कौन है?’ — कोई बताओ तो, कि मैं क्या बताऊँ? मशहूर मक़ता: महबूब (अनजान बनकर) पूछता है ग़ालिब कौन है, और वो हैरान — ख़ुद को बयान करे तो कैसे, ख़ुद की ता'रीफ़ करे तो क्या।",
+   "ur": "وہ پوچھتی ہیں کہ ‘غالب کون ہے؟’ — کوئی بتاؤ تو، کہ میں کیا بتاؤں؟ مشہور مقطع: محبوب (انجان بن کر) پوچھتا ہے غالب کون ہے، اور وہ حیران — خود کو بیان کرے تو کیسے، خود کی تعریف کرے تو کیا۔",
+   "words": {
+    "en": [
+     [
+      "poochhna",
+      "to ask"
+     ],
+     [
+      "batlana",
+      "to tell, to explain"
+     ]
+    ],
+    "hi": [
+     [
+      "पूछना",
+      "पूछना"
+     ],
+     [
+      "बतलाना",
+      "बताना, समझाना"
+     ]
+    ],
+    "ur": [
+     [
+      "پوچھنا",
+      "پوچھنا"
+     ],
+     [
+      "بتلانا",
+      "بتانا، سمجھانا"
+     ]
+    ]
+   }
+  }
+ ],
  "227": [
   {
    "en": "Having given away one's heart, why then be a singer of laments? When the heart itself is no longer in the breast, why should there even be a tongue in the mouth? Once he has surrendered the heart, complaint is pointless — a heartless lover should have no voice to wail with either.",
