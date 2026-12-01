@@ -1747,6 +1747,698 @@ export const MEANINGS = {
    }
   }
  ],
+ "113": [
+  {
+   "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
+   "hi": "किसी दिन मय-नोशी के वक़्त मुझ से खुल जाओ — वरना किसी दिन हम मस्ती का बहाना बनाकर छेड़ ही देंगे। वो महबूब को शराब के दौरान झिझक छोड़ने को उकसाते हैं; न माने तो नशे के बहाने छेड़छाड़ कर बैठेंगे।",
+   "ur": "کسی دن مے نوشی کے وقت مجھ سے کھل جاؤ — ورنہ کسی دن ہم مستی کا بہانہ بنا کر چھیڑ ہی دیں گے۔ وہ محبوب کو شراب کے دوران جھجک چھوڑنے کو اکساتے ہیں؛ نہ مانے تو نشے کے بہانے چھیڑ چھاڑ کر بیٹھیں گے۔",
+   "words": {
+    "en": [
+     [
+      "mai-parasti",
+      "wine-worship, drinking"
+     ],
+     [
+      "uzr-e-masti",
+      "the excuse of being drunk"
+     ]
+    ],
+    "hi": [
+     [
+      "मय-परस्ती",
+      "मय-नोशी, शराब पीना"
+     ],
+     [
+      "उज़्र-ए-मस्ती",
+      "नशे का बहाना"
+     ]
+    ],
+    "ur": [
+     [
+      "مے پرستی",
+      "مے نوشی، شراب پینا"
+     ],
+     [
+      "عذرِ مستی",
+      "نشے کا بہانہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not be vain about the soaring height of the edifice of the world of possibility — in the fortune of this loftiness lies a fall, one day. However grand the contingent world's structure, such heights are fated to collapse.",
+   "hi": "आलम-ए-इमकाँ की इमारत की बुलंदी पर घमंड न कर — इस ऊँचाई की क़िस्मत में एक दिन पस्ती (गिरावट) है। मुमकिनात की दुनिया की इमारत कितनी ही ऊँची हो, ऐसी बुलंदियाँ एक दिन गिरने को बनी हैं।",
+   "ur": "عالمِ امکاں کی عمارت کی بلندی پر گھمنڈ نہ کر — اس اونچائی کی قسمت میں ایک دن پستی (گراوٹ) ہے۔ ممکنات کی دنیا کی عمارت کتنی ہی اونچی ہو، ایسی بلندیاں ایک دن گرنے کو بنی ہیں۔",
+   "words": {
+    "en": [
+     [
+      "gharra",
+      "vanity, conceit"
+     ],
+     [
+      "auj",
+      "the zenith, highest point"
+     ],
+     [
+      "alam-e-imkan",
+      "the world of contingency/possibility"
+     ],
+     [
+      "pasti",
+      "lowness, a fall"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़र्रा",
+      "घमंड, गुरूर"
+     ],
+     [
+      "औज",
+      "बुलंदी, शिखर"
+     ],
+     [
+      "आलम-ए-इमकाँ",
+      "मुमकिनात की दुनिया"
+     ],
+     [
+      "पस्ती",
+      "नीचाई, गिरावट"
+     ]
+    ],
+    "ur": [
+     [
+      "غرہ",
+      "گھمنڈ، غرور"
+     ],
+     [
+      "اوج",
+      "بلندی، عروج"
+     ],
+     [
+      "عالمِ امکاں",
+      "ممکنات کی دنیا"
+     ],
+     [
+      "پستی",
+      "نیچائی، گراوٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "We used to drink our wine on credit — but we always knew, yes, that our penniless revelry would show its colours one day. A celebrated verse: he caroused on borrowed money, certain his cheerful destitution would, sooner or later, bear its fruit (or exact its price).",
+   "hi": "हम क़र्ज़ की शराब पीते थे, लेकिन समझते थे कि हाँ, एक दिन हमारी फ़ाक़ा-मस्ती रंग लाएगी। एक मशहूर शेर: उधार की मय पर मस्ती करते रहे, इस यक़ीन से कि ये ख़ुश-हाल फ़ाक़ाकशी एक दिन अपना असर ज़रूर दिखाएगी।",
+   "ur": "ہم قرض کی شراب پیتے تھے، لیکن سمجھتے تھے کہ ہاں، ایک دن ہماری فاقہ مستی رنگ لائے گی۔ ایک مشہور شعر: ادھار کی مے پر مستی کرتے رہے، اس یقین سے کہ یہ خوش حال فاقہ کشی ایک دن اپنا اثر ضرور دکھائے گی۔",
+   "words": {
+    "en": [
+     [
+      "qarz",
+      "a loan, debt"
+     ],
+     [
+      "faqa-masti",
+      "cheerful destitution, revelry amid starvation"
+     ],
+     [
+      "rang lana",
+      "to show its colour, to bear fruit"
+     ]
+    ],
+    "hi": [
+     [
+      "क़र्ज़",
+      "उधार, ऋण"
+     ],
+     [
+      "फ़ाक़ा-मस्ती",
+      "भूखे रहकर भी मस्ती, ख़ुश-हाल ग़ुरबत"
+     ],
+     [
+      "रंग लाना",
+      "असर दिखाना, फल देना"
+     ]
+    ],
+    "ur": [
+     [
+      "قرض",
+      "ادھار، قرض"
+     ],
+     [
+      "فاقہ مستی",
+      "فاقے میں بھی مستی، خوش حال غربت"
+     ],
+     [
+      "رنگ لانا",
+      "اثر دکھانا، پھل دینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Treasure even the songs of grief, O heart — this instrument of existence will fall silent one day. Value sorrow's music while it lasts, for the very music of being will one day go mute.",
+   "hi": "ऐ दिल, ग़म के नग़्मों को भी ग़नीमत जान — ये हस्ती का साज़ एक दिन बे-आवाज़ हो जाएगा। दुख की धुन भी क़ीमती है, क्योंकि ज़िंदगी का साज़ एक दिन ख़ामोश हो जाएगा।",
+   "ur": "اے دل، غم کے نغموں کو بھی غنیمت جان — یہ ہستی کا ساز ایک دن بے آواز ہو جائے گا۔ دکھ کی دھن بھی قیمتی ہے، کیونکہ زندگی کا ساز ایک دن خاموش ہو جائے گا۔",
+   "words": {
+    "en": [
+     [
+      "naghma-ha-e-gham",
+      "the songs of grief"
+     ],
+     [
+      "ghanimat",
+      "a thing to be prized"
+     ],
+     [
+      "saz-e-hasti",
+      "the instrument/music of existence"
+     ]
+    ],
+    "hi": [
+     [
+      "नग़्मा-हा-ए-ग़म",
+      "ग़म के नग़्मे"
+     ],
+     [
+      "ग़नीमत",
+      "क़ीमती, ग़नीमत"
+     ],
+     [
+      "साज़-ए-हस्ती",
+      "ज़िंदगी का साज़"
+     ]
+    ],
+    "ur": [
+     [
+      "نغمہ ہائے غم",
+      "غم کے نغمے"
+     ],
+     [
+      "غنیمت",
+      "قیمتی، غنیمت"
+     ],
+     [
+      "سازِ ہستی",
+      "زندگی کا ساز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Rough-and-tumble is not the way of that embodiment of coquetry — it was I myself, Ghalib, who once took the first liberty. The dainty beloved is not given to scuffling; if there was any roughness between us, Ghalib was the one who started it. A playful close.",
+   "hi": "धौल-धप्पा उस सरापा-नाज़ का तरीक़ा नहीं — ग़ालिब, पहल तो हम ही कर बैठे थे एक दिन। वो नज़ाकत की मूरत झगड़ा-मारपीट नहीं जानती; अगर कोई छेड़छाड़ हुई तो शुरुआत ख़ुद ग़ालिब ने की थी। एक शरारती मक़ता।",
+   "ur": "دھول دھپا اس سراپا ناز کا طریقہ نہیں — غالب، پہل تو ہم ہی کر بیٹھے تھے ایک دن۔ وہ نزاکت کی مورت جھگڑا مار پیٹ نہیں جانتی؛ اگر کوئی چھیڑ چھاڑ ہوئی تو شروعات خود غالب نے کی تھی۔ ایک شرارتی مقطع۔",
+   "words": {
+    "en": [
+     [
+      "dhaul-dhappa",
+      "cuffs and blows, rough play"
+     ],
+     [
+      "sarapa-naz",
+      "coquetry from head to foot, the embodiment of grace"
+     ],
+     [
+      "pesh-dasti",
+      "taking the first move, forestalling"
+     ]
+    ],
+    "hi": [
+     [
+      "धौल-धप्पा",
+      "मार-पीट, छेड़छाड़"
+     ],
+     [
+      "सरापा-नाज़",
+      "सिर से पैर तक नाज़, नज़ाकत की मूरत"
+     ],
+     [
+      "पेश-दस्ती",
+      "पहल करना, पहले हाथ डालना"
+     ]
+    ],
+    "ur": [
+     [
+      "دھول دھپا",
+      "مار پیٹ، چھیڑ چھاڑ"
+     ],
+     [
+      "سراپا ناز",
+      "سر سے پاؤں تک ناز، نزاکت کی مورت"
+     ],
+     [
+      "پیش دستی",
+      "پہل کرنا، پہلے ہاتھ ڈالنا"
+     ]
+    ]
+   }
+  }
+ ],
+ "114": [
+  {
+   "en": "The good and the lovely should be loved as much as they deserve; and if they were to desire you in return — then what more could anyone want? Love the worthy as they merit; were the beloved to love back, no wish would be left at all. The opening verse.",
+   "hi": "अच्छों (हसीनों) को उतना ही चाहिए जितना वो चाहने के लायक़ हैं; और अगर वो भी चाहने लगें — तो फिर और क्या चाहिए? क़ाबिल को उसके हक़ के मुताबिक़ चाहो; महबूब भी चाहने लगे तो कोई आरज़ू बाक़ी नहीं रहती। मतला।",
+   "ur": "اچھوں (حسینوں) کو اتنا ہی چاہیے جتنا وہ چاہنے کے لائق ہیں؛ اور اگر وہ بھی چاہنے لگیں — تو پھر اور کیا چاہیے؟ قابل کو اس کے حق کے مطابق چاہو؛ محبوب بھی چاہنے لگے تو کوئی آرزو باقی نہیں رہتی۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "achchhe",
+      "the good/beautiful ones"
+     ],
+     [
+      "chahiye",
+      "ought to / is needed / to desire"
+     ]
+    ],
+    "hi": [
+     [
+      "अच्छे",
+      "हसीन, नेक लोग"
+     ],
+     [
+      "चाहिए",
+      "ज़रूरत है / चाहना"
+     ]
+    ],
+    "ur": [
+     [
+      "اچھے",
+      "حسین، نیک لوگ"
+     ],
+     [
+      "چاہیے",
+      "ضرورت ہے / چاہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "One must keep away from the company of carousers; in place of wine, one should rather withdraw oneself. Better to pull back from the drinkers' circle and from wine itself — a piece of counsel Ghalib offers with a straight face.",
+   "hi": "रिंदों (शराबियों) की सोहबत से बचना वाजिब है; मय की जगह अपने आप को ही खींच लेना (परहेज़) चाहिए। शराबियों की महफ़िल और मय दोनों से किनारा बेहतर — ग़ालिब की ज़बानी एक संजीदा-सी नसीहत।",
+   "ur": "رندوں (شرابیوں) کی صحبت سے بچنا واجب ہے؛ مے کی جگہ اپنے آپ کو ہی کھینچ لینا (پرہیز) چاہیے۔ شرابیوں کی محفل اور مے دونوں سے کنارہ بہتر — غالب کی زبانی ایک سنجیدہ سی نصیحت۔",
+   "words": {
+    "en": [
+     [
+      "sohbat-e-rindan",
+      "the company of carousers"
+     ],
+     [
+      "hazar",
+      "avoidance, keeping away"
+     ],
+     [
+      "ja-e-mai",
+      "in place of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "सोहबत-ए-रिंदाँ",
+      "शराबियों की संगत"
+     ],
+     [
+      "हज़र",
+      "परहेज़, बचना"
+     ],
+     [
+      "जा-ए-मय",
+      "मय के बदले"
+     ]
+    ],
+    "ur": [
+     [
+      "صحبتِ رنداں",
+      "شرابیوں کی سنگت"
+     ],
+     [
+      "حذر",
+      "پرہیز، بچنا"
+     ],
+     [
+      "جائے مے",
+      "مے کے بدلے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What had my heart imagined loving you would be? Now, at last, I must get even that explained by it. He badly misjudged what loving her entailed; now he must take his own heart to account for it.",
+   "hi": "तुझे चाहने को दिल ने क्या समझा था? आख़िरकार अब इससे भी समझना (हिसाब लेना) पड़ेगा। इश्क़ का अंजाम दिल ने ग़लत आँका; अब ख़ुद अपने दिल से इसकी सफ़ाई माँगनी होगी।",
+   "ur": "تجھے چاہنے کو دل نے کیا سمجھا تھا؟ آخرکار اب اس سے بھی سمجھنا (حساب لینا) پڑے گا۔ عشق کا انجام دل نے غلط آنکا؛ اب خود اپنے دل سے اس کی صفائی مانگنی ہوگی۔",
+   "words": {
+    "en": [
+     [
+      "bare",
+      "at last, finally"
+     ],
+     [
+      "samajhna",
+      "to understand; to take to account"
+     ]
+    ],
+    "hi": [
+     [
+      "बारे",
+      "आख़िरकार, अब"
+     ],
+     [
+      "समझना",
+      "समझना; हिसाब लेना"
+     ]
+    ],
+    "ur": [
+     [
+      "بارے",
+      "آخرکار، اب"
+     ],
+     [
+      "سمجھنا",
+      "سمجھنا؛ حساب لینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not tear your collar when it isn't the season of roses; there should be some cue from that side too. Don't rend your garment in madness out of season — wait for a fitting signal (from spring, or from the beloved).",
+   "hi": "गुल के मौसम के बग़ैर गिरेबान मत फाड़; कुछ उधर (मौसम/महबूब) की ओर से भी इशारा चाहिए। बे-मौसम जुनून में कपड़ा मत चाक कर — पहले कोई मुनासिब इशारा तो आए।",
+   "ur": "گل کے موسم کے بغیر گریبان مت پھاڑ؛ کچھ ادھر (موسم/محبوب) کی اور سے بھی اشارہ چاہیے۔ بے موسم جنون میں کپڑا مت چاک کر — پہلے کوئی مناسب اشارہ تو آئے۔",
+   "words": {
+    "en": [
+     [
+      "chaak karna",
+      "to rend, to tear"
+     ],
+     [
+      "jaib",
+      "the collar of the shirt"
+     ],
+     [
+      "ayyam-e-gul",
+      "the days of the rose, springtime"
+     ]
+    ],
+    "hi": [
+     [
+      "चाक करना",
+      "फाड़ना"
+     ],
+     [
+      "जैब",
+      "गिरेबान"
+     ],
+     [
+      "अय्याम-ए-गुल",
+      "गुल के दिन, बहार"
+     ]
+    ],
+    "ur": [
+     [
+      "چاک کرنا",
+      "پھاڑنا"
+     ],
+     [
+      "جیب",
+      "گریبان"
+     ],
+     [
+      "ایامِ گل",
+      "گل کے دن، بہار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Estrangement is merely a veil drawn over friendship; you really should give up hiding your face from me. Her coldness is only a mask for affection — so she ought to stop concealing herself.",
+   "hi": "बेगानगी (अजनबियत) तो दोस्ती का पर्दा भर है; अब हम से मुँह छुपाना छोड़ देना चाहिए। उसकी बे-रुख़ी महज़ मोहब्बत का नक़ाब है, सो उसे छुपना छोड़ देना चाहिए।",
+   "ur": "بیگانگی (اجنبیت) تو دوستی کا پردہ بھر ہے؛ اب ہم سے منہ چھپانا چھوڑ دینا چاہیے۔ اس کی بے رخی محض محبت کا نقاب ہے، سو اسے چھپنا چھوڑ دینا چاہیے۔",
+   "words": {
+    "en": [
+     [
+      "begangi",
+      "estrangement, aloofness"
+     ],
+     [
+      "parda",
+      "a veil, a screen"
+     ]
+    ],
+    "hi": [
+     [
+      "बेगानगी",
+      "अजनबियत, बे-रुख़ी"
+     ],
+     [
+      "पर्दा",
+      "नक़ाब, ओट"
+     ]
+    ],
+    "ur": [
+     [
+      "بیگانگی",
+      "اجنبیت، بے رخی"
+     ],
+     [
+      "پردہ",
+      "نقاب، اوٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My enmity has been the ruin of the rival — one really must see what a formidable enemy I am. A wry boast: his hostility alone undid the rival; behold the sheer force of his enmity.",
+   "hi": "मेरी दुश्मनी ने ग़ैर (रक़ीब) को तबाह कर दिया — ज़रा देखिए तो मैं कितना बड़ा दुश्मन हूँ। एक तंज़िया फ़ख़्र: महज़ उनकी अदावत ने रक़ीब को मिटा दिया; देखो तो सही इस दुश्मनी की ताक़त।",
+   "ur": "میری دشمنی نے غیر (رقیب) کو تباہ کر دیا — ذرا دیکھیے تو میں کتنا بڑا دشمن ہوں۔ ایک طنزیہ فخر: محض ان کی عداوت نے رقیب کو مٹا دیا؛ دیکھو تو سہی اس دشمنی کی طاقت۔",
+   "words": {
+    "en": [
+     [
+      "dushmani",
+      "enmity"
+     ],
+     [
+      "ghair",
+      "the other, the rival"
+     ]
+    ],
+    "hi": [
+     [
+      "दुश्मनी",
+      "अदावत"
+     ],
+     [
+      "ग़ैर",
+      "रक़ीब, दूसरा"
+     ]
+    ],
+    "ur": [
+     [
+      "دشمنی",
+      "عداوت"
+     ],
+     [
+      "غیر",
+      "رقیب، دوسرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What good is my own effort in bringing about my disgrace? For real scandal, the beloved herself must be the one stirring up the uproar. His striving cannot make him notorious; only the beloved raising a scene truly disgraces — and so fulfils — him.",
+   "hi": "अपनी रुस्वाई में मेरी कोशिश क्या चलती है? असली हंगामे के लिए तो यार को ही फ़साद बरपा करना होगा। अपनी सई से बदनामी नहीं होती; महबूब ख़ुद हंगामा खड़ा करे, तभी सच्ची रुस्वाई (और मुराद) मिले।",
+   "ur": "اپنی رسوائی میں میری کوشش کیا چلتی ہے؟ اصلی ہنگامے کے لیے تو یار کو ہی فساد برپا کرنا ہوگا۔ اپنی سعی سے بدنامی نہیں ہوتی؛ محبوب خود ہنگامہ کھڑا کرے، تبھی سچی رسوائی (اور مراد) ملے۔",
+   "words": {
+    "en": [
+     [
+      "rusvai",
+      "disgrace, scandal"
+     ],
+     [
+      "sai",
+      "effort, striving"
+     ],
+     [
+      "hangama-ara",
+      "one who stirs up an uproar"
+     ]
+    ],
+    "hi": [
+     [
+      "रुस्वाई",
+      "बदनामी"
+     ],
+     [
+      "सई",
+      "कोशिश"
+     ],
+     [
+      "हंगामा-आरा",
+      "हंगामा खड़ा करने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "رسوائی",
+      "بدنامی"
+     ],
+     [
+      "سعی",
+      "کوشش"
+     ],
+     [
+      "ہنگامہ آرا",
+      "ہنگامہ کھڑا کرنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "One whose every hope hangs on dying — you must see the depth of that person's despair. For a man whose only hope rests on death, imagine how total his hopelessness must be in life.",
+   "hi": "जिसकी उम्मीद मरने पर टिकी हो — उसकी ना-उम्मीदी ज़रा देखिए। जिसका इकलौता आसरा मौत हो, उसकी ज़िंदगी की मायूसी कितनी गहरी होगी, अंदाज़ा कीजिए।",
+   "ur": "جس کی امید مرنے پر ٹکی ہو — اس کی ناامیدی ذرا دیکھیے۔ جس کا اکلوتا آسرا موت ہو، اس کی زندگی کی مایوسی کتنی گہری ہوگی، اندازہ کیجیے۔",
+   "words": {
+    "en": [
+     [
+      "munhasir",
+      "dependent on, resting on"
+     ],
+     [
+      "na-umidi",
+      "hopelessness, despair"
+     ]
+    ],
+    "hi": [
+     [
+      "मुनहसिर",
+      "आधारित, टिका हुआ"
+     ],
+     [
+      "ना-उमीदी",
+      "मायूसी, निराशा"
+     ]
+    ],
+    "ur": [
+     [
+      "منحصر",
+      "منحصر، ٹکا ہوا"
+     ],
+     [
+      "ناامیدی",
+      "مایوسی، نا امیدی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O heedless one — for these moon-faced beauties, the lover too needs to be a fine one. To deserve such radiant beloveds, the one who loves them must himself be worthy.",
+   "hi": "ऐ ग़ाफ़िल, इन मह-जबीनों (चाँद-से चेहरों) के लिए चाहने वाला भी अच्छा होना चाहिए। ऐसे रौशन महबूबों के क़ाबिल होने को आशिक़ को भी उम्दा होना चाहिए।",
+   "ur": "اے غافل، ان مہ جبینوں (چاند سے چہروں) کے لیے چاہنے والا بھی اچھا ہونا چاہیے۔ ایسے روشن محبوبوں کے قابل ہونے کو عاشق کو بھی عمدہ ہونا چاہیے۔",
+   "words": {
+    "en": [
+     [
+      "ghafil",
+      "heedless, negligent"
+     ],
+     [
+      "mah-talat",
+      "moon-faced, radiant"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ाफ़िल",
+      "बेख़बर, लापरवाह"
+     ],
+     [
+      "मह-तलअत",
+      "चाँद-से चेहरे वाले"
+     ]
+    ],
+    "ur": [
+     [
+      "غافل",
+      "بے خبر، لاپروا"
+     ],
+     [
+      "مہ طلعت",
+      "چاند سے چہرے والے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You long for the beautiful-faced ones, Asad — but one really ought to take a look at your own face first! Self-mockery: he craves beauties while forgetting his own plain looks. The closing verse.",
+   "hi": "असद, तुम ख़ूब-रूओं (हसीनों) को चाहते हो — पर ज़रा अपनी सूरत तो देख लेनी चाहिए! ख़ुद पर तंज़: हसीनों की चाह, और अपनी मामूली शक्ल का ख़याल नहीं। मक़ता।",
+   "ur": "اسد، تم خوب روؤں (حسینوں) کو چاہتے ہو — پر ذرا اپنی صورت تو دیکھ لینی چاہیے! خود پر طنز: حسینوں کی چاہ، اور اپنی معمولی شکل کا خیال نہیں۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "khub-ru",
+      "beautiful-faced"
+     ],
+     [
+      "surat",
+      "face, visage"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ूब-रू",
+      "हसीन चेहरे वाले"
+     ],
+     [
+      "सूरत",
+      "चेहरा, शक्ल"
+     ]
+    ],
+    "ur": [
+     [
+      "خوب رو",
+      "حسین چہرے والے"
+     ],
+     [
+      "صورت",
+      "چہرہ، شکل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let there at least be a heart, if the mind (or pride) is not sound — one needs at least some apparatus to desire with. Even when reason or spirits fail, a heart is the minimum equipment required for longing.",
+   "hi": "दिल तो हो, अगर दिमाग़ (होश/ग़ुरूर) ठीक नहीं है; तमन्ना के लिए कुछ तो साज़-ओ-सामान चाहिए। अक़्ल न सही, दिल तो चाहिए — आरज़ू करने का कम-से-कम कोई ज़रिया।",
+   "ur": "دل تو ہو، اگر دماغ (ہوش/غرور) ٹھیک نہیں ہے؛ تمنا کے لیے کچھ تو ساز و سامان چاہیے۔ عقل نہ سہی، دل تو چاہیے — آرزو کرنے کا کم از کم کوئی ذریعہ۔",
+   "words": {
+    "en": [
+     [
+      "dimagh",
+      "the mind; pride/spirits"
+     ],
+     [
+      "asbab-e-tamanna",
+      "the means/apparatus of longing"
+     ]
+    ],
+    "hi": [
+     [
+      "दिमाग़",
+      "अक़्ल; ग़ुरूर/होश"
+     ],
+     [
+      "अस्बाब-ए-तमन्ना",
+      "आरज़ू का साज़-ओ-सामान"
+     ]
+    ],
+    "ur": [
+     [
+      "دماغ",
+      "عقل؛ غرور/ہوش"
+     ],
+     [
+      "اسبابِ تمنا",
+      "آرزو کا ساز و سامان"
+     ]
+    ]
+   }
+  }
+ ],
  "120": [
   {
    "en": "Where now is that fierce separation and that union; where are those nights and days, those months and years? He looks back on the vivid extremes of young love, all of it now dimmed and gone. A famous opening.",
