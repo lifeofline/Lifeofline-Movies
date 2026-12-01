@@ -1747,6 +1747,522 @@ export const MEANINGS = {
    }
   }
  ],
+ "120": [
+  {
+   "en": "Where now is that fierce separation and that union; where are those nights and days, those months and years? He looks back on the vivid extremes of young love, all of it now dimmed and gone. A famous opening.",
+   "hi": "अब वो शिद्दत भरी जुदाई और वो मिलन कहाँ; वो रातें-दिन और वो महीने-साल कहाँ? वो जवानी के इश्क़ की तीखी इंतिहाएँ याद करते हैं, जो अब फीकी पड़कर मिट चुकीं। एक मशहूर मतला।",
+   "ur": "اب وہ شدت بھری جدائی اور وہ ملن کہاں؛ وہ راتیں دن اور وہ مہینے سال کہاں؟ وہ جوانی کے عشق کی تیکھی انتہائیں یاد کرتے ہیں، جو اب پھیکی پڑ کر مٹ چکیں۔ ایک مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "firaq",
+      "separation"
+     ],
+     [
+      "visal",
+      "union"
+     ],
+     [
+      "shab-o-roz",
+      "night and day"
+     ],
+     [
+      "mah-o-saal",
+      "months and years"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़िराक़",
+      "जुदाई"
+     ],
+     [
+      "विसाल",
+      "मिलन"
+     ],
+     [
+      "शब-ओ-रोज़",
+      "रात-दिन"
+     ],
+     [
+      "माह-ओ-साल",
+      "महीने-साल"
+     ]
+    ],
+    "ur": [
+     [
+      "فراق",
+      "جدائی"
+     ],
+     [
+      "وصال",
+      "ملن"
+     ],
+     [
+      "شب و روز",
+      "رات دن"
+     ],
+     [
+      "ماہ و سال",
+      "مہینے سال"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who has the leisure now for the whole business of passion; where is the appetite for gazing on beauty? Both the time and the taste for love have drained away.",
+   "hi": "अब इश्क़ के पूरे कारोबार की फ़ुर्सत किसे; हुस्न को निहारने का ज़ौक़ कहाँ? इश्क़ का वक़्त भी गया और उसका चाव भी।",
+   "ur": "اب عشق کے پورے کاروبار کی فرصت کسے؛ حسن کو نہارنے کا ذوق کہاں؟ عشق کا وقت بھی گیا اور اس کا چاؤ بھی۔",
+   "words": {
+    "en": [
+     [
+      "fursat",
+      "leisure, free time"
+     ],
+     [
+      "karobar-e-shauq",
+      "the business of passion"
+     ],
+     [
+      "zauq-e-nazzara",
+      "the relish of gazing"
+     ],
+     [
+      "jamal",
+      "beauty"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ुर्सत",
+      "फ़ुरसत, अवकाश"
+     ],
+     [
+      "कारोबार-ए-शौक़",
+      "इश्क़ का कारोबार"
+     ],
+     [
+      "ज़ौक़-ए-नज़्ज़ारा",
+      "देखने का चाव"
+     ],
+     [
+      "जमाल",
+      "हुस्न"
+     ]
+    ],
+    "ur": [
+     [
+      "فرصت",
+      "فرصت، فراغت"
+     ],
+     [
+      "کاروبارِ شوق",
+      "عشق کا کاروبار"
+     ],
+     [
+      "ذوقِ نظارہ",
+      "دیکھنے کا چاؤ"
+     ],
+     [
+      "جمال",
+      "حسن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Never mind the heart — even the mind is gone now; where is that old tumult of obsession with her fine down and beauty-spot? Both passion's seat and reason's seat are spent.",
+   "hi": "दिल तो दिल, अब वो दिमाग़ भी न रहा; उस ख़त-ओ-ख़ाल के जुनून का शोर अब कहाँ? इश्क़ का ठिकाना और अक़्ल का ठिकाना, दोनों ख़त्म।",
+   "ur": "دل تو دل، اب وہ دماغ بھی نہ رہا؛ اس خط و خال کے جنون کا شور اب کہاں؟ عشق کا ٹھکانہ اور عقل کا ٹھکانہ، دونوں ختم۔",
+   "words": {
+    "en": [
+     [
+      "shor-e-sauda",
+      "the tumult of obsession/madness"
+     ],
+     [
+      "khatt-o-khaal",
+      "the down and beauty-spot; the face's features"
+     ]
+    ],
+    "hi": [
+     [
+      "शोर-ए-सौदा",
+      "जुनून का शोर"
+     ],
+     [
+      "ख़त्त-ओ-ख़ाल",
+      "रुख़्सार की रोमावली और तिल; नैन-नक़्श"
+     ]
+    ],
+    "ur": [
+     [
+      "شورِ سودا",
+      "جنون کا شور"
+     ],
+     [
+      "خط و خال",
+      "رخسار کی روئیں اور تل؛ نین نقش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "That richness used to come from imagining one particular person; where now is that grace and elegance of imagination? Without her, even his power to dream beautifully has faded.",
+   "hi": "वो सब एक शख़्स के तसव्वुर से था; अब वो ख़याल की रानाई-ओ-नफ़ासत कहाँ? उसके बिना ख़ूबसूरती से ख़्वाब बुनने की ताक़त भी जाती रही।",
+   "ur": "وہ سب ایک شخص کے تصور سے تھا؛ اب وہ خیال کی رعنائی و نفاست کہاں؟ اس کے بغیر خوبصورتی سے خواب بننے کی طاقت بھی جاتی رہی۔",
+   "words": {
+    "en": [
+     [
+      "tasavvur",
+      "imagining, contemplation"
+     ],
+     [
+      "ranai-e-khayal",
+      "the grace/elegance of imagination"
+     ]
+    ],
+    "hi": [
+     [
+      "तसव्वुर",
+      "कल्पना, ध्यान"
+     ],
+     [
+      "रानाई-ए-ख़याल",
+      "ख़याल की ख़ूबसूरती"
+     ]
+    ],
+    "ur": [
+     [
+      "تصور",
+      "تخیل، دھیان"
+     ],
+     [
+      "رعنائیِ خیال",
+      "خیال کی خوبصورتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Weeping tears of blood is not so easy a thing; where is the strength in the heart, the vigour in the liver, for that? He no longer has even the power to grieve to the full.",
+   "hi": "ख़ून के आँसू रोना इतना आसान नहीं; उसके लिए दिल में ताक़त और जिगर में दम कहाँ? अब तो भरपूर ग़म करने की सकत भी नहीं।",
+   "ur": "خون کے آنسو رونا اتنا آسان نہیں؛ اس کے لیے دل میں طاقت اور جگر میں دم کہاں؟ اب تو بھرپور غم کرنے کی سکت بھی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "lahu rona",
+      "to weep tears of blood"
+     ],
+     [
+      "taqat",
+      "strength"
+     ],
+     [
+      "jigar",
+      "the liver, seat of courage"
+     ]
+    ],
+    "hi": [
+     [
+      "लहू रोना",
+      "ख़ून के आँसू बहाना"
+     ],
+     [
+      "ताक़त",
+      "शक्ति"
+     ],
+     [
+      "जिगर",
+      "कलेजा, हौसले का ठिकाना"
+     ]
+    ],
+    "ur": [
+     [
+      "لہو رونا",
+      "خون کے آنسو بہانا"
+     ],
+     [
+      "طاقت",
+      "قوت"
+     ],
+     [
+      "جگر",
+      "کلیجہ، حوصلے کا مرکز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The gambling-house of love has slipped from my hands; and even if I went there, where is the stake left in my purse to wager? He is too bankrupt of passion now to gamble at love at all.",
+   "hi": "इश्क़ का क़िमार-ख़ाना (जुआघर) मेरे हाथ से छूट गया; और वहाँ जाऊँ भी तो दामन में लगाने को माल कहाँ? अब इश्क़ का दाँव लगाने का जज़्बा ही दीवाला हो चुका।",
+   "ur": "عشق کا قمار خانہ (جوا گھر) میرے ہاتھ سے چھوٹ گیا؛ اور وہاں جاؤں بھی تو دامن میں لگانے کو مال کہاں؟ اب عشق کا داؤ لگانے کا جذبہ ہی دیوالہ ہو چکا۔",
+   "words": {
+    "en": [
+     [
+      "qimar-khana",
+      "a gambling-house"
+     ],
+     [
+      "girah",
+      "a knot in the sash; one's purse"
+     ],
+     [
+      "maal",
+      "wealth, stake"
+     ]
+    ],
+    "hi": [
+     [
+      "क़िमार-ख़ाना",
+      "जुआघर"
+     ],
+     [
+      "गिरह",
+      "कमरबंद की गाँठ; जेब/पूँजी"
+     ],
+     [
+      "माल",
+      "धन, दाँव"
+     ]
+    ],
+    "ur": [
+     [
+      "قمار خانہ",
+      "جوا گھر"
+     ],
+     [
+      "گرہ",
+      "کمربند کی گانٹھ؛ جیب/پونجی"
+     ],
+     [
+      "مال",
+      "دولت، داؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here I am, wearing out my head in worldly cares — but where do I belong, and where does this burden belong? Mundane affairs are an ill-fitting torment for a man of his temper.",
+   "hi": "मैं दुनिया की फ़िक्र में सर खपाता फिरता हूँ — पर मैं कहाँ और ये मुसीबत कहाँ? दुनियावी झंझट उस जैसे आदमी के लिए बे-जोड़ अज़ाब है।",
+   "ur": "میں دنیا کی فکر میں سر کھپاتا پھرتا ہوں — پر میں کہاں اور یہ مصیبت کہاں؟ دنیاوی جھنجٹ اس جیسے آدمی کے لیے بے جوڑ عذاب ہے۔",
+   "words": {
+    "en": [
+     [
+      "fikr-e-duniya",
+      "worldly care, anxiety"
+     ],
+     [
+      "sar khapana",
+      "to wear out one's head"
+     ],
+     [
+      "vabal",
+      "a burden, a torment"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़िक्र-ए-दुनिया",
+      "दुनियावी चिंता"
+     ],
+     [
+      "सर खपाना",
+      "सर खपाना, जूझना"
+     ],
+     [
+      "वबाल",
+      "बोझ, मुसीबत"
+     ]
+    ],
+    "ur": [
+     [
+      "فکرِ دنیا",
+      "دنیاوی فکر"
+     ],
+     [
+      "سر کھپانا",
+      "سر کھپانا، جوجھنا"
+     ],
+     [
+      "وبال",
+      "بوجھ، مصیبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My powers have grown feeble, Ghalib; where now is that balance among the elements of the body? Age has upset the old equilibrium of his constitution.",
+   "hi": "मेरी ताक़तें ढीली पड़ गईं, ग़ालिब; अब बदन के अनासिर में वो ए'तिदाल (संतुलन) कहाँ? बुढ़ापे ने जिस्म की पुरानी मुवाज़नत बिगाड़ दी।",
+   "ur": "میری طاقتیں ڈھیلی پڑ گئیں، غالب؛ اب بدن کے عناصر میں وہ اعتدال (توازن) کہاں؟ بڑھاپے نے جسم کی پرانی موازنت بگاڑ دی۔",
+   "words": {
+    "en": [
+     [
+      "muzmahil",
+      "exhausted, enfeebled"
+     ],
+     [
+      "quva",
+      "powers, faculties"
+     ],
+     [
+      "anasir",
+      "the elements (of the body)"
+     ],
+     [
+      "etidal",
+      "balance, equilibrium"
+     ]
+    ],
+    "hi": [
+     [
+      "मुज़्महिल",
+      "थका हुआ, निढाल"
+     ],
+     [
+      "क़वा",
+      "शक्तियाँ, इंद्रियाँ"
+     ],
+     [
+      "अनासिर",
+      "तत्व (शरीर के)"
+     ],
+     [
+      "ए'तिदाल",
+      "संतुलन"
+     ]
+    ],
+    "ur": [
+     [
+      "مضمحل",
+      "تھکا ہوا، نڈھال"
+     ],
+     [
+      "قوی",
+      "طاقتیں، قوتیں"
+     ],
+     [
+      "عناصر",
+      "عناصر (بدن کے)"
+     ],
+     [
+      "اعتدال",
+      "توازن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She might well not grudge me a kiss — but where do I have the strength even to ask for it? He is now too spent to request even what she would readily grant.",
+   "hi": "शायद वो बोसे में कोई आनाकानी भी न करे — पर मुझ में तो सवाल करने की ताक़त ही कहाँ? अब वो इतने निढाल हैं कि जो महबूब सहज दे दे, उसे माँगने का दम भी नहीं।",
+   "ur": "شاید وہ بوسے میں کوئی آنا کانی بھی نہ کرے — پر مجھ میں تو سوال کرنے کی طاقت ہی کہاں؟ اب وہ اتنے نڈھال ہیں کہ جو محبوب سہج دے دے، اسے مانگنے کا دم بھی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "bosa",
+      "a kiss"
+     ],
+     [
+      "muzaiqa",
+      "an objection, grudging"
+     ],
+     [
+      "taqat-e-saval",
+      "the strength to ask"
+     ]
+    ],
+    "hi": [
+     [
+      "बोसा",
+      "चुंबन"
+     ],
+     [
+      "मुज़ाइक़ा",
+      "आपत्ति, आनाकानी"
+     ],
+     [
+      "ताक़त-ए-सवाल",
+      "माँगने की ताक़त"
+     ]
+    ],
+    "ur": [
+     [
+      "بوسہ",
+      "چومنا"
+     ],
+     [
+      "مضائقہ",
+      "اعتراض، آنا کانی"
+     ],
+     [
+      "طاقتِ سوال",
+      "مانگنے کی طاقت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The base, low heavens strike without any restraint; where would this tyrant ever feel a flicker of shame? Fate oppresses mercilessly and is incapable of remorse.",
+   "hi": "ये कमीना आसमान बे-धड़क वार करता है; इस ज़ालिम को शर्म कहाँ आती है? तक़दीर बे-रहमी से सितम ढाती है और उसे पशेमानी छू तक नहीं जाती।",
+   "ur": "یہ کمینہ آسمان بے دھڑک وار کرتا ہے؛ اس ظالم کو شرم کہاں آتی ہے؟ تقدیر بے رحمی سے ستم ڈھاتی ہے اور اسے پشیمانی چھو تک نہیں جاتی۔",
+   "words": {
+    "en": [
+     [
+      "falak-e-sifla",
+      "the base, low heavens; mean fate"
+     ],
+     [
+      "be-muhaba",
+      "without restraint or fear"
+     ],
+     [
+      "sitam-gar",
+      "a tyrant, an oppressor"
+     ],
+     [
+      "infial",
+      "shame, remorse"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़लक-ए-सिफ़्ला",
+      "कमीना आसमान; नीच तक़दीर"
+     ],
+     [
+      "बे-मुहाबा",
+      "बे-धड़क, बे-ख़ौफ़"
+     ],
+     [
+      "सितम-गर",
+      "ज़ालिम"
+     ],
+     [
+      "इंफ़िआल",
+      "शर्म, पशेमानी"
+     ]
+    ],
+    "ur": [
+     [
+      "فلکِ سفلہ",
+      "کمینہ آسمان؛ نیچ تقدیر"
+     ],
+     [
+      "بے محابا",
+      "بے دھڑک، بے خوف"
+     ],
+     [
+      "ستم گر",
+      "ظالم"
+     ],
+     [
+      "انفعال",
+      "شرم، پشیمانی"
+     ]
+    ]
+   }
+  }
+ ],
  "121": [
   {
    "en": "Once again my weeping eye came back to me — heart and liver came thirsting to cry out. The old grief returns, and his very body aches to pour itself out in lament once more.",
@@ -5902,6 +6418,894 @@ export const MEANINGS = {
      [
       "بجھانا",
       "بجھا دینا"
+     ]
+    ]
+   }
+  }
+ ],
+ "216": [
+  {
+   "en": "My pain never stooped to being obliged to any medicine — so I neither got well nor got worse. His suffering was too self-sufficient to be cured, leaving him suspended between recovery and death. A celebrated opening verse.",
+   "hi": "मेरा दर्द कभी दवा का एहसानमंद न हुआ — सो मैं न अच्छा हुआ, न बुरा हुआ। उसका ग़म इतना ख़ुद-मुख़्तार था कि दवा का मोहताज न बना, और वो सेहत और मौत के बीच अटका रह गया। एक मशहूर मतला।",
+   "ur": "میرا درد کبھی دوا کا احسان مند نہ ہوا — سو میں نہ اچھا ہوا، نہ برا ہوا۔ اس کا غم اتنا خود مختار تھا کہ دوا کا محتاج نہ بنا، اور وہ صحت اور موت کے بیچ اٹکا رہ گیا۔ ایک مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "minnat-kash",
+      "obliged, beholden to"
+     ],
+     [
+      "dava",
+      "medicine, cure"
+     ]
+    ],
+    "hi": [
+     [
+      "मिन्नत-कश",
+      "एहसानमंद, आभारी"
+     ],
+     [
+      "दवा",
+      "औषधि, इलाज"
+     ]
+    ],
+    "ur": [
+     [
+      "منت کش",
+      "احسان مند، شکر گزار"
+     ],
+     [
+      "دوا",
+      "علاج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why do you gather all my rivals together to hear me out? It turned into a public spectacle, not the private complaint I meant to make. By assembling the rivals, she turned his grievance into entertainment.",
+   "hi": "तुम मेरे रक़ीबों को इकट्ठा क्यों कर लेते हो? जो शिकायत करनी थी वो एक तमाशा बन गई, गिला न रही। रक़ीबों को जमा करके उन्होंने उसकी फ़रियाद को तमाशा बना दिया।",
+   "ur": "تم میرے رقیبوں کو اکٹھا کیوں کر لیتے ہو؟ جو شکایت کرنی تھی وہ ایک تماشا بن گئی، گلہ نہ رہی۔ رقیبوں کو جمع کر کے انہوں نے اس کی فریاد کو تماشا بنا دیا۔",
+   "words": {
+    "en": [
+     [
+      "jama karna",
+      "to gather, to collect"
+     ],
+     [
+      "raqib",
+      "a rival in love"
+     ],
+     [
+      "gila",
+      "a complaint, a reproach"
+     ]
+    ],
+    "hi": [
+     [
+      "जम्अ' करना",
+      "इकट्ठा करना"
+     ],
+     [
+      "रक़ीब",
+      "इश्क़ का प्रतिद्वंद्वी"
+     ],
+     [
+      "गिला",
+      "शिकायत, उलाहना"
+     ]
+    ],
+    "ur": [
+     [
+      "جمع کرنا",
+      "اکٹھا کرنا"
+     ],
+     [
+      "رقیب",
+      "عشق کا حریف"
+     ],
+     [
+      "گلہ",
+      "شکایت، اولاہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Where am I to go to try my fortune, when you yourself never even tried your dagger on me? He longed to die by her hand; she won't grant him even that. So no other test of fate is left to attempt.",
+   "hi": "मैं क़िस्मत आज़माने और कहाँ जाऊँ, जब तू ने ख़ुद अपना ख़ंजर ही न आज़माया मुझ पर? वो उसके हाथों मरना चाहते थे; उसने वो भी न दिया। तो अब तक़दीर का कोई और इम्तिहान बाक़ी ही नहीं।",
+   "ur": "میں قسمت آزمانے اور کہاں جاؤں، جب تو نے خود اپنا خنجر ہی نہ آزمایا مجھ پر؟ وہ اس کے ہاتھوں مرنا چاہتے تھے؛ اس نے وہ بھی نہ دیا۔ تو اب تقدیر کا کوئی اور امتحان باقی ہی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "qismat azmana",
+      "to try one's luck"
+     ],
+     [
+      "khanjar-azma",
+      "one who tries out the dagger"
+     ]
+    ],
+    "hi": [
+     [
+      "क़िस्मत आज़माना",
+      "भाग्य परखना"
+     ],
+     [
+      "ख़ंजर-आज़मा",
+      "ख़ंजर चलाकर देखने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "قسمت آزمانا",
+      "نصیب پرکھنا"
+     ],
+     [
+      "خنجر آزما",
+      "خنجر چلا کر دیکھنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "How sweet your lips must be, that even the rival — after swallowing curses from them — did not come away without relish. Abuse itself turns delicious when it issues from the beloved's lips.",
+   "hi": "तेरे होंठ कितने शीरीं हैं कि रक़ीब भी — उनसे गालियाँ खाकर — बे-मज़ा न रहा। गाली भी महबूब के लबों से निकले तो लज़ीज़ हो जाती है।",
+   "ur": "تیرے ہونٹ کتنے شیریں ہیں کہ رقیب بھی — ان سے گالیاں کھا کر — بے مزہ نہ رہا۔ گالی بھی محبوب کے لبوں سے نکلے تو لذیذ ہو جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "shirin",
+      "sweet"
+     ],
+     [
+      "lab",
+      "lips"
+     ],
+     [
+      "be-maza",
+      "without relish, unpleasant"
+     ]
+    ],
+    "hi": [
+     [
+      "शीरीं",
+      "मीठा"
+     ],
+     [
+      "लब",
+      "होंठ"
+     ],
+     [
+      "बे-मज़ा",
+      "बे-स्वाद, फीका"
+     ]
+    ],
+    "ur": [
+     [
+      "شیریں",
+      "میٹھا"
+     ],
+     [
+      "لب",
+      "ہونٹ"
+     ],
+     [
+      "بے مزہ",
+      "بے لطف، پھیکا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The news is hot that she is coming — and on this very day there is not even a reed-mat in my house. On the one day the beloved might visit, his poverty leaves him nothing, not so much as a mat to offer.",
+   "hi": "उनके आने की ख़बर गर्म है — और ऐन आज ही घर में बोरिया तक नहीं। जिस दिन महबूब आ सकता है, उसी दिन ग़ुरबत ने कुछ न छोड़ा, बिछाने को एक चटाई तक नहीं।",
+   "ur": "ان کے آنے کی خبر گرم ہے — اور عین آج ہی گھر میں بوریا تک نہیں۔ جس دن محبوب آ سکتا ہے، اسی دن غربت نے کچھ نہ چھوڑا، بچھانے کو ایک چٹائی تک نہیں۔",
+   "words": {
+    "en": [
+     [
+      "khabar garm",
+      "hot/fresh news"
+     ],
+     [
+      "boriya",
+      "a reed-mat"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़बर गर्म",
+      "ताज़ा ख़बर"
+     ],
+     [
+      "बोरिया",
+      "चटाई, टाट"
+     ]
+    ],
+    "ur": [
+     [
+      "خبر گرم",
+      "تازہ خبر"
+     ],
+     [
+      "بوریا",
+      "چٹائی، ٹاٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Was that the false divinity of Nimrod that I served — for my devotion did me no good at all? His sincere worship earned nothing, as though he had bowed, uselessly, before a false god. Nimrod being the tyrant who claimed godhood.",
+   "hi": "क्या वो नमरूद की झूठी ख़ुदाई थी जिसे मैं पूजता रहा — कि मेरी बंदगी से मेरा कोई भला न हुआ? उसकी सच्ची इबादत बे-सूद गई, गोया किसी झूठे ख़ुदा के आगे बेकार सर झुकाया हो। नमरूद वो ज़ालिम जिसने ख़ुदाई का दावा किया।",
+   "ur": "کیا وہ نمرود کی جھوٹی خدائی تھی جسے میں پوجتا رہا — کہ میری بندگی سے میرا کوئی بھلا نہ ہوا؟ اس کی سچی عبادت بے سود گئی، گویا کسی جھوٹے خدا کے آگے بے کار سر جھکایا ہو۔ نمرود وہ ظالم جس نے خدائی کا دعوی کیا۔",
+   "words": {
+    "en": [
+     [
+      "namrud",
+      "Nimrod, the king who falsely claimed godhood"
+     ],
+     [
+      "khudai",
+      "godhood, divinity"
+     ],
+     [
+      "bandagi",
+      "worship, servitude"
+     ]
+    ],
+    "hi": [
+     [
+      "नमरूद",
+      "नमरूद, जिसने झूठा ख़ुदाई का दावा किया"
+     ],
+     [
+      "ख़ुदाई",
+      "ईश्वरत्व, प्रभुता"
+     ],
+     [
+      "बंदगी",
+      "इबादत, दासता"
+     ]
+    ],
+    "ur": [
+     [
+      "نمرود",
+      "نمرود، جس نے جھوٹا خدائی کا دعوی کیا"
+     ],
+     [
+      "خدائی",
+      "خدا ہونا، حکمرانی"
+     ],
+     [
+      "بندگی",
+      "عبادت، غلامی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I gave up my life — but even that life was only His gift to begin with; the truth is, the debt still went unpaid. Returning a God-given life does not even settle what is owed. A philosophical, much-quoted verse.",
+   "hi": "मैंने जान दे दी — पर वो जान भी तो उसी की दी हुई थी; हक़ तो यही है कि हक़ अब भी अदा न हुआ। ख़ुदा की दी हुई जान लौटाने से भी क़र्ज़ नहीं चुकता। एक फ़लसफ़ियाना, मशहूर शेर।",
+   "ur": "میں نے جان دے دی — پر وہ جان بھی تو اسی کی دی ہوئی تھی؛ حق تو یہی ہے کہ حق اب بھی ادا نہ ہوا۔ خدا کی دی ہوئی جان لوٹانے سے بھی قرض نہیں چکتا۔ ایک فلسفیانہ، مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "jaan dena",
+      "to give up one's life"
+     ],
+     [
+      "haq",
+      "a due, a debt owed; truth"
+     ],
+     [
+      "ada hona",
+      "to be discharged, paid off"
+     ]
+    ],
+    "hi": [
+     [
+      "जान देना",
+      "प्राण न्योछावर करना"
+     ],
+     [
+      "हक़",
+      "देय, क़र्ज़; सच"
+     ],
+     [
+      "अदा होना",
+      "चुकता होना"
+     ]
+    ],
+    "ur": [
+     [
+      "جان دینا",
+      "جان نچھاور کرنا"
+     ],
+     [
+      "حق",
+      "واجب، قرض؛ سچ"
+     ],
+     [
+      "ادا ہونا",
+      "چکتا ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the wound closed over, the blood still did not stop; if the work came to a halt, it was not truly carried through. A surface fix settles nothing while the underlying flow runs on.",
+   "hi": "ज़ख़्म अगर दब भी गया तो लहू न थमा; काम अगर रुक भी गया तो वो पूरा न हुआ, जायज़ न ठहरा। ऊपरी मरहम कुछ हल नहीं करता जब अंदरूनी बहाव जारी रहे।",
+   "ur": "زخم اگر دب بھی گیا تو لہو نہ تھما؛ کام اگر رک بھی گیا تو وہ پورا نہ ہوا، جائز نہ ٹھہرا۔ اوپری مرہم کچھ حل نہیں کرتا جب اندرونی بہاؤ جاری رہے۔",
+   "words": {
+    "en": [
+     [
+      "zakhm",
+      "a wound"
+     ],
+     [
+      "lahu",
+      "blood"
+     ],
+     [
+      "rava",
+      "permitted; carried through"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ख़्म",
+      "घाव"
+     ],
+     [
+      "लहू",
+      "ख़ून"
+     ],
+     [
+      "रवा",
+      "जायज़; पूरा हुआ"
+     ]
+    ],
+    "ur": [
+     [
+      "زخم",
+      "گھاؤ"
+     ],
+     [
+      "لہو",
+      "خون"
+     ],
+     [
+      "روا",
+      "جائز؛ پورا ہوا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Is this highway robbery, or is it heart-stealing? Having taken my heart, the heart-thief simply set off and left. A pun turns a lover's theft into the beloved's cool departure with the spoils.",
+   "hi": "ये रहज़नी है या दिल-सितानी? मेरा दिल लेकर वो दिल-चुराने वाला रवाना हो गया। एक मा'नी-ख़ेज़ी: आशिक़ की चोरी और महबूब का दिल लेकर यूँ चल देना एक साथ।",
+   "ur": "یہ رہزنی ہے یا دل ستانی؟ میرا دل لے کر وہ دل چرانے والا روانہ ہو گیا۔ ایک معنی خیزی: عاشق کی چوری اور محبوب کا دل لے کر یوں چل دینا ایک ساتھ۔",
+   "words": {
+    "en": [
+     [
+      "rahzani",
+      "highway robbery"
+     ],
+     [
+      "dil-sitani",
+      "heart-stealing"
+     ],
+     [
+      "dil-sitan",
+      "the heart-stealer; the beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "रहज़नी",
+      "राहज़नी, लूट"
+     ],
+     [
+      "दिल-सितानी",
+      "दिल चुराना"
+     ],
+     [
+      "दिल-सिताँ",
+      "दिल चुराने वाला; महबूब"
+     ]
+    ],
+    "ur": [
+     [
+      "رہزنی",
+      "لوٹ مار"
+     ],
+     [
+      "دل ستانی",
+      "دل چرانا"
+     ],
+     [
+      "دل ستاں",
+      "دل چرانے والا؛ محبوب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do recite at least something, for people are saying that today Ghalib was in no mood to sing a ghazal. A light, self-aware close: break the silence, lest they think your voice has failed.",
+   "hi": "कुछ तो पढ़िए, क्योंकि लोग कह रहे हैं कि आज ग़ालिब ग़ज़ल कहने के मूड में न था। एक हल्का, ख़ुद-आगाह मक़ता: ख़ामोशी तोड़ो, वरना लोग समझेंगे आवाज़ चुप हो गई।",
+   "ur": "کچھ تو پڑھیے، کیونکہ لوگ کہہ رہے ہیں کہ آج غالب غزل کہنے کے موڈ میں نہ تھا۔ ایک ہلکا، خود آگاہ مقطع: خاموشی توڑو، ورنہ لوگ سمجھیں گے آواز چپ ہو گئی۔",
+   "words": {
+    "en": [
+     [
+      "ghazal-sara",
+      "one who sings/recites ghazals"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ज़ल-सरा",
+      "ग़ज़ल कहने/गाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "غزل سرا",
+      "غزل کہنے/گانے والا"
+     ]
+    ]
+   }
+  }
+ ],
+ "219": [
+  {
+   "en": "Those days are gone when even talking was possible — so how could there be conversation now? Speaking never changed anything before; if I speak again, how would it help? The bond has decayed past the point where words can mend it.",
+   "hi": "वो बात ही जाती रही कि कभी बातचीत हो सकती थी — तो अब गुफ़्तुगू कैसे हो? पहले कहने से कुछ न बदला; फिर कहूँ भी तो क्या फ़ायदा? रिश्ता उस हद तक बिगड़ चुका है जहाँ लफ़्ज़ उसे जोड़ नहीं सकते।",
+   "ur": "وہ بات ہی جاتی رہی کہ کبھی بات چیت ہو سکتی تھی — تو اب گفتگو کیسے ہو؟ پہلے کہنے سے کچھ نہ بدلا؛ پھر کہوں بھی تو کیا فائدہ؟ رشتہ اس حد تک بگڑ چکا ہے جہاں لفظ اسے جوڑ نہیں سکتے۔",
+   "words": {
+    "en": [
+     [
+      "guftugu",
+      "conversation, talk"
+     ],
+     [
+      "kyunkar",
+      "how, in what way"
+     ]
+    ],
+    "hi": [
+     [
+      "गुफ़्तुगू",
+      "बातचीत"
+     ],
+     [
+      "क्यूँकर",
+      "कैसे, किस तरह"
+     ]
+    ],
+    "ur": [
+     [
+      "گفتگو",
+      "بات چیت"
+     ],
+     [
+      "کیونکر",
+      "کیسے، کس طرح"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In my mind, that single anxious thought goes by the name of 'union': if it never comes, where am I to go — and if it does come, how will I ever bear it? Union is at once the thing he cannot live without and the thing he cannot survive.",
+   "hi": "मेरे ज़ेहन में उस एक फ़िक्र का नाम ही ‘विसाल’ है: अगर वो न हो तो कहाँ जाऊँ — और अगर हो जाए तो उसे सहूँ कैसे? मिलन वो चीज़ है जिसके बिना भी जिया नहीं जाता और जिसे झेलना भी मुमकिन नहीं।",
+   "ur": "میرے ذہن میں اس ایک فکر کا نام ہی ‘وصال’ ہے: اگر وہ نہ ہو تو کہاں جاؤں — اور اگر ہو جائے تو اسے سہوں کیسے؟ ملن وہ چیز ہے جس کے بغیر بھی جیا نہیں جاتا اور جسے جھیلنا بھی ممکن نہیں۔",
+   "words": {
+    "en": [
+     [
+      "zehn",
+      "the mind"
+     ],
+     [
+      "visal",
+      "union, meeting with the beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ेहन",
+      "मन, दिमाग़"
+     ],
+     [
+      "विसाल",
+      "मिलन, महबूब से मुलाक़ात"
+     ]
+    ],
+    "ur": [
+     [
+      "ذہن",
+      "من، دماغ"
+     ],
+     [
+      "وصال",
+      "ملن، محبوب سے ملاقات"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is decorum on one side and this very struggle on the other — so what is to be done? There is modesty, and yet this hesitation — so how can anything ever happen? Restraint and shyness hold both lovers frozen in place.",
+   "hi": "एक ओर अदब है और दूसरी ओर यही खींचातानी — तो क्या किया जाए? हया है, और फिर यही पसोपेश — तो बात बने कैसे? शराफ़त और शर्म दोनों आशिक़ों को जहाँ के तहाँ रोक देती है।",
+   "ur": "ایک اور ادب ہے اور دوسری اور یہی کھینچا تانی — تو کیا کیا جائے؟ حیا ہے، اور پھر یہی پس و پیش — تو بات بنے کیسے؟ شرافت اور شرم دونوں عاشقوں کو جہاں کے تہاں روک دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "adab",
+      "respect, decorum"
+     ],
+     [
+      "kashmakash",
+      "struggle, inner tension"
+     ],
+     [
+      "haya",
+      "modesty, bashfulness"
+     ],
+     [
+      "gu-magu",
+      "hesitation, indecision"
+     ]
+    ],
+    "hi": [
+     [
+      "अदब",
+      "आदर, शालीनता"
+     ],
+     [
+      "कश्मकश",
+      "खींचातानी, उलझन"
+     ],
+     [
+      "हया",
+      "शर्म, लाज"
+     ],
+     [
+      "गू-मगू",
+      "पसोपेश, दुविधा"
+     ]
+    ],
+    "ur": [
+     [
+      "ادب",
+      "عزت، شائستگی"
+     ],
+     [
+      "کشمکش",
+      "کھینچا تانی، الجھن"
+     ],
+     [
+      "حیا",
+      "شرم، لاج"
+     ],
+     [
+      "گو مگو",
+      "پس و پیش، تذبذب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You tell me yourself — how are the worshippers of idols (lovers) to get by, if the idols (the beloveds) have exactly this kind of temper? If the beloved is this unyielding, how is love to survive at all?",
+   "hi": "तुम ही बताओ — सनम-परस्तों (आशिक़ों) का गुज़ारा कैसे हो, अगर बुतों (महबूबों) की आदत ऐसी ही हो? महबूब अगर इतना ही बे-रुख़ हो तो इश्क़ चले कैसे?",
+   "ur": "تم ہی بتاؤ — صنم پرستوں (عاشقوں) کا گزارا کیسے ہو، اگر بتوں (محبوبوں) کی عادت ایسی ہی ہو؟ محبوب اگر اتنا ہی بے رخ ہو تو عشق چلے کیسے؟",
+   "words": {
+    "en": [
+     [
+      "sanam-parast",
+      "idol-worshipper; a lover"
+     ],
+     [
+      "but",
+      "an idol; the beloved"
+     ],
+     [
+      "khu",
+      "habit, temper"
+     ]
+    ],
+    "hi": [
+     [
+      "सनम-परस्त",
+      "बुत-पूजक; आशिक़"
+     ],
+     [
+      "बुत",
+      "मूर्ति; महबूब"
+     ],
+     [
+      "ख़ू",
+      "आदत, मिज़ाज"
+     ]
+    ],
+    "ur": [
+     [
+      "صنم پرست",
+      "بت پرست؛ عاشق"
+     ],
+     [
+      "بت",
+      "مورتی؛ محبوب"
+     ],
+     [
+      "خو",
+      "عادت، مزاج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You bristle even at the sight of a mirror, jealous of your own reflection as if it were a rival — so if there were one or two others in the city as lovely as you, how on earth would you manage? A teasing jab at the beloved's boundless vanity.",
+   "hi": "तुम तो आईना देखकर ही उलझ पड़ते हो, अपने ही अक्स से रक़ीब की तरह जलते हुए — तो शहर में अगर एकाध और तुम-जैसे हसीन हों तो तुम करोगे क्या? महबूब के बे-इंतिहा ग़ुरूर पर एक शरारती चुटकी।",
+   "ur": "تم تو آئینہ دیکھ کر ہی الجھ پڑتے ہو، اپنے ہی عکس سے رقیب کی طرح جلتے ہوئے — تو شہر میں اگر ایک آدھ اور تم جیسے حسین ہوں تو تم کرو گے کیا؟ محبوب کے بے انتہا غرور پر ایک شرارتی چٹکی۔",
+   "words": {
+    "en": [
+     [
+      "ulajhna",
+      "to bristle, to get entangled"
+     ],
+     [
+      "aaina",
+      "a mirror"
+     ]
+    ],
+    "hi": [
+     [
+      "उलझना",
+      "चिढ़ना, झगड़ पड़ना"
+     ],
+     [
+      "आईना",
+      "दर्पण"
+     ]
+    ],
+    "ur": [
+     [
+      "الجھنا",
+      "چڑنا، جھگڑ پڑنا"
+     ],
+     [
+      "آئینہ",
+      "آئینہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Anyone whose lot is a black day like mine — how could that person not call the daytime 'night'? His days are so dark with grief that there is nothing left to tell them apart from night.",
+   "hi": "जिसकी क़िस्मत में मेरे जैसा काला दिन हो — वो शख़्स दिन को रात न कहे तो क्या कहे? उसके दिन ग़म से इतने स्याह हैं कि उन्हें रात से अलग करने को कुछ बचा ही नहीं।",
+   "ur": "جس کی قسمت میں میرے جیسا کالا دن ہو — وہ شخص دن کو رات نہ کہے تو کیا کہے؟ اس کے دن غم سے اتنے سیاہ ہیں کہ انہیں رات سے الگ کرنے کو کچھ بچا ہی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "roz-e-siyah",
+      "a black day; a wretched fate"
+     ]
+    ],
+    "hi": [
+     [
+      "रोज़-ए-सियाह",
+      "काला दिन; अभागी क़िस्मत"
+     ]
+    ],
+    "ur": [
+     [
+      "روزِ سیاہ",
+      "کالا دن؛ بدنصیبی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here I am, still hoping from her, and expecting her to value me — but when she will not so much as ask after me or my words, how is any of that to come about? His hope and his claim on her regard both founder on her total indifference.",
+   "hi": "एक मैं हूँ जो अब भी उनसे उम्मीद रखता हूँ, और चाहता हूँ कि वो मेरी क़द्र करें — पर जब वो मेरी बात तक न पूछें, तो ये सब हो कैसे? उसकी उम्मीद और उसका हक़ दोनों महबूब की सरासर बे-रुख़ी पर टूट जाते हैं।",
+   "ur": "ایک میں ہوں جو اب بھی ان سے امید رکھتا ہوں، اور چاہتا ہوں کہ وہ میری قدر کریں — پر جب وہ میری بات تک نہ پوچھیں، تو یہ سب ہو کیسے؟ اس کی امید اور اس کا حق دونوں محبوب کی سراسر بے رخی پر ٹوٹ جاتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "umid",
+      "hope"
+     ],
+     [
+      "qadr",
+      "worth, esteem"
+     ]
+    ],
+    "hi": [
+     [
+      "उमीद",
+      "आशा"
+     ],
+     [
+      "क़द्र",
+      "मूल्य, इज़्ज़त"
+     ]
+    ],
+    "ur": [
+     [
+      "امید",
+      "آس"
+     ],
+     [
+      "قدر",
+      "قیمت، عزت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My guess that a letter would console me was not mistaken — but if the eye that hungers for a real sight of her will not accept it, how can mere words satisfy it? A letter cannot stand in for seeing the beloved face to face.",
+   "hi": "ख़त से तसल्ली हो जाएगी — मेरा ये गुमान ग़लत न था; पर जो आँख दीदार की प्यासी हो, वो न माने तो महज़ लफ़्ज़ उसे कैसे भर दें? ख़त आमने-सामने के दीदार की जगह नहीं ले सकता।",
+   "ur": "خط سے تسلی ہو جائے گی — میرا یہ گمان غلط نہ تھا؛ پر جو آنکھ دیدار کی پیاسی ہو، وہ نہ مانے تو محض لفظ اسے کیسے بھر دیں؟ خط آمنے سامنے کے دیدار کی جگہ نہیں لے سکتا۔",
+   "words": {
+    "en": [
+     [
+      "guman",
+      "a guess, a supposition"
+     ],
+     [
+      "tasalli",
+      "consolation"
+     ],
+     [
+      "dida-e-didar",
+      "the eye that longs to behold"
+     ]
+    ],
+    "hi": [
+     [
+      "गुमाँ",
+      "अनुमान, ख़याल"
+     ],
+     [
+      "तसल्ली",
+      "दिलासा"
+     ],
+     [
+      "दीदा-ए-दीदार",
+      "दीदार की प्यासी आँख"
+     ]
+    ],
+    "ur": [
+     [
+      "گماں",
+      "اندازہ، خیال"
+     ],
+     [
+      "تسلی",
+      "دلاسہ"
+     ],
+     [
+      "دیدۂ دیدار",
+      "دیدار کی پیاسی آنکھ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Tell me — seeing that eyelash of hers, how could I ever have peace, when that lancet-like sting is sunk deep into the vein of my very life? Her glance is a needle lodged in his life-vein; rest is impossible.",
+   "hi": "बताओ तो — उस पलक को देखकर मुझे क़रार कैसे हो, जब वो नश्तर-सा डंक मेरी रग-ए-जाँ में उतर चुका हो? उसकी निगाह जान की रग में धँसी सूई है; सुकून नामुमकिन है।",
+   "ur": "بتاؤ تو — اس پلک کو دیکھ کر مجھے قرار کیسے ہو، جب وہ نشتر سا ڈنک میری رگِ جاں میں اتر چکا ہو؟ اس کی نگاہ جان کی رگ میں دھنسی سوئی ہے؛ سکون ناممکن ہے۔",
+   "words": {
+    "en": [
+     [
+      "miza",
+      "an eyelash"
+     ],
+     [
+      "qarar",
+      "rest, peace"
+     ],
+     [
+      "nish",
+      "a sting, a lancet"
+     ],
+     [
+      "rag-e-jaan",
+      "the vein of life"
+     ]
+    ],
+    "hi": [
+     [
+      "मिज़ा",
+      "पलक, बरौनी"
+     ],
+     [
+      "क़रार",
+      "चैन, सुकून"
+     ],
+     [
+      "नीश",
+      "डंक, नश्तर"
+     ],
+     [
+      "रग-ए-जाँ",
+      "जान की रग"
+     ]
+    ],
+    "ur": [
+     [
+      "مژہ",
+      "پلک، برونی"
+     ],
+     [
+      "قرار",
+      "چین، سکون"
+     ],
+     [
+      "نیش",
+      "ڈنک، نشتر"
+     ],
+     [
+      "رگِ جاں",
+      "جان کی رگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am not mad, Ghalib — but, as you yourself say, sir, how could there ever be any solace in separation from the beloved? Even a sane man finds no calm in her absence; madness is not required for that.",
+   "hi": "मुझे जुनून नहीं है, ग़ालिब — पर हुज़ूर, आप ही के क़ौल के मुताबिक़, यार की जुदाई में तस्कीन हो भी तो कैसे? बे-जुनून आदमी को भी महबूब की ग़ैर-मौजूदगी में चैन नहीं मिलता।",
+   "ur": "مجھے جنون نہیں ہے، غالب — پر حضور، آپ ہی کے قول کے مطابق، یار کی جدائی میں تسکین ہو بھی تو کیسے؟ بے جنون آدمی کو بھی محبوب کی غیر موجودگی میں چین نہیں ملتا۔",
+   "words": {
+    "en": [
+     [
+      "junun",
+      "madness, frenzy"
+     ],
+     [
+      "ba-qaul-e-huzur",
+      "as you yourself say, sir"
+     ],
+     [
+      "firaq-e-yar",
+      "separation from the beloved"
+     ],
+     [
+      "taskin",
+      "solace, calm"
+     ]
+    ],
+    "hi": [
+     [
+      "जुनूँ",
+      "पागलपन, दीवानगी"
+     ],
+     [
+      "ब-क़ौल-ए-हुज़ूर",
+      "आप ही के कहे मुताबिक़"
+     ],
+     [
+      "फ़िराक़-ए-यार",
+      "महबूब की जुदाई"
+     ],
+     [
+      "तस्कीन",
+      "सुकून, चैन"
+     ]
+    ],
+    "ur": [
+     [
+      "جنوں",
+      "پاگل پن، دیوانگی"
+     ],
+     [
+      "بقولِ حضور",
+      "آپ ہی کے کہے مطابق"
+     ],
+     [
+      "فراقِ یار",
+      "محبوب کی جدائی"
+     ],
+     [
+      "تسکین",
+      "سکون، چین"
      ]
     ]
    }
