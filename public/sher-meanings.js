@@ -4153,6 +4153,546 @@ export const MEANINGS = {
    }
   }
  ],
+ "147": [
+  {
+   "en": "The raindrop's one joy is to be annihilated in the sea; and pain, once it passes beyond all bounds, becomes its own cure. The drop finds its fulfilment by merging into the ocean — self-loss as union — just as grief, pushed past every limit, turns into the remedy for itself. A famous opening.",
+   "hi": "क़तरे की ख़ुशी इसी में है कि दरिया में फ़ना हो जाए; और दर्द जब हद से गुज़र जाए तो वही दवा बन जाता है। बूँद समंदर में मिलकर मुकम्मल होती है — फ़ना ही विसाल — और ग़म हर हद पार करके ख़ुद अपना इलाज बन जाता है। एक मशहूर मतला।",
+   "ur": "قطرے کی خوشی اسی میں ہے کہ دریا میں فنا ہو جائے؛ اور درد جب حد سے گزر جائے تو وہی دوا بن جاتا ہے۔ بوند سمندر میں مل کر مکمل ہوتی ہے — فنا ہی وصال — اور غم ہر حد پار کر کے خود اپنا علاج بن جاتا ہے۔ ایک مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "ishrat-e-qatra",
+      "the joy of the raindrop"
+     ],
+     [
+      "fana",
+      "annihilation, passing away"
+     ],
+     [
+      "hadd se guzarna",
+      "to go beyond all limits"
+     ]
+    ],
+    "hi": [
+     [
+      "इशरत-ए-क़तरा",
+      "बूँद की ख़ुशी"
+     ],
+     [
+      "फ़ना",
+      "मिट जाना, नेस्त हो जाना"
+     ],
+     [
+      "हद से गुज़रना",
+      "सीमा पार कर जाना"
+     ]
+    ],
+    "ur": [
+     [
+      "عشرتِ قطرہ",
+      "بوند کی خوشی"
+     ],
+     [
+      "فنا",
+      "مٹ جانا، نیست ہو جانا"
+     ],
+     [
+      "حد سے گزرنا",
+      "حد پار کر جانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "With you, in my fate — like the workings of a lettered padlock — it was written: to come apart at the very instant the word is completed. As a letter-lock springs open exactly when the right combination aligns, my destiny with you was to part at the very moment union seemed made.",
+   "hi": "तुझ से मेरी क़िस्मत में, क़ुफ़्ल-ए-अबजद (हर्फ़ी ताले) की तरह, यही लिखा था: बात बनते ही जुदा हो जाना। जैसे हर्फ़ी ताला सही तरतीब मिलते ही खुल (अलग हो) जाता है, वैसे ही मिलन की घड़ी आते ही बिछड़ना मेरी तक़दीर थी।",
+   "ur": "تجھ سے میری قسمت میں، قفلِ ابجد (حرفی تالے) کی طرح، یہی لکھا تھا: بات بنتے ہی جدا ہو جانا۔ جیسے حرفی تالا صحیح ترتیب ملتے ہی کھل (الگ ہو) جاتا ہے، ویسے ہی ملن کی گھڑی آتے ہی بچھڑنا میری تقدیر تھی۔",
+   "words": {
+    "en": [
+     [
+      "qufl-e-abjad",
+      "a lettered combination padlock"
+     ],
+     [
+      "bat ke bante hi",
+      "the very moment the matter is settled/union forms"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ुफ़्ल-ए-अबजद",
+      "हर्फ़ी तरतीब वाला ताला"
+     ],
+     [
+      "बात के बनते ही",
+      "मिलन/बात बनते ही"
+     ]
+    ],
+    "ur": [
+     [
+      "قفلِ ابجد",
+      "حرفی ترتیب والا تالا"
+     ],
+     [
+      "بات کے بنتے ہی",
+      "ملن/بات بنتے ہی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My heart was wholly spent in the struggle to remedy its own affliction — the untying of this knot wore clean away in the very rubbing. The heart exhausted itself trying to undo its trouble, until the knot's solution was itself erased by the friction of trying.",
+   "hi": "दिल चारा-ए-ज़हमत की कश्मकश में पूरा ख़र्च हो गया — इस उक़दे (गिरह) का खुलना घिसने ही में मिट गया। दिल अपनी तकलीफ़ दूर करने की जद्दोजहद में फ़ना हो गया; गिरह सुलझाने की रगड़ में हल ही घिस गया।",
+   "ur": "دل چارۂ زحمت کی کشمکش میں پورا خرچ ہو گیا — اس عقدے (گرہ) کا کھلنا گھسنے ہی میں مٹ گیا۔ دل اپنی تکلیف دور کرنے کی جدوجہد میں فنا ہو گیا؛ گرہ سلجھانے کی رگڑ میں حل ہی گھس گیا۔",
+   "words": {
+    "en": [
+     [
+      "kashmakash",
+      "struggle, tussle"
+     ],
+     [
+      "chara-e-zahmat",
+      "the remedy of affliction"
+     ],
+     [
+      "uqda",
+      "a knot, a difficulty"
+     ],
+     [
+      "va hona",
+      "to open, to be undone"
+     ]
+    ],
+    "hi": [
+     [
+      "कश्मकश",
+      "जद्दोजहद, खींचातानी"
+     ],
+     [
+      "चारा-ए-ज़हमत",
+      "तकलीफ़ का इलाज"
+     ],
+     [
+      "उक़दा",
+      "गिरह, उलझन"
+     ],
+     [
+      "वा होना",
+      "खुलना, सुलझना"
+     ]
+    ],
+    "ur": [
+     [
+      "کشمکش",
+      "جدوجہد، کھینچا تانی"
+     ],
+     [
+      "چارۂ زحمت",
+      "تکلیف کا علاج"
+     ],
+     [
+      "عقدہ",
+      "گرہ، الجھن"
+     ],
+     [
+      "وا ہونا",
+      "کھلنا، سلجھنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Now I am deprived even of her cruelty — God, oh God — to have become so complete an enemy of the people of faithfulness! Even her tyranny has been taken from him; to be shown such extreme hostility, precisely for being faithful, astonishes him.",
+   "hi": "अब तो जफ़ा (सितम) से भी महरूम हूँ — अल्लाह अल्लाह — कि अहल-ए-वफ़ा का इतना बड़ा दुश्मन हो जाना! उसका ज़ुल्म तक छिन गया; वफ़ादारों से इस क़दर अदावत — हैरत की बात है।",
+   "ur": "اب تو جفا (ستم) سے بھی محروم ہوں — اللہ اللہ — کہ اہلِ وفا کا اتنا بڑا دشمن ہو جانا! اس کا ظلم تک چھن گیا؛ وفاداروں سے اس قدر عداوت — حیرت کی بات ہے۔",
+   "words": {
+    "en": [
+     [
+      "jafa",
+      "cruelty, tyranny"
+     ],
+     [
+      "mahrum",
+      "deprived"
+     ],
+     [
+      "arbab-e-vafa",
+      "the people of faithfulness"
+     ]
+    ],
+    "hi": [
+     [
+      "जफ़ा",
+      "सितम, बेवफ़ाई"
+     ],
+     [
+      "महरूम",
+      "वंचित"
+     ],
+     [
+      "अरबाब-ए-वफ़ा",
+      "वफ़ादार लोग"
+     ]
+    ],
+    "ur": [
+     [
+      "جفا",
+      "ستم، بے وفائی"
+     ],
+     [
+      "محروم",
+      "محروم"
+     ],
+     [
+      "اربابِ وفا",
+      "وفادار لوگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Through sheer weakness my weeping turned into cold sighs — and so I came to believe that water can truly become air. His tears, from feebleness, evaporated into cold breaths: living proof that water turns to vapour.",
+   "hi": "ज़ोफ़ (कमज़ोरी) से मेरा रोना ठंडी आहों में बदल गया — तब यक़ीन आया कि पानी हवा बन सकता है। कमज़ोरी से आँसू सर्द साँसों में तब्दील हो गए; यही सबूत कि पानी भाप बन जाता है।",
+   "ur": "ضعف (کمزوری) سے میرا رونا ٹھنڈی آہوں میں بدل گیا — تب یقین آیا کہ پانی ہوا بن سکتا ہے۔ کمزوری سے آنسو سرد سانسوں میں تبدیل ہو گئے؛ یہی ثبوت کہ پانی بھاپ بن جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "zof",
+      "weakness"
+     ],
+     [
+      "girya",
+      "weeping"
+     ],
+     [
+      "mubaddal",
+      "changed, transformed"
+     ],
+     [
+      "dam-e-sard",
+      "a cold sigh"
+     ],
+     [
+      "bavar",
+      "belief, conviction"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ोफ़",
+      "कमज़ोरी"
+     ],
+     [
+      "गिर्या",
+      "रोना"
+     ],
+     [
+      "मुबद्दल",
+      "बदला हुआ"
+     ],
+     [
+      "दम-ए-सर्द",
+      "ठंडी आह"
+     ],
+     [
+      "बावर",
+      "यक़ीन"
+     ]
+    ],
+    "ur": [
+     [
+      "ضعف",
+      "کمزوری"
+     ],
+     [
+      "گریہ",
+      "رونا"
+     ],
+     [
+      "مبدل",
+      "بدلا ہوا"
+     ],
+     [
+      "دمِ سرد",
+      "ٹھنڈی آہ"
+     ],
+     [
+      "باور",
+      "یقین"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The fading from my heart of the thought of your henna-stained finger has become like the nail being torn away from the flesh. Even the loss of the memory of her henna-ed finger is as agonising as a fingernail ripped from the flesh.",
+   "hi": "तेरी हिनाई उँगली का ख़याल दिल से मिट जाना — गोश्त से नाख़ुन के जुदा होने जैसा हो गया। उसकी मेहँदी-रची उँगली की याद का मिटना भी वैसा ही दर्दनाक, जैसे माँस से नाख़ुन उखड़ना।",
+   "ur": "تیری حنائی انگلی کا خیال دل سے مٹ جانا — گوشت سے ناخن کے جدا ہونے جیسا ہو گیا۔ اس کی مہندی رچی انگلی کی یاد کا مٹنا بھی ویسا ہی درد ناک، جیسے ماس سے ناخن اکھڑنا۔",
+   "words": {
+    "en": [
+     [
+      "angusht-e-hinai",
+      "the henna-stained finger"
+     ],
+     [
+      "gosht",
+      "flesh"
+     ],
+     [
+      "nakhun",
+      "a fingernail"
+     ]
+    ],
+    "hi": [
+     [
+      "अंगुश्त-ए-हिनाई",
+      "मेहँदी लगी उँगली"
+     ],
+     [
+      "गोश्त",
+      "माँस"
+     ],
+     [
+      "नाख़ुन",
+      "नाख़ून"
+     ]
+    ],
+    "ur": [
+     [
+      "انگشتِ حنائی",
+      "مہندی لگی انگلی"
+     ],
+     [
+      "گوشت",
+      "ماس"
+     ],
+     [
+      "ناخن",
+      "ناخن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "For me, to weep and weep in the grief of separation until I am annihilated is like the spring cloud clearing once it has rained. His dissolving away in tears of separation is, to him, as natural and cleansing as the rain-cloud that lightens and opens after it pours.",
+   "hi": "मेरे लिए हिज्र के ग़म में रो-रोकर फ़ना हो जाना — बहार के बादल का बरस कर खुल (छँट) जाना है। जुदाई के आँसुओं में घुल जाना उन्हें वैसा ही लगता है जैसे बरसने के बाद बहारी बादल का हल्का होकर छँट जाना।",
+   "ur": "میرے لیے ہجر کے غم میں رو رو کر فنا ہو جانا — بہار کے بادل کا برس کر کھل (چھٹ) جانا ہے۔ جدائی کے آنسوؤں میں گھل جانا انہیں ویسا ہی لگتا ہے جیسے برسنے کے بعد بہاری بادل کا ہلکا ہو کر چھٹ جانا۔",
+   "words": {
+    "en": [
+     [
+      "abr-e-bahari",
+      "the cloud of spring"
+     ],
+     [
+      "khulna",
+      "to clear, to open up"
+     ],
+     [
+      "gham-e-furqat",
+      "the grief of separation"
+     ]
+    ],
+    "hi": [
+     [
+      "अब्र-ए-बहारी",
+      "बहार का बादल"
+     ],
+     [
+      "खुलना",
+      "छँटना, खिल जाना"
+     ],
+     [
+      "ग़म-ए-फ़ुर्क़त",
+      "जुदाई का ग़म"
+     ]
+    ],
+    "ur": [
+     [
+      "ابرِ بہاری",
+      "بہار کا بادل"
+     ],
+     [
+      "کھلنا",
+      "چھٹنا، کھل جانا"
+     ],
+     [
+      "غمِ فرقت",
+      "جدائی کا غم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the rose's fragrance had no craving for your lane, why would it turn into the dust on the path of the roaming morning breeze? That the scent flings itself as dust after the wandering breeze proves it secretly longs to be carried to your street.",
+   "hi": "अगर गुल की ख़ुशबू को तेरे कूचे की हवस न होती, तो वो सबा (सहर की हवा) के जौलान (फिरने) की राह की गर्द क्यों बनती? ख़ुशबू का हवा के पीछे धूल बनकर उड़ना यही बताता है कि उसे तेरी गली तक पहुँचने की चाह है।",
+   "ur": "اگر گل کی خوشبو کو تیرے کوچے کی ہوس نہ ہوتی، تو وہ صبا (سحر کی ہوا) کے جولان (پھرنے) کی راہ کی گرد کیوں بنتی؟ خوشبو کا ہوا کے پیچھے دھول بن کر اڑنا یہی بتاتا ہے کہ اسے تیری گلی تک پہنچنے کی چاہ ہے۔",
+   "words": {
+    "en": [
+     [
+      "nikhat-e-gul",
+      "the rose's fragrance"
+     ],
+     [
+      "havas",
+      "craving, longing"
+     ],
+     [
+      "gard-e-rah",
+      "the dust of the road"
+     ],
+     [
+      "jaulan-e-saba",
+      "the roaming of the morning breeze"
+     ]
+    ],
+    "hi": [
+     [
+      "निकहत-ए-गुल",
+      "फूल की ख़ुशबू"
+     ],
+     [
+      "हवस",
+      "चाह, लालसा"
+     ],
+     [
+      "गर्द-ए-रह",
+      "रास्ते की धूल"
+     ],
+     [
+      "जौलान-ए-सबा",
+      "सबा का फिरना"
+     ]
+    ],
+    "ur": [
+     [
+      "نکہتِ گل",
+      "پھول کی خوشبو"
+     ],
+     [
+      "ہوس",
+      "چاہ، للک"
+     ],
+     [
+      "گردِ راہ",
+      "راستے کی دھول"
+     ],
+     [
+      "جولانِ صبا",
+      "صبا کا پھرنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The splendour of the rose bestows the relish of spectacle, Ghalib; the eye should keep itself open to every colour and condition. Beauty is forever granting the joy of seeing, so the eye's duty is to stay receptive in every hue and guise.",
+   "hi": "गुल का जल्वा तमाशे का ज़ौक़ बख़्शता है, ग़ालिब; चश्म (आँख) को हर रंग में वा (खुला) रहना चाहिए। हुस्न लगातार देखने का लुत्फ़ देता है, सो आँख का काम है हर रंग-ओ-हाल में खुली, क़बूल करने वाली रहना।",
+   "ur": "گل کا جلوہ تماشے کا ذوق بخشتا ہے، غالب؛ چشم (آنکھ) کو ہر رنگ میں وا (کھلا) رہنا چاہیے۔ حسن مسلسل دیکھنے کا لطف دیتا ہے، سو آنکھ کا کام ہے ہر رنگ و حال میں کھلی، قبول کرنے والی رہنا۔",
+   "words": {
+    "en": [
+     [
+      "jalva-e-gul",
+      "the splendour of the rose"
+     ],
+     [
+      "zauq-e-tamasha",
+      "the relish of spectacle"
+     ],
+     [
+      "chashm",
+      "the eye"
+     ],
+     [
+      "va hona",
+      "to be open"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा-ए-गुल",
+      "फूल की तजल्ली"
+     ],
+     [
+      "ज़ौक़-ए-तमाशा",
+      "देखने का चाव"
+     ],
+     [
+      "चश्म",
+      "आँख"
+     ],
+     [
+      "वा होना",
+      "खुला रहना"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوۂ گل",
+      "پھول کی تجلی"
+     ],
+     [
+      "ذوقِ تماشا",
+      "دیکھنے کا چاؤ"
+     ],
+     [
+      "چشم",
+      "آنکھ"
+     ],
+     [
+      "وا ہونا",
+      "کھلا رہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "So that the miracle of the polisher's breath may be revealed to you, look how, in the rains, the steel mirror turns green. Watch the old steel mirror tarnish green in the monsoon damp, and you will grasp the wondrous power the atmosphere has to transform a thing.",
+   "hi": "ताकि तुझ पर हवा-ए-सैक़ल (सैक़ली की हवा/असर) का एजाज़ खुले, देख कि बरसात में सब्ज़ आईने का क्या हाल होता है। पुराने फ़ौलादी आईने को बरसात की नमी में हरा पड़ते देख — तभी समझेगा कि हवा में चीज़ों को बदल देने का कैसा करिश्मा है।",
+   "ur": "تاکہ تجھ پر ہوائے صیقل (صیقلی کی ہوا/اثر) کا اعجاز کھلے، دیکھ کہ برسات میں سبز آئینے کا کیا حال ہوتا ہے۔ پرانے فولادی آئینے کو برسات کی نمی میں ہرا پڑتے دیکھ — تبھی سمجھے گا کہ ہوا میں چیزوں کو بدل دینے کا کیسا کرشمہ ہے۔",
+   "words": {
+    "en": [
+     [
+      "ejaz",
+      "a miracle, a marvel"
+     ],
+     [
+      "hava-e-saiqal",
+      "the air/effect of polishing"
+     ],
+     [
+      "sabz aaina",
+      "the green (tarnished) mirror"
+     ]
+    ],
+    "hi": [
+     [
+      "एजाज़",
+      "चमत्कार, करिश्मा"
+     ],
+     [
+      "हवा-ए-सैक़ल",
+      "सैक़ल (पॉलिश) की हवा/असर"
+     ],
+     [
+      "सब्ज़ आईना",
+      "हरा पड़ा (ज़ंग-आलूद) आईना"
+     ]
+    ],
+    "ur": [
+     [
+      "اعجاز",
+      "معجزہ، کرشمہ"
+     ],
+     [
+      "ہوائے صیقل",
+      "صیقل (پالش) کی ہوا/اثر"
+     ],
+     [
+      "سبز آئینہ",
+      "ہرا پڑا (زنگ آلود) آئینہ"
+     ]
+    ]
+   }
+  }
+ ],
  "153": [
   {
    "en": "Out of sheer madness there isn't even an infidel's thread left on my shoulder — meaning, in the collar of my shirt there isn't a single thread at all. His frenzy has torn his garment to shreds; not a thread remains, let alone the sacred cord.",
