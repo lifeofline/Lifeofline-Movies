@@ -4758,6 +4758,1535 @@ export const MEANINGS = {
    }
   }
  ],
+ "11": [
+  {
+   "en": "The eye of the beautiful makes melody even in silence; the kohl lining it, you might say, is the smoke of the flame of its voice. Her eye 'speaks' without a word, and the surma is the dark smoke rising off that silent flame-voice. The opening verse.",
+   "hi": "चश्म-ए-ख़ूबाँ (हसीनों की आँख) ख़ामोशी में भी नवा-पर्दाज़ (नग़्मा छेड़ने वाली) है; सुर्मा गोया दूद-ए-शो'ला-ए-आवाज़ (आवाज़ के शोले का धुआँ) है। उसकी आँख बिन बोले भी बोलती है, और सुर्मा उस ख़ामोश लौ-आवाज़ का उठता धुआँ। मतला।",
+   "ur": "چشمِ خوباں (حسینوں کی آنکھ) خاموشی میں بھی نوا پرداز (نغمہ چھیڑنے والی) ہے؛ سرمہ گویا دودِ شعلۂ آواز (آواز کے شعلے کا دھواں) ہے۔ اس کی آنکھ بن بولے بھی بولتی ہے، اور سرمہ اس خاموش لو آواز کا اٹھتا دھواں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "chashm-e-khuban",
+      "the eye of the beautiful"
+     ],
+     [
+      "nava-pardaz",
+      "melody-making"
+     ],
+     [
+      "surma",
+      "kohl"
+     ],
+     [
+      "dud-e-shola-e-avaz",
+      "the smoke of the flame of voice"
+     ]
+    ],
+    "hi": [
+     [
+      "चश्म-ए-ख़ूबाँ",
+      "हसीनों की आँख"
+     ],
+     [
+      "नवा-पर्दाज़",
+      "नग़्मा छेड़ने वाली"
+     ],
+     [
+      "सुर्मा",
+      "काजल"
+     ],
+     [
+      "दूद-ए-शो'ला-ए-आवाज़",
+      "आवाज़ के शोले का धुआँ"
+     ]
+    ],
+    "ur": [
+     [
+      "چشمِ خوباں",
+      "حسینوں کی آنکھ"
+     ],
+     [
+      "نوا پرداز",
+      "نغمہ چھیڑنے والی"
+     ],
+     [
+      "سرمہ",
+      "کاجل"
+     ],
+     [
+      "دودِ شعلۂ آواز",
+      "آواز کے شعلے کا دھواں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The lovers' bodies are the instrument of an ill-tuned fate; their lament is, as it were, the sound of the revolving planets. Lovers are strung to an unlucky destiny like an instrument, and their wailing is the very music of the wheeling spheres.",
+   "hi": "पैकर-ए-उश्शाक़ (आशिक़ों का जिस्म) साज़-ए-ताला-ए-ना-साज़ (बे-सुरी क़िस्मत का साज़) है; नाला गोया गर्दिश-ए-सय्यारा (सितारों की गर्दिश) की आवाज़ है। आशिक़ों के बदन मनहूस तक़दीर पर कसे साज़, और उनका रोना गोया चक्कर खाते सय्यारों की धुन।",
+   "ur": "پیکرِ عشاق (عاشقوں کا جسم) سازِ طالعِ ناساز (بے سری قسمت کا ساز) ہے؛ نالہ گویا گردشِ سیارہ (ستاروں کی گردش) کی آواز ہے۔ عاشقوں کے بدن منحوس تقدیر پر کسے ساز، اور ان کا رونا گویا چکر کھاتے سیاروں کی دھن۔",
+   "words": {
+    "en": [
+     [
+      "paikar-e-ushshaq",
+      "the bodies of lovers"
+     ],
+     [
+      "saz-e-tala-e-na-saz",
+      "the instrument of ill-tuned fortune"
+     ],
+     [
+      "nala",
+      "lament"
+     ],
+     [
+      "gardish-e-sayyara",
+      "the revolving of the planets"
+     ]
+    ],
+    "hi": [
+     [
+      "पैकर-ए-उश्शाक़",
+      "आशिक़ों का जिस्म"
+     ],
+     [
+      "साज़-ए-ताला-ए-ना-साज़",
+      "बे-सुरी क़िस्मत का साज़"
+     ],
+     [
+      "नाला",
+      "फ़रियाद"
+     ],
+     [
+      "गर्दिश-ए-सय्यारा",
+      "सितारों की गर्दिश"
+     ]
+    ],
+    "ur": [
+     [
+      "پیکرِ عشاق",
+      "عاشقوں کا جسم"
+     ],
+     [
+      "سازِ طالعِ ناساز",
+      "بے سری قسمت کا ساز"
+     ],
+     [
+      "نالہ",
+      "فریاد"
+     ],
+     [
+      "گردشِ سیارہ",
+      "ستاروں کی گردش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Behold the sheer wealth of Majnun's blood-raining eye: a whole wilderness ablaze with roses is only the doormat spread beneath its feet. His weeping eye is so rich that an entire desert blooming red is a mere mat thrown at its feet.",
+   "hi": "मजनूँ की दीदा-ए-ख़ूँ-बार (ख़ून बरसाती आँख) की दस्त-गाह (दौलत/सामान) देखो: एक पूरा बयाबान जल्वा-ए-गुल (गुलों का जल्वा) से भरा महज़ फ़र्श-ए-पा-अंदाज़ (पाँव-तले का टाट) है। उसकी रोती आँख इतनी ग़नी कि सुर्ख़ फूलों से दहकता सारा सहरा उसके क़दमों की चटाई भर है।",
+   "ur": "مجنوں کی دیدۂ خوں بار (خون برساتی آنکھ) کی دست گاہ (دولت/سامان) دیکھو: ایک پورا بیابان جلوۂ گل (گلوں کا جلوہ) سے بھرا محض فرشِ پا انداز (پاؤں تلے کا ٹاٹ) ہے۔ اس کی روتی آنکھ اتنی غنی کہ سرخ پھولوں سے دہکتا سارا صحرا اس کے قدموں کی چٹائی بھر ہے۔",
+   "words": {
+    "en": [
+     [
+      "dast-gah",
+      "apparatus, wealth, resources"
+     ],
+     [
+      "dida-e-khun-bar",
+      "the blood-raining eye"
+     ],
+     [
+      "jalwa-e-gul",
+      "the splendour of roses"
+     ],
+     [
+      "farsh-e-pa-andaz",
+      "the doormat underfoot"
+     ]
+    ],
+    "hi": [
+     [
+      "दस्त-गाह",
+      "दौलत, साज़-ओ-सामान"
+     ],
+     [
+      "दीदा-ए-ख़ूँ-बार",
+      "ख़ून बरसाती आँख"
+     ],
+     [
+      "जल्वा-ए-गुल",
+      "गुलों का जल्वा"
+     ],
+     [
+      "फ़र्श-ए-पा-अंदाज़",
+      "पाँव-तले का टाट"
+     ]
+    ],
+    "ur": [
+     [
+      "دست گاہ",
+      "دولت، ساز و سامان"
+     ],
+     [
+      "دیدۂ خوں بار",
+      "خون برساتی آنکھ"
+     ],
+     [
+      "جلوۂ گل",
+      "گلوں کا جلوہ"
+     ],
+     [
+      "فرشِ پا انداز",
+      "پاؤں تلے کا ٹاٹ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The eye of the beautiful is the wine-seller of coquetry's field of intoxication; the kohl is, as it were, a wave of the smoke of the flame of its voice. Her eye deals out the wine of coquettish rapture, and the surma ripples like smoke off its silent flame-voice.",
+   "hi": "चश्म-ए-ख़ूबाँ नश्शा-ज़ार-ए-नाज़ (नाज़ के नशे-मैदान) की मय-फ़रोश (मय बेचने वाली) है; सुर्मा गोया मौज-ए-दूद-ए-शोला-ए-आवाज़ (आवाज़ के शोले के धुएँ की लहर) है। उसकी आँख नाज़ की मस्ती की मय बाँटती है, और सुर्मा उस ख़ामोश लौ-आवाज़ के धुएँ की लहर-सा।",
+   "ur": "چشمِ خوباں نشہ زارِ ناز (ناز کے نشے میدان) کی مے فروش (مے بیچنے والی) ہے؛ سرمہ گویا موجِ دودِ شعلۂ آواز (آواز کے شعلے کے دھوئیں کی لہر) ہے۔ اس کی آنکھ ناز کی مستی کی مے بانٹتی ہے، اور سرمہ اس خاموش لو آواز کے دھوئیں کی لہر سا۔",
+   "words": {
+    "en": [
+     [
+      "mai-farosh",
+      "a wine-seller"
+     ],
+     [
+      "nashsha-zar-e-naz",
+      "the field of coquetry's intoxication"
+     ],
+     [
+      "mauj",
+      "a wave"
+     ]
+    ],
+    "hi": [
+     [
+      "मय-फ़रोश",
+      "मय बेचने वाली"
+     ],
+     [
+      "नश्शा-ज़ार-ए-नाज़",
+      "नाज़ के नशे का मैदान"
+     ],
+     [
+      "मौज",
+      "लहर"
+     ]
+    ],
+    "ur": [
+     [
+      "مے فروش",
+      "مے بیچنے والی"
+     ],
+     [
+      "نشہ زارِ ناز",
+      "ناز کے نشے کا میدان"
+     ],
+     [
+      "موج",
+      "لہر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The scratch of the pen is an outpouring to welcome coquetry; the letter itself is the wings and feathers on which the message takes flight. The pen's sound pours out in greeting of the beloved's grace, and the written page becomes the very wings that carry the message aloft.",
+   "hi": "सरीर-ए-ख़ामा (क़लम की आवाज़) नाज़ के इस्तिक़बाल की रेज़िश (बहाव) है; नामा (ख़त) ख़ुद पैग़ाम के लिए बाल-ओ-पर-ए-परवाज़ (उड़ान के पर) है। क़लम की चरचराहट नाज़ के ख़ैर-मक़दम का बहाव, और लिखा ख़त ख़ुद वो पर जिन पर पैग़ाम उड़ता है।",
+   "ur": "صریرِ خامہ (قلم کی آواز) ناز کے استقبال کی ریزش (بہاؤ) ہے؛ نامہ (خط) خود پیغام کے لیے بال و پرِ پرواز (اڑان کے پر) ہے۔ قلم کی چرچراہٹ ناز کے خیر مقدم کا بہاؤ، اور لکھا خط خود وہ پر جن پر پیغام اڑتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "sarir-e-khama",
+      "the scratching sound of the pen"
+     ],
+     [
+      "rezish",
+      "outpouring, shedding"
+     ],
+     [
+      "istiqbal-e-naz",
+      "the welcoming of coquetry"
+     ],
+     [
+      "bal-o-par-e-parvaz",
+      "the wings and feathers of flight"
+     ]
+    ],
+    "hi": [
+     [
+      "सरीर-ए-ख़ामा",
+      "क़लम की आवाज़"
+     ],
+     [
+      "रेज़िश",
+      "बहाव, झड़ना"
+     ],
+     [
+      "इस्तिक़्बाल-ए-नाज़",
+      "नाज़ का स्वागत"
+     ],
+     [
+      "बाल-ओ-पर-ए-परवाज़",
+      "उड़ान के पर"
+     ]
+    ],
+    "ur": [
+     [
+      "صریرِ خامہ",
+      "قلم کی آواز"
+     ],
+     [
+      "ریزش",
+      "بہاؤ، جھڑنا"
+     ],
+     [
+      "استقبالِ ناز",
+      "ناز کا خیر مقدم"
+     ],
+     [
+      "بال و پرِ پرواز",
+      "اڑان کے پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not ask of the destiny of a love fated to end in anguish — even at its very start, the pen's cry is a thorn pricking the mind. Love's end is turmoil, written from the first; and the lament of the pen, at the outset, already pricks the heart like a thorn.",
+   "hi": "उल्फ़त की सर-नाविश्त (तक़दीर) जो इज़्तिराब-अंजामी (बेक़रारी पर ख़त्म होने वाली) है, न पूछ; नाल-ए-ख़ामा (क़लम की कराह) आग़ाज़ ही में ख़ातिर (दिल) का ख़ार-ख़ार (चुभन) है। इश्क़ का अंजाम बेक़रारी, शुरू से लिखा; और क़लम की कराह इब्तिदा ही में दिल में काँटे-सी चुभती है।",
+   "ur": "الفت کی سر نوشت (تقدیر) جو اضطراب انجامی (بے قراری پر ختم ہونے والی) ہے، نہ پوچھ؛ نالِ خامہ (قلم کی کراہ) آغاز ہی میں خاطر (دل) کا خار خار (چبھن) ہے۔ عشق کا انجام بے قراری، شروع سے لکھا؛ اور قلم کی کراہ ابتدا ہی میں دل میں کانٹے سی چبھتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "sar-navisht",
+      "destiny (what is written on the forehead)"
+     ],
+     [
+      "iztirab-anjami",
+      "ending in anguish"
+     ],
+     [
+      "nal-e-khama",
+      "the reed/cry of the pen"
+     ],
+     [
+      "khar-khar",
+      "pricking, a thorn's prick"
+     ],
+     [
+      "aghaz",
+      "beginning"
+     ]
+    ],
+    "hi": [
+     [
+      "सर-नाविश्त",
+      "तक़दीर, माथे का लिखा"
+     ],
+     [
+      "इज़्तिराब-अंजामी",
+      "बेक़रारी पर ख़त्म"
+     ],
+     [
+      "नाल-ए-ख़ामा",
+      "क़लम की कराह"
+     ],
+     [
+      "ख़ार-ख़ार",
+      "चुभन"
+     ],
+     [
+      "आग़ाज़",
+      "शुरुआत"
+     ]
+    ],
+    "ur": [
+     [
+      "سر نوشت",
+      "تقدیر، ماتھے کا لکھا"
+     ],
+     [
+      "اضطراب انجامی",
+      "بے قراری پر ختم"
+     ],
+     [
+      "نالِ خامہ",
+      "قلم کی کراہ"
+     ],
+     [
+      "خار خار",
+      "چبھن"
+     ],
+     [
+      "آغاز",
+      "شروعات"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heart's lament pours out melody under the plectrum of thought; here even the cord that binds the (mad lover's) foot is the sounding string of the instrument. Struck by imagination's plectrum the heart sings, and the captive's very fetter becomes a tuned string of this music.",
+   "hi": "नाला-ए-दिल (दिल की फ़रियाद) मिज़राब-ए-ख़याल (ख़याल की मिज़राब) से नग़्मा-रेज़ाँ (नग़्मा बिखेरती) है; यहाँ रिश्ता-ए-पा (पाँव की ज़ंजीर) ही नवा-सामान-ए-बंद-ए-साज़ (साज़ की सुरीली तार) है। ख़याल की मिज़राब से दिल गाता है, और दीवाने के पाँव की ज़ंजीर भी इस साज़ की तार बन जाती है।",
+   "ur": "نالۂ دل (دل کی فریاد) مضرابِ خیال (خیال کی مضراب) سے نغمہ ریزاں (نغمہ بکھیرتی) ہے؛ یہاں رشتۂ پا (پاؤں کی زنجیر) ہی نوا سامانِ بندِ ساز (ساز کی سریلی تار) ہے۔ خیال کی مضراب سے دل گاتا ہے، اور دیوانے کے پاؤں کی زنجیر بھی اس ساز کی تار بن جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "nala-e-dil",
+      "the heart's lament"
+     ],
+     [
+      "mizrab",
+      "a plectrum"
+     ],
+     [
+      "naghma-rezan",
+      "pouring out melody"
+     ],
+     [
+      "rishta-e-pa",
+      "the cord on the foot"
+     ],
+     [
+      "band-e-saz",
+      "the string/binding of the instrument"
+     ]
+    ],
+    "hi": [
+     [
+      "नाला-ए-दिल",
+      "दिल की फ़रियाद"
+     ],
+     [
+      "मिज़राब",
+      "मिज़राब"
+     ],
+     [
+      "नग़्मा-रेज़ाँ",
+      "नग़्मा बिखेरती"
+     ],
+     [
+      "रिश्ता-ए-पा",
+      "पाँव की ज़ंजीर"
+     ],
+     [
+      "बंद-ए-साज़",
+      "साज़ की तार"
+     ]
+    ],
+    "ur": [
+     [
+      "نالۂ دل",
+      "دل کی فریاد"
+     ],
+     [
+      "مضراب",
+      "مضراب"
+     ],
+     [
+      "نغمہ ریزاں",
+      "نغمہ بکھیرتی"
+     ],
+     [
+      "رشتۂ پا",
+      "پاؤں کی زنجیر"
+     ],
+     [
+      "بندِ ساز",
+      "ساز کی تار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is shame in the very manner of seeking out and choosing a single glance; the eye's agitation, even stitched shut, turns tell-tale informer. To be caught angling for one look is shaming — yet the restless eye, even sewn closed, betrays the longing it hides.",
+   "hi": "यक-निगाह (एक नज़र) के इंतिख़ाब (चुनाव) की तलाश के तर्ज़ (अंदाज़) में शर्म है; इज़्तिराब-ए-चश्म (आँख की बेक़रारी) दोख़्ता (सिली हुई) होकर भी ग़म्माज़ (चुग़लख़ोर) है। एक निगाह ढूँढते पकड़े जाना बाइस-ए-शर्म; पर बेक़रार आँख, सिली होने पर भी, छुपी चाहत की चुग़ली कर देती है।",
+   "ur": "یک نگاہ (ایک نظر) کے انتخاب (چناؤ) کی تلاش کے طرز (انداز) میں شرم ہے؛ اضطرابِ چشم (آنکھ کی بے قراری) دوختہ (سلی ہوئی) ہو کر بھی غماز (چغل خور) ہے۔ ایک نگاہ ڈھونڈتے پکڑے جانا باعثِ شرم؛ پر بے قرار آنکھ، سلی ہونے پر بھی، چھپی چاہت کی چغلی کر دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "intikhab-e-yak-nigah",
+      "the choosing of a single glance"
+     ],
+     [
+      "iztirab-e-chashm",
+      "the eye's agitation"
+     ],
+     [
+      "dokhta",
+      "stitched, sewn shut"
+     ],
+     [
+      "ghammaz",
+      "a tell-tale, an informer"
+     ]
+    ],
+    "hi": [
+     [
+      "इंतिख़ाब-ए-यक-निगाह",
+      "एक निगाह का चुनाव"
+     ],
+     [
+      "इज़्तिराब-ए-चश्म",
+      "आँख की बेक़रारी"
+     ],
+     [
+      "दोख़्ता",
+      "सिली हुई"
+     ],
+     [
+      "ग़म्माज़",
+      "चुग़लख़ोर"
+     ]
+    ],
+    "ur": [
+     [
+      "انتخابِ یک نگاہ",
+      "ایک نگاہ کا چناؤ"
+     ],
+     [
+      "اضطرابِ چشم",
+      "آنکھ کی بے قراری"
+     ],
+     [
+      "دوختہ",
+      "سلی ہوئی"
+     ],
+     [
+      "غماز",
+      "چغل خور"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "For the boldness of expression there is nothing but Majnun's frenzy, Asad — since the Laila of speech rides veiled in the litter of secrecy. True poetic meaning hides like Laila in a curtained camel-litter; only a Majnun-like madness can pursue and utter it. A fine closing verse.",
+   "hi": "इज़्हार (बयान) की शोख़ी के लिए मजनूँ की वहशत के सिवा कुछ नहीं, असद — कि लैला-ए-सुख़न (सुख़न की लैला) महमिल-नशीन-ए-राज़ (राज़ के हौदे में बैठी) है। सच्चा मा'नी लैला की तरह पर्दे के हौदे में छुपा है; उसे पाने और कहने को मजनूँ-सा जुनून ही चाहिए। एक उम्दा मक़ता।",
+   "ur": "اظہار (بیان) کی شوخی کے لیے مجنوں کی وحشت کے سوا کچھ نہیں، اسد — کہ لیلائے سخن (سخن کی لیلیٰ) محمل نشینِ راز (راز کے ہودے میں بیٹھی) ہے۔ سچا معنی لیلیٰ کی طرح پردے کے ہودے میں چھپا ہے؛ اسے پانے اور کہنے کو مجنوں سا جنون ہی چاہیے۔ ایک عمدہ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "shokhi-e-izhar",
+      "the boldness of expression"
+     ],
+     [
+      "vahshat-e-majnun",
+      "Majnun's frenzy"
+     ],
+     [
+      "laila-e-sukhan",
+      "the Laila of speech/poetry"
+     ],
+     [
+      "mahmil-nashin-e-raz",
+      "seated in the litter of secrecy"
+     ]
+    ],
+    "hi": [
+     [
+      "शोख़ी-ए-इज़्हार",
+      "बयान की शोख़ी"
+     ],
+     [
+      "वहशत-ए-मजनूँ",
+      "मजनूँ का जुनून"
+     ],
+     [
+      "लैला-ए-सुख़न",
+      "सुख़न की लैला"
+     ],
+     [
+      "महमिल-नशीन-ए-राज़",
+      "राज़ के हौदे में बैठी"
+     ]
+    ],
+    "ur": [
+     [
+      "شوخیِ اظہار",
+      "بیان کی شوخی"
+     ],
+     [
+      "وحشتِ مجنوں",
+      "مجنوں کا جنون"
+     ],
+     [
+      "لیلائے سخن",
+      "سخن کی لیلیٰ"
+     ],
+     [
+      "محمل نشینِ راز",
+      "راز کے ہودے میں بیٹھی"
+     ]
+    ]
+   }
+  }
+ ],
+ "12": [
+  {
+   "en": "If frenzy, baring itself, should crave the tearing of the collar, the heart's wound would act as a collar — like the dawn. As madness strips bare and longs to rend the collar, the wound of the heart becomes the collar that is torn open, the way dawn rips open the collar of night with its white crack. The opening verse.",
+   "hi": "अगर वहशत उर्यानी (नंगेपन) के साथ चाक की ख़्वाहिश करे, तो सुब्ह के मानिंद ज़ख़्म-ए-दिल गरेबानी (गिरेबान का काम) करे। जुनून नंगा होकर गरेबान फाड़ना चाहे, तो दिल का ज़ख़्म ही वो गिरेबान बन जाता है — जैसे सुब्ह अपनी सफ़ेद लकीर से रात का गरेबान चाक करती है। मतला।",
+   "ur": "اگر وحشت عریانی (ننگے پن) کے ساتھ چاک کی خواہش کرے، تو صبح کے مانند زخمِ دل گریبانی (گریبان کا کام) کرے۔ جنون ننگا ہو کر گریبان پھاڑنا چاہے، تو دل کا زخم ہی وہ گریبان بن جاتا ہے — جیسے صبح اپنی سفید لکیر سے رات کا گریبان چاک کرتی ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "chaak",
+      "a tear, a rent"
+     ],
+     [
+      "vahshat",
+      "frenzy"
+     ],
+     [
+      "uryani",
+      "nakedness"
+     ],
+     [
+      "zakhm-e-dil",
+      "the heart's wound"
+     ],
+     [
+      "garebani",
+      "acting as / tearing the collar"
+     ]
+    ],
+    "hi": [
+     [
+      "चाक",
+      "चीरा, फटना"
+     ],
+     [
+      "वहशत",
+      "जुनून"
+     ],
+     [
+      "उर्यानी",
+      "नंगापन"
+     ],
+     [
+      "ज़ख़्म-ए-दिल",
+      "दिल का ज़ख़्म"
+     ],
+     [
+      "गरेबानी",
+      "गिरेबान का काम"
+     ]
+    ],
+    "ur": [
+     [
+      "چاک",
+      "چیرا، پھٹنا"
+     ],
+     [
+      "وحشت",
+      "جنون"
+     ],
+     [
+      "عریانی",
+      "ننگا پن"
+     ],
+     [
+      "زخمِ دل",
+      "دل کا زخم"
+     ],
+     [
+      "گریبانی",
+      "گریبان کا کام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Your manifestation is of such a kind that, if one merely imagines it, it turns the heart's eye into a pilgrimage-shrine of wonder. The very thought of her splendour makes the inner eye a shrine where amazement comes to worship.",
+   "hi": "तेरे जल्वे का वो आलम है कि अगर उसका ख़याल भी कीजे, तो दीदा-ए-दिल (दिल की आँख) को ज़ियारत-गाह-ए-हैरानी (हैरत का तीर्थ) बना दे। तेरी तजल्ली का महज़ ख़याल दिल की आँख को वो आस्ताना बना देता है जहाँ हैरत सजदा करने आती है।",
+   "ur": "تیرے جلوے کا وہ عالم ہے کہ اگر اس کا خیال بھی کیجے، تو دیدۂ دل (دل کی آنکھ) کو زیارت گاہِ حیرانی (حیرت کا تیرتھ) بنا دے۔ تیری تجلی کا محض خیال دل کی آنکھ کو وہ آستانہ بنا دیتا ہے جہاں حیرت سجدہ کرنے آتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "jalwa",
+      "manifestation, splendour"
+     ],
+     [
+      "dida-e-dil",
+      "the eye of the heart"
+     ],
+     [
+      "ziyarat-gah",
+      "a place of pilgrimage"
+     ],
+     [
+      "hairani",
+      "wonder, bewilderment"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा",
+      "तजल्ली, जल्वा"
+     ],
+     [
+      "दीदा-ए-दिल",
+      "दिल की आँख"
+     ],
+     [
+      "ज़ियारत-गाह",
+      "तीर्थ, ज़ियारत की जगह"
+     ],
+     [
+      "हैरानी",
+      "हैरत"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوہ",
+      "تجلی، جلوہ"
+     ],
+     [
+      "دیدۂ دل",
+      "دل کی آنکھ"
+     ],
+     [
+      "زیارت گاہ",
+      "زیارت کی جگہ"
+     ],
+     [
+      "حیرانی",
+      "حیرت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heart despairs even of breaking, O Lord — till when must a glass flask, dashed on a rock, make a show of being too tough to die? He longs to shatter and be free, but can't even manage that: like a glass that won't break on stone, his heart only parades its wretched tenacity.",
+   "hi": "या रब, दिल शिकस्तन (टूटने) से भी नौमीद है — कब तक आबगीना (शीशा) कोह (पत्थर) पर अर्ज़-ए-गिराँ-जानी (सख़्त-जानी की नुमाइश) करे? वो टूटकर रिहा होना चाहते हैं पर वो भी नहीं होता: जैसे शीशा पत्थर पर न टूटे, दिल बस अपनी बेकार सख़्त-जानी दिखाता रहे।",
+   "ur": "یا رب، دل شکستن (ٹوٹنے) سے بھی نومید ہے — کب تک آبگینہ (شیشہ) کوہ (پتھر) پر عرضِ گراں جانی (سخت جانی کی نمائش) کرے؟ وہ ٹوٹ کر رہا ہونا چاہتے ہیں پر وہ بھی نہیں ہوتا: جیسے شیشہ پتھر پر نہ ٹوٹے، دل بس اپنی بے کار سخت جانی دکھاتا رہے۔",
+   "words": {
+    "en": [
+     [
+      "shikastan",
+      "breaking"
+     ],
+     [
+      "naumid",
+      "despairing"
+     ],
+     [
+      "aabgina",
+      "a glass flask"
+     ],
+     [
+      "koh",
+      "a mountain, a rock"
+     ],
+     [
+      "giran-jani",
+      "tenacity of life, toughness"
+     ]
+    ],
+    "hi": [
+     [
+      "शिकस्तन",
+      "टूटना"
+     ],
+     [
+      "नौमीद",
+      "निराश"
+     ],
+     [
+      "आबगीना",
+      "शीशा"
+     ],
+     [
+      "कोह",
+      "पहाड़, पत्थर"
+     ],
+     [
+      "गिराँ-जानी",
+      "सख़्त-जानी"
+     ]
+    ],
+    "ur": [
+     [
+      "شکستن",
+      "ٹوٹنا"
+     ],
+     [
+      "نومید",
+      "مایوس"
+     ],
+     [
+      "آبگینہ",
+      "شیشہ"
+     ],
+     [
+      "کوہ",
+      "پہاڑ، پتھر"
+     ],
+     [
+      "گراں جانی",
+      "سخت جانی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the tavern were ever outdone by the intoxicated eye of coquetry, the hairline cracks of the glass would serve as the eyelashes of the goblet's eye. Should her drunken glance beat even the wine-house, the fine cracks in the cup become lashes — so the goblet itself grows an intoxicated eye.",
+   "hi": "मय-कदा अगर चश्म-ए-मस्त-ए-नाज़ (नाज़ की मख़मूर आँख) से शिकस्त पाए, तो मू-ए-शीशा (शीशे की बारीक दरार) दीदा-ए-साग़र (जाम की आँख) की मिज़गानी (पलकों का काम) करे। उसकी मदहोश निगाह मय-ख़ाने को भी मात दे, तो जाम की दरारें उसकी पलकें बन जाएँ — यानी जाम ख़ुद एक मख़मूर आँख पा ले।",
+   "ur": "مے کدہ اگر چشمِ مستِ ناز (ناز کی مخمور آنکھ) سے شکست پائے، تو موئے شیشہ (شیشے کی باریک دراڑ) دیدۂ ساغر (جام کی آنکھ) کی مژگانی (پلکوں کا کام) کرے۔ اس کی مدہوش نگاہ مے خانے کو بھی مات دے، تو جام کی دراڑیں اس کی پلکیں بن جائیں — یعنی جام خود ایک مخمور آنکھ پا لے۔",
+   "words": {
+    "en": [
+     [
+      "mai-kada",
+      "a tavern"
+     ],
+     [
+      "chashm-e-mast-e-naz",
+      "the intoxicated eye of coquetry"
+     ],
+     [
+      "mu-e-shisha",
+      "the hairline crack of glass"
+     ],
+     [
+      "dida-e-saghar",
+      "the eye of the goblet"
+     ],
+     [
+      "mizhgani",
+      "acting as eyelashes"
+     ]
+    ],
+    "hi": [
+     [
+      "मय-कदा",
+      "मय-ख़ाना"
+     ],
+     [
+      "चश्म-ए-मस्त-ए-नाज़",
+      "नाज़ की मख़मूर आँख"
+     ],
+     [
+      "मू-ए-शीशा",
+      "शीशे की बारीक दरार"
+     ],
+     [
+      "दीदा-ए-साग़र",
+      "जाम की आँख"
+     ],
+     [
+      "मिज़गानी",
+      "पलकों का काम"
+     ]
+    ],
+    "ur": [
+     [
+      "مے کدہ",
+      "مے خانہ"
+     ],
+     [
+      "چشمِ مستِ ناز",
+      "ناز کی مخمور آنکھ"
+     ],
+     [
+      "موئے شیشہ",
+      "شیشے کی باریک دراڑ"
+     ],
+     [
+      "دیدۂ ساغر",
+      "جام کی آنکھ"
+     ],
+     [
+      "مژگانی",
+      "پلکوں کا کام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "With the down of the cheek, love has written out a covenant to the tress: whatever disarray it may cause is, at a single stroke, wholly accepted. Using the fresh down of the cheek as its pen, love has signed a pact with the curls — accepting in full, in one stroke, all the 'scattering' and trouble the tresses bring.",
+   "hi": "ख़त्त-ए-आरिज़ (गाल की रोमावली) से उल्फ़त ने ज़ुल्फ़ को 'अह्द (वादा) लिख दिया: जो कुछ परेशानी (बिखराव) करे, वो यक-क़लम (एक ही क़लम से, पूरा) मंज़ूर है। इश्क़ ने गाल के ख़त को क़लम बनाकर ज़ुल्फ़ से अहद किया — कि उसकी हर ‘परेशानी’ एक ही झटके में पूरी क़बूल।",
+   "ur": "خطِ عارض (گال کی روئیں) سے الفت نے زلف کو عہد (وعدہ) لکھ دیا: جو کچھ پریشانی (بکھراؤ) کرے، وہ یک قلم (ایک ہی قلم سے، پورا) منظور ہے۔ عشق نے گال کے خط کو قلم بنا کر زلف سے عہد کیا — کہ اس کی ہر ‘پریشانی’ ایک ہی جھٹکے میں پوری قبول۔",
+   "words": {
+    "en": [
+     [
+      "khatt-e-ariz",
+      "the down on the cheek"
+     ],
+     [
+      "zulf",
+      "the tress"
+     ],
+     [
+      "ahd",
+      "a covenant"
+     ],
+     [
+      "yak-qalam",
+      "at one stroke, wholly"
+     ],
+     [
+      "pareshani",
+      "disarray, scattering"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़त्त-ए-आरिज़",
+      "गाल की रोमावली"
+     ],
+     [
+      "ज़ुल्फ़",
+      "केश, लट"
+     ],
+     [
+      "अह्द",
+      "वादा, प्रतिज्ञा"
+     ],
+     [
+      "यक-क़लम",
+      "एक झटके में, पूरा"
+     ],
+     [
+      "परेशानी",
+      "बिखराव"
+     ]
+    ],
+    "ur": [
+     [
+      "خطِ عارض",
+      "گال کی روئیں"
+     ],
+     [
+      "زلف",
+      "زلف"
+     ],
+     [
+      "عہد",
+      "عہد، وعدہ"
+     ],
+     [
+      "یک قلم",
+      "ایک جھٹکے میں، پورا"
+     ],
+     [
+      "پریشانی",
+      "بکھراؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the beloved claps hand on hand in a burst of laughter, the sparks fly so that the moon, like a glow-worm, seems to scatter its own light. Such radiance leaps from her clapping that, beside it, the full moon looks like a firefly shedding its feeble glow.",
+   "hi": "यार वक़्त-ए-क़हक़हा (ठहाके के वक़्त) अगर हाथ पर हाथ मारे, तो किर्मक-ए-शब-ताब (जुगनू) की तरह मह (चाँद) पर-अफ़्शानी (रौशनी बिखेरना) करे। उसके ताली बजाने से ऐसी चमक उड़े कि चाँद भी उसके आगे जुगनू-सा अपनी हल्की रौशनी बिखेरता लगे।",
+   "ur": "یار وقتِ قہقہہ (ٹھہاکے کے وقت) اگر ہاتھ پر ہاتھ مارے، تو کرمکِ شب تاب (جگنو) کی طرح مہ (چاند) پر افشانی (روشنی بکھیرنا) کرے۔ اس کے تالی بجانے سے ایسی چمک اڑے کہ چاند بھی اس کے آگے جگنو سا اپنی ہلکی روشنی بکھیرتا لگے۔",
+   "words": {
+    "en": [
+     [
+      "qahqaha",
+      "loud laughter"
+     ],
+     [
+      "kirmak-e-shab-tab",
+      "a glow-worm, a firefly"
+     ],
+     [
+      "mah",
+      "the moon"
+     ],
+     [
+      "par-afshani",
+      "scattering of wings/light"
+     ]
+    ],
+    "hi": [
+     [
+      "क़हक़हा",
+      "ठहाका"
+     ],
+     [
+      "किर्मक-ए-शब-ताब",
+      "जुगनू"
+     ],
+     [
+      "मह",
+      "चाँद"
+     ],
+     [
+      "पर-अफ़्शानी",
+      "पर/रौशनी बिखेरना"
+     ]
+    ],
+    "ur": [
+     [
+      "قہقہہ",
+      "ٹھہاکا"
+     ],
+     [
+      "کرمکِ شب تاب",
+      "جگنو"
+     ],
+     [
+      "مہ",
+      "چاند"
+     ],
+     [
+      "پر افشانی",
+      "پر/روشنی بکھیرنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Happy is the state of that humble one, Asad, who by contentment turns the footprint of an ant into the throne of Solomon. Blessed is the lowly man whose contentment makes even an ant's footmark a kingdom; contentment raises the smallest thing to Solomon's throne. The closing verse.",
+   "hi": "ख़ुश है उस उफ़्तादा (गिरे-पड़े, आजिज़) का वक़्त, असद, जो क़नाअ'त (संतोष) से नक़्श-पा-ए-मोर (चींटी के क़दम के निशान) को तख़्त-ए-सुलैमानी बना दे। मुबारक वो आजिज़ जिसकी क़नाअत चींटी के क़दम-निशान को भी सुलैमान का तख़्त बना दे — संतोष हर छोटी चीज़ को सल्तनत कर देता है। मक़ता।",
+   "ur": "خوش ہے اس افتادہ (گرے پڑے، عاجز) کا وقت، اسد، جو قناعت (قناعت) سے نقشِ پائے مور (چیونٹی کے قدم کے نشان) کو تختِ سلیمانی بنا دے۔ مبارک وہ عاجز جس کی قناعت چیونٹی کے قدم نشان کو بھی سلیمان کا تخت بنا دے — قناعت ہر چھوٹی چیز کو سلطنت کر دیتی ہے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "uftada",
+      "fallen, humble"
+     ],
+     [
+      "qanaat",
+      "contentment"
+     ],
+     [
+      "naqsh-pa-e-mor",
+      "the footprint of an ant"
+     ],
+     [
+      "takht-e-sulaimani",
+      "the throne of Solomon"
+     ]
+    ],
+    "hi": [
+     [
+      "उफ़्तादा",
+      "गिरा-पड़ा, आजिज़"
+     ],
+     [
+      "क़नाअ'त",
+      "संतोष, क़नाअत"
+     ],
+     [
+      "नक़्श-पा-ए-मोर",
+      "चींटी का क़दम-निशान"
+     ],
+     [
+      "तख़्त-ए-सुलैमानी",
+      "सुलैमान का तख़्त"
+     ]
+    ],
+    "ur": [
+     [
+      "افتادہ",
+      "گرا پڑا، عاجز"
+     ],
+     [
+      "قناعت",
+      "قناعت"
+     ],
+     [
+      "نقشِ پائے مور",
+      "چیونٹی کا قدم نشان"
+     ],
+     [
+      "تختِ سلیمانی",
+      "سلیمان کا تخت"
+     ]
+    ]
+   }
+  }
+ ],
+ "13": [
+  {
+   "en": "From the sun down to the mote, heart faces heart like a mirror; from all six directions, a mirror confronts the parrot. All creation, sun to dust-speck, is heart mirroring heart; and, like a parrot taught before a mirror, each being finds the whole cosmos facing it as a reflecting, instructing mirror. The opening verse.",
+   "hi": "अज़-मेहर ता-ब-ज़र्रा (सूरज से ज़र्रे तक) दिल-ओ-दिल आईना है; तूती (तोते) को शश-जिहत (छहों ओर) से आईना मुक़ाबिल है। कायनात सूरज से धूल तक दिल-दर-दिल आईना; और तोते की तरह (जिसे आईने के आगे सिखाते हैं) हर शय को छहों तरफ़ से आईना सामने — अक्स देता, सिखाता। मतला।",
+   "ur": "از مہر تا بہ ذرہ (سورج سے ذرے تک) دل و دل آئینہ ہے؛ طوطی (طوطے) کو شش جہت (چھ اور) سے آئینہ مقابل ہے۔ کائنات سورج سے دھول تک دل در دل آئینہ؛ اور طوطے کی طرح (جسے آئینے کے آگے سکھاتے ہیں) ہر شے کو چھ طرف سے آئینہ سامنے — عکس دیتا، سکھاتا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "az-mehr ta-ba-zarra",
+      "from the sun to the mote"
+     ],
+     [
+      "dil-o-dil",
+      "heart and heart"
+     ],
+     [
+      "tuti",
+      "a parrot"
+     ],
+     [
+      "shash-jihat",
+      "the six directions"
+     ],
+     [
+      "muqabil",
+      "facing"
+     ]
+    ],
+    "hi": [
+     [
+      "अज़-मेहर ता-ब-ज़र्रा",
+      "सूरज से ज़र्रे तक"
+     ],
+     [
+      "दिल-ओ-दिल",
+      "दिल और दिल"
+     ],
+     [
+      "तूती",
+      "तोता"
+     ],
+     [
+      "शश-जिहत",
+      "छहों दिशाएँ"
+     ],
+     [
+      "मुक़ाबिल",
+      "सामने"
+     ]
+    ],
+    "ur": [
+     [
+      "از مہر تا بہ ذرہ",
+      "سورج سے ذرے تک"
+     ],
+     [
+      "دل و دل",
+      "دل اور دل"
+     ],
+     [
+      "طوطی",
+      "طوطا"
+     ],
+     [
+      "شش جہت",
+      "چھ سمتیں"
+     ],
+     [
+      "مقابل",
+      "سامنے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Wonder is a thronging delight in the writhing of agitation; the mirror is the quicksilver pillow and the very support of the heart. A dense, Bedil-like verse: amazement is a crowding pleasure in restless writhing, and the mirror — restless as mercury — is both the heart's pillow and its mainstay. (Among the ghazal's genuinely contested lines; this is the best-supported reading.)",
+   "hi": "हैरत तपिश (बेक़रारी) के ग़लतानी (लोटने/तड़पने) की लज़्ज़त का हुजूम है; आईना सीमाब (पारे)-सा बालिश (तकिया) और कमर-ए-दिल (दिल का सहारा) है। बेदिल-रंग का पेचीदा शेर: हैरत बेक़रारी की तड़प में उमड़ती लज़्ज़त है, और आईना — पारे-सा बेक़रार — दिल का तकिया भी और सहारा भी। (इस ग़ज़ल के सबसे मुश्किल, इख़्तिलाफ़ी शेरों में; यही सबसे क़ाबिल-ए-क़ुबूल मा'नी।)",
+   "ur": "حیرت تپش (بے قراری) کے غلطانی (لوٹنے/تڑپنے) کی لذت کا ہجوم ہے؛ آئینہ سیماب (پارے) سا بالش (تکیہ) اور کمرِ دل (دل کا سہارا) ہے۔ بیدل رنگ کا پیچیدہ شعر: حیرت بے قراری کی تڑپ میں امڈتی لذت ہے، اور آئینہ — پارے سا بے قرار — دل کا تکیہ بھی اور سہارا بھی۔ (اس غزل کے سب سے مشکل، اختلافی شعروں میں؛ یہی سب سے قابلِ قبول معنی۔)",
+   "words": {
+    "en": [
+     [
+      "hairat",
+      "wonder"
+     ],
+     [
+      "ghaltani",
+      "rolling, writhing"
+     ],
+     [
+      "tapish",
+      "agitation"
+     ],
+     [
+      "simab",
+      "quicksilver"
+     ],
+     [
+      "balish",
+      "a pillow"
+     ],
+     [
+      "kamar-e-dil",
+      "the support/waist of the heart"
+     ]
+    ],
+    "hi": [
+     [
+      "हैरत",
+      "अचरज"
+     ],
+     [
+      "ग़लतानी",
+      "लोटना, तड़पना"
+     ],
+     [
+      "तपिश",
+      "बेक़रारी"
+     ],
+     [
+      "सीमाब",
+      "पारा"
+     ],
+     [
+      "बालिश",
+      "तकिया"
+     ],
+     [
+      "कमर-ए-दिल",
+      "दिल का सहारा"
+     ]
+    ],
+    "ur": [
+     [
+      "حیرت",
+      "حیرت"
+     ],
+     [
+      "غلطانی",
+      "لوٹنا، تڑپنا"
+     ],
+     [
+      "تپش",
+      "بے قراری"
+     ],
+     [
+      "سیماب",
+      "پارہ"
+     ],
+     [
+      "بالش",
+      "تکیہ"
+     ],
+     [
+      "کمرِ دل",
+      "دل کا سہارا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Heedlessness flutters its wings on the watermark of the sword-blade; here the mirror is the very back of the eye of the killer's playfulness. A knotted image: negligence hovers on the blade's jauhar, and the mirror reflects — backs — the mischief in the slayer's glancing eye. (A genuinely obscure line; reading given is the most defensible.)",
+   "hi": "ग़फ़लत शमशीर के जौहर (आब) के बाल (पर) पर पर-फ़िशाँ (पर फैलाए) है; यहाँ आईना क़ातिल की शोख़ी की चश्म का पुश्त (पीछे) है। उलझा हुआ नक़्श: ग़फ़लत तलवार के जौहर पर मँडराती है, और आईना क़ातिल की शरारत-भरी आँख को पीछे से थामता/दिखाता है। (वाक़ई मुश्किल शेर; यही सबसे क़ाबिल-ए-दिफ़ा मा'नी।)",
+   "ur": "غفلت شمشیر کے جوہر (آب) کے بال (پر) پر پر فشاں (پر پھیلائے) ہے؛ یہاں آئینہ قاتل کی شوخی کی چشم کا پشت (پیچھے) ہے۔ الجھا ہوا نقش: غفلت تلوار کے جوہر پر منڈلاتی ہے، اور آئینہ قاتل کی شرارت بھری آنکھ کو پیچھے سے تھامتا/دکھاتا ہے۔ (واقعی مشکل شعر؛ یہی سب سے قابلِ دفاع معنی۔)",
+   "words": {
+    "en": [
+     [
+      "ghaflat",
+      "heedlessness"
+     ],
+     [
+      "jauhar-e-shamshir",
+      "the watermark of the sword"
+     ],
+     [
+      "par-fishan",
+      "scattering/spreading wings"
+     ],
+     [
+      "pusht-e-chashm",
+      "the back of the eye"
+     ],
+     [
+      "shokhi",
+      "playfulness"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़फ़लत",
+      "बेख़बरी"
+     ],
+     [
+      "जौहर-ए-शमशीर",
+      "तलवार का आब/नक़्श"
+     ],
+     [
+      "पर-फ़िशाँ",
+      "पर फैलाए"
+     ],
+     [
+      "पुश्त-ए-चश्म",
+      "आँख का पिछला हिस्सा"
+     ],
+     [
+      "शोख़ी",
+      "शरारत"
+     ]
+    ],
+    "ur": [
+     [
+      "غفلت",
+      "بے خبری"
+     ],
+     [
+      "جوہرِ شمشیر",
+      "تلوار کا آب/نقش"
+     ],
+     [
+      "پر فشاں",
+      "پر پھیلائے"
+     ],
+     [
+      "پشتِ چشم",
+      "آنکھ کا پچھلا حصہ"
+     ],
+     [
+      "شوخی",
+      "شرارت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The wonder-struck gaze — a lightning of spectacle, a playful spring; and behind the veil of air, the mirror is the fluttering wing of a slaughtered bird. The amazed eye dazzles like lightning and blooms like a mischievous spring, while, hidden in the 'veil of air,' the mirror quivers like the wing of a half-slain bird. (A deliberately rarefied image.)",
+   "hi": "हैरत-निगाह बर्क़-ए-तमाशा (तमाशे की बिजली), बहार-ए-शोख़ (शोख़ बहार) है; और दर-पर्दा-ए-हवा (हवा के पर्दे में) आईना पर-ए-बिस्मिल (ज़बह हुए परिंदे का फड़कता पर) है। हैरान आँख बिजली-सी चौंध और शोख़ बहार-सी; और हवा के पर्दे में छुपा आईना किसी निस्फ़-ज़बह परिंदे के पर-सा फड़कता। (जान-बूझकर नाज़ुक-पेचीदा इस्तआरा।)",
+   "ur": "حیرت نگاہ برقِ تماشا (تماشے کی بجلی)، بہارِ شوخ (شوخ بہار) ہے؛ اور در پردۂ ہوا (ہوا کے پردے میں) آئینہ پرِ بسمل (ذبح ہوئے پرندے کا پھڑکتا پر) ہے۔ حیران آنکھ بجلی سی چوند اور شوخ بہار سی؛ اور ہوا کے پردے میں چھپا آئینہ کسی نصف ذبح پرندے کے پر سا پھڑکتا۔ (جان بوجھ کر نازک پیچیدہ استعارہ۔)",
+   "words": {
+    "en": [
+     [
+      "barq-e-tamasha",
+      "the lightning of spectacle"
+     ],
+     [
+      "bahar-e-shokh",
+      "a playful spring"
+     ],
+     [
+      "dar-parda-e-hava",
+      "behind the veil of air/desire"
+     ],
+     [
+      "par-e-bismil",
+      "the wing of a slaughtered bird"
+     ]
+    ],
+    "hi": [
+     [
+      "बर्क़-ए-तमाशा",
+      "तमाशे की बिजली"
+     ],
+     [
+      "बहार-ए-शोख़",
+      "शोख़ बहार"
+     ],
+     [
+      "दर-पर्दा-ए-हवा",
+      "हवा के पर्दे में"
+     ],
+     [
+      "पर-ए-बिस्मिल",
+      "ज़बह परिंदे का पर"
+     ]
+    ],
+    "ur": [
+     [
+      "برقِ تماشا",
+      "تماشے کی بجلی"
+     ],
+     [
+      "بہارِ شوخ",
+      "شوخ بہار"
+     ],
+     [
+      "در پردۂ ہوا",
+      "ہوا کے پردے میں"
+     ],
+     [
+      "پرِ بسمل",
+      "ذبح پرندے کا پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here the fingernails of contrivance are left snapped off; the mirror is the watermark-talisman of an insoluble knot. Every scheme breaks trying to untie it: the mirror itself is the enchanted, hidden-patterned riddle no cleverness can undo.",
+   "hi": "यहाँ नाख़ुन-ए-तदबीर (तदबीर के नाख़ुन) टूटकर रह गए हैं; आईना जौहर-तिलिस्म-ए-उक़्दा-ए-मुश्किल (मुश्किल गिरह का जौहरी तिलिस्म) है। हर चाल इस गिरह को खोलते टूट जाती है: आईना ख़ुद वो तिलिस्मी, जौहर-भरा मुअम्मा है जिसे कोई चतुराई नहीं सुलझा सकती।",
+   "ur": "یہاں ناخنِ تدبیر (تدبیر کے ناخن) ٹوٹ کر رہ گئے ہیں؛ آئینہ جوہر طلسمِ عقدۂ مشکل (مشکل گرہ کا جوہری طلسم) ہے۔ ہر چال اس گرہ کو کھولتے ٹوٹ جاتی ہے: آئینہ خود وہ طلسمی، جوہر بھرا معما ہے جسے کوئی چالاکی نہیں سلجھا سکتی۔",
+   "words": {
+    "en": [
+     [
+      "nakhun-e-tadbir",
+      "the nails of contrivance/strategy"
+     ],
+     [
+      "jauhar",
+      "watermark, essence"
+     ],
+     [
+      "tilism",
+      "a talisman, an enchantment"
+     ],
+     [
+      "uqda-e-mushkil",
+      "a difficult knot"
+     ]
+    ],
+    "hi": [
+     [
+      "नाख़ुन-ए-तदबीर",
+      "तदबीर के नाख़ुन"
+     ],
+     [
+      "जौहर",
+      "आब, जौहर"
+     ],
+     [
+      "तिलिस्म",
+      "जादू, तिलिस्म"
+     ],
+     [
+      "उक़्दा-ए-मुश्किल",
+      "मुश्किल गिरह"
+     ]
+    ],
+    "ur": [
+     [
+      "ناخنِ تدبیر",
+      "تدبیر کے ناخن"
+     ],
+     [
+      "جوہر",
+      "آب، جوہر"
+     ],
+     [
+      "طلسم",
+      "جادو، طلسم"
+     ],
+     [
+      "عقدۂ مشکل",
+      "مشکل گرہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Knee-companion of contemplation and co-ground of the rose's display, the mirror decks both solitude and the assembly. The mirror sits knee to knee with meditation and is also where the rose unveils itself; it adorns, with reflection, both the lonely retreat and the crowded gathering.",
+   "hi": "तअम्मुल (ग़ौर-ओ-फ़िक्र) का हम-ज़ानू और गुल का हम-जल्वा-गाह; आईना ख़ल्वत (तन्हाई) और महफ़िल दोनों को आईना-बंद (आईनों से सजा) करता है। आईना सोच के साथ ज़ानू-ब-ज़ानू, और वहीं जहाँ गुल अपना जल्वा दिखाए; वो तन्हाई और महफ़िल दोनों को अपने अक्स से सजाता है।",
+   "ur": "تامل (غور و فکر) کا ہم زانو اور گل کا ہم جلوہ گاہ؛ آئینہ خلوت (تنہائی) اور محفل دونوں کو آئینہ بند (آئینوں سے سجا) کرتا ہے۔ آئینہ سوچ کے ساتھ زانو بہ زانو، اور وہیں جہاں گل اپنا جلوہ دکھائے؛ وہ تنہائی اور محفل دونوں کو اپنے عکس سے سجاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "ham-zanu",
+      "knee-companion"
+     ],
+     [
+      "taammul",
+      "contemplation"
+     ],
+     [
+      "ham-jalwa-gah",
+      "sharing the ground of display"
+     ],
+     [
+      "aaina-band",
+      "decked with mirrors"
+     ],
+     [
+      "khalvat",
+      "solitude"
+     ]
+    ],
+    "hi": [
+     [
+      "हम-ज़ानू",
+      "ज़ानू-ब-ज़ानू साथी"
+     ],
+     [
+      "तअम्मुल",
+      "ग़ौर-ओ-फ़िक्र"
+     ],
+     [
+      "हम-जल्वा-गाह",
+      "एक ही जल्वे की जगह"
+     ],
+     [
+      "आईना-बंद",
+      "आईनों से सजा"
+     ],
+     [
+      "ख़ल्वत",
+      "तन्हाई"
+     ]
+    ],
+    "ur": [
+     [
+      "ہم زانو",
+      "زانو بہ زانو ساتھی"
+     ],
+     [
+      "تامل",
+      "غور و فکر"
+     ],
+     [
+      "ہم جلوہ گاہ",
+      "ایک ہی جلوے کی جگہ"
+     ],
+     [
+      "آئینہ بند",
+      "آئینوں سے سجا"
+     ],
+     [
+      "خلوت",
+      "تنہائی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heart is the workshop of thought — and Asad, bereft of heart, finds that here the mirror is the threshold-stone of Bedil's shrine. The heart is where thought is wrought; and the destitute poet discovers that the mirror of reflection is the very doorstep of Bedil — the master whose style Ghalib followed. The closing verse, naming Bedil.",
+   "hi": "दिल कार-गाह-ए-फ़िक्र (ख़याल का कारख़ाना) है, और असद — बे-नवा-ए-दिल (दिल की दौलत से ख़ाली) — यहाँ आईना संग-ए-आस्ताना-ए-‘बेदिल’ (बेदिल की दहलीज़ का पत्थर) है। दिल जहाँ फ़िक्र ढलती है; और बे-दिल शायर पाता है कि ग़ौर का आईना दरअसल मिर्ज़ा बेदिल की आस्ताँ का संग है — वही उस्ताद जिनके रंग पर ग़ालिब चले। मक़ता, बेदिल का ज़िक्र।",
+   "ur": "دل کار گاہِ فکر (خیال کا کارخانہ) ہے، اور اسد — بے نوائے دل (دل کی دولت سے خالی) — یہاں آئینہ سنگِ آستانۂ ‘بیدل’ (بیدل کی دہلیز کا پتھر) ہے۔ دل جہاں فکر ڈھلتی ہے؛ اور بے دل شاعر پاتا ہے کہ غور کا آئینہ دراصل مرزا بیدل کی آستاں کا سنگ ہے — وہی استاد جن کے رنگ پر غالب چلے۔ مقطع، بیدل کا ذکر۔",
+   "words": {
+    "en": [
+     [
+      "kar-gah-e-fikr",
+      "the workshop of thought"
+     ],
+     [
+      "be-nava",
+      "destitute, without means/voice"
+     ],
+     [
+      "sang-e-astana",
+      "the threshold-stone"
+     ],
+     [
+      "bedil",
+      "Mirza Bedil, the great Persian master-poet"
+     ]
+    ],
+    "hi": [
+     [
+      "कार-गाह-ए-फ़िक्र",
+      "ख़याल का कारख़ाना"
+     ],
+     [
+      "बे-नवा",
+      "मुफ़लिस, बे-सरमाया"
+     ],
+     [
+      "संग-ए-आस्ताना",
+      "दहलीज़ का पत्थर"
+     ],
+     [
+      "बेदिल",
+      "मिर्ज़ा बेदिल (बड़े फ़ारसी उस्ताद)"
+     ]
+    ],
+    "ur": [
+     [
+      "کار گاہِ فکر",
+      "خیال کا کارخانہ"
+     ],
+     [
+      "بے نوا",
+      "مفلس، بے سرمایہ"
+     ],
+     [
+      "سنگِ آستانہ",
+      "دہلیز کا پتھر"
+     ],
+     [
+      "بیدل",
+      "مرزا بیدل (بڑے فارسی استاد)"
+     ]
+    ]
+   }
+  }
+ ],
  "113": [
   {
    "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
