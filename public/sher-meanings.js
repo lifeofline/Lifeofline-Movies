@@ -1747,6 +1747,1513 @@ export const MEANINGS = {
    }
   }
  ],
+ "5": [
+  {
+   "en": "The footprint on the road seems to plug its ear with a finger — and this is really the onset of a flood, a storm of the sound of water. The round footprint (like an ear) stopping itself against the road's clamour is imagined as heralding a roaring deluge. A deliberately abstruse opening image of overwhelming sound.",
+   "hi": "नक़्श-ए-पा (क़दम का गोल निशान) जो राह के शोर से कान में उँगली रखे-सा लगता है — दरअसल ये सदा-ए-आब (पानी की आवाज़) के तूफ़ान और सैलाब की आमद है। गोल क़दम-निशान (कान जैसा) उँगली से कान बंद करता-सा, गोया किसी गरजते सैलाब की ख़बर दे रहा हो। एक जान-बूझकर पेचीदा इब्तिदाई तस्वीर।",
+   "ur": "نقشِ پا (قدم کا گول نشان) جو راہ کے شور سے کان میں انگلی رکھے سا لگتا ہے — دراصل یہ صدائے آب (پانی کی آواز) کے طوفان اور سیلاب کی آمد ہے۔ گول قدم نشان (کان جیسا) انگلی سے کان بند کرتا سا، گویا کسی گرجتے سیلاب کی خبر دے رہا ہو۔ ایک جان بوجھ کر پیچیدہ ابتدائی تصویر۔",
+   "words": {
+    "en": [
+     [
+      "naqsh-e-pa",
+      "a footprint"
+     ],
+     [
+      "sail",
+      "a flood"
+     ],
+     [
+      "sada-e-aab",
+      "the sound of water"
+     ],
+     [
+      "jada",
+      "the road"
+     ]
+    ],
+    "hi": [
+     [
+      "नक़्श-ए-पा",
+      "क़दम का निशान"
+     ],
+     [
+      "सैलाब",
+      "बाढ़"
+     ],
+     [
+      "सदा-ए-आब",
+      "पानी की आवाज़"
+     ],
+     [
+      "जादा",
+      "रास्ता"
+     ]
+    ],
+    "ur": [
+     [
+      "نقشِ پا",
+      "قدم کا نشان"
+     ],
+     [
+      "سیلاب",
+      "باڑھ"
+     ],
+     [
+      "صدائے آب",
+      "پانی کی آواز"
+     ],
+     [
+      "جادہ",
+      "راستہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whose intoxicated eye is this wine-gathering the house of frenzy of? In the glass, through the ripple of wine, lies hidden the pulse of a fairy. The wine-assembly is the 'madhouse' born of some enchantress's drunken eye, and the quiver in the goblet is like a fairy's concealed pulse-beat.",
+   "hi": "ये बज़्म-ए-मय (मय की महफ़िल) किसकी चश्म-ए-मस्त (मदहोश आँख) का वहशत-कदा (जुनून-घर) है? शीशे में, मौज-ए-बादा (मय की लहर) के ज़रिए, किसी परी की नब्ज़ छुपी है। मय-महफ़िल किसी हसीन की मख़मूर आँख का दीवाना-घर है, और जाम में उठती लहर गोया परी की पोशीदा नब्ज़।",
+   "ur": "یہ بزمِ مے (مے کی محفل) کس کی چشمِ مست (مدہوش آنکھ) کا وحشت کدہ (جنون گھر) ہے؟ شیشے میں، موجِ بادہ (مے کی لہر) کے ذریعے، کسی پری کی نبض چھپی ہے۔ مے محفل کسی حسین کی مخمور آنکھ کا دیوانہ گھر ہے، اور جام میں اٹھتی لہر گویا پری کی پوشیدہ نبض۔",
+   "words": {
+    "en": [
+     [
+      "vahshat-kada",
+      "an abode of frenzy"
+     ],
+     [
+      "chashm-e-mast",
+      "an intoxicated eye"
+     ],
+     [
+      "nabz-e-pari",
+      "the pulse of a fairy"
+     ],
+     [
+      "mauj-e-bada",
+      "the wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशत-कदा",
+      "जुनून का घर"
+     ],
+     [
+      "चश्म-ए-मस्त",
+      "मदहोश आँख"
+     ],
+     [
+      "नब्ज़-ए-परी",
+      "परी की नब्ज़"
+     ],
+     [
+      "मौज-ए-बादा",
+      "मय की लहर"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشت کدہ",
+      "جنون کا گھر"
+     ],
+     [
+      "چشمِ مست",
+      "مدہوش آنکھ"
+     ],
+     [
+      "نبضِ پری",
+      "پری کی نبض"
+     ],
+     [
+      "موجِ بادہ",
+      "مے کی لہر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "With a frenzy of longing all ready to break into uproar, I read the omen of my disgrace in the tears I have scattered across the desert. His passion, poised to erupt, finds in his wilderness-strewn tears a foretelling of the scandal to come.",
+   "hi": "वहशत-ए-शौक़ (चाहत के जुनून) से, जो ख़रोश (शोर) के लिए आमादा है, मैं अपनी रुस्वाई का फ़ाल (शगुन) उन आँसुओं से पढ़ता हूँ जो मैंने सहरा में बिखेर दिए। हंगामे को तैयार जुनून उसके सहरा में बिखरे आँसुओं में आने वाली रुस्वाई की ख़बर पढ़ लेता है।",
+   "ur": "وحشتِ شوق (چاہت کے جنون) سے، جو خروش (شور) کے لیے آمادہ ہے، میں اپنی رسوائی کا فال (شگون) ان آنسوؤں سے پڑھتا ہوں جو میں نے صحرا میں بکھیر دیے۔ ہنگامے کو تیار جنون اس کے صحرا میں بکھرے آنسوؤں میں آنے والی رسوائی کی خبر پڑھ لیتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "vahshat-e-shauq",
+      "the frenzy of longing"
+     ],
+     [
+      "kharosh-aamada",
+      "ready to clamour"
+     ],
+     [
+      "faal",
+      "an omen"
+     ],
+     [
+      "sarishk",
+      "tears"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशत-ए-शौक़",
+      "चाहत का जुनून"
+     ],
+     [
+      "ख़रोश-आमादा",
+      "शोर को तैयार"
+     ],
+     [
+      "फ़ाल",
+      "शगुन, भविष्यवाणी"
+     ],
+     [
+      "सरिश्क",
+      "आँसू"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشتِ شوق",
+      "چاہت کا جنون"
+     ],
+     [
+      "خروش آمادہ",
+      "شور کو تیار"
+     ],
+     [
+      "فال",
+      "شگون"
+     ],
+     [
+      "سرشک",
+      "آنسو"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the snare is hidden in the greenery it becomes a peacock — through the surge of spring's magic displayed over the open desert. Concealed in verdure, the hunter's net takes on peacock-splendour: spring's gaudy enchantment, spread across the wild, makes even a trap a thing of beauty.",
+   "hi": "अगर दाम (जाल) को सब्ज़े (हरियाली) में छुपा दिया जाए तो वो ताऊस (मोर) बन जाता है — बहार के नैरंग (जादू) के जोश से, जो सहरा पर फैला है। हरियाली में छुपा जाल मोर-सा दिखने लगता है; सहरा पर बिछी बहार की रंगीन शो'बदागरी हर फंदे को भी ख़ूबसूरत कर देती है।",
+   "ur": "اگر دام (جال) کو سبزے (ہریالی) میں چھپا دیا جائے تو وہ طاؤس (مور) بن جاتا ہے — بہار کے نیرنگ (جادو) کے جوش سے، جو صحرا پر پھیلا ہے۔ ہریالی میں چھپا جال مور سا دکھنے لگتا ہے؛ صحرا پر بچھی بہار کی رنگین شعبدہ گری ہر پھندے کو بھی خوبصورت کر دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "daam",
+      "a snare, a net"
+     ],
+     [
+      "sabza",
+      "greenery"
+     ],
+     [
+      "taus",
+      "a peacock"
+     ],
+     [
+      "nairang-e-bahar",
+      "the magic/illusion of spring"
+     ]
+    ],
+    "hi": [
+     [
+      "दाम",
+      "जाल, फंदा"
+     ],
+     [
+      "सब्ज़ा",
+      "हरियाली"
+     ],
+     [
+      "ताऊस",
+      "मोर"
+     ],
+     [
+      "नैरंग-ए-बहार",
+      "बहार का जादू"
+     ]
+    ],
+    "ur": [
+     [
+      "دام",
+      "جال، پھندا"
+     ],
+     [
+      "سبزہ",
+      "ہریالی"
+     ],
+     [
+      "طاؤس",
+      "مور"
+     ],
+     [
+      "نیرنگِ بہار",
+      "بہار کا جادو"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Laila's tent is black and Majnun's house lies in ruins; this surge of desolation springs from a love that has turned its scars outward. Both beloved and lover are devastated — her tent dark with mourning, his home wrecked — the very ferment of ruin flowing from a love whose wounds are displayed to the world.",
+   "hi": "लैला का ख़ेमा (तंबू) स्याह है और मजनूँ का घर ख़राब (उजड़ा); ये जोश-ए-वीरानी (वीरानी का उबाल) उस इश्क़ से है जिसने अपने दाग़ बाहर ज़ाहिर कर दिए। महबूब और आशिक़ दोनों तबाह — उसका तंबू मातम से काला, उसका घर उजड़ा — वीरानी का ये जोश उस इश्क़ से जो अपने ज़ख़्म दुनिया पर खोल देता है।",
+   "ur": "لیلیٰ کا خیمہ (تنبو) سیاہ ہے اور مجنوں کا گھر خراب (اجڑا)؛ یہ جوشِ ویرانی (ویرانی کا ابال) اس عشق سے ہے جس نے اپنے داغ باہر ظاہر کر دیے۔ محبوب اور عاشق دونوں تباہ — اس کا تنبو ماتم سے کالا، اس کا گھر اجڑا — ویرانی کا یہ جوش اس عشق سے جو اپنے زخم دنیا پر کھول دیتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "khema",
+      "a tent"
+     ],
+     [
+      "kharab",
+      "ruined"
+     ],
+     [
+      "josh-e-virani",
+      "the surge of desolation"
+     ],
+     [
+      "dagh-e-bairun-dada",
+      "scars turned outward/displayed"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ेमा",
+      "तंबू"
+     ],
+     [
+      "ख़राब",
+      "उजड़ा, तबाह"
+     ],
+     [
+      "जोश-ए-वीरानी",
+      "वीरानी का उबाल"
+     ],
+     [
+      "दाग़-ए-बैरूं-दादा",
+      "बाहर ज़ाहिर किए दाग़"
+     ]
+    ],
+    "ur": [
+     [
+      "خیمہ",
+      "تنبو"
+     ],
+     [
+      "خراب",
+      "اجڑا، تباہ"
+     ],
+     [
+      "جوشِ ویرانی",
+      "ویرانی کا ابال"
+     ],
+     [
+      "داغِ بیروں دادہ",
+      "باہر ظاہر کیے داغ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The assembly of existence is such a spectacle that we, Asad, behold it with an eye not yet opened from the sleep of non-being. He watches the show of life with eyes still shut in the slumber of nothingness — seeing the world dimly, as if he had never fully emerged from non-existence. A profound closing verse.",
+   "hi": "बज़्म-ए-हस्ती (वजूद की महफ़िल) वो तमाशा है जिसे, असद, हम चश्म-ए-अज़-ख़्वाब-ए-अदम-नकुशादा (अदम की नींद से न खुली आँख) से देखते हैं। वो ज़िंदगी का तमाशा उन आँखों से देखते हैं जो अब भी नेस्ती (अदम) की नींद में बंद हैं — गोया वजूद में पूरी तरह आए ही नहीं। एक गहरा मक़ता।",
+   "ur": "بزمِ ہستی (وجود کی محفل) وہ تماشا ہے جسے، اسد، ہم چشمِ از خوابِ عدم ناکشادہ (عدم کی نیند سے نہ کھلی آنکھ) سے دیکھتے ہیں۔ وہ زندگی کا تماشا ان آنکھوں سے دیکھتے ہیں جو اب بھی نیستی (عدم) کی نیند میں بند ہیں — گویا وجود میں پوری طرح آئے ہی نہیں۔ ایک گہرا مقطع۔",
+   "words": {
+    "en": [
+     [
+      "bazm-e-hasti",
+      "the assembly of existence"
+     ],
+     [
+      "chashm",
+      "the eye"
+     ],
+     [
+      "khwab-e-adam",
+      "the sleep of non-being"
+     ],
+     [
+      "nakushada",
+      "unopened"
+     ]
+    ],
+    "hi": [
+     [
+      "बज़्म-ए-हस्ती",
+      "वजूद की महफ़िल"
+     ],
+     [
+      "चश्म",
+      "आँख"
+     ],
+     [
+      "ख़्वाब-ए-अदम",
+      "अदम/नेस्ती की नींद"
+     ],
+     [
+      "नकुशादा",
+      "न खुली"
+     ]
+    ],
+    "ur": [
+     [
+      "بزمِ ہستی",
+      "وجود کی محفل"
+     ],
+     [
+      "چشم",
+      "آنکھ"
+     ],
+     [
+      "خوابِ عدم",
+      "عدم/نیستی کی نیند"
+     ],
+     [
+      "ناکشادہ",
+      "نہ کھلی"
+     ]
+    ]
+   }
+  }
+ ],
+ "6": [
+  {
+   "en": "Alas that heaven made mere fodder for the teeth the fingers of those whose hands deserved a string of pearls. Hands once fit to be adorned with pearl rings are now, in ruin and hunger, bitten in helpless regret — so fate has wasted what should have been honoured.",
+   "hi": "अफ़सोस कि फ़लक ने उन लोगों की उँगलियों को दंदाँ (दाँतों) का रिज़्क़ (ख़ुराक) बना दिया, जो अक़्द-ए-गुहर (मोतियों की लड़ी/अँगूठी) के लायक़ थीं। जो हाथ कभी मोती की अँगूठी पहनने के क़ाबिल थे, वो अब बेबसी-ओ-ग़ुरबत में दाँतों तले (हसरत से) कटते हैं — तक़दीर ने लायक़ चीज़ ज़ाया कर दी।",
+   "ur": "افسوس کہ فلک نے ان لوگوں کی انگلیوں کو دنداں (دانتوں) کا رزق (خوراک) بنا دیا، جو عقدِ گہر (موتیوں کی لڑی/انگوٹھی) کے لائق تھیں۔ جو ہاتھ کبھی موتی کی انگوٹھی پہننے کے قابل تھے، وہ اب بے بسی و غربت میں دانتوں تلے (حسرت سے) کٹتے ہیں — تقدیر نے لائق چیز ضائع کر دی۔",
+   "words": {
+    "en": [
+     [
+      "dandan",
+      "the teeth"
+     ],
+     [
+      "rizq",
+      "food, sustenance"
+     ],
+     [
+      "dar-khur",
+      "worthy of"
+     ],
+     [
+      "aqd-e-guhar",
+      "a string/knot of pearls"
+     ]
+    ],
+    "hi": [
+     [
+      "दंदाँ",
+      "दाँत"
+     ],
+     [
+      "रिज़्क़",
+      "ख़ुराक, रोज़ी"
+     ],
+     [
+      "दर-ख़ुर",
+      "लायक़"
+     ],
+     [
+      "अक़्द-ए-गुहर",
+      "मोतियों की लड़ी/गाँठ"
+     ]
+    ],
+    "ur": [
+     [
+      "دنداں",
+      "دانت"
+     ],
+     [
+      "رزق",
+      "خوراک، روزی"
+     ],
+     [
+      "در خور",
+      "لائق"
+     ],
+     [
+      "عقدِ گہر",
+      "موتیوں کی لڑی/گرہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Your not giving me the ring is keepsake enough — showing me, at the hour of departure, your empty finger. At parting she withheld even a ring-token and simply showed her bare finger; that very emptiness is the memento he keeps.",
+   "hi": "तेरा छल्ला (अँगूठी) न देना ही निशानी के लिए काफ़ी है — रुख़सत के वक़्त मुझे ख़ाली उँगली दिखाकर। जुदाई के वक़्त उसने अँगूठी तक न दी, बस सूनी उँगली दिखा दी; वही ख़ालीपन मेरी यादगार है।",
+   "ur": "تیرا چھلا (انگوٹھی) نہ دینا ہی نشانی کے لیے کافی ہے — رخصت کے وقت مجھے خالی انگلی دکھا کر۔ جدائی کے وقت اس نے انگوٹھی تک نہ دی، بس سونی انگلی دکھا دی؛ وہی خالی پن میری یادگار ہے۔",
+   "words": {
+    "en": [
+     [
+      "chhalla",
+      "a ring"
+     ],
+     [
+      "nishani",
+      "a keepsake, a token"
+     ],
+     [
+      "vaqt-e-safar",
+      "the time of departure"
+     ]
+    ],
+    "hi": [
+     [
+      "छल्ला",
+      "अँगूठी"
+     ],
+     [
+      "निशानी",
+      "यादगार"
+     ],
+     [
+      "वक़्त-ए-सफ़र",
+      "रुख़सत का वक़्त"
+     ]
+    ],
+    "ur": [
+     [
+      "چھلا",
+      "انگوٹھی"
+     ],
+     [
+      "نشانی",
+      "یادگار"
+     ],
+     [
+      "وقتِ سفر",
+      "رخصت کا وقت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I write fiery verse, Asad, out of the burning of my heart — so that no one may lay a finger on my words. His poetry is so fired by heartfelt pain that none can find fault with it (lay a finger = object).",
+   "hi": "असद, मैं दिल की सोज़िश (जलन) से सुख़न-ए-गर्म (गर्म, पुर-असर कलाम) लिखता हूँ — ता कि कोई मेरे हर्फ़ (लफ़्ज़) पर उँगली न रख सके। उनका कलाम दिल के दर्द से इतना तपा हुआ कि कोई उस पर एतराज़ (उँगली रखना) न कर सके।",
+   "ur": "اسد، میں دل کی سوزش (جلن) سے سخنِ گرم (گرم، پر اثر کلام) لکھتا ہوں — تاکہ کوئی میرے حرف (لفظ) پر انگلی نہ رکھ سکے۔ ان کا کلام دل کے درد سے اتنا تپا ہوا کہ کوئی اس پر اعتراض (انگلی رکھنا) نہ کر سکے۔",
+   "words": {
+    "en": [
+     [
+      "sozish-e-dil",
+      "the burning of the heart"
+     ],
+     [
+      "sukhan-e-garm",
+      "fiery/warm speech"
+     ],
+     [
+      "harf par angusht rakhna",
+      "to find fault with (one's) words"
+     ]
+    ],
+    "hi": [
+     [
+      "सोज़िश-ए-दिल",
+      "दिल की जलन"
+     ],
+     [
+      "सुख़न-ए-गर्म",
+      "गर्म, असरदार कलाम"
+     ],
+     [
+      "हर्फ़ पर अंगुश्त रखना",
+      "लफ़्ज़ पर एतराज़ करना"
+     ]
+    ],
+    "ur": [
+     [
+      "سوزشِ دل",
+      "دل کی جلن"
+     ],
+     [
+      "سخنِ گرم",
+      "گرم، اثر دار کلام"
+     ],
+     [
+      "حرف پر انگشت رکھنا",
+      "لفظ پر اعتراض کرنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Wherever I go, everyone's finger rises pointing that way; the whole world has turned against me as with a single hand — only the finger is raised. He is universally pointed at, notorious; the world is unanimous in its hostility, every finger accusing him. The opening (matla) verse.",
+   "hi": "मैं जिधर जाता हूँ, सबकी उँगली उधर (मेरी ओर) उठती है; सारा जहान यक-दस्त (एकमुश्त) होकर मुझसे फिर गया है — बस उँगली (इशारे के लिए) उठी है। वो हर जगह उँगली-निशाना (मशहूर/बदनाम) हैं; दुनिया एकजुट होकर ख़िलाफ़, हर उँगली इल्ज़ाम की। मतला।",
+   "ur": "میں جدھر جاتا ہوں، سب کی انگلی ادھر (میری اور) اٹھتی ہے؛ سارا جہان یک دست (ایک مشت) ہو کر مجھ سے پھر گیا ہے — بس انگلی (اشارے کے لیے) اٹھی ہے۔ وہ ہر جگہ انگلی نشانہ (مشہور/بدنام) ہیں؛ دنیا یکجا ہو کر خلاف، ہر انگلی الزام کی۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "angusht uthna",
+      "fingers to rise (pointing/accusing)"
+     ],
+     [
+      "yak-dast",
+      "with one hand, unanimously"
+     ],
+     [
+      "phirna",
+      "to turn (against)"
+     ]
+    ],
+    "hi": [
+     [
+      "अंगुश्त उठना",
+      "उँगली उठना (इशारा/इल्ज़ाम)"
+     ],
+     [
+      "यक-दस्त",
+      "एकमुश्त, एकजुट"
+     ],
+     [
+      "फिरना",
+      "ख़िलाफ़ हो जाना"
+     ]
+    ],
+    "ur": [
+     [
+      "انگشت اٹھنا",
+      "انگلی اٹھنا (اشارہ/الزام)"
+     ],
+     [
+      "یک دست",
+      "ایک مشت، یکجا"
+     ],
+     [
+      "پھرنا",
+      "خلاف ہو جانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Because in the love of her eyelashes I am the one pointed at, every finger strikes me like an arrow. Singled out and notorious for loving her lashes, he feels each accusing finger pierce him like one of those very lash-arrows.",
+   "hi": "मिज़्गाँ (पलकों) की मोहब्बत में जो मैं अंगुश्त-नुमा (उँगली-निशाना, बदनाम) हूँ, तो हर उँगली मुझे तीर के मानिंद लगती है। उसकी पलकों के इश्क़ में बदनाम, सो हर इशारे की उँगली उन्हें उन्हीं पलक-तीरों सी चुभती है।",
+   "ur": "مژگاں (پلکوں) کی محبت میں جو میں انگشت نما (انگلی نشانہ، بدنام) ہوں، تو ہر انگلی مجھے تیر کے مانند لگتی ہے۔ اس کی پلکوں کے عشق میں بدنام، سو ہر اشارے کی انگلی انہیں انہی پلک تیروں سی چبھتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "mizhgan",
+      "eyelashes"
+     ],
+     [
+      "angusht-numa",
+      "pointed at, notorious"
+     ],
+     [
+      "manind",
+      "like, similar to"
+     ]
+    ],
+    "hi": [
+     [
+      "मिज़्गाँ",
+      "पलकें"
+     ],
+     [
+      "अंगुश्त-नुमा",
+      "उँगली-निशाना, बदनाम"
+     ],
+     [
+      "मानिंद",
+      "की तरह"
+     ]
+    ],
+    "ur": [
+     [
+      "مژگاں",
+      "پلکیں"
+     ],
+     [
+      "انگشت نما",
+      "انگلی نشانہ، بدنام"
+     ],
+     [
+      "مانند",
+      "کی طرح"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Every rosebud looks like a single drop of blood — ever since one has seen someone's henna-stained fingertip. Once the beloved's henna-reddened fingertip has been seen, each bud seems a blood-drop: beauty everywhere turns red and wounding.",
+   "hi": "हर ग़ुंचा-ए-गुल (कली) एक क़तरा-ए-ख़ूँ (ख़ून की बूँद) की सूरत है — जब से किसी का हिना-बस्ता (मेहँदी-रचा) सर-ए-अंगुश्त (उँगली का सिरा) देखा है। महबूब की मेहँदी-रची उँगली देख लेने के बाद, हर कली लहू की बूँद-सी सुर्ख़ और ज़ख़्मी लगती है।",
+   "ur": "ہر غنچۂ گل (کلی) ایک قطرۂ خوں (خون کی بوند) کی صورت ہے — جب سے کسی کا حنا بستہ (مہندی رچا) سرِ انگشت (انگلی کا سرا) دیکھا ہے۔ محبوب کی مہندی رچی انگلی دیکھ لینے کے بعد، ہر کلی لہو کی بوند سی سرخ اور زخمی لگتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ghuncha-e-gul",
+      "a rosebud"
+     ],
+     [
+      "qatra-e-khun",
+      "a drop of blood"
+     ],
+     [
+      "hina-basta",
+      "henna-dyed"
+     ],
+     [
+      "sar-e-angusht",
+      "a fingertip"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ुंचा-ए-गुल",
+      "फूल की कली"
+     ],
+     [
+      "क़तरा-ए-ख़ूँ",
+      "ख़ून की बूँद"
+     ],
+     [
+      "हिना-बस्ता",
+      "मेहँदी-रचा"
+     ],
+     [
+      "सर-ए-अंगुश्त",
+      "उँगली का सिरा"
+     ]
+    ],
+    "ur": [
+     [
+      "غنچۂ گل",
+      "پھول کی کلی"
+     ],
+     [
+      "قطرۂ خوں",
+      "خون کی بوند"
+     ],
+     [
+      "حنا بستہ",
+      "مہندی رچا"
+     ],
+     [
+      "سرِ انگشت",
+      "انگلی کا سرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heat of the tongue is the cause of the soul's burning; here, every candle is, head to foot, a finger raised in testimony. The flame-tipped candle is like a finger lifted to bear witness, its burning tongue consuming the soul — speech and testimony are paid for with life. A play on 'shahadat' (witness / martyrdom).",
+   "hi": "ज़बान की गर्मी ही जान के जलने का सबब है; यहाँ हर शम' शहादत (गवाही) के लिए सरासर उँगली (की तरह) है। शम' की लौ उँगली-सी उठी गवाही का इशारा; उसकी जलती ज़बान (लौ) जान जलाती है — बोलना/गवाही देना जान की क़ीमत माँगता है। ‘शहादत’ (गवाही/शहादत) पर मा'नी-ख़ेज़ी।",
+   "ur": "زبان کی گرمی ہی جان کے جلنے کا سبب ہے؛ یہاں ہر شمع شہادت (گواہی) کے لیے سراسر انگلی (کی طرح) ہے۔ شمع کی لو انگلی سی اٹھی گواہی کا اشارہ؛ اس کی جلتی زبان (لو) جان جلاتی ہے — بولنا/گواہی دینا جان کی قیمت مانگتا ہے۔ ‘شہادت’ (گواہی/شہادت) پر معنی خیزی۔",
+   "words": {
+    "en": [
+     [
+      "garmi-e-zaban",
+      "the heat of the tongue"
+     ],
+     [
+      "sabab-e-sokhtan-e-jaan",
+      "the cause of the soul's burning"
+     ],
+     [
+      "sham",
+      "a candle"
+     ],
+     [
+      "shahadat",
+      "testimony; also martyrdom"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्मी-ए-ज़बाँ",
+      "ज़बान की गर्मी"
+     ],
+     [
+      "सोख़्तन-ए-जाँ",
+      "जान का जलना"
+     ],
+     [
+      "शम'",
+      "मोमबत्ती"
+     ],
+     [
+      "शहादत",
+      "गवाही; शहादत"
+     ]
+    ],
+    "ur": [
+     [
+      "گرمیِ زباں",
+      "زبان کی گرمی"
+     ],
+     [
+      "سوختنِ جاں",
+      "جان کا جلنا"
+     ],
+     [
+      "شمع",
+      "شمع"
+     ],
+     [
+      "شہادت",
+      "گواہی؛ شہادت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If no blood remains in my heart, what wonder? — for like a fish out of water, every finger of mine writhes. Having drained his heart's blood (into writing and wounds), his fingers now thrash like water-starved fish; small surprise the heart is empty.",
+   "hi": "मेरे दिल में ख़ून बाक़ी नहीं तो 'अजब क्या — कि माही-ए-बे-आब (बिन-पानी मछली) की तरह मेरी हर उँगली तड़पती है। दिल का सारा लहू (लिखने/ज़ख़्मों में) निकल गया; अब उँगलियाँ बिन-पानी मछली-सी तड़पती हैं — दिल ख़ाली हो तो हैरत कैसी।",
+   "ur": "میرے دل میں خون باقی نہیں تو عجب کیا — کہ ماہیِ بے آب (بن پانی مچھلی) کی طرح میری ہر انگلی تڑپتی ہے۔ دل کا سارا لہو (لکھنے/زخموں میں) نکل گیا؛ اب انگلیاں بن پانی مچھلی سی تڑپتی ہیں — دل خالی ہو تو حیرت کیسی۔",
+   "words": {
+    "en": [
+     [
+      "ajab",
+      "a wonder, strange"
+     ],
+     [
+      "mahi-be-aab",
+      "a fish out of water"
+     ],
+     [
+      "tadapna",
+      "to writhe, to thrash"
+     ]
+    ],
+    "hi": [
+     [
+      "'अजब",
+      "अचरज, हैरत"
+     ],
+     [
+      "माही-ए-बे-आब",
+      "बिन-पानी मछली"
+     ],
+     [
+      "तड़पना",
+      "छटपटाना"
+     ]
+    ],
+    "ur": [
+     [
+      "عجب",
+      "حیرت، عجیب"
+     ],
+     [
+      "ماہیِ بے آب",
+      "بن پانی مچھلی"
+     ],
+     [
+      "تڑپنا",
+      "تڑپنا، چھٹپٹانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Your playfulness tells my whole condition; the finger is the unveiler of the secret of my hundred-fragment heart. Her coquetry gives him away, and the pointing (or henna) finger tears the veil from the secret of his shattered heart.",
+   "hi": "तेरी शोख़ी ही हमारा अहवाल (हाल) कह देती है; राज़-ए-दिल-ए-सद-पारा (सौ टुकड़े दिल का राज़) की पर्दा-दर (परदा फाड़ने वाली) उँगली है। उसकी शोख़ी मेरा भेद खोल देती है; और वो (इशारे/हिना की) उँगली मेरे चूर-चूर दिल का राज़ बेपर्दा कर देती है।",
+   "ur": "تیری شوخی ہی ہمارا احوال (حال) کہہ دیتی ہے؛ رازِ دلِ صد پارہ (سو ٹکڑے دل کا راز) کی پردہ در (پردہ پھاڑنے والی) انگلی ہے۔ اس کی شوخی میرا بھید کھول دیتی ہے؛ اور وہ (اشارے/حنا کی) انگلی میرے چور چور دل کا راز بے پردہ کر دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "shokhi",
+      "playfulness, pertness"
+     ],
+     [
+      "ahval",
+      "condition, state"
+     ],
+     [
+      "raz-e-dil-e-sad-para",
+      "the secret of the hundred-piece heart"
+     ],
+     [
+      "parda-dar",
+      "an unveiler"
+     ]
+    ],
+    "hi": [
+     [
+      "शोख़ी",
+      "शरारत, चंचलता"
+     ],
+     [
+      "अहवाल",
+      "हाल, हालत"
+     ],
+     [
+      "राज़-ए-दिल-ए-सद-पारा",
+      "सौ-टुकड़े दिल का राज़"
+     ],
+     [
+      "पर्दा-दर",
+      "परदा फाड़ने वाली"
+     ]
+    ],
+    "ur": [
+     [
+      "شوخی",
+      "شرارت، چنچل پن"
+     ],
+     [
+      "احوال",
+      "حال، حالت"
+     ],
+     [
+      "رازِ دلِ صد پارہ",
+      "سو ٹکڑے دل کا راز"
+     ],
+     [
+      "پردہ در",
+      "پردہ پھاڑنے والی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To what degree are her delicacy and softness, that — like a rose — the finger will not come into one's grasp; only the eye can hold it. Her fingers are so fine and soft that, like a rose, they cannot be seized by the hand at all — they can only be beheld.",
+   "hi": "उसकी बारीकी-ओ-नर्मी किस रुत्बे (दर्जे) की है कि — गुल की तरह — उँगली पंजे (मुट्ठी) में आती ही नहीं, बस नज़र (में) आती है। उसकी उँगलियाँ इतनी नाज़ुक और नर्म कि गुल की मानिंद हाथ में पकड़ में नहीं आतीं — सिर्फ़ देखी जा सकती हैं।",
+   "ur": "اس کی باریکی و نرمی کس رتبے (درجے) کی ہے کہ — گل کی طرح — انگلی پنجے (مٹھی) میں آتی ہی نہیں، بس نظر (میں) آتی ہے۔ اس کی انگلیاں اتنی نازک اور نرم کہ گل کی مانند ہاتھ میں پکڑ میں نہیں آتیں — صرف دیکھی جا سکتی ہیں۔",
+   "words": {
+    "en": [
+     [
+      "rutba",
+      "degree, rank"
+     ],
+     [
+      "bariki",
+      "fineness"
+     ],
+     [
+      "narmi",
+      "softness"
+     ],
+     [
+      "panja",
+      "the grasp, the grip"
+     ]
+    ],
+    "hi": [
+     [
+      "रुत्बा",
+      "दर्जा, मर्तबा"
+     ],
+     [
+      "बारीकी",
+      "बारीकी, महीनी"
+     ],
+     [
+      "नर्मी",
+      "कोमलता"
+     ],
+     [
+      "पंजा",
+      "पकड़, मुट्ठी"
+     ]
+    ],
+    "ur": [
+     [
+      "رتبہ",
+      "درجہ، مرتبہ"
+     ],
+     [
+      "باریکی",
+      "باریکی"
+     ],
+     [
+      "نرمی",
+      "نرمی"
+     ],
+     [
+      "پنجہ",
+      "پکڑ، مٹھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Since in the love of her eyelashes I am the one pointed at, every finger strikes me like an arrow. (A near-repetition of the earlier verse) — notorious for loving her lashes, he feels each accusing finger pierce him like a lash-arrow.",
+   "hi": "उल्फ़त-ए-मिज़्गाँ (पलकों की चाहत) में जो मैं अंगुश्त-नुमा (उँगली-निशाना) हूँ, तो हर उँगली मुझे तीर के मानिंद लगती है। (पहले शेर की क़रीबी तकरार) — पलकों के इश्क़ में बदनाम, सो हर इशारे की उँगली तीर-सी चुभती है।",
+   "ur": "الفتِ مژگاں (پلکوں کی چاہت) میں جو میں انگشت نما (انگلی نشانہ) ہوں، تو ہر انگلی مجھے تیر کے مانند لگتی ہے۔ (پہلے شعر کی قریبی تکرار) — پلکوں کے عشق میں بدنام، سو ہر اشارے کی انگلی تیر سی چبھتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ulfat-e-mizhgan",
+      "love of the eyelashes"
+     ],
+     [
+      "angusht-numa",
+      "pointed at, notorious"
+     ],
+     [
+      "manind",
+      "like"
+     ]
+    ],
+    "hi": [
+     [
+      "उल्फ़त-ए-मिज़्गाँ",
+      "पलकों की चाहत"
+     ],
+     [
+      "अंगुश्त-नुमा",
+      "उँगली-निशाना, बदनाम"
+     ],
+     [
+      "मानिंद",
+      "की तरह"
+     ]
+    ],
+    "ur": [
+     [
+      "الفتِ مژگاں",
+      "پلکوں کی چاہت"
+     ],
+     [
+      "انگشت نما",
+      "انگلی نشانہ، بدنام"
+     ],
+     [
+      "مانند",
+      "کی طرح"
+     ]
+    ]
+   }
+  }
+ ],
+ "7": [
+  {
+   "en": "Since the drop of wine, out of sheer wonder, became self-sustaining, the measuring-lines on the goblet turned, from end to end, into a string of pearls. Amazement gave the wine-drop its own breath and life, and the graduated marks etched on the cup became a pearl-necklace — each drop a pearl. The opening verse.",
+   "hi": "क़तरा-ए-मय (मय की बूँद) बस-कि हैरत से नफ़्स-परवर (ख़ुद दम भरने वाली) हो गई, तो ख़त्त-ए-जाम (प्याले पर खिंची लकीरें) सरासर रिश्ता-ए-गौहर (मोतियों की लड़ी) बन गईं। हैरत से बूँद को जान मिली; और जाम पर खिंची मापक-लकीरें गोया मोतियों की माला बन गईं। मतला।",
+   "ur": "قطرۂ مے (مے کی بوند) بس کہ حیرت سے نفس پرور (خود دم بھرنے والی) ہو گئی، تو خطِ جام (پیالے پر کھنچی لکیریں) سراسر رشتۂ گہر (موتیوں کی لڑی) بن گئیں۔ حیرت سے بوند کو جان ملی؛ اور جام پر کھنچی لکیریں گویا موتیوں کی مالا بن گئیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "qatra-e-mai",
+      "a drop of wine"
+     ],
+     [
+      "nafs-parvar",
+      "self-nourishing, breathing"
+     ],
+     [
+      "khatt-e-jam",
+      "the lines marked on a cup"
+     ],
+     [
+      "rishta-e-gauhar",
+      "a string of pearls"
+     ]
+    ],
+    "hi": [
+     [
+      "क़तरा-ए-मय",
+      "मय की बूँद"
+     ],
+     [
+      "नफ़्स-परवर",
+      "ख़ुद दम भरने वाली"
+     ],
+     [
+      "ख़त्त-ए-जाम",
+      "प्याले की लकीरें"
+     ],
+     [
+      "रिश्ता-ए-गौहर",
+      "मोतियों की लड़ी"
+     ]
+    ],
+    "ur": [
+     [
+      "قطرۂ مے",
+      "مے کی بوند"
+     ],
+     [
+      "نفس پرور",
+      "خود دم بھرنے والی"
+     ],
+     [
+      "خطِ جام",
+      "پیالے کی لکیریں"
+     ],
+     [
+      "رشتۂ گہر",
+      "موتیوں کی لڑی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "See the ruin that the 'credit' of love brings: the rival heaved the sigh, yet it was with me that she grew angry. Love's perverse logic — the rival did the sighing, but she blamed the true lover for it.",
+   "hi": "ए'तिबार-ए-इश्क़ (इश्क़ के भरोसे) की ख़ाना-ख़राबी (बर्बादी) देखो: आह तो ग़ैर (रक़ीब) ने की, लेकिन वो ख़फ़ा मुझ पर हुआ। इश्क़ की उलटी रीत — आह रक़ीब ने भरी, पर इल्ज़ाम सच्चे आशिक़ पर।",
+   "ur": "اعتبارِ عشق (عشق کے بھروسے) کی خانہ خرابی (بربادی) دیکھو: آہ تو غیر (رقیب) نے کی، لیکن وہ خفا مجھ پر ہوا۔ عشق کی الٹی ریت — آہ رقیب نے بھری، پر الزام سچے عاشق پر۔",
+   "words": {
+    "en": [
+     [
+      "etibar-e-ishq",
+      "the trust/credit of love"
+     ],
+     [
+      "khana-kharabi",
+      "ruin, devastation"
+     ],
+     [
+      "ghair",
+      "the rival"
+     ],
+     [
+      "khafa",
+      "displeased, angry"
+     ]
+    ],
+    "hi": [
+     [
+      "ए'तिबार-ए-इश्क़",
+      "इश्क़ का भरोसा"
+     ],
+     [
+      "ख़ाना-ख़राबी",
+      "बर्बादी"
+     ],
+     [
+      "ग़ैर",
+      "रक़ीब"
+     ],
+     [
+      "ख़फ़ा",
+      "नाराज़"
+     ]
+    ],
+    "ur": [
+     [
+      "اعتبارِ عشق",
+      "عشق کا بھروسا"
+     ],
+     [
+      "خانہ خرابی",
+      "بربادی"
+     ],
+     [
+      "غیر",
+      "رقیب"
+     ],
+     [
+      "خفا",
+      "ناراض"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heat of wealth set fire to one's good name; in the bezel of the signet-ring, the ruby of the gem turned into a baleful star. Prosperity's warmth burns up repute, and the ruby set in the ring becomes an ill-omened star — riches corrupt and bring misfortune.",
+   "hi": "गर्मी-ए-दौलत (दौलत की तपिश) नाम-ए-निको (अच्छे नाम) की आतिश-ज़न (आग लगाने वाली) बनी; ख़ाना-ए-ख़ातिम (अँगूठी के ख़ाने) में याक़ूत-ए-नगीं (नगीने का याक़ूत) अख़्तर (मनहूस सितारा) हो गया। दौलत की गर्मी नेक-नामी जला देती है; अँगूठी में जड़ा याक़ूत मनहूस सितारा बन गया — यानी दौलत बिगाड़ देती है।",
+   "ur": "گرمیِ دولت (دولت کی تپش) نامِ نیکو (اچھے نام) کی آتش زن (آگ لگانے والی) بنی؛ خانۂ خاتم (انگوٹھی کے خانے) میں یاقوتِ نگیں (نگینے کا یاقوت) اختر (منحوس ستارہ) ہو گیا۔ دولت کی گرمی نیک نامی جلا دیتی ہے؛ انگوٹھی میں جڑا یاقوت منحوس ستارہ بن گیا — یعنی دولت بگاڑ دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "garmi-e-daulat",
+      "the heat of wealth"
+     ],
+     [
+      "nam-e-niko",
+      "good name, repute"
+     ],
+     [
+      "khana-e-khatim",
+      "the bezel of a signet-ring"
+     ],
+     [
+      "akhtar",
+      "a star (here, ill-omened)"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्मी-ए-दौलत",
+      "दौलत की तपिश"
+     ],
+     [
+      "नाम-ए-निको",
+      "अच्छा नाम"
+     ],
+     [
+      "ख़ाना-ए-ख़ातिम",
+      "अँगूठी का ख़ाना"
+     ],
+     [
+      "अख़्तर",
+      "सितारा (मनहूस)"
+     ]
+    ],
+    "ur": [
+     [
+      "گرمیِ دولت",
+      "دولت کی تپش"
+     ],
+     [
+      "نامِ نیکو",
+      "اچھا نام"
+     ],
+     [
+      "خانۂ خاتم",
+      "انگوٹھی کا خانہ"
+     ],
+     [
+      "اختر",
+      "ستارہ (منحوس)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Having lost his way in drunkenness, that mischief-natured reveller arrived; today the faded colour returned as the round of the circling goblet. The intoxicated, trouble-loving beloved came, strayed in his own drunkenness — and the lost rosiness of things revived with the passing of the wine-cup.",
+   "hi": "नश्शे में गुम-कर्दा-राह (राह भटका) वो मस्त-ए-फ़ित्ना-ख़ू (फ़सादी-तबीयत मतवाला) आया; आज रंग-रफ़्ता (उड़ा हुआ रंग) दौर-ए-गर्दिश-ए-साग़र (जाम के फिरने का दौर) हो गया। मतवाला, शरारती महबूब नशे में राह भूलकर आ पहुँचा; और उड़ी हुई रंगत जाम के फिरते दौर में फिर लौट आई।",
+   "ur": "نشے میں گم کردہ راہ (راہ بھٹکا) وہ مستِ فتنہ خو (فسادی طبیعت متوالا) آیا؛ آج رنگ رفتہ (اڑا ہوا رنگ) دورِ گردشِ ساغر (جام کے پھرنے کا دور) ہو گیا۔ متوالا، شرارتی محبوب نشے میں راہ بھول کر آ پہنچا؛ اور اڑی ہوئی رنگت جام کے پھرتے دور میں پھر لوٹ آئی۔",
+   "words": {
+    "en": [
+     [
+      "gum-karda-rah",
+      "having lost the way"
+     ],
+     [
+      "mast-e-fitna-khu",
+      "drunk and of mischievous nature"
+     ],
+     [
+      "rang-rafta",
+      "faded/departed colour"
+     ],
+     [
+      "daur-e-gardish-e-saghar",
+      "the round of the circulating cup"
+     ]
+    ],
+    "hi": [
+     [
+      "गुम-कर्दा-राह",
+      "राह भटका हुआ"
+     ],
+     [
+      "मस्त-ए-फ़ित्ना-ख़ू",
+      "फ़सादी-तबीयत मतवाला"
+     ],
+     [
+      "रंग-रफ़्ता",
+      "उड़ा हुआ रंग"
+     ],
+     [
+      "दौर-ए-गर्दिश-ए-साग़र",
+      "जाम के फिरने का दौर"
+     ]
+    ],
+    "ur": [
+     [
+      "گم کردہ راہ",
+      "راہ بھٹکا ہوا"
+     ],
+     [
+      "مستِ فتنہ خو",
+      "فسادی طبیعت متوالا"
+     ],
+     [
+      "رنگ رفتہ",
+      "اڑا ہوا رنگ"
+     ],
+     [
+      "دورِ گردشِ ساغر",
+      "جام کے پھرنے کا دور"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Secretly, through pain, the black eyelashes dealt their defeat; every tiny splinter of bone became a lancet within the skin. The dark lash-arrows broke him covertly, until his very bones, shattered into fragments, pricked him from inside the skin like so many lancets.",
+   "hi": "दर्द से, दर-पर्दा (छुपकर), मिज़्गाँ-सियाहाँ (काली पलकों) ने शिकस्त दी; हड्डी का रेज़ा-रेज़ा (चूरा) पोस्त (खाल) में नश्तर बन गया। काली पलक-तीरों ने चुपके से तोड़ दिया; हड्डियाँ चूर होकर खाल के अंदर नश्तर-सी चुभने लगीं।",
+   "ur": "درد سے، در پردہ (چھپ کر)، مژگاں سیاہاں (کالی پلکوں) نے شکست دی؛ ہڈی کا ریزہ ریزہ (چورا) پوست (کھال) میں نشتر بن گیا۔ کالی پلک تیروں نے چپکے سے توڑ دیا؛ ہڈیاں چور ہو کر کھال کے اندر نشتر سی چبھنے لگیں۔",
+   "words": {
+    "en": [
+     [
+      "dar-parda",
+      "secretly, behind the veil"
+     ],
+     [
+      "mizhgan-siyahan",
+      "black eyelashes"
+     ],
+     [
+      "shikast",
+      "defeat, breaking"
+     ],
+     [
+      "ustukhwan",
+      "bone"
+     ],
+     [
+      "post",
+      "skin"
+     ],
+     [
+      "neshtar",
+      "a lancet"
+     ]
+    ],
+    "hi": [
+     [
+      "दर-पर्दा",
+      "छुपकर, परदे में"
+     ],
+     [
+      "मिज़्गाँ-सियाहाँ",
+      "काली पलकें"
+     ],
+     [
+      "शिकस्त",
+      "हार, टूटना"
+     ],
+     [
+      "उस्तुख़्वाँ",
+      "हड्डी"
+     ],
+     [
+      "पोस्त",
+      "खाल"
+     ],
+     [
+      "नश्तर",
+      "नश्तर"
+     ]
+    ],
+    "ur": [
+     [
+      "در پردہ",
+      "چھپ کر، پردے میں"
+     ],
+     [
+      "مژگاں سیاہاں",
+      "کالی پلکیں"
+     ],
+     [
+      "شکست",
+      "ہار، ٹوٹنا"
+     ],
+     [
+      "استخواں",
+      "ہڈی"
+     ],
+     [
+      "پوست",
+      "کھال"
+     ],
+     [
+      "نشتر",
+      "نشتر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Piety amounts to circling the houses of the rich; by the bead of the rosary I became a game-piece stuck in a dead corner. Asceticism is really just hovering at wealthy patrons' doors, and the prayer-bead trapped him like a backgammon piece cornered with no move left — devotion as a losing game.",
+   "hi": "ज़ोहद (परहेज़गारी) तो मुनइमाँ (मालदारों) के घरों के गिर्द घूमना है; तस्बीह के दाने से मैं मोहरा-दर-शश्दर (नर्द में फँसा गोट) हो गया। ज़ोहद दरअसल दौलतमंदों के दर पर मँडराना है; और तस्बीह के दाने ने मुझे ऐसा फँसा दिया जैसे नर्द का मोहरा शश्दर (बंद ख़ाने) में अटक जाए — इबादत एक हारी हुई बाज़ी।",
+   "ur": "زہد (پرہیزگاری) تو منعماں (مال داروں) کے گھروں کے گرد گھومنا ہے؛ تسبیح کے دانے سے میں مہرہ در ششدر (نرد میں پھنسا گوٹ) ہو گیا۔ زہد دراصل دولت مندوں کے در پر منڈلانا ہے؛ اور تسبیح کے دانے نے مجھے ایسا پھنسا دیا جیسے نرد کا مہرہ ششدر (بند خانے) میں اٹک جائے — عبادت ایک ہاری ہوئی بازی۔",
+   "words": {
+    "en": [
+     [
+      "zohd",
+      "asceticism, piety"
+     ],
+     [
+      "munimaan",
+      "the rich"
+     ],
+     [
+      "dana-e-tasbih",
+      "the bead of the rosary"
+     ],
+     [
+      "mohra",
+      "a game-piece"
+     ],
+     [
+      "shash-dar",
+      "a blocked, unwinnable position in backgammon"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ोहद",
+      "परहेज़गारी, तक़वा"
+     ],
+     [
+      "मुनइमाँ",
+      "मालदार लोग"
+     ],
+     [
+      "दाना-ए-तस्बीह",
+      "तस्बीह का दाना"
+     ],
+     [
+      "मोहरा",
+      "नर्द का गोट"
+     ],
+     [
+      "शश्दर",
+      "नर्द का बंद/हारा ख़ाना"
+     ]
+    ],
+    "ur": [
+     [
+      "زہد",
+      "پرہیزگاری، تقوی"
+     ],
+     [
+      "منعماں",
+      "مال دار لوگ"
+     ],
+     [
+      "دانۂ تسبیح",
+      "تسبیح کا دانہ"
+     ],
+     [
+      "مہرہ",
+      "نرد کا گوٹ"
+     ],
+     [
+      "ششدر",
+      "نرد کا بند/ہارا خانہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O surge of frenzy that springs from the self-restraint of the unwithered, spirited ones — you are the intoxication of wine, only a shade more delicate. The madness born when lively spirits hold themselves in check is wine's own intoxication, raised one subtle degree finer. A deliberately rarefied verse.",
+   "hi": "ऐ जोश-ए-जुनूँ, जो ना-अफ़्सुर्दागाँ (मुरझाए नहीं, ज़िंदा-दिल लोगों) के हाल को ज़ब्त करने से उठता है — तू मय का नश्शा ही है, बस एक पर्दा और नाज़ुक-तर (महीन)। ज़िंदा-दिलों के ख़ुद को रोकने से जो जुनून फूटता है, वो मय की मस्ती ही है — बस एक दर्जा और बारीक। जान-बूझकर गहरा-पेचीदा शेर।",
+   "ur": "اے جوشِ جنوں، جو نا افسردگاں (مرجھائے نہیں، زندہ دل لوگوں) کے حال کو ضبط کرنے سے اٹھتا ہے — تو مے کا نشہ ہی ہے، بس ایک پردہ اور نازک تر (مہین)۔ زندہ دلوں کے خود کو روکنے سے جو جنون پھوٹتا ہے، وہ مے کی مستی ہی ہے — بس ایک درجہ اور باریک۔ جان بوجھ کر گہرا پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "zabt",
+      "self-restraint"
+     ],
+     [
+      "na-afsurdagan",
+      "the un-withered, the spirited"
+     ],
+     [
+      "josh-e-junun",
+      "the surge of madness"
+     ],
+     [
+      "yak-parda nazuk-tar",
+      "one degree/veil more delicate"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ब्त",
+      "आत्म-संयम"
+     ],
+     [
+      "ना-अफ़्सुर्दागाँ",
+      "ज़िंदा-दिल, न मुरझाए"
+     ],
+     [
+      "जोश-ए-जुनूँ",
+      "जुनून का उबाल"
+     ],
+     [
+      "यक-पर्दा नाज़ुक-तर",
+      "एक दर्जा और महीन"
+     ]
+    ],
+    "ur": [
+     [
+      "ضبط",
+      "خود ضبطی"
+     ],
+     [
+      "نا افسردگاں",
+      "زندہ دل، نہ مرجھائے"
+     ],
+     [
+      "جوشِ جنوں",
+      "جنون کا ابال"
+     ],
+     [
+      "یک پردہ نازک تر",
+      "ایک درجہ اور مہین"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In this garden, whoever raised its head with deep roots, Asad, was made moist-tongued by the universal bounty of the Cup-bearer of Kausar. In the garden of the world, whatever took root and grew was watered and graced by the all-giving hand of the heavenly Cup-bearer. The closing verse.",
+   "hi": "इस चमन (दुनिया) में जिसने भी रेशा-दारी (जड़ पकड़कर) से सर खींचा (उगा), असद, वो साक़ी-ए-कौसर (कौसर के साक़ी) के लुत्फ़-ए-आम (आम इनायत) से तर-ज़बान (सेराब/शादाब) हो गया। दुनिया के चमन में जो भी जड़ जमाकर उभरा, उसे कौसर के साक़ी की आम बख़्शिश ने सेराब कर दिया। मक़ता।",
+   "ur": "اس چمن (دنیا) میں جس نے بھی ریشہ داری (جڑ پکڑ کر) سے سر کھینچا (اگا)، اسد، وہ ساقیِ کوثر (کوثر کے ساقی) کے لطفِ عام (عام عنایت) سے تر زبان (سیراب/شاداب) ہو گیا۔ دنیا کے چمن میں جو بھی جڑ جما کر ابھرا، اسے کوثر کے ساقی کی عام بخشش نے سیراب کر دیا۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "resha-dari",
+      "having roots/fibres"
+     ],
+     [
+      "sar khencha",
+      "raised its head, sprouted"
+     ],
+     [
+      "tar-zaban",
+      "moist-tongued, refreshed/eloquent"
+     ],
+     [
+      "lutf-e-aam",
+      "universal bounty"
+     ],
+     [
+      "saqi-e-kausar",
+      "the Cup-bearer of Kausar (the heavenly fountain)"
+     ]
+    ],
+    "hi": [
+     [
+      "रेशा-दारी",
+      "जड़ पकड़ना"
+     ],
+     [
+      "सर खींचना",
+      "उगना, सर उठाना"
+     ],
+     [
+      "तर-ज़बान",
+      "सेराब, शादाब"
+     ],
+     [
+      "लुत्फ़-ए-आम",
+      "आम इनायत"
+     ],
+     [
+      "साक़ी-ए-कौसर",
+      "कौसर का साक़ी"
+     ]
+    ],
+    "ur": [
+     [
+      "ریشہ داری",
+      "جڑ پکڑنا"
+     ],
+     [
+      "سر کھینچنا",
+      "اگنا، سر اٹھانا"
+     ],
+     [
+      "تر زبان",
+      "سیراب، شاداب"
+     ],
+     [
+      "لطفِ عام",
+      "عام عنایت"
+     ],
+     [
+      "ساقیِ کوثر",
+      "کوثر کا ساقی"
+     ]
+    ]
+   }
+  }
+ ],
  "113": [
   {
    "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
