@@ -1747,6 +1747,437 @@ export const MEANINGS = {
    }
   }
  ],
+ "125": [
+  {
+   "en": "Since it is so hard for any task to become easy — even to be a true human being is not granted to man. A famous opening: of all difficult attainments, real humanity (insaan) is the rarest and hardest.",
+   "hi": "चूँकि हर काम का आसान होना ही दुश्वार है — आदमी को इंसान होना तक मुयस्सर नहीं। एक मशहूर मतला: सब मुश्किलों में सबसे मुश्किल यही है कि आदमी सच्चा इंसान बन सके।",
+   "ur": "چونکہ ہر کام کا آسان ہونا ہی دشوار ہے — آدمی کو انسان ہونا تک میسر نہیں۔ ایک مشہور مطلع: سب مشکلوں میں سب سے مشکل یہی ہے کہ آدمی سچا انسان بن سکے۔",
+   "words": {
+    "en": [
+     [
+      "dushvar",
+      "difficult, hard"
+     ],
+     [
+      "muyassar",
+      "attainable, available"
+     ],
+     [
+      "insan",
+      "a true human being"
+     ]
+    ],
+    "hi": [
+     [
+      "दुश्वार",
+      "कठिन, मुश्किल"
+     ],
+     [
+      "मुयस्सर",
+      "हासिल, प्राप्य"
+     ],
+     [
+      "इंसाँ",
+      "सच्चा इंसान"
+     ]
+    ],
+    "ur": [
+     [
+      "دشوار",
+      "مشکل"
+     ],
+     [
+      "میسر",
+      "حاصل، دستیاب"
+     ],
+     [
+      "انساں",
+      "سچا انسان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My weeping wants the ruin of my house — from its very doors and walls drips the turning-into-a-wilderness. His tears are dissolving his home; grief works until the dwelling itself melts into a desert.",
+   "hi": "मेरा गिर्या मेरे काशाने की ख़राबी चाहता है — उसके दर-ओ-दीवार से बयाबाँ होना टपकता है। उनके आँसू घर को गला रहे हैं; ग़म तब तक काम करता है जब तक मकान ख़ुद एक बयाबान में न ढल जाए।",
+   "ur": "میرا گریہ میرے کاشانے کی خرابی چاہتا ہے — اس کے در و دیوار سے بیاباں ہونا ٹپکتا ہے۔ ان کے آنسو گھر کو گلا رہے ہیں؛ غم تب تک کام کرتا ہے جب تک مکان خود ایک بیابان میں نہ ڈھل جائے۔",
+   "words": {
+    "en": [
+     [
+      "girya",
+      "weeping"
+     ],
+     [
+      "kashana",
+      "a house, a nest"
+     ],
+     [
+      "bayaban",
+      "a wilderness, a desert"
+     ]
+    ],
+    "hi": [
+     [
+      "गिर्या",
+      "रोना"
+     ],
+     [
+      "काशाना",
+      "घर, आशियाना"
+     ],
+     [
+      "बयाबाँ",
+      "वीराना, जंगल"
+     ]
+    ],
+    "ur": [
+     [
+      "گریہ",
+      "رونا"
+     ],
+     [
+      "کاشانہ",
+      "گھر، آشیانہ"
+     ],
+     [
+      "بیاباں",
+      "ویرانہ، جنگل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Alas, the madness of longing, that at every moment I must — go there to her myself, and then myself be left astonished. His own frenzy drives him toward her and then strands him bewildered; a self-divided madness.",
+   "hi": "हाय, शौक़ की दीवानगी, कि हर दम मुझे — ख़ुद ही उधर जाना है और ख़ुद ही हैरान होना है। उनका अपना जुनून उन्हें महबूब की ओर ले जाता है और फिर हैरान छोड़ देता है; एक ख़ुद से बँटा हुआ जुनून।",
+   "ur": "ہائے، شوق کی دیوانگی، کہ ہر دم مجھے — خود ہی ادھر جانا ہے اور خود ہی حیران ہونا ہے۔ ان کا اپنا جنون انہیں محبوب کی اور لے جاتا ہے اور پھر حیران چھوڑ دیتا ہے؛ ایک خود سے بٹا ہوا جنون۔",
+   "words": {
+    "en": [
+     [
+      "divangi-e-shauq",
+      "the madness of desire"
+     ],
+     [
+      "hairan",
+      "bewildered, astonished"
+     ]
+    ],
+    "hi": [
+     [
+      "दीवानगी-ए-शौक़",
+      "शौक़/चाह का जुनून"
+     ],
+     [
+      "हैराँ",
+      "हैरान, भौंचक्का"
+     ]
+    ],
+    "ur": [
+     [
+      "دیوانگیِ شوق",
+      "شوق کا جنون"
+     ],
+     [
+      "حیراں",
+      "حیران، ششدر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Since the vision so insistently demands to be gazed upon, even the mirror's own polish-grain longs to become eyelashes. Beauty so compels beholding that everything — even the fine lines on a mirror's face — wishes to turn into an eye to see it.",
+   "hi": "जल्वा इस क़दर निगाह का तक़ाज़ा करता है कि — आईने का जौहर भी मिज़्गाँ (पलकें) बनना चाहता है। हुस्न इतना देखे जाने का तलबगार है कि हर चीज़ — यहाँ तक कि आईने की महीन लकीरें भी — उसे देखने को आँख बन जाना चाहती हैं।",
+   "ur": "جلوہ اس قدر نگاہ کا تقاضا کرتا ہے کہ — آئینے کا جوہر بھی مژگاں (پلکیں) بننا چاہتا ہے۔ حُسن اتنا دیکھے جانے کا طلبگار ہے کہ ہر چیز — یہاں تک کہ آئینے کی باریک لکیریں بھی — اسے دیکھنے کو آنکھ بن جانا چاہتی ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jalva",
+      "splendour, manifestation"
+     ],
+     [
+      "jauhar-e-aaina",
+      "the polish-grain of a mirror"
+     ],
+     [
+      "mizhgan",
+      "eyelashes"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा",
+      "तजल्ली, नुमाइश"
+     ],
+     [
+      "जौहर-ए-आइना",
+      "आईने की महीन लकीरें"
+     ],
+     [
+      "मिज़्गाँ",
+      "पलकें"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوہ",
+      "تجلی، نمائش"
+     ],
+     [
+      "جوہرِ آئینہ",
+      "آئینے کی باریک لکیریں"
+     ],
+     [
+      "مژگاں",
+      "پلکیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Don't ask of the ecstasy, at the slaughter-ground, of the people of longing — for them the sword laid bare is the Eid of beholding. Lovers so relish their own destruction that the drawn, naked sword becomes a festival to feast their eyes on.",
+   "hi": "अहल-ए-तमन्ना की क़त्ल-गाह की इशरत मत पूछ — उनके लिए शमशीर का उर्यां होना ईद-ए-नज़्ज़ारा है। आशिक़ अपनी ही हलाकत पर इतने फ़िदा हैं कि खिंची नंगी तलवार उनके लिए देखने का त्योहार बन जाती है।",
+   "ur": "اہلِ تمنا کی قتل گاہ کی عشرت مت پوچھ — ان کے لیے شمشیر کا عریاں ہونا عیدِ نظارہ ہے۔ عاشق اپنی ہی ہلاکت پر اتنے فدا ہیں کہ کھنچی ننگی تلوار ان کے لیے دیکھنے کا تہوار بن جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ishrat",
+      "joy, delight"
+     ],
+     [
+      "qatl-gah",
+      "a place of slaughter, execution-ground"
+     ],
+     [
+      "id-e-nazzara",
+      "the festival of beholding"
+     ],
+     [
+      "shamshir",
+      "a sword"
+     ]
+    ],
+    "hi": [
+     [
+      "इशरत",
+      "आनंद, लज़्ज़त"
+     ],
+     [
+      "क़त्ल-गह",
+      "वध-स्थल"
+     ],
+     [
+      "ईद-ए-नज़्ज़ारा",
+      "देखने का त्योहार"
+     ],
+     [
+      "शमशीर",
+      "तलवार"
+     ]
+    ],
+    "ur": [
+     [
+      "عشرت",
+      "عیش، لذت"
+     ],
+     [
+      "قتل گہ",
+      "مقتل"
+     ],
+     [
+      "عیدِ نظارہ",
+      "دیکھنے کا تہوار"
+     ],
+     [
+      "شمشیر",
+      "تلوار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I carried to the dust the scar of a longing for joy — may you remain, and bloom in a hundred garden-hues. He dies with his desire for happiness unfulfilled, yet wishes the beloved a long, flowering life. Bittersweet selflessness.",
+   "hi": "मैं नशात की तमन्ना का दाग़ लिए ख़ाक में चला गया — तू रहे, और सौ रंग-ए-गुलिस्ताँ की तरह खिलती रहे। वो ख़ुशी की हसरत अधूरी लिए मर जाते हैं, फिर भी महबूब को फलने-फूलने की दुआ देते हैं। मीठा-कड़वा ईसार।",
+   "ur": "میں نشاط کی تمنا کا داغ لیے خاک میں چلا گیا — تو رہے، اور سو رنگِ گلستاں کی طرح کھلتی رہے۔ وہ خوشی کی حسرت ادھوری لیے مر جاتے ہیں، پھر بھی محبوب کو پھلنے پھولنے کی دعا دیتے ہیں۔ میٹھا کڑوا ایثار۔",
+   "words": {
+    "en": [
+     [
+      "dagh-e-tamanna-e-nashat",
+      "the scar of the longing for joy"
+     ],
+     [
+      "gulistan",
+      "a rose-garden"
+     ]
+    ],
+    "hi": [
+     [
+      "दाग़-ए-तमन्ना-ए-नशात",
+      "ख़ुशी की हसरत का दाग़"
+     ],
+     [
+      "गुलिस्ताँ",
+      "गुलशन, बाग़"
+     ]
+    ],
+    "ur": [
+     [
+      "داغِ تمنائے نشاط",
+      "خوشی کی حسرت کا داغ"
+     ],
+     [
+      "گلستاں",
+      "گلشن، باغ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The joy of a fragment of the heart is to feed on the wound of longing; the pleasure of the liver's gash is to be drowned in the salt-cellar. A verse of exquisite masochism: the lover's heart delights in its wounds, his gashes relish the sting of salt.",
+   "hi": "पारा-ए-दिल की इशरत है ज़ख़्म-ए-तमन्ना खाना — रीश-ए-जिगर की लज़्ज़त है नमक-दान में ग़र्क़ होना। इश्क़ की नायाब ख़ुद-आज़ारी: आशिक़ का दिल अपने ज़ख़्मों पर रीझता है, उसके घाव नमक की चुभन से लुत्फ़ लेते हैं।",
+   "ur": "پارۂ دل کی عشرت ہے زخمِ تمنا کھانا — ریشِ جگر کی لذت ہے نمک دان میں غرق ہونا۔ عشق کی نایاب خود آزاری: عاشق کا دل اپنے زخموں پر ریجھتا ہے، اس کے گھاؤ نمک کی چبھن سے لطف لیتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "para-e-dil",
+      "a fragment of the heart"
+     ],
+     [
+      "rish-e-jigar",
+      "the wound of the liver"
+     ],
+     [
+      "namak-dan",
+      "a salt-cellar"
+     ]
+    ],
+    "hi": [
+     [
+      "पारा-ए-दिल",
+      "दिल का टुकड़ा"
+     ],
+     [
+      "रीश-ए-जिगर",
+      "जिगर का ज़ख़्म"
+     ],
+     [
+      "नमक-दाँ",
+      "नमकदानी"
+     ]
+    ],
+    "ur": [
+     [
+      "پارۂ دل",
+      "دل کا ٹکڑا"
+     ],
+     [
+      "ریشِ جگر",
+      "جگر کا زخم"
+     ],
+     [
+      "نمک دان",
+      "نمک دانی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "After my murder she repented of her cruelty — alas, the regretting of that quick-to-repent one! Her remorse comes only once he is dead; her too-easy repentance is itself something to lament.",
+   "hi": "मेरे क़त्ल के बाद उसने जफ़ा से तौबा कर ली — हाय, उस जल्द पछताने वाली का पछताना! उसका पछतावा तब आता है जब वो मारे जा चुके; उसकी इतनी आसान तौबा ख़ुद एक अफ़सोस की बात है।",
+   "ur": "میرے قتل کے بعد اس نے جفا سے توبہ کر لی — ہائے، اس جلد پچھتانے والی کا پچھتانا! اس کا پچھتاوا تب آتا ہے جب وہ مارے جا چکے؛ اس کی اتنی آسان توبہ خود ایک افسوس کی بات ہے۔",
+   "words": {
+    "en": [
+     [
+      "jafa",
+      "cruelty, injustice"
+     ],
+     [
+      "tauba",
+      "repentance"
+     ],
+     [
+      "zud-pasheman",
+      "quick to regret"
+     ]
+    ],
+    "hi": [
+     [
+      "जफ़ा",
+      "सितम, बेवफ़ाई"
+     ],
+     [
+      "तौबा",
+      "पश्चाताप, तौबा"
+     ],
+     [
+      "ज़ूद-पशेमाँ",
+      "जल्द पछताने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "جفا",
+      "ستم، بے وفائی"
+     ],
+     [
+      "توبہ",
+      "توبہ"
+     ],
+     [
+      "زود پشیماں",
+      "جلد پچھتانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Pity the fate of that little four-girah scrap of cloth, Ghalib — whose lot it is to become a lover's collar. A lover tears his collar in his frenzy; so pity the cloth destined to be sewn into one. A rueful, self-aware close.",
+   "hi": "हैफ़ उस चार गिरह कपड़े की क़िस्मत, ग़ालिब — जिसकी क़िस्मत में आशिक़ का गरेबान बनना हो। आशिक़ जुनून में अपना गरेबान फाड़ता है; सो उस कपड़े पर तरस खाओ जिसकी तक़दीर में ऐसा बनना लिखा हो। एक हसरत-भरा, ख़ुद-आगाह मक़्ता।",
+   "ur": "ہائے اس چار گرہ کپڑے کی قسمت، غالب — جس کی قسمت میں عاشق کا گریبان بننا ہو۔ عاشق جنون میں اپنا گریبان پھاڑتا ہے؛ سو اس کپڑے پر ترس کھاؤ جس کی تقدیر میں ایسا بننا لکھا ہو۔ ایک حسرت بھرا، خود آگاہ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "haif",
+      "alas, what a pity"
+     ],
+     [
+      "char girah",
+      "four girah, a small measure of cloth"
+     ],
+     [
+      "gareban",
+      "the collar, the neck of a garment"
+     ]
+    ],
+    "hi": [
+     [
+      "हैफ़",
+      "हाय, अफ़सोस"
+     ],
+     [
+      "चार गिरह",
+      "चार गिरह (कपड़े की छोटी नाप)"
+     ],
+     [
+      "गरेबाँ",
+      "गिरेबान, कॉलर"
+     ]
+    ],
+    "ur": [
+     [
+      "ہائے",
+      "افسوس"
+     ],
+     [
+      "چار گرہ",
+      "چار گرہ (کپڑے کی چھوٹی ناپ)"
+     ],
+     [
+      "گریباں",
+      "گریبان، کالر"
+     ]
+    ]
+   }
+  }
+ ],
  "128": [
   {
    "en": "A sigh needs a whole lifetime to take effect — and who lives long enough to see your curl submit? Her disdain is so vast that no span of life, no amount of sighing, could ever soften it; the lover is defeated by sheer time.",
@@ -2093,6 +2524,474 @@ export const MEANINGS = {
    }
   }
  ],
+ "197": [
+  {
+   "en": "Though the moon's beauty is fine when it is at the full — finer still to me is my sun-faced beloved. He sets her above even the full moon: she has the moon's loveliness and the sun's brilliance at once.",
+   "hi": "माना कि चाँद का हुस्न अपने कमाल पर अच्छा है — पर उससे बढ़कर मेरा सूरज-सा चेहरे वाला महबूब अच्छा है। वो महबूब को पूरे चाँद से भी ऊपर रखते हैं: उसमें चाँद की दिलकशी और सूरज की तजल्ली एक साथ है।",
+   "ur": "مانا کہ چاند کا حُسن اپنے کمال پر اچھا ہے — پر اس سے بڑھ کر میرا سورج سا چہرے والا محبوب اچھا ہے۔ وہ محبوب کو پورے چاند سے بھی اوپر رکھتے ہیں: اس میں چاند کی دلکشی اور سورج کی تجلی ایک ساتھ ہے۔",
+   "words": {
+    "en": [
+     [
+      "husn-e-mah",
+      "the beauty of the moon"
+     ],
+     [
+      "ba-hangam-e-kamal",
+      "at the moment of fullness/perfection"
+     ],
+     [
+      "mah-e-khurshid-jamal",
+      "a moon with sun-like beauty"
+     ]
+    ],
+    "hi": [
+     [
+      "हुस्न-ए-मह",
+      "चाँद का हुस्न"
+     ],
+     [
+      "ब-हंगाम-ए-कमाल",
+      "पूरे/उरूज के वक़्त"
+     ],
+     [
+      "मह-ए-ख़ुर्शीद-जमाल",
+      "सूरज जैसे हुस्न वाला चाँद"
+     ]
+    ],
+    "ur": [
+     [
+      "حُسنِ مہ",
+      "چاند کا حُسن"
+     ],
+     [
+      "بہنگامِ کمال",
+      "پورے/عروج کے وقت"
+     ],
+     [
+      "مہِ خورشید جمال",
+      "سورج جیسے حُسن والا چاند"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She gives no kiss, yet keeps her eye on my heart every moment — thinking to herself, if it comes free, the goods are worth having. Wry comedy: she won't give, but she will gladly take his heart for nothing.",
+   "hi": "बोसा देती नहीं, और हर लम्हा दिल पर नज़र रखे है — जी ही जी में सोचती है कि मुफ़्त मिले तो माल अच्छा है। एक तंज़-भरा मज़ाह: देती कुछ नहीं, पर दिल मुफ़्त में लेने को तैयार है।",
+   "ur": "بوسہ دیتی نہیں، اور ہر لمحہ دل پر نظر رکھے ہے — جی ہی جی میں سوچتی ہے کہ مفت ملے تو مال اچھا ہے۔ ایک طنز بھرا مزاح: دیتی کچھ نہیں، پر دل مفت میں لینے کو تیار ہے۔",
+   "words": {
+    "en": [
+     [
+      "bosa",
+      "a kiss"
+     ],
+     [
+      "lahza",
+      "a moment"
+     ],
+     [
+      "muft",
+      "free, at no cost"
+     ],
+     [
+      "mal",
+      "goods, property"
+     ]
+    ],
+    "hi": [
+     [
+      "बोसा",
+      "चुंबन"
+     ],
+     [
+      "लहज़ा",
+      "पल"
+     ],
+     [
+      "मुफ़्त",
+      "बिना दाम"
+     ],
+     [
+      "माल",
+      "माल, जायदाद"
+     ]
+    ],
+    "ur": [
+     [
+      "بوسہ",
+      "چومنا"
+     ],
+     [
+      "لحظہ",
+      "پل"
+     ],
+     [
+      "مفت",
+      "بغیر دام"
+     ],
+     [
+      "مال",
+      "مال، جائیداد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If it breaks, we can fetch another from the market — my clay cup is better than Jamshed's famed goblet. He prefers the humble, replaceable clay cup to the legendary magic goblet: the real and the ordinary over the fabled.",
+   "hi": "टूट जाए तो बाज़ार से और ले आएँ — जमशेद के साग़र से मेरा मिट्टी का जाम अच्छा है। वो अदना, आसानी से बदला जाने वाला मिट्टी का प्याला उस दास्तानी जादुई जाम पर तरजीह देते हैं: असल और मामूली, अफ़सानवी पर भारी।",
+   "ur": "ٹوٹ جائے تو بازار سے اور لے آئیں — جمشید کے ساغر سے میرا مٹی کا جام اچھا ہے۔ وہ ادنیٰ، آسانی سے بدلا جانے والا مٹی کا پیالہ اس داستانی جادوئی جام پر ترجیح دیتے ہیں: اصل اور معمولی، افسانوی پر بھاری۔",
+   "words": {
+    "en": [
+     [
+      "saghar-e-jam",
+      "Jamshed's cup"
+     ],
+     [
+      "jaam-e-sifal",
+      "a cup of clay"
+     ]
+    ],
+    "hi": [
+     [
+      "साग़र-ए-जम",
+      "जमशेद का प्याला"
+     ],
+     [
+      "जाम-ए-सिफ़ाल",
+      "मिट्टी का प्याला"
+     ]
+    ],
+    "ur": [
+     [
+      "ساغرِ جم",
+      "جمشید کا پیالہ"
+     ],
+     [
+      "جامِ سفال",
+      "مٹی کا پیالہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If it is given unasked, the pleasure in it is far greater — that beggar is the good one who has no habit of asking. Grace that comes unbegged is sweeter, and true dignity lies in not having to ask at all.",
+   "hi": "बे-माँगे मिल जाए तो उसमें मज़ा कहीं ज़्यादा है — वो गदा अच्छा है जिसे सवाल की आदत न हो। बिन माँगे मिली इनायत ज़्यादा मीठी है, और असल वक़ार न माँगने में है।",
+   "ur": "بے مانگے مل جائے تو اس میں مزا کہیں زیادہ ہے — وہ گدا اچھا ہے جسے سوال کی عادت نہ ہو۔ بن مانگے ملی عنایت زیادہ میٹھی ہے، اور اصل وقار نہ مانگنے میں ہے۔",
+   "words": {
+    "en": [
+     [
+      "be-talab",
+      "without asking, unrequested"
+     ],
+     [
+      "gada",
+      "a beggar"
+     ],
+     [
+      "khu-e-saval",
+      "the habit of begging"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-तलब",
+      "बिना माँगे"
+     ],
+     [
+      "गदा",
+      "भिखारी"
+     ],
+     [
+      "ख़ू-ए-सवाल",
+      "माँगने की आदत"
+     ]
+    ],
+    "ur": [
+     [
+      "بے طلب",
+      "بغیر مانگے"
+     ],
+     [
+      "گدا",
+      "بھکاری"
+     ],
+     [
+      "خوئے سوال",
+      "مانگنے کی عادت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The glow that comes to my face at the sight of her — she takes it to mean the patient is doing well. A lover's dramatic irony: his lovesick flush at seeing her, which is really the fever of love, she misreads as recovery.",
+   "hi": "उन्हें देखकर जो मुँह पर रौनक़ आ जाती है — वो समझती हैं कि बीमार का हाल अच्छा है। इश्क़ की तल्ख़ ज़राफ़त: उन्हें देखकर जो चेहरे पर सुर्ख़ी आती है, वो असल में इश्क़ का बुख़ार है, जिसे महबूब सेहत समझ लेती है।",
+   "ur": "انہیں دیکھ کر جو منہ پر رونق آ جاتی ہے — وہ سمجھتی ہیں کہ بیمار کا حال اچھا ہے۔ عشق کی تلخ ظرافت: انہیں دیکھ کر جو چہرے پر سرخی آتی ہے، وہ اصل میں عشق کا بخار ہے، جسے محبوب صحت سمجھ لیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "raunaq",
+      "glow, bloom, brightness"
+     ],
+     [
+      "bimar",
+      "a patient, a sick one"
+     ]
+    ],
+    "hi": [
+     [
+      "रौनक़",
+      "चमक, सुर्ख़ी"
+     ],
+     [
+      "बीमार",
+      "रोगी, मरीज़"
+     ]
+    ],
+    "ur": [
+     [
+      "رونق",
+      "چمک، سرخی"
+     ],
+     [
+      "بیمار",
+      "مریض"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let us see what grace lovers get from idols this year — a Brahmin has pronounced that this is a good year. Half-playful: the 'idols' are beloveds, and a Brahmin's almanac calls the year auspicious, so perhaps lovers will fare well.",
+   "hi": "देखें इस बरस आशिक़ बुतों से क्या फ़ैज़ पाते हैं — एक बरहमन ने कहा है कि ये साल अच्छा है। आधा-शरारती: ‘बुत’ यानी महबूब, और एक बरहमन की जंत्री कहती है कि साल शुभ है, सो शायद आशिक़ों का भला हो।",
+   "ur": "دیکھیں اس برس عاشق بتوں سے کیا فیض پاتے ہیں — ایک برہمن نے کہا ہے کہ یہ سال اچھا ہے۔ آدھا شرارتی: ‘بت’ یعنی محبوب، اور ایک برہمن کی جنتری کہتی ہے کہ سال اچھا ہے، سو شاید عاشقوں کا بھلا ہو۔",
+   "words": {
+    "en": [
+     [
+      "ushshaq",
+      "lovers"
+     ],
+     [
+      "faiz",
+      "grace, bounty"
+     ],
+     [
+      "barhaman",
+      "a Brahmin"
+     ]
+    ],
+    "hi": [
+     [
+      "उश्शाक़",
+      "आशिक़ लोग"
+     ],
+     [
+      "फ़ैज़",
+      "कृपा, लाभ"
+     ],
+     [
+      "बरहमन",
+      "ब्राह्मण"
+     ]
+    ],
+    "ur": [
+     [
+      "عشاق",
+      "عاشق لوگ"
+     ],
+     [
+      "فیض",
+      "فیض، بخشش"
+     ],
+     [
+      "برہمن",
+      "برہمن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The axe made Farhad a companion-in-speech with Shirin — whatever skill a person has, is good. Farhad's skill with the axe won him nearness to Shirin; any real talent, put to use, serves the one who has it. (Draws on the Farhad–Shirin legend.)",
+   "hi": "तेशे ने फ़रहाद को शीरीं का हम-सुख़न बना दिया — किसी में जिस तरह का भी कमाल हो, अच्छा है। फ़रहाद के तेशे के हुनर ने उसे शीरीं की क़ुर्बत दिलाई; जो भी सच्चा हुनर हो, काम आता है। (फ़रहाद-शीरीं की दास्तान पर।)",
+   "ur": "تیشے نے فرہاد کو شیریں کا ہم سخن بنا دیا — کسی میں جس طرح کا بھی کمال ہو، اچھا ہے۔ فرہاد کے تیشے کے ہنر نے اسے شیریں کی قربت دلائی؛ جو بھی سچا ہنر ہو، کام آتا ہے۔ (فرہاد شیریں کی داستان پر۔)",
+   "words": {
+    "en": [
+     [
+      "ham-sukhan",
+      "in conversation with, intimate"
+     ],
+     [
+      "tesha",
+      "an axe, an adze"
+     ],
+     [
+      "kamal",
+      "skill, excellence"
+     ]
+    ],
+    "hi": [
+     [
+      "हम-सुख़न",
+      "बातचीत करने वाला, नज़दीकी"
+     ],
+     [
+      "तेशा",
+      "तेशा, कुल्हाड़ी"
+     ],
+     [
+      "कमाल",
+      "हुनर, महारत"
+     ]
+    ],
+    "ur": [
+     [
+      "ہم سخن",
+      "گفتگو کرنے والا، قریبی"
+     ],
+     [
+      "تیشہ",
+      "تیشہ، کلہاڑی"
+     ],
+     [
+      "کمال",
+      "ہنر، مہارت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A drop, once it merges in the sea, becomes the sea — good is that work whose end is good. Self-loss in the greater whole is the goal: like the drop vanishing into the ocean, a deed is judged by the outcome it reaches.",
+   "hi": "क़तरा दरिया में मिल जाए तो दरिया हो जाए — अच्छा वो काम है जिसका अंजाम अच्छा हो। बड़े में फ़ना हो जाना ही मक़सद है: जैसे क़तरा समंदर में गुम होकर समंदर हो जाए, वैसे ही अमल अपने अंजाम से परखा जाता है।",
+   "ur": "قطرہ دریا میں مل جائے تو دریا ہو جائے — اچھا وہ کام ہے جس کا انجام اچھا ہو۔ بڑے میں فنا ہو جانا ہی مقصد ہے: جیسے قطرہ سمندر میں گم ہو کر سمندر ہو جائے، ویسے ہی عمل اپنے انجام سے پرکھا جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "qatra",
+      "a drop"
+     ],
+     [
+      "maal",
+      "outcome, end, result"
+     ]
+    ],
+    "hi": [
+     [
+      "क़तरा",
+      "बूँद"
+     ],
+     [
+      "मआल",
+      "अंजाम, नतीजा"
+     ]
+    ],
+    "ur": [
+     [
+      "قطرہ",
+      "بوند"
+     ],
+     [
+      "مآل",
+      "انجام، نتیجہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "May the great Creator keep Khizr Sultan green and flourishing — this fresh young sapling in the king's garden is fine. A courtly blessing for Prince Khizr Sultan (a son of Bahadur Shah Zafar), likened to a thriving sapling.",
+   "hi": "ख़ालिक़-ए-अकबर ख़िज़्र-सुल्ताँ को सरसब्ज़ रखे — शाह के बाग़ का ये ताज़ा निहाल अच्छा है। शहज़ादा ख़िज़्र सुल्तान (बहादुर शाह ज़फ़र के बेटे) के लिए दरबारी दुआ, जिसे फलते-फूलते पौधे से मिलाया गया है।",
+   "ur": "خالقِ اکبر خضر سلطاں کو سرسبز رکھے — شاہ کے باغ کا یہ تازہ نہال اچھا ہے۔ شہزادہ خضر سلطان (بہادر شاہ ظفر کے بیٹے) کے لیے درباری دعا، جسے پھلتے پھولتے پودے سے ملایا گیا ہے۔",
+   "words": {
+    "en": [
+     [
+      "khizr-sultan",
+      "a Mughal prince, son of Bahadur Shah Zafar"
+     ],
+     [
+      "sarsabz",
+      "green, flourishing"
+     ],
+     [
+      "nihal",
+      "a sapling, a young tree"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़िज़्र-सुल्ताँ",
+      "एक मुग़ल शहज़ादा (ज़फ़र का बेटा)"
+     ],
+     [
+      "सरसब्ज़",
+      "हरा-भरा, फलता-फूलता"
+     ],
+     [
+      "निहाल",
+      "पौधा, नया पेड़"
+     ]
+    ],
+    "ur": [
+     [
+      "خضر سلطاں",
+      "ایک مغل شہزادہ (ظفر کا بیٹا)"
+     ],
+     [
+      "سرسبز",
+      "ہرا بھرا، شاداب"
+     ],
+     [
+      "نہال",
+      "پودا، نیا درخت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I know full well the reality of paradise — but to keep the heart happy, Ghalib, this is a pleasant fancy. His most quoted maqta: a wry scepticism about the promise of heaven, which he keeps anyway as a consoling idea to cheer the heart.",
+   "hi": "मुझे जन्नत की हक़ीक़त ख़ूब मालूम है — लेकिन दिल ख़ुश रखने को, ग़ालिब, ये ख़याल अच्छा है। उनका सबसे मशहूर मक़्ता: जन्नत के वादे पर एक तंज़-भरा शक, जिसे वो फिर भी दिल बहलाने का ख़ुशगवार ख़याल मानकर रखते हैं।",
+   "ur": "مجھے جنت کی حقیقت خوب معلوم ہے — لیکن دل خوش رکھنے کو، غالب، یہ خیال اچھا ہے۔ ان کا سب سے مشہور مقطع: جنت کے وعدے پر ایک طنز بھرا شک، جسے وہ پھر بھی دل بہلانے کا خوشگوار خیال مان کر رکھتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jannat",
+      "paradise"
+     ],
+     [
+      "haqiqat",
+      "reality, truth"
+     ],
+     [
+      "khayal",
+      "a fancy, a thought"
+     ]
+    ],
+    "hi": [
+     [
+      "जन्नत",
+      "स्वर्ग"
+     ],
+     [
+      "हक़ीक़त",
+      "सच्चाई, असलियत"
+     ],
+     [
+      "ख़याल",
+      "ख़याल, कल्पना"
+     ]
+    ],
+    "ur": [
+     [
+      "جنت",
+      "بہشت"
+     ],
+     [
+      "حقیقت",
+      "سچائی، اصلیت"
+     ],
+     [
+      "خیال",
+      "خیال، تصور"
+     ]
+    ]
+   }
+  }
+ ],
  "199": [
   {
    "en": "When there was nothing, God was; were there nothing, God would still be — it was my own being that drowned me; had I not existed, what would I be? The metaphysical opening blames selfhood itself: existence is the fall, and non-being would have left him untroubled in God.",
@@ -2201,6 +3100,390 @@ export const MEANINGS = {
      [
       "یاد آنا",
       "یاد آنا"
+     ]
+    ]
+   }
+  }
+ ],
+ "200": [
+  {
+   "en": "At every single thing I say, you retort 'and who are you?' — you yourself tell me, what manner of conversation is this? He protests her contemptuous, dismissive 'what are you' flung at his every word.",
+   "hi": "हर एक बात पर तुम कह देते हो ‘तू क्या है’ — तुम्हीं बताओ, ये कैसा गुफ़्तुगू का अंदाज़ है? वो महबूब के हर बात पर ‘तू क्या है’ कहकर टाल देने, और उस हिक़ारत पर एतराज़ करते हैं।",
+   "ur": "ہر ایک بات پر تم کہہ دیتے ہو ‘تو کیا ہے’ — تمہیں بتاؤ، یہ کیسا گفتگو کا انداز ہے؟ وہ محبوب کے ہر بات پر ‘تو کیا ہے’ کہہ کر ٹال دینے، اور اس حقارت پر اعتراض کرتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "andaz-e-guftugu",
+      "manner or style of speaking"
+     ]
+    ],
+    "hi": [
+     [
+      "अंदाज़-ए-गुफ़्तुगू",
+      "बात करने का ढंग"
+     ]
+    ],
+    "ur": [
+     [
+      "اندازِ گفتگو",
+      "بات کرنے کا ڈھنگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Neither does a flame hold this marvel, nor lightning this grace — someone tell me, what is that fierce-tempered coquette? Her dazzling, volatile beauty outdoes flame and lightning; he cannot say what she even is.",
+   "hi": "न शो'ले में ये करिश्मा है, न बिजली में ये अदा — कोई बताओ, वो तेज़-मिज़ाज शोख़ क्या चीज़ है? उसका चौंधियाता, बेक़रार हुस्न शो'ले और बिजली से भी बढ़कर है; वो तय ही नहीं कर पाते कि वो है क्या।",
+   "ur": "نہ شعلے میں یہ کرشمہ ہے، نہ بجلی میں یہ ادا — کوئی بتاؤ، وہ تیز مزاج شوخ کیا چیز ہے؟ اس کا چوندھیاتا، بے قرار حُسن شعلے اور بجلی سے بھی بڑھ کر ہے؛ وہ طے ہی نہیں کر پاتے کہ وہ ہے کیا۔",
+   "words": {
+    "en": [
+     [
+      "karishma",
+      "a marvel, a wonder"
+     ],
+     [
+      "barq",
+      "lightning"
+     ],
+     [
+      "shokh-e-tund-khu",
+      "a fierce-natured, playful beauty"
+     ]
+    ],
+    "hi": [
+     [
+      "करिश्मा",
+      "करामात, अजूबा"
+     ],
+     [
+      "बर्क़",
+      "बिजली"
+     ],
+     [
+      "शोख़-ए-तुंद-ख़ू",
+      "तेज़-मिज़ाज शोख़"
+     ]
+    ],
+    "ur": [
+     [
+      "کرشمہ",
+      "کرامت، عجوبہ"
+     ],
+     [
+      "برق",
+      "بجلی"
+     ],
+     [
+      "شوخِ تند خو",
+      "تیز مزاج شوخ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is only jealousy that he, the rival, gets to converse with you — otherwise what fear is there of an enemy's ill-teaching? He admits, honestly, that his objection to the rival is pure envy, not any real worry that the rival will corrupt her.",
+   "hi": "ये तो रश्क है कि वो (रक़ीब) तुमसे हम-सुख़न होता है — वरना अदू की बद-आमोज़ी का क्या ख़ौफ़? वो साफ़ मान लेते हैं कि रक़ीब पर उनका एतराज़ महज़ जलन है, कोई सच्चा डर नहीं कि वो महबूब को बहका देगा।",
+   "ur": "یہ تو رشک ہے کہ وہ (رقیب) تم سے ہم سخن ہوتا ہے — ورنہ عدو کی بد آموزی کا کیا خوف؟ وہ صاف مان لیتے ہیں کہ رقیب پر ان کا اعتراض محض جلن ہے، کوئی سچا ڈر نہیں کہ وہ محبوب کو بہکا دے گا۔",
+   "words": {
+    "en": [
+     [
+      "rashk",
+      "jealousy, envy"
+     ],
+     [
+      "bad-amozi",
+      "ill-teaching, leading astray"
+     ],
+     [
+      "adu",
+      "a rival, an enemy"
+     ]
+    ],
+    "hi": [
+     [
+      "रश्क",
+      "जलन, ईर्ष्या"
+     ],
+     [
+      "बद-आमोज़ी",
+      "बुरी सीख, बहकाना"
+     ],
+     [
+      "अदू",
+      "रक़ीब, दुश्मन"
+     ]
+    ],
+    "ur": [
+     [
+      "رشک",
+      "جلن، حسد"
+     ],
+     [
+      "بد آموزی",
+      "بری تعلیم، بہکانا"
+     ],
+     [
+      "عدو",
+      "رقیب، دشمن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The shirt is clinging to my body with blood — what need does my collar have now of darning? His wounds have soaked the shirt onto his skin; mending the torn collar is pointless when the body itself is one wound.",
+   "hi": "बदन पर पैराहन लहू से चिपक रहा है — अब मेरे गिरेबान को रफ़ू की क्या हाजत? ज़ख़्मों ने क़मीज़ को जिस्म से चिपका दिया; जब सारा बदन ही ज़ख़्म है तो फटे गिरेबान की सिलाई बेकार है।",
+   "ur": "بدن پر پیراہن لہو سے چپک رہا ہے — اب میرے گریبان کو رفو کی کیا حاجت؟ زخموں نے قمیض کو جسم سے چپکا دیا؛ جب سارا بدن ہی زخم ہے تو پھٹے گریبان کی سلائی بے کار ہے۔",
+   "words": {
+    "en": [
+     [
+      "pairahan",
+      "a shirt, a garment"
+     ],
+     [
+      "jaib",
+      "the collar, the breast of a garment"
+     ],
+     [
+      "hajat-e-rafu",
+      "need of darning"
+     ]
+    ],
+    "hi": [
+     [
+      "पैराहन",
+      "क़मीज़, लिबास"
+     ],
+     [
+      "जैब",
+      "गिरेबान"
+     ],
+     [
+      "हाजत-ए-रफ़ू",
+      "रफ़ू की ज़रूरत"
+     ]
+    ],
+    "ur": [
+     [
+      "پیراہن",
+      "قمیض، لباس"
+     ],
+     [
+      "جیب",
+      "گریبان"
+     ],
+     [
+      "حاجتِ رفو",
+      "رفو کی ضرورت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Where the body has burned, the heart too must have burned — so what are you searching for, now raking the ashes? Everything has already been consumed by the fire of love; her late searching among the ashes is futile.",
+   "hi": "जहाँ जिस्म जल गया, वहाँ दिल भी जल गया होगा — अब राख कुरेदते हुए क्या ढूँढते हो? इश्क़ की आग सब कुछ पहले ही भस्म कर चुकी; अब राख में उसका तलाशना बेकार है।",
+   "ur": "جہاں جسم جل گیا، وہاں دل بھی جل گیا ہوگا — اب راکھ کریدتے ہوئے کیا ڈھونڈتے ہو؟ عشق کی آگ سب کچھ پہلے ہی بھسم کر چکی؛ اب راکھ میں اس کا تلاشنا بے کار ہے۔",
+   "words": {
+    "en": [
+     [
+      "justuju",
+      "a search, a seeking"
+     ]
+    ],
+    "hi": [
+     [
+      "जुस्तुजू",
+      "तलाश, खोज"
+     ]
+    ],
+    "ur": [
+     [
+      "جستجو",
+      "تلاش، کھوج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I don't accept mere blood racing about in the veins — if it hasn't dripped from the eye, then what sort of blood is it? True blood, the blood of passion, must spill as tears; blood that stays safely in the veins is worthless to him.",
+   "hi": "रगों में दौड़ते-फिरते रहने को मैं लहू नहीं मानता — जब आँख ही से न टपका तो फिर लहू क्या है? असल लहू, इश्क़ का लहू, आँसू बनकर बहना चाहिए; जो लहू रगों में महफ़ूज़ रहे वो उनके नज़दीक बेकार है।",
+   "ur": "رگوں میں دوڑتے پھرتے رہنے کو میں لہو نہیں مانتا — جب آنکھ ہی سے نہ ٹپکا تو پھر لہو کیا ہے؟ اصل لہو، عشق کا لہو، آنسو بن کر بہنا چاہیے؛ جو لہو رگوں میں محفوظ رہے وہ ان کے نزدیک بے کار ہے۔",
+   "words": {
+    "en": [
+     [
+      "qail",
+      "convinced, accepting"
+     ],
+     [
+      "lahu",
+      "blood"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ाइल",
+      "मानने वाला, क़बूल करने वाला"
+     ],
+     [
+      "लहू",
+      "ख़ून"
+     ]
+    ],
+    "ur": [
+     [
+      "قائل",
+      "ماننے والا"
+     ],
+     [
+      "لہو",
+      "خون"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "That thing for whose sake paradise would be dear to us — what is it but rose-coloured, musk-scented wine? He values heaven only for the wine it promises; piety is slyly reframed as the hope of a good drink.",
+   "hi": "वो चीज़ जिसके लिए हमें बहिश्त अज़ीज़ हो — सिवाए गुलरंग, मुश्क-बू शराब के और क्या है? वो जन्नत को सिर्फ़ उसकी शराब के लिए चाहते हैं; तक़वे को चालाकी से मय की उम्मीद में बदल देते हैं।",
+   "ur": "وہ چیز جس کے لیے ہمیں بہشت عزیز ہو — سوائے گل رنگ، مشک بو شراب کے اور کیا ہے؟ وہ جنت کو صرف اس کی شراب کے لیے چاہتے ہیں؛ تقویٰ کو چالاکی سے مے کی امید میں بدل دیتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "bahisht",
+      "paradise"
+     ],
+     [
+      "bada-e-gulfam-e-mushk-bu",
+      "rose-hued, musk-scented wine"
+     ]
+    ],
+    "hi": [
+     [
+      "बहिश्त",
+      "स्वर्ग, जन्नत"
+     ],
+     [
+      "बादा-ए-गुलफ़ाम-ए-मुश्क-बू",
+      "गुलरंग, कस्तूरी-गंध शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "بہشت",
+      "جنت"
+     ],
+     [
+      "بادۂ گلفامِ مشک بو",
+      "گل رنگ، مشک بو شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I would drink wine even if I caught sight of a few whole vats — what are these mere glass, cup, bowl and flask? His thirst is so vast that the little vessels count for nothing; he would drink by the vatful.",
+   "hi": "शराब तो मैं तब भी पियूँ जब दो-चार ख़ुम भी देख लूँ — ये शीशा, क़दह, कूज़ा और सुबू क्या हैं? उनकी प्यास इतनी बड़ी है कि ये छोटे बर्तन कुछ नहीं; वो तो ख़ुम के ख़ुम पी जाएँ।",
+   "ur": "شراب تو میں تب بھی پیوں جب دو چار خم بھی دیکھ لوں — یہ شیشہ، قدح، کوزہ اور سبو کیا ہیں؟ ان کی پیاس اتنی بڑی ہے کہ یہ چھوٹے برتن کچھ نہیں؛ وہ تو خم کے خم پی جائیں۔",
+   "words": {
+    "en": [
+     [
+      "khum",
+      "a large wine-vat or jar"
+     ],
+     [
+      "qadah, kuza, subu",
+      "cup, earthen bowl, flask"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुम",
+      "शराब का बड़ा मटका"
+     ],
+     [
+      "क़दह, कूज़ा, सुबू",
+      "प्याला, मिट्टी का कटोरा, सुराही"
+     ]
+    ],
+    "ur": [
+     [
+      "خم",
+      "شراب کا بڑا مٹکا"
+     ],
+     [
+      "قدح، کوزہ، سبو",
+      "پیالہ، مٹی کا کٹورا، صراحی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "No strength to speak remains, and even if it did — on what hope should I say what my desire is? Both the power and the point of voicing his longing are gone; there is no one left who might answer it.",
+   "hi": "अब बोलने की ताक़त नहीं रही, और अगर हो भी — तो किस उम्मीद पर कहूँ कि आरज़ू क्या है? उनकी आरज़ू कहने की ताक़त भी गई और मक़सद भी; कोई ऐसा बचा ही नहीं जो उसका जवाब दे।",
+   "ur": "اب بولنے کی طاقت نہیں رہی، اور اگر ہو بھی — تو کس امید پر کہوں کہ آرزو کیا ہے؟ ان کی آرزو کہنے کی طاقت بھی گئی اور مقصد بھی؛ کوئی ایسا بچا ہی نہیں جو اس کا جواب دے۔",
+   "words": {
+    "en": [
+     [
+      "taqat-e-guftar",
+      "the power of speech"
+     ],
+     [
+      "aarzu",
+      "desire, longing"
+     ]
+    ],
+    "hi": [
+     [
+      "ताक़त-ए-गुफ़्तार",
+      "बोलने की ताक़त"
+     ],
+     [
+      "आरज़ू",
+      "चाह, तमन्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "طاقتِ گفتار",
+      "بولنے کی طاقت"
+     ],
+     [
+      "آرزو",
+      "چاہ، تمنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "He has become the king's courtier and goes about strutting — otherwise what honour does Ghalib have in the city? A self-mocking close: his standing rests entirely on royal favour; strip that away and little is left.",
+   "hi": "वो शाह का मुसाहिब बन गया है, सो इतराता फिरता है — वरना शहर में ग़ालिब की आबरू ही क्या है? एक ख़ुद पर तंज़ वाला मक़्ता: उनका मक़ाम बस शाही क़ुर्बत पर टिका है; वो हट जाए तो कुछ ख़ास नहीं बचता।",
+   "ur": "وہ شاہ کا مصاحب بن گیا ہے، سو اتراتا پھرتا ہے — ورنہ شہر میں غالب کی آبرو ہی کیا ہے؟ ایک خود پر طنز والا مقطع: ان کا مقام بس شاہی قربت پر ٹکا ہے؛ وہ ہٹ جائے تو کچھ خاص نہیں بچتا۔",
+   "words": {
+    "en": [
+     [
+      "musahib",
+      "a courtier, a royal companion"
+     ],
+     [
+      "aabru",
+      "honour, standing, reputation"
+     ]
+    ],
+    "hi": [
+     [
+      "मुसाहिब",
+      "दरबारी, साथी"
+     ],
+     [
+      "आबरू",
+      "इज़्ज़त, मान"
+     ]
+    ],
+    "ur": [
+     [
+      "مصاحب",
+      "درباری، ہم نشیں"
+     ],
+     [
+      "آبرو",
+      "عزت، مان"
      ]
     ]
    }
