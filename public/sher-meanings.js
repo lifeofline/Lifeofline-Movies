@@ -1747,6 +1747,427 @@ export const MEANINGS = {
    }
   }
  ],
+ "121": [
+  {
+   "en": "Once again my weeping eye came back to me — heart and liver came thirsting to cry out. The old grief returns, and his very body aches to pour itself out in lament once more.",
+   "hi": "फिर मुझे अपनी भीगी आँख याद आई — दिल और जिगर फ़रियाद के प्यासे होकर लौट आए। पुराना ग़म फिर लौट आता है, और उसका पूरा वुजूद दोबारा रो पड़ने को तड़पता है।",
+   "ur": "پھر مجھے اپنی بھیگی آنکھ یاد آئی — دل اور جگر فریاد کے پیاسے ہو کر لوٹ آئے۔ پرانا غم پھر لوٹ آتا ہے، اور اس کا پورا وجود دوبارہ رو پڑنے کو تڑپتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "dida-e-tar",
+      "the weeping, moist eye"
+     ],
+     [
+      "tishna-e-faryad",
+      "thirsting to lament"
+     ]
+    ],
+    "hi": [
+     [
+      "दीदा-ए-तर",
+      "भीगी, रोती आँख"
+     ],
+     [
+      "तिश्ना-ए-फ़रयाद",
+      "फ़रियाद का प्यासा"
+     ]
+    ],
+    "ur": [
+     [
+      "دیدۂ تر",
+      "بھیگی، روتی آنکھ"
+     ],
+     [
+      "تشنۂ فریاد",
+      "فریاد کا پیاسا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Doomsday had not yet even caught its breath — when again the memory of your departure came to me. Even the great catastrophe of Judgment had not rested when a greater one, the recollection of her leaving, returned.",
+   "hi": "क़यामत ने अभी दम भी न लिया था — कि फिर तेरे वक़्त-ए-सफ़र की याद आ गई। हश्र की बड़ी आफ़त ने अभी सुस्ताया भी न था कि उससे बड़ी आफ़त — तेरे जाने की याद — फिर लौट आई।",
+   "ur": "قیامت نے ابھی دم بھی نہ لیا تھا — کہ پھر تیرے وقتِ سفر کی یاد آ گئی۔ حشر کی بڑی آفت نے ابھی سستایا بھی نہ تھا کہ اس سے بڑی آفت — تیرے جانے کی یاد — پھر لوٹ آئی۔",
+   "words": {
+    "en": [
+     [
+      "hanuz",
+      "still, as yet"
+     ],
+     [
+      "vaqt-e-safar",
+      "the time of departure"
+     ]
+    ],
+    "hi": [
+     [
+      "हनूज़",
+      "अभी, अब तक"
+     ],
+     [
+      "वक़्त-ए-सफ़र",
+      "रुख़सत का वक़्त"
+     ]
+    ],
+    "ur": [
+     [
+      "ہنوز",
+      "ابھی، اب تک"
+     ],
+     [
+      "وقتِ سفر",
+      "رخصت کا وقت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The innocent simplicities of longing — that is to say, again that bewitching trickery of her glance came to me. His naive desire brings back the magical, deceiving play of her eyes.",
+   "hi": "तमन्ना की भोली सादगियाँ — यानी फिर वो नज़र का नैरंग याद आ गया। उनकी मासूम आरज़ू उस निगाह के जादू-भरे, फ़रेब देते खेल को फिर याद दिला देती है।",
+   "ur": "تمنا کی بھولی سادگیاں — یعنی پھر وہ نظر کا نیرنگ یاد آ گیا۔ ان کی معصوم آرزو اس نگاہ کے جادو بھرے، فریب دیتے کھیل کو پھر یاد دلا دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "sadgi-ha-e-tamanna",
+      "the naive simplicities of longing"
+     ],
+     [
+      "nairang-e-nazar",
+      "the magic/illusion of the glance"
+     ]
+    ],
+    "hi": [
+     [
+      "सादगी-हा-ए-तमन्ना",
+      "आरज़ू की भोली सादगियाँ"
+     ],
+     [
+      "नैरंग-ए-नज़र",
+      "निगाह का जादू/फ़रेब"
+     ]
+    ],
+    "ur": [
+     [
+      "سادگی ہائے تمنا",
+      "آرزو کی بھولی سادگیاں"
+     ],
+     [
+      "نیرنگِ نظر",
+      "نگاہ کا جادو/فریب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "An excuse for my faltering, O longing of my heart — I recalled that it was the liver that used to lament. As his strength fails, he remembers it was the liver, seat of blood and passion, that once did the crying for him.",
+   "hi": "ऐ हसरत-ए-दिल, मेरी वामांदगी का उज़्र यही — याद आया कि नाला तो जिगर करता था। जैसे-जैसे ताक़त जवाब देती है, उन्हें याद आता है कि रोना-गाना तो जिगर का काम था, दिल का नहीं।",
+   "ur": "اے حسرتِ دل، میری واماندگی کا عذر یہی — یاد آیا کہ نالہ تو جگر کرتا تھا۔ جیسے جیسے طاقت جواب دیتی ہے، انہیں یاد آتا ہے کہ رونا گانا تو جگر کا کام تھا، دل کا نہیں۔",
+   "words": {
+    "en": [
+     [
+      "uzr-e-vamandagi",
+      "an excuse for exhaustion/lagging behind"
+     ],
+     [
+      "hasrat-e-dil",
+      "the longing of the heart"
+     ],
+     [
+      "nala",
+      "a lament, a wail"
+     ]
+    ],
+    "hi": [
+     [
+      "उज़्र-ए-वामांदगी",
+      "थकन/पिछड़ने का बहाना"
+     ],
+     [
+      "हसरत-ए-दिल",
+      "दिल की हसरत"
+     ],
+     [
+      "नाला",
+      "कराह, फ़रियाद"
+     ]
+    ],
+    "ur": [
+     [
+      "عذرِ واماندگی",
+      "تھکن/پیچھے رہ جانے کا عذر"
+     ],
+     [
+      "حسرتِ دل",
+      "دل کی حسرت"
+     ],
+     [
+      "نالہ",
+      "کراہ، فریاد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Life would somehow have passed anyway — why did your pathway have to come back to mind? He could have drifted numbly to the end; the memory of her street tore open all the old longing. A famous verse.",
+   "hi": "ज़िंदगी यूँ भी किसी तरह गुज़र ही जाती — फिर तेरा राहगुज़र क्यों याद आया? वो यूँ ही बे-हिस होकर ज़िंदगी काट लेते; तेरी गली की याद ने सारी पुरानी तड़प फिर छेड़ दी। एक मशहूर शेर।",
+   "ur": "زندگی یوں بھی کسی طرح گزر ہی جاتی — پھر تیرا رہگزر کیوں یاد آیا؟ وہ یوں ہی بے حس ہو کر زندگی کاٹ لیتے؛ تیری گلی کی یاد نے ساری پرانی تڑپ پھر چھیڑ دی۔ ایک مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "rahguzar",
+      "a pathway, the street one passes through"
+     ]
+    ],
+    "hi": [
+     [
+      "राहगुज़र",
+      "रास्ता, गुज़रगाह"
+     ]
+    ],
+    "ur": [
+     [
+      "رہگزر",
+      "راستہ، گزرگاہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What a quarrel I would have with Rizwan — if, in paradise itself, I remembered your house! Even in heaven he would fight its keeper, pining to leave for her earthly home. A playful, tender hyperbole.",
+   "hi": "रिज़वाँ से ख़ूब लड़ाई होगी — अगर जन्नत में भी तेरा घर याद आ गया! वो बहिश्त में भी उसके दरबान से झगड़ पड़ेंगे, तेरे दुनियावी घर के लिए तड़पते हुए। एक शरारती, प्यारा मुबालग़ा।",
+   "ur": "رضواں سے خوب لڑائی ہوگی — اگر جنت میں بھی تیرا گھر یاد آ گیا! وہ بہشت میں بھی اس کے دربان سے جھگڑ پڑیں گے، تیرے دنیاوی گھر کے لیے تڑپتے ہوئے۔ ایک شرارتی، پیارا مبالغہ۔",
+   "words": {
+    "en": [
+     [
+      "rizvan",
+      "Rizwan, the keeper of paradise"
+     ],
+     [
+      "khuld",
+      "paradise"
+     ]
+    ],
+    "hi": [
+     [
+      "रिज़वाँ",
+      "जन्नत का दरबान रिज़वान"
+     ],
+     [
+      "ख़ुल्द",
+      "जन्नत"
+     ]
+    ],
+    "ur": [
+     [
+      "رضواں",
+      "جنت کا دربان رضوان"
+     ],
+     [
+      "خلد",
+      "جنت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ah, where is that old boldness to complain now? Weary of the heart, I remembered the liver. His spirit to cry out has gone; fed up with the spent heart, he turns to the liver instead.",
+   "hi": "आह, वो फ़रियाद की जुरअत अब कहाँ — दिल से तंग आकर जिगर याद आया। शिकायत करने का हौसला जाता रहा; थके हुए दिल से उकताकर वो जिगर की ओर मुड़ते हैं।",
+   "ur": "آہ، وہ فریاد کی جرأت اب کہاں — دل سے تنگ آ کر جگر یاد آیا۔ شکایت کرنے کا حوصلہ جاتا رہا؛ تھکے ہوئے دل سے اکتا کر وہ جگر کی اور مڑتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jurat-e-faryad",
+      "the courage to lament"
+     ],
+     [
+      "tang aana",
+      "to be fed up, exasperated"
+     ]
+    ],
+    "hi": [
+     [
+      "जुरअत-ए-फ़रियाद",
+      "फ़रियाद का हौसला"
+     ],
+     [
+      "तंग आना",
+      "उकता जाना, आजिज़ आना"
+     ]
+    ],
+    "ur": [
+     [
+      "جرأتِ فریاد",
+      "فریاد کا حوصلہ"
+     ],
+     [
+      "تنگ آنا",
+      "اکتا جانا، عاجز آنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my thought turns toward your lane — it seems I have remembered my lost heart. His wandering mind heads for her street, as if to go and reclaim the heart he mislaid there.",
+   "hi": "फिर मेरा ख़याल तेरे कूचे की ओर जाता है — लगता है मुझे अपना खोया दिल याद आ गया। उनका भटकता ख़याल तेरी गली को चल पड़ता है, गोया वहीं छूटा दिल लेने जा रहा हो।",
+   "ur": "پھر میرا خیال تیرے کوچے کی اور جاتا ہے — لگتا ہے مجھے اپنا کھویا دل یاد آ گیا۔ ان کا بھٹکتا خیال تیری گلی کو چل پڑتا ہے، گویا وہیں چھوٹا دل لینے جا رہا ہو۔",
+   "words": {
+    "en": [
+     [
+      "kucha",
+      "a lane, a street"
+     ],
+     [
+      "dil-e-gum-gashta",
+      "the lost, strayed heart"
+     ]
+    ],
+    "hi": [
+     [
+      "कूचा",
+      "गली, मोहल्ला"
+     ],
+     [
+      "दिल-ए-गुम-गश्ता",
+      "खोया हुआ दिल"
+     ]
+    ],
+    "ur": [
+     [
+      "کوچہ",
+      "گلی، محلہ"
+     ],
+     [
+      "دلِ گم گشتہ",
+      "کھویا ہوا دل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What a desolation this desolation is — seeing the wilderness, I remembered home. His inner ruin is so vast that even the empty desert, by contrast, brings back the thought of a home. A celebrated verse.",
+   "hi": "ये तो कोई वीरानी-सी वीरानी है — दश्त को देखकर घर याद आ गया। उनका अंदरूनी उजाड़ इतना बड़ा है कि सुनसान सहरा भी, बरअक्स, घर की याद दिला देता है। एक मशहूर शेर।",
+   "ur": "یہ تو کوئی ویرانی سی ویرانی ہے — دشت کو دیکھ کر گھر یاد آ گیا۔ ان کا اندرونی اجاڑ اتنا بڑا ہے کہ سنسان صحرا بھی، برعکس، گھر کی یاد دلا دیتا ہے۔ ایک مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "virani",
+      "desolation, ruin"
+     ],
+     [
+      "dasht",
+      "a wilderness, a desert"
+     ]
+    ],
+    "hi": [
+     [
+      "वीरानी",
+      "उजाड़, सूनापन"
+     ],
+     [
+      "दश्त",
+      "वीराना, सहरा"
+     ]
+    ],
+    "ur": [
+     [
+      "ویرانی",
+      "اجاڑ، سنسان پن"
+     ],
+     [
+      "دشت",
+      "ویرانہ، صحرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In my childhood, Asad, I had picked up a stone to throw at Majnun — when I remembered my own head. As a boy he moved to stone the mad lover, then recalled his own head, foreseeing that one day he too would be the madman stoned. A flash of self-recognition.",
+   "hi": "असद, लड़कपन में मैंने मजनूँ पर — पत्थर उठाया था कि अपना सर याद आ गया। बचपन में वो दीवाने मजनूँ को पत्थर मारने चले, फिर अपना सर याद आया — कि कल को वो ख़ुद वही पत्थर खाने वाला मजनूँ होगा। ख़ुद को पहचानने की एक झलक।",
+   "ur": "اسد، لڑکپن میں میں نے مجنوں پر — پتھر اٹھایا تھا کہ اپنا سر یاد آ گیا۔ بچپن میں وہ دیوانے مجنوں کو پتھر مارنے چلے، پھر اپنا سر یاد آیا — کہ کل کو وہ خود وہی پتھر کھانے والا مجنوں ہوگا۔ خود کو پہچاننے کی ایک جھلک۔",
+   "words": {
+    "en": [
+     [
+      "sang",
+      "a stone"
+     ],
+     [
+      "sar",
+      "the head"
+     ]
+    ],
+    "hi": [
+     [
+      "संग",
+      "पत्थर"
+     ],
+     [
+      "सर",
+      "सिर"
+     ]
+    ],
+    "ur": [
+     [
+      "سنگ",
+      "پتھر"
+     ],
+     [
+      "سر",
+      "سر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the very midst of union, the fear of separation came to me — in the heart of paradise, I remembered hell. Even at the height of bliss he is haunted by dread of its loss; joy itself carries the shadow of its ending.",
+   "hi": "वस्ल के ऐन बीच में हिज्र का डर याद आया — ठीक जन्नत में सक़र (दोज़ख़) याद आया। मिलन की इंतिहा पर भी उन्हें उसके छिन जाने का ख़ौफ़ सताता है; ख़ुशी ख़ुद अपने अंजाम का साया साथ लाती है।",
+   "ur": "وصل کے عین بیچ میں ہجر کا ڈر یاد آیا — ٹھیک جنت میں سقر (دوزخ) یاد آیا۔ ملن کی انتہا پر بھی انہیں اس کے چھن جانے کا خوف ستاتا ہے؛ خوشی خود اپنے انجام کا سایہ ساتھ لاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "vasl",
+      "union"
+     ],
+     [
+      "hijr",
+      "separation"
+     ],
+     [
+      "saqar",
+      "hell, the fire"
+     ]
+    ],
+    "hi": [
+     [
+      "वस्ल",
+      "मिलन"
+     ],
+     [
+      "हिज्र",
+      "जुदाई"
+     ],
+     [
+      "सक़र",
+      "दोज़ख़, नरक"
+     ]
+    ],
+    "ur": [
+     [
+      "وصل",
+      "ملن"
+     ],
+     [
+      "ہجر",
+      "جدائی"
+     ],
+     [
+      "سقر",
+      "دوزخ"
+     ]
+    ]
+   }
+  }
+ ],
  "125": [
   {
    "en": "Since it is so hard for any task to become easy — even to be a true human being is not granted to man. A famous opening: of all difficult attainments, real humanity (insaan) is the rarest and hardest.",
@@ -6911,6 +7332,511 @@ export const MEANINGS = {
      [
       "واعظ",
       "نصیحت کرنے والا، خطیب"
+     ]
+    ]
+   }
+  }
+ ],
+ "227": [
+  {
+   "en": "Having given away one's heart, why then be a singer of laments? When the heart itself is no longer in the breast, why should there even be a tongue in the mouth? Once he has surrendered the heart, complaint is pointless — a heartless lover should have no voice to wail with either.",
+   "hi": "किसी को दिल देकर फिर कोई फ़ुग़ाँ का नग़्मा-गर क्यों बने? जब दिल ही सीने में न रहा, तो मुँह में ज़बान क्यों हो? जब दिल सौंप ही दिया तो शिकवा बेकार — बे-दिल आशिक़ के पास रोने को आवाज़ भी क्यों हो।",
+   "ur": "کسی کو دل دے کر پھر کوئی فغاں کا نغمہ گر کیوں بنے؟ جب دل ہی سینے میں نہ رہا، تو منہ میں زبان کیوں ہو؟ جب دل سونپ ہی دیا تو شکوہ بے کار — بے دل عاشق کے پاس رونے کو آواز بھی کیوں ہو۔",
+   "words": {
+    "en": [
+     [
+      "nava-sanj-e-fughan",
+      "a singer or maker of laments"
+     ],
+     [
+      "zaban",
+      "the tongue"
+     ]
+    ],
+    "hi": [
+     [
+      "नवा-संज-ए-फ़ुग़ाँ",
+      "फ़ुग़ाँ/फ़रियाद का गाने वाला"
+     ],
+     [
+      "ज़बाँ",
+      "जीभ, ज़बान"
+     ]
+    ],
+    "ur": [
+     [
+      "نوا سنجِ فغاں",
+      "فغاں/فریاد کا گانے والا"
+     ],
+     [
+      "زباں",
+      "زبان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She will not give up her ways, so why should I give up my own manner? Why, cheapening myself, should I ask her why she is cross with me? Dignified pride: he refuses to demean himself by begging to know the cause of her displeasure.",
+   "hi": "वो अपनी आदत न छोड़ेगी, हम अपनी वज़्अ क्यों छोड़ें? सुबुक-सर बनकर क्या पूछें कि हमसे क्यों ख़फ़ा हो? ख़ुद्दारी भरा ग़ुरूर: वो अपने आप को गिराकर उसकी नाराज़ी की वजह पूछने को तैयार नहीं।",
+   "ur": "وہ اپنی عادت نہ چھوڑے گی، ہم اپنی وضع کیوں چھوڑیں؟ سبک سر بن کر کیا پوچھیں کہ ہم سے کیوں خفا ہو؟ خودداری بھرا غرور: وہ اپنے آپ کو گرا کر اس کی ناراضی کی وجہ پوچھنے کو تیار نہیں۔",
+   "words": {
+    "en": [
+     [
+      "khu",
+      "habit, nature"
+     ],
+     [
+      "vaza",
+      "manner, bearing"
+     ],
+     [
+      "subuk-sar",
+      "undignified, light-headed"
+     ],
+     [
+      "sar-giran",
+      "displeased, cross"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ू",
+      "आदत, स्वभाव"
+     ],
+     [
+      "वज़्अ",
+      "ढंग, तौर"
+     ],
+     [
+      "सुबुक-सर",
+      "हल्का, बे-वक़ार"
+     ],
+     [
+      "सरगिराँ",
+      "ख़फ़ा, नाराज़"
+     ]
+    ],
+    "ur": [
+     [
+      "خو",
+      "عادت، فطرت"
+     ],
+     [
+      "وضع",
+      "ڈھنگ، طور"
+     ],
+     [
+      "سبک سر",
+      "ہلکا، بے وقار"
+     ],
+     [
+      "سرگراں",
+      "خفا، ناراض"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My sympathiser disgraced me — may this love catch fire! Why should one who cannot bear the weight of grief be my confidant? The friend who could not keep the secret exposed him; a true confidant must be able to withstand the grief.",
+   "hi": "ग़म-ख़्वार ने मुझे रुस्वा कर दिया — इस मोहब्बत को आग लगे! जो ग़म की ताब न ला सके, वो मेरा राज़-दाँ क्यों हो? जिस दोस्त ने राज़ न सँभाला उसने उन्हें रुस्वा किया; राज़-दाँ वही जो ग़म का बोझ उठा सके।",
+   "ur": "غم خوار نے مجھے رسوا کر دیا — اس محبت کو آگ لگے! جو غم کی تاب نہ لا سکے، وہ میرا راز داں کیوں ہو؟ جس دوست نے راز نہ سنبھالا اس نے انہیں رسوا کیا؛ راز داں وہی جو غم کا بوجھ اٹھا سکے۔",
+   "words": {
+    "en": [
+     [
+      "gham-khwar",
+      "a sympathiser, a consoler"
+     ],
+     [
+      "rusva",
+      "disgraced"
+     ],
+     [
+      "tab",
+      "endurance, capacity to bear"
+     ],
+     [
+      "raz-dan",
+      "a confidant"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़म-ख़्वार",
+      "हमदर्द, ग़म बाँटने वाला"
+     ],
+     [
+      "रुस्वा",
+      "बदनाम"
+     ],
+     [
+      "ताब",
+      "सहने की ताक़त"
+     ],
+     [
+      "राज़-दाँ",
+      "राज़दार"
+     ]
+    ],
+    "ur": [
+     [
+      "غم خوار",
+      "ہمدرد، غم بانٹنے والا"
+     ],
+     [
+      "رسوا",
+      "بدنام"
+     ],
+     [
+      "تاب",
+      "سہنے کی طاقت"
+     ],
+     [
+      "راز داں",
+      "رازدار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What faithfulness, what love, when it has come down to beating my head on stone? Then, O stone-heart, why must it be your threshold-stone alone? If love means only dashing his head, any stone would serve — so why worship her doorstep in particular? Bitter.",
+   "hi": "कैसी वफ़ा, कहाँ का इश्क़, जब बात सर फोड़ने तक आ पहुँची? तो फिर ऐ संग-दिल, तेरा ही संग-ए-आस्ताँ क्यों हो? अगर इश्क़ का मतलब सिर्फ़ सर पटकना है, तो कोई भी पत्थर काफ़ी — तेरी ही दहलीज़ क्यों पूजें। तल्ख़।",
+   "ur": "کیسی وفا، کہاں کا عشق، جب بات سر پھوڑنے تک آ پہنچی؟ تو پھر اے سنگ دل، تیرا ہی سنگِ آستاں کیوں ہو؟ اگر عشق کا مطلب صرف سر پٹکنا ہے، تو کوئی بھی پتھر کافی — تیری ہی دہلیز کیوں پوجیں۔ تلخ۔",
+   "words": {
+    "en": [
+     [
+      "sang-dil",
+      "stone-hearted"
+     ],
+     [
+      "sang-e-astan",
+      "the threshold-stone"
+     ]
+    ],
+    "hi": [
+     [
+      "संग-दिल",
+      "पत्थर-दिल"
+     ],
+     [
+      "संग-ए-आस्ताँ",
+      "दहलीज़ का पत्थर"
+     ]
+    ],
+    "ur": [
+     [
+      "سنگ دل",
+      "پتھر دل"
+     ],
+     [
+      "سنگِ آستاں",
+      "دہلیز کا پتھر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the cage, do not fear to tell me the news of the garden, my friend — why should the nest the lightning struck yesterday be mine? He pretends the ruined nest surely wasn't his, bracing himself even as he asks for the garden's news. A caged bird's forced bravado.",
+   "hi": "क़फ़स में मुझसे चमन की रूदाद कहते डरो मत, हमदम — कल जिस पर बिजली गिरी, वो मेरा आशियाँ क्यों हो? वो दिखावे को कहते हैं कि उजड़ा घोंसला भला मेरा थोड़ी होगा, पर चमन की ख़बर माँगते हुए दिल कड़ा कर रहे हैं। पिंजरे के पंछी की ज़बरन दिलेरी।",
+   "ur": "قفس میں مجھ سے چمن کی روداد کہتے ڈرو مت، ہمدم — کل جس پر بجلی گری، وہ میرا آشیاں کیوں ہو؟ وہ دکھاوے کو کہتے ہیں کہ اجڑا گھونسلا بھلا میرا تھوڑی ہوگا، پر چمن کی خبر مانگتے ہوئے دل کڑا کر رہے ہیں۔ پنجرے کے پنچھی کی زبردستی دلیری۔",
+   "words": {
+    "en": [
+     [
+      "qafas",
+      "a cage"
+     ],
+     [
+      "rudad-e-chaman",
+      "the news/tale of the garden"
+     ],
+     [
+      "ashiyan",
+      "a nest"
+     ]
+    ],
+    "hi": [
+     [
+      "क़फ़स",
+      "पिंजरा"
+     ],
+     [
+      "रूदाद-ए-चमन",
+      "चमन का हाल, ख़बर"
+     ],
+     [
+      "आशियाँ",
+      "घोंसला"
+     ]
+    ],
+    "ur": [
+     [
+      "قفس",
+      "پنجرا"
+     ],
+     [
+      "رودادِ چمن",
+      "چمن کا حال، خبر"
+     ],
+     [
+      "آشیاں",
+      "گھونسلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You can say that you are not in my heart — but tell me this: when it is you and only you within my heart, why are you hidden from my eyes? She denies dwelling in his heart; yet if she fills it entirely, why can he not see her? A lover's paradox.",
+   "hi": "तुम कह सकते हो कि हम दिल में नहीं — पर ये बताओ कि जब दिल में तुम्हीं तुम हो तो आँखों से ओझल क्यों हो? वो दिल में होने से इनकार करती हैं; पर अगर वही दिल में बसी हैं तो नज़र क्यों नहीं आतीं? आशिक़ की एक पहेली।",
+   "ur": "تم کہہ سکتے ہو کہ ہم دل میں نہیں — پر یہ بتاؤ کہ جب دل میں تمہی تم ہو تو آنکھوں سے اوجھل کیوں ہو؟ وہ دل میں ہونے سے انکار کرتی ہیں؛ پر اگر وہی دل میں بسی ہیں تو نظر کیوں نہیں آتیں؟ عاشق کی ایک پہیلی۔",
+   "words": {
+    "en": [
+     [
+      "nihan",
+      "hidden, concealed"
+     ]
+    ],
+    "hi": [
+     [
+      "निहाँ",
+      "छुपा, ओझल"
+     ]
+    ],
+    "ur": [
+     [
+      "نہاں",
+      "چھپا، اوجھل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The complaint against my heart's attraction is unjust — look whose fault it really is: if you did not keep pulling away, why would there be this tug-of-war between us? He blames her withdrawal, not his heart's pull, for the strain between them.",
+   "hi": "दिल की कशिश का शिकवा ग़लत है — देखो, जुर्म किसका है: अगर तुम अपने आप को न खींचो, तो दरमियान ये कशाकश क्यों हो? वो इस तनाव का इल्ज़ाम अपने दिल की कशिश पर नहीं, महबूब के पीछे हटने पर रखते हैं।",
+   "ur": "دل کی کشش کا شکوہ غلط ہے — دیکھو، جرم کس کا ہے: اگر تم اپنے آپ کو نہ کھینچو، تو درمیان یہ کشاکش کیوں ہو؟ وہ اس تناؤ کا الزام اپنے دل کی کشش پر نہیں، محبوب کے پیچھے ہٹنے پر رکھتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "jazb-e-dil",
+      "the heart's attraction, pull"
+     ],
+     [
+      "shikva",
+      "a complaint"
+     ],
+     [
+      "kashakash",
+      "a tug-of-war, struggle"
+     ]
+    ],
+    "hi": [
+     [
+      "जज़्ब-ए-दिल",
+      "दिल की कशिश"
+     ],
+     [
+      "शिकवा",
+      "शिकायत"
+     ],
+     [
+      "कशाकश",
+      "खींचातानी, तनाव"
+     ]
+    ],
+    "ur": [
+     [
+      "جذبِ دل",
+      "دل کی کشش"
+     ],
+     [
+      "شکوہ",
+      "شکایت"
+     ],
+     [
+      "کشاکش",
+      "کھینچا تانی، تناؤ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Is this mischief not enough to lay a man's home waste? The one whose friend you have become — why would he need the heavens as an enemy? Her 'friendship' is ruin enough: a man you befriend requires no other foe, not even hostile fate. A famous, biting verse.",
+   "hi": "ये फ़ित्ना आदमी की ख़ाना-वीरानी को क्या कम है? जिसके तुम दोस्त हुए, उसका आसमाँ दुश्मन क्यों हो? तुम्हारी ‘दोस्ती’ ही बर्बादी के लिए काफ़ी है; जिसे तुम दोस्त बना लो उसे फिर किसी दुश्मन की, यहाँ तक कि आसमान की, ज़रूरत नहीं। एक मशहूर, तीखा शेर।",
+   "ur": "یہ فتنہ آدمی کی خانہ ویرانی کو کیا کم ہے؟ جس کے تم دوست ہوئے، اس کا آسماں دشمن کیوں ہو؟ تمہاری ‘دوستی’ ہی بربادی کے لیے کافی ہے؛ جسے تم دوست بنا لو اسے پھر کسی دشمن کی، یہاں تک کہ آسمان کی، ضرورت نہیں۔ ایک مشہور، تیکھا شعر۔",
+   "words": {
+    "en": [
+     [
+      "fitna",
+      "mischief, calamity"
+     ],
+     [
+      "khana-virani",
+      "the ruin of one's home"
+     ],
+     [
+      "asman",
+      "the sky; fate as adversary"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ित्ना",
+      "फ़साद, आफ़त"
+     ],
+     [
+      "ख़ाना-वीरानी",
+      "घर का उजड़ना"
+     ],
+     [
+      "आसमाँ",
+      "आसमान; तक़दीर (दुश्मन के तौर पर)"
+     ]
+    ],
+    "ur": [
+     [
+      "فتنہ",
+      "فساد، آفت"
+     ],
+     [
+      "خانہ ویرانی",
+      "گھر کا اجڑنا"
+     ],
+     [
+      "آسماں",
+      "آسمان؛ تقدیر (دشمن کے طور پر)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If this is 'testing,' then what do they call tormenting? When you have already gone over to my rival, why put me to the test? Her so-called test is sheer cruelty; having chosen the rival, there is nothing left in him to examine.",
+   "hi": "अगर इसी को आज़माना कहते हैं, तो सताना किसे कहते हैं? जब तुम अदू के हो लिए, तो मेरा इम्तिहाँ क्यों हो? उसका कथित इम्तिहान महज़ सितम है; रक़ीब को चुन लेने के बाद उन्हें परखने को बचा ही क्या है।",
+   "ur": "اگر اسی کو آزمانا کہتے ہیں، تو ستانا کسے کہتے ہیں؟ جب تم عدو کے ہو لیے، تو میرا امتحاں کیوں ہو؟ اس کا نام نہاد امتحان محض ستم ہے؛ رقیب کو چن لینے کے بعد انہیں پرکھنے کو بچا ہی کیا ہے۔",
+   "words": {
+    "en": [
+     [
+      "azmana",
+      "to test, to try"
+     ],
+     [
+      "adu",
+      "a rival, an enemy"
+     ],
+     [
+      "imtihan",
+      "an examination, a test"
+     ]
+    ],
+    "hi": [
+     [
+      "आज़माना",
+      "परखना, जाँचना"
+     ],
+     [
+      "अदू",
+      "रक़ीब, दुश्मन"
+     ],
+     [
+      "इम्तिहाँ",
+      "परीक्षा, आज़माइश"
+     ]
+    ],
+    "ur": [
+     [
+      "آزمانا",
+      "پرکھنا، جانچنا"
+     ],
+     [
+      "عدو",
+      "رقیب، دشمن"
+     ],
+     [
+      "امتحاں",
+      "امتحان، آزمائش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You said, 'why should there be any disgrace in meeting the rival?' — you speak rightly, you speak truly; now say once more, 'why indeed?' Heavy sarcasm: he mock-agrees with her shameless excuse and dares her to repeat it to his face.",
+   "hi": "तुमने कहा, ‘ग़ैर से मिलने में रुस्वाई क्यों हो?’ — बजा कहते हो, सच कहते हो; अब फिर कहना कि ‘हाँ, क्यों हो?’ भारी तंज़: वो उसकी बे-शर्म दलील से बनावटी इत्तिफ़ाक़ करते हैं और ललकारते हैं कि ज़रा दोबारा कहो।",
+   "ur": "تم نے کہا، ‘غیر سے ملنے میں رسوائی کیوں ہو؟’ — بجا کہتے ہو، سچ کہتے ہو؛ اب پھر کہنا کہ ‘ہاں، کیوں ہو؟’ بھاری طنز: وہ اس کی بے شرم دلیل سے بناوٹی اتفاق کرتے ہیں اور للکارتے ہیں کہ ذرا دوبارہ کہو۔",
+   "words": {
+    "en": [
+     [
+      "rusvai",
+      "disgrace, dishonour"
+     ],
+     [
+      "baja",
+      "right, apt, fitting"
+     ]
+    ],
+    "hi": [
+     [
+      "रुस्वाई",
+      "बदनामी, ज़िल्लत"
+     ],
+     [
+      "बजा",
+      "ठीक, दुरुस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "رسوائی",
+      "بدنامی، ذلت"
+     ],
+     [
+      "بجا",
+      "ٹھیک، درست"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do you hope to get your way by taunts, Ghalib? Why would she grow kind to you just because you call her unkind? The closing self-rebuke: reproaching the beloved as heartless will never win her tenderness.",
+   "hi": "क्या तू ता'नों से काम निकालना चाहता है, ग़ालिब? तेरे ‘बे-मेहर’ कहने से वो तुझ पर मेहरबान क्यों हो? आख़िरी ख़ुद-मलामत: महबूब को बे-मुरव्वत कहकर उसकी मेहरबानी कभी नहीं मिलती।",
+   "ur": "کیا تو طعنوں سے کام نکالنا چاہتا ہے، غالب؟ تیرے ‘بے مہر’ کہنے سے وہ تجھ پر مہربان کیوں ہو؟ آخری خود ملامت: محبوب کو بے مروت کہہ کر اس کی مہربانی کبھی نہیں ملتی۔",
+   "words": {
+    "en": [
+     [
+      "tane",
+      "taunts, reproaches"
+     ],
+     [
+      "be-mehr",
+      "unkind, loveless"
+     ],
+     [
+      "mehrban",
+      "kind, gracious"
+     ]
+    ],
+    "hi": [
+     [
+      "ता'ने",
+      "ताने, उलाहने"
+     ],
+     [
+      "बे-मेहर",
+      "बे-मुरव्वत, निर्मोही"
+     ],
+     [
+      "मेहरबाँ",
+      "दयालु, मेहरबान"
+     ]
+    ],
+    "ur": [
+     [
+      "طعنے",
+      "طعنے، اولاہنے"
+     ],
+     [
+      "بے مہر",
+      "بے مروت، سنگ دل"
+     ],
+     [
+      "مہرباں",
+      "مہربان، شفیق"
      ]
     ]
    }
