@@ -9804,6 +9804,499 @@ export const MEANINGS = {
    }
   }
  ],
+ "213": [
+  {
+   "en": "In each of her gestures there lies yet another hidden sign; even when she makes love, one more suspicion arises. Her every hint carries a further layer of meaning, so that even her affection breeds fresh doubt. The opening verse.",
+   "hi": "उसके हर इशारे में एक और (छुपा) निशान है; जब वो मोहब्बत करती है, तब भी एक और गुमान (शक) गुज़र जाता है। उसके इशारे इतने परत-दर-परत कि मोहब्बत भी नया शक पैदा कर देती है। मतला।",
+   "ur": "اس کے ہر اشارے میں ایک اور (چھپا) نشان ہے؛ جب وہ محبت کرتی ہے، تب بھی ایک اور گمان (شک) گزر جاتا ہے۔ اس کے اشارے اتنے پرت در پرت کہ محبت بھی نیا شک پیدا کر دیتی ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "nishan",
+      "a sign, a mark"
+     ],
+     [
+      "guman",
+      "suspicion, surmise"
+     ]
+    ],
+    "hi": [
+     [
+      "निशाँ",
+      "निशान, संकेत"
+     ],
+     [
+      "गुमाँ",
+      "शक, अनुमान"
+     ]
+    ],
+    "ur": [
+     [
+      "نشاں",
+      "نشان، اشارہ"
+     ],
+     [
+      "گماں",
+      "شک، گمان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O Lord, she has not understood and will not understand my words — so either give her another heart, or give me another tongue. A famous verse on utter failure to communicate: change her heart so it can grasp him, or give him a new tongue to make himself clear.",
+   "hi": "या रब, न वो मेरी बात समझी है न समझेगी — सो या तो उसे कोई और दिल दे दे, या मुझे कोई और ज़बान। बात पहुँचती ही नहीं: या तो उसका दिल बदल जो समझ सके, या मेरी ज़बान बदल जो समझा सके। मशहूर शेर।",
+   "ur": "یا رب، نہ وہ میری بات سمجھی ہے نہ سمجھے گی — سو یا تو اسے کوئی اور دل دے دے، یا مجھے کوئی اور زبان۔ بات پہنچتی ہی نہیں: یا تو اس کا دل بدل جو سمجھ سکے، یا میری زبان بدل جو سمجھا سکے۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "samajhna",
+      "to understand"
+     ],
+     [
+      "zaban",
+      "a tongue, speech"
+     ]
+    ],
+    "hi": [
+     [
+      "समझना",
+      "समझना"
+     ],
+     [
+      "ज़बाँ",
+      "जीभ, ज़बान"
+     ]
+    ],
+    "ur": [
+     [
+      "سمجھنا",
+      "سمجھنا"
+     ],
+     [
+      "زباں",
+      "زبان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What connection has that coquettish glance with the eyebrow? The arrow is fixed and certain — but its bow is something else. Her amorous glance seems loosed from the bow of her eyebrow, yet in truth the arrow of that gaze is shot from quite another source: her coquetry itself.",
+   "hi": "उस निगाह-ए-नाज़ का अबरू (भौं) से क्या पैवंद (जोड़)? तीर तो मुक़र्रर (तय) है, मगर उसकी कमान कोई और है। लगता है उसकी नाज़-भरी निगाह भौं की कमान से चली, पर उस तीर की कमान दरअसल कुछ और — उसकी शोख़ी ही — है।",
+   "ur": "اس نگاہِ ناز کا ابرو (بھوں) سے کیا پیوند (جوڑ)؟ تیر تو مقرر (طے) ہے، مگر اس کی کمان کوئی اور ہے۔ لگتا ہے اس کی ناز بھری نگاہ بھوں کی کمان سے چلی، پر اس تیر کی کمان دراصل کچھ اور — اس کی شوخی ہی — ہے۔",
+   "words": {
+    "en": [
+     [
+      "abru",
+      "the eyebrow"
+     ],
+     [
+      "nigah-e-naz",
+      "a coquettish glance"
+     ],
+     [
+      "paivand",
+      "a join, a connection"
+     ],
+     [
+      "kaman",
+      "a bow"
+     ]
+    ],
+    "hi": [
+     [
+      "अबरू",
+      "भौंह"
+     ],
+     [
+      "निगह-ए-नाज़",
+      "नाज़-भरी निगाह"
+     ],
+     [
+      "पैवंद",
+      "जोड़, मेल"
+     ],
+     [
+      "कमाँ",
+      "धनुष, कमान"
+     ]
+    ],
+    "ur": [
+     [
+      "ابرو",
+      "بھوں"
+     ],
+     [
+      "نگہِ ناز",
+      "ناز بھری نگاہ"
+     ],
+     [
+      "پیوند",
+      "جوڑ، میل"
+     ],
+     [
+      "کماں",
+      "کمان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "As long as you are in the city, what grief have I? Whenever my heart and soul are spent, I'll just go and fetch another from the bazaar. A playful hyperbole: with the beloved present, losing one's heart and life is no loss — fresh ones can always be bought in the market her presence has filled.",
+   "hi": "जब तक तुम शहर में हो, मुझे क्या ग़म? जब (दिल ओ जाँ) जाते रहेंगे, तो बाज़ार से जाकर एक और दिल और जान ले आएँगे। महबूब के शहर में होते हुए दिल-ओ-जाँ का जाना कोई नुक़सान नहीं — बाज़ार से नया ख़रीद लाएँगे। शोख़ मुबालग़ा।",
+   "ur": "جب تک تم شہر میں ہو، مجھے کیا غم؟ جب (دل و جاں) جاتے رہیں گے، تو بازار سے جا کر ایک اور دل اور جان لے آئیں گے۔ محبوب کے شہر میں ہوتے ہوئے دل و جاں کا جانا کوئی نقصان نہیں — بازار سے نیا خرید لائیں گے۔ شوخ مبالغہ۔",
+   "words": {
+    "en": [
+     [
+      "shahr",
+      "the city"
+     ],
+     [
+      "dil-o-jaan",
+      "heart and soul/life"
+     ],
+     [
+      "bazar",
+      "the market"
+     ]
+    ],
+    "hi": [
+     [
+      "शहर",
+      "नगर"
+     ],
+     [
+      "दिल ओ जाँ",
+      "दिल और जान"
+     ],
+     [
+      "बाज़ार",
+      "बाज़ार"
+     ]
+    ],
+    "ur": [
+     [
+      "شہر",
+      "شہر"
+     ],
+     [
+      "دل و جاں",
+      "دل اور جان"
+     ],
+     [
+      "بازار",
+      "بازار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "However deft-handed I have grown at idol-breaking, as long as I myself exist there is still a heavier stone-idol on the road ahead. Skilled though he is at smashing the idols of desire, the greatest idol of all — his own self — remains to be broken.",
+   "hi": "चाहे मैं बुत-शिकनी (मूर्ति तोड़ने) में कितना ही सुबुक-दस्त (माहिर) हो गया हूँ, जब तक मैं हूँ, राह में अभी एक और संग-ए-गिराँ (भारी पत्थर/बुत) बाक़ी है। ख़्वाहिशों के बुत तोड़ने में माहिर सही, पर सबसे बड़ा बुत — ख़ुद ‘मैं’ — अभी बाक़ी है।",
+   "ur": "چاہے میں بت شکنی (مورتی توڑنے) میں کتنا ہی سبک دست (ماہر) ہو گیا ہوں، جب تک میں ہوں، راہ میں ابھی ایک اور سنگِ گراں (بھاری پتھر/بت) باقی ہے۔ خواہشوں کے بت توڑنے میں ماہر سہی، پر سب سے بڑا بت — خود ‘میں’ — ابھی باقی ہے۔",
+   "words": {
+    "en": [
+     [
+      "subuk-dast",
+      "deft-handed, skilful"
+     ],
+     [
+      "but-shikani",
+      "idol-breaking"
+     ],
+     [
+      "sang-e-giran",
+      "a heavy stone"
+     ]
+    ],
+    "hi": [
+     [
+      "सुबुक-दस्त",
+      "फुर्तीले हाथ वाला, माहिर"
+     ],
+     [
+      "बुत-शिकनी",
+      "मूर्ति तोड़ना"
+     ],
+     [
+      "संग-ए-गिराँ",
+      "भारी पत्थर"
+     ]
+    ],
+    "ur": [
+     [
+      "سبک دست",
+      "ماہر، تیز ہاتھ"
+     ],
+     [
+      "بت شکنی",
+      "بت توڑنا"
+     ],
+     [
+      "سنگِ گراں",
+      "بھاری پتھر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The blood of the liver is at its boil; the heart would weep its fill — if only there were several more eyes to rain tears of blood. His grief is so vast that two eyes cannot pour it out; he longs for many more blood-weeping eyes.",
+   "hi": "जिगर का ख़ून जोश में है, दिल खुलकर रोता — काश कई और दीदा-ए-ख़ूँनाबा-फ़िशाँ (ख़ून बरसाती आँखें) होतीं। ग़म इतना कि दो आँखें काफ़ी नहीं; वो कई और ख़ून रोती आँखों की तमन्ना करते हैं।",
+   "ur": "جگر کا خون جوش میں ہے، دل کھل کر روتا — کاش کئی اور دیدۂ خوں نابہ فشاں (خون برساتی آنکھیں) ہوتیں۔ غم اتنا کہ دو آنکھیں کافی نہیں؛ وہ کئی اور خون روتی آنکھوں کی تمنا کرتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "khun-e-jigar",
+      "the blood of the liver"
+     ],
+     [
+      "josh",
+      "ferment, surge"
+     ],
+     [
+      "dida-e-khunaba-fishan",
+      "eyes that rain tears of blood"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ून-ए-जिगर",
+      "जिगर का ख़ून"
+     ],
+     [
+      "जोश",
+      "उबाल, जोश"
+     ],
+     [
+      "दीदा-ए-ख़ूँनाबा-फ़िशाँ",
+      "ख़ून बरसाती आँखें"
+     ]
+    ],
+    "ur": [
+     [
+      "خونِ جگر",
+      "جگر کا خون"
+     ],
+     [
+      "جوش",
+      "ابال، جوش"
+     ],
+     [
+      "دیدۂ خوں نابہ فشاں",
+      "خون برساتی آنکھیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I would die for that voice, even if my head should fly off — if only she kept saying to the executioner, 'Yes — more!' He would gladly be beheaded so long as the beloved urges his killer on; even her cruel encouragement is something he craves.",
+   "hi": "उस आवाज़ पर मरता हूँ, चाहे सर उड़ जाए — बस वो जल्लाद से कहती जाएँ कि ‘हाँ, और!’ वो ख़ुशी से क़त्ल हो जाएँ, बशर्ते महबूब जल्लाद को उकसाती रहे; उसका ज़ालिमाना ‘और’ कहना भी मतलूब है।",
+   "ur": "اس آواز پر مرتا ہوں، چاہے سر اڑ جائے — بس وہ جلاد سے کہتی جائیں کہ ‘ہاں، اور!’ وہ خوشی سے قتل ہو جائیں، بشرطیکہ محبوب جلاد کو اکساتی رہے؛ اس کا ظالمانہ ‘اور’ کہنا بھی مطلوب ہے۔",
+   "words": {
+    "en": [
+     [
+      "jallad",
+      "the executioner"
+     ],
+     [
+      "sar udna",
+      "the head to fly off (beheading)"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्लाद",
+      "जल्लाद, वधिक"
+     ],
+     [
+      "सर उड़ना",
+      "सर क़लम होना"
+     ]
+    ],
+    "ur": [
+     [
+      "جلاد",
+      "جلاد"
+     ],
+     [
+      "سر اڑنا",
+      "سر قلم ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "People are deceived into taking it for the world-illuminating sun — but every day I am displaying one more hidden scar. What the world mistakes for the radiant sun is really one of his concealed wounds, which he unveils anew each day; his inner scars blaze like the sun. A famous verse.",
+   "hi": "लोगों को ख़ुर्शीद-ए-जहाँ-ताब (दुनिया रौशन करने वाले सूरज) का धोका है; दरअसल मैं हर रोज़ एक और दाग़-ए-निहाँ (छुपा ज़ख़्म) दिखाता हूँ। जिसे लोग चमकता सूरज समझते हैं वो उनका छुपा ज़ख़्म है, जो वो रोज़ नया करके दिखाते हैं। मशहूर शेर।",
+   "ur": "لوگوں کو خورشیدِ جہاں تاب (دنیا روشن کرنے والے سورج) کا دھوکا ہے؛ دراصل میں ہر روز ایک اور داغِ نہاں (چھپا زخم) دکھاتا ہوں۔ جسے لوگ چمکتا سورج سمجھتے ہیں وہ ان کا چھپا زخم ہے، جو وہ روز نیا کر کے دکھاتے ہیں۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "khurshid-e-jahan-tab",
+      "the world-illuminating sun"
+     ],
+     [
+      "dagh-e-nihan",
+      "a hidden scar/wound"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुर्शीद-ए-जहाँ-ताब",
+      "दुनिया रौशन करता सूरज"
+     ],
+     [
+      "दाग़-ए-निहाँ",
+      "छुपा हुआ ज़ख़्म/दाग़"
+     ]
+    ],
+    "ur": [
+     [
+      "خورشیدِ جہاں تاب",
+      "دنیا روشن کرتا سورج"
+     ],
+     [
+      "داغِ نہاں",
+      "چھپا ہوا زخم/داغ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Had the heart not fallen for you, it might have given me a moment's peace; had I not been dying, I'd have had more days to wail and lament. Two rueful paradoxes: love itself robbed him of calm, and only his dying cuts short the lamenting he would otherwise go on with.",
+   "hi": "अगर दिल तुम्हें न ले बैठता (तुम पर न आता), तो कुछ दम चैन देता; और अगर मैं मर न रहा होता, तो कुछ दिन और आह-ओ-फ़ुग़ाँ (रोना-गाना) करता। दो हसरत-भरे तज़ाद: इश्क़ ने चैन छीना, और मौत ही उस रोने को रोक रही है जो वो वरना जारी रखते।",
+   "ur": "اگر دل تمہیں نہ لے بیٹھتا (تم پر نہ آتا)، تو کچھ دم چین دیتا؛ اور اگر میں مر نہ رہا ہوتا، تو کچھ دن اور آہ و فغاں (رونا گانا) کرتا۔ دو حسرت بھرے تضاد: عشق نے چین چھینا، اور موت ہی اس رونے کو روک رہی ہے جو وہ ورنہ جاری رکھتے۔",
+   "words": {
+    "en": [
+     [
+      "dam",
+      "a breath, a moment"
+     ],
+     [
+      "chain",
+      "peace, rest"
+     ],
+     [
+      "aah-o-fughan",
+      "sighing and lamenting"
+     ]
+    ],
+    "hi": [
+     [
+      "दम",
+      "पल, साँस"
+     ],
+     [
+      "चैन",
+      "सुकून, आराम"
+     ],
+     [
+      "आह-ओ-फ़ुग़ाँ",
+      "आहें और फ़रियाद"
+     ]
+    ],
+    "ur": [
+     [
+      "دم",
+      "پل، سانس"
+     ],
+     [
+      "چین",
+      "سکون، آرام"
+     ],
+     [
+      "آہ و فغاں",
+      "آہیں اور فریاد"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When they find no outlet, the laments only climb higher; when my nature is dammed up, it flows all the more strongly. Obstruction does not still him — blocked, his cries rise, and his very temperament (and poetry) runs stronger against the check.",
+   "hi": "जब राह (निकास) नहीं मिलती तो नाले और चढ़ जाते हैं; मेरी तब्अ' (तबीयत) रुकती है तो और रवाँ हो जाती है। रुकावट उसे थामती नहीं — रुकने पर फ़रियाद ऊँची हो जाती है, और मिज़ाज (व शायरी) और ज़ोर से बहता है।",
+   "ur": "جب راہ (نکاس) نہیں ملتی تو نالے اور چڑھ جاتے ہیں؛ میری طبع (طبیعت) رکتی ہے تو اور رواں ہو جاتی ہے۔ رکاوٹ اسے تھامتی نہیں — رکنے پر فریاد اونچی ہو جاتی ہے، اور مزاج (و شاعری) اور زور سے بہتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "nale",
+      "laments"
+     ],
+     [
+      "tab'a",
+      "temperament, nature (poetic bent)"
+     ],
+     [
+      "ravan",
+      "flowing"
+     ]
+    ],
+    "hi": [
+     [
+      "नाले",
+      "फ़रियादें, कराहें"
+     ],
+     [
+      "तब्अ'",
+      "तबीयत, मिज़ाज (शायराना)"
+     ],
+     [
+      "रवाँ",
+      "बहता हुआ"
+     ]
+    ],
+    "ur": [
+     [
+      "نالے",
+      "فریادیں، کراہیں"
+     ],
+     [
+      "طبع",
+      "طبیعت، مزاج (شاعرانہ)"
+     ],
+     [
+      "رواں",
+      "بہتا ہوا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There are many other very fine poets in the world — and yet they say that Ghalib's manner of expression is something else entirely. The legendary closing verse: granting that other great poets exist, it concedes that Ghalib's way of saying things stands in a class of its own.",
+   "hi": "दुनिया में और भी बहुत अच्छे सुख़न-वर (शायर) हैं; फिर भी कहते हैं कि ग़ालिब का अंदाज़-ए-बयाँ कुछ और ही है। मशहूर मक़ता: और बड़े शायरों के होते हुए भी, ग़ालिब के कहने का ढंग अपनी मिसाल आप है।",
+   "ur": "دنیا میں اور بھی بہت اچھے سخن ور (شاعر) ہیں؛ پھر بھی کہتے ہیں کہ غالب کا اندازِ بیاں کچھ اور ہی ہے۔ مشہور مقطع: اور بڑے شاعروں کے ہوتے ہوئے بھی، غالب کے کہنے کا ڈھنگ اپنی مثال آپ ہے۔",
+   "words": {
+    "en": [
+     [
+      "sukhan-var",
+      "a poet, a master of speech"
+     ],
+     [
+      "andaz-e-bayan",
+      "the style/manner of expression"
+     ]
+    ],
+    "hi": [
+     [
+      "सुख़न-वर",
+      "शायर, सुख़न का माहिर"
+     ],
+     [
+      "अंदाज़-ए-बयाँ",
+      "कहने का ढंग"
+     ]
+    ],
+    "ur": [
+     [
+      "سخن ور",
+      "شاعر، سخن کا ماہر"
+     ],
+     [
+      "اندازِ بیاں",
+      "کہنے کا ڈھنگ"
+     ]
+    ]
+   }
+  }
+ ],
  "215": [
   {
    "en": "She is a fault-finder, so the grief of my heart cannot be told to her — how can anything come right where even careful speech fails? She picks at every word, so he can never voice his sorrow; nothing can be arranged with one so critical.",
