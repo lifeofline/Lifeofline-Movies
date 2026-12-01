@@ -11810,6 +11810,795 @@ export const MEANINGS = {
    }
   }
  ],
+ "194": [
+  {
+   "en": "If there was a delay, there was some cause for the delay too; you were on your way, but something was holding back the reins. An indulgent excuse for the beloved's lateness: she had set out, but some restraint checked her. The opening verse.",
+   "hi": "ताख़ीर (देर) हुई तो कुछ बाइस-ए-ताख़ीर (देर की वजह) भी था; आप आ तो रहे थे, मगर कोई इनाँ-गीर (लगाम थामने वाला) भी था। महबूब की देर का नरम बहाना: वो चल तो पड़े थे, पर किसी ने रोक लिया। मतला।",
+   "ur": "تاخیر (دیر) ہوئی تو کچھ باعثِ تاخیر (دیر کی وجہ) بھی تھا؛ آپ آ تو رہے تھے، مگر کوئی عناں گیر (لگام تھامنے والا) بھی تھا۔ محبوب کی دیر کا نرم بہانہ: وہ چل تو پڑے تھے، پر کسی نے روک لیا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "taakhir",
+      "delay"
+     ],
+     [
+      "bais",
+      "a cause, a reason"
+     ],
+     [
+      "inan-gir",
+      "one who holds the reins, a restrainer"
+     ]
+    ],
+    "hi": [
+     [
+      "ताख़ीर",
+      "देर, विलंब"
+     ],
+     [
+      "बाइस",
+      "वजह, सबब"
+     ],
+     [
+      "इनाँ-गीर",
+      "लगाम थामने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "تاخیر",
+      "دیر، تاخیر"
+     ],
+     [
+      "باعث",
+      "وجہ، سبب"
+     ],
+     [
+      "عناں گیر",
+      "لگام تھامنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is unjust of me to complain to you of my ruin; in it there was also a tincture of the goodness of my own fate. He should not blame her for his destruction — part of it was, after all, the working of his own destiny.",
+   "hi": "तुम से अपनी तबाही का गिला बेजा (नाहक़) है; उसमें कुछ शाइब-ए-ख़ूबी-ए-तक़दीर (तक़दीर की ख़ूबी की आमेज़िश) भी था। अपनी बर्बादी का इल्ज़ाम तुम पर रखना ठीक नहीं; उसमें मेरी अपनी क़िस्मत का भी हाथ था।",
+   "ur": "تم سے اپنی تباہی کا گلہ بے جا (ناحق) ہے؛ اس میں کچھ شائبۂ خوبیِ تقدیر (تقدیر کی خوبی کی آمیزش) بھی تھا۔ اپنی بربادی کا الزام تم پر رکھنا ٹھیک نہیں؛ اس میں میری اپنی قسمت کا بھی ہاتھ تھا۔",
+   "words": {
+    "en": [
+     [
+      "beja",
+      "unjust, improper"
+     ],
+     [
+      "shaiba",
+      "a tinge, an admixture"
+     ],
+     [
+      "khubi-e-taqdir",
+      "the goodness/working of fate"
+     ]
+    ],
+    "hi": [
+     [
+      "बेजा",
+      "नाहक़, ग़लत"
+     ],
+     [
+      "शाइब",
+      "आमेज़िश, मिलावट की झलक"
+     ],
+     [
+      "ख़ूबी-ए-तक़दीर",
+      "तक़दीर की ख़ूबी"
+     ]
+    ],
+    "ur": [
+     [
+      "بے جا",
+      "ناحق، غلط"
+     ],
+     [
+      "شائبہ",
+      "آمیزش، جھلک"
+     ],
+     [
+      "خوبیِ تقدیر",
+      "تقدیر کی خوبی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If you have forgotten me, let me give you a clue: once, among your saddle-straps, there was a certain quarry too. He reminds the beloved-huntress that he was once her captured prey, tied to the thong of her saddle.",
+   "hi": "अगर तू मुझे भूल गया हो तो पता बता दूँ: कभी तेरे फ़ितराक (शिकार बाँधने की तसमे) में कोई नख़चीर (शिकार) भी था। वो शिकारी महबूब को याद दिलाते हैं कि कभी वो भी उसका फँसाया शिकार था, ज़ीन के तसमे से बँधा।",
+   "ur": "اگر تو مجھے بھول گیا ہو تو پتا بتا دوں: کبھی تیرے فتراک (شکار باندھنے کی تسمے) میں کوئی نخچیر (شکار) بھی تھا۔ وہ شکاری محبوب کو یاد دلاتے ہیں کہ کبھی وہ بھی اس کا پھنسایا شکار تھا، زین کے تسمے سے بندھا۔",
+   "words": {
+    "en": [
+     [
+      "fitrak",
+      "the saddle-thong on which hunters tie game"
+     ],
+     [
+      "nakhchir",
+      "quarry, hunted game"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ितराक",
+      "शिकार बाँधने का तसमा"
+     ],
+     [
+      "नख़चीर",
+      "शिकार, अहेर"
+     ]
+    ],
+    "ur": [
+     [
+      "فتراک",
+      "شکار باندھنے کا تسمہ"
+     ],
+     [
+      "نخچیر",
+      "شکار، اہیر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In your prison, your wild one still holds only that same memory of your tresses; yes, there was also a little grief at the heavy burden of the chain. Imprisoned and crazed, he dwells on her curls; the weight of his actual chain troubles him only a little — the true chain is her hair.",
+   "hi": "तेरी क़ैद में तेरे वहशी (दीवाने) को वही ज़ुल्फ़ की याद है; हाँ, कुछ इक रंज-ए-गिराँ-बारी-ए-ज़ंजीर (ज़ंजीर के बोझ का ग़म) भी था। क़ैद-ओ-जुनून में भी उसे तेरी ज़ुल्फ़ याद है; असली ज़ंजीर तो वही ज़ुल्फ़, लोहे की ज़ंजीर का बोझ ज़रा-सा ही खलता है।",
+   "ur": "تیری قید میں تیرے وحشی (دیوانے) کو وہی زلف کی یاد ہے؛ ہاں، کچھ اک رنجِ گراں باریِ زنجیر (زنجیر کے بوجھ کا غم) بھی تھا۔ قید و جنون میں بھی اسے تیری زلف یاد ہے؛ اصلی زنجیر تو وہی زلف، لوہے کی زنجیر کا بوجھ ذرا سا ہی کھلتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "wahshi",
+      "a wild/mad one"
+     ],
+     [
+      "ranj",
+      "grief"
+     ],
+     [
+      "giran-bari",
+      "heaviness, a heavy burden"
+     ],
+     [
+      "zanjir",
+      "a chain"
+     ]
+    ],
+    "hi": [
+     [
+      "वहशी",
+      "दीवाना, जंगली"
+     ],
+     [
+      "रंज",
+      "ग़म, दुख"
+     ],
+     [
+      "गिराँ-बारी",
+      "बोझ का भारीपन"
+     ],
+     [
+      "ज़ंजीर",
+      "बेड़ी, ज़ंजीर"
+     ]
+    ],
+    "ur": [
+     [
+      "وحشی",
+      "دیوانہ، جنگلی"
+     ],
+     [
+      "رنج",
+      "غم، دکھ"
+     ],
+     [
+      "گراں باری",
+      "بوجھ کا بھاری پن"
+     ],
+     [
+      "زنجیر",
+      "بیڑی، زنجیر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "So what if a flash of lightning streaked before my eyes? You should have spoken — for I was thirsty-lipped for your words too. A fleeting dazzle was not enough; he craved her conversation, not merely the lightning-glimpse of her.",
+   "hi": "बिजली एक कौंध आँखों के आगे गई तो क्या? बात तो करते, कि मैं लब-तिश्ना-ए-तक़रीर (बातचीत का प्यासा) भी था। महज़ चौंध काफ़ी नहीं थी; उसे सिर्फ़ झलक नहीं, उसकी गुफ़्तगू की प्यास थी।",
+   "ur": "بجلی ایک کوند آنکھوں کے آگے گئی تو کیا؟ بات تو کرتے، کہ میں لب تشنۂ تقریر (بات چیت کا پیاسا) بھی تھا۔ محض چوند کافی نہیں تھی؛ اسے صرف جھلک نہیں، اس کی گفتگو کی پیاس تھی۔",
+   "words": {
+    "en": [
+     [
+      "kaund",
+      "a flash, a streak"
+     ],
+     [
+      "lab-tishna",
+      "thirsty-lipped"
+     ],
+     [
+      "taqrir",
+      "speech, talk"
+     ]
+    ],
+    "hi": [
+     [
+      "कौंद",
+      "चमक, कौंध"
+     ],
+     [
+      "लब-तिश्ना",
+      "प्यासे होंठ"
+     ],
+     [
+      "तक़रीर",
+      "बातचीत, कथन"
+     ]
+    ],
+    "ur": [
+     [
+      "کوند",
+      "چمک، کوند"
+     ],
+     [
+      "لب تشنہ",
+      "پیاسے ہونٹ"
+     ],
+     [
+      "تقریر",
+      "بات چیت، کہنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I called her a Yusuf, and she said nothing — just as well; had she taken offence, I would have deserved punishment too. He risked likening her beauty to Joseph's; luckily she let it pass, or he'd have merited chastisement.",
+   "hi": "मैंने उसे यूसुफ़ कहा और उसने कुछ न कहा — ख़ैर हुई; अगर बिगड़ बैठती तो मैं लाइक़-ए-ताज़ीर (सज़ा के क़ाबिल) भी था। उसके हुस्न को यूसुफ़ से मिलाने का ख़तरा मोल लिया; शुक्र कि उसने बुरा न माना, वरना सज़ा का हक़दार था।",
+   "ur": "میں نے اسے یوسف کہا اور اس نے کچھ نہ کہا — خیر ہوئی؛ اگر بگڑ بیٹھتی تو میں لائقِ تعزیر (سزا کے قابل) بھی تھا۔ اس کے حسن کو یوسف سے ملانے کا خطرہ مول لیا؛ شکر کہ اس نے برا نہ مانا، ورنہ سزا کا حق دار تھا۔",
+   "words": {
+    "en": [
+     [
+      "yusuf",
+      "Joseph, proverbial for beauty"
+     ],
+     [
+      "laiq-e-tazir",
+      "deserving of punishment"
+     ]
+    ],
+    "hi": [
+     [
+      "यूसुफ़",
+      "हज़रत यूसुफ़, हुस्न की मिसाल"
+     ],
+     [
+      "लाइक़-ए-ताज़ीर",
+      "सज़ा के क़ाबिल"
+     ]
+    ],
+    "ur": [
+     [
+      "یوسف",
+      "حضرت یوسف، حسن کی مثال"
+     ],
+     [
+      "لائقِ تعزیر",
+      "سزا کے قابل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Seeing the rival favoured, why should my heart not be cooled (in resignation)? I did lament — but I was also a seeker of its effect. Bitterly: watching the rival succeed, his heart settles into cold acceptance; his laments, after all, were aimed at an effect they never produced.",
+   "hi": "ग़ैर (रक़ीब) को (नवाज़ा) देखकर कलेजा क्यों न ठंडा हो? नाला तो करता था, वले (पर) तालिब-ए-तासीर (असर का तलबगार) भी था। रक़ीब की क़ुर्बत देखकर दिल ठंडा (क़ाने) हो जाता है; फ़रियाद तो की, पर उसका मक़सद असर था — जो न हुआ।",
+   "ur": "غیر (رقیب) کو (نوازا) دیکھ کر کلیجا کیوں نہ ٹھنڈا ہو؟ نالہ تو کرتا تھا، ولے (پر) طالبِ تاثیر (اثر کا طلب گار) بھی تھا۔ رقیب کی قربت دیکھ کر دل ٹھنڈا (قانع) ہو جاتا ہے؛ فریاد تو کی، پر اس کا مقصد اثر تھا — جو نہ ہوا۔",
+   "words": {
+    "en": [
+     [
+      "kaleja thanda hona",
+      "the heart to be cooled/satisfied"
+     ],
+     [
+      "nala",
+      "a lament"
+     ],
+     [
+      "talib-e-tasir",
+      "a seeker of effect"
+     ]
+    ],
+    "hi": [
+     [
+      "कलेजा ठंडा होना",
+      "दिल का क़रार/संतोष पाना"
+     ],
+     [
+      "नाला",
+      "फ़रियाद, कराह"
+     ],
+     [
+      "तालिब-ए-तासीर",
+      "असर का तलबगार"
+     ]
+    ],
+    "ur": [
+     [
+      "کلیجا ٹھنڈا ہونا",
+      "دل کا قرار/تسکین"
+     ],
+     [
+      "نالہ",
+      "فریاد، کراہ"
+     ],
+     [
+      "طالبِ تاثیر",
+      "اثر کا طلب گار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is no shame in the profession — do not single out Farhad for the name; among us distracted-headed ones, he was just one young chief. Love's madness is an honourable 'trade'; don't name only Farhad, for in the guild of the love-crazed he was merely one youthful leader among many.",
+   "hi": "इस पेशे (इश्क़/जुनून) में कोई ऐब नहीं; सिर्फ़ फ़रहाद का नाम मत लीजिए — हम ही आशुफ़्ता-सरों (दीवाने-सरों) में वो एक जवाँ-मीर (नौजवान सरदार) भी था। इश्क़ की दीवानगी बा-इज़्ज़त पेशा है; अकेले फ़रहाद को मत गिनो — दीवानों की जमात में वो बस एक नौजवान सरदार था।",
+   "ur": "اس پیشے (عشق/جنون) میں کوئی عیب نہیں؛ صرف فرہاد کا نام مت لیجیے — ہم ہی آشفتہ سروں (دیوانہ سروں) میں وہ ایک جواں میر (نوجوان سردار) بھی تھا۔ عشق کی دیوانگی باعزت پیشہ ہے؛ اکیلے فرہاد کو مت گنو — دیوانوں کی جماعت میں وہ بس ایک نوجوان سردار تھا۔",
+   "words": {
+    "en": [
+     [
+      "pesha",
+      "a profession, a trade"
+     ],
+     [
+      "farhad",
+      "the legendary mountain-carving lover"
+     ],
+     [
+      "ashufta-saran",
+      "the distracted-headed, the mad"
+     ],
+     [
+      "jawan-mir",
+      "a young chief/leader"
+     ]
+    ],
+    "hi": [
+     [
+      "पेशा",
+      "पेशा, धंधा"
+     ],
+     [
+      "फ़रहाद",
+      "पहाड़ काटने वाला आशिक़ फ़रहाद"
+     ],
+     [
+      "आशुफ़्ता-सराँ",
+      "दीवाने-सर वाले"
+     ],
+     [
+      "जवाँ-मीर",
+      "नौजवान सरदार"
+     ]
+    ],
+    "ur": [
+     [
+      "پیشہ",
+      "پیشہ، دھندا"
+     ],
+     [
+      "فرہاد",
+      "پہاڑ کاٹنے والا عاشق فرہاد"
+     ],
+     [
+      "آشفتہ سراں",
+      "دیوانہ سر والے"
+     ],
+     [
+      "جواں میر",
+      "نوجوان سردار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I stood ready to die; she didn't come near — so be it; after all, was there even a single arrow left in that coquette's quiver? He waited to be slain; she kept her distance — perhaps because the quiver of her cruel glances was by now empty.",
+   "hi": "मैं मरने को खड़ा था, वो पास न आई — न सही; आख़िर उस शोख़ के तरकश (भाथे) में कोई तीर भी तो था? वो क़त्ल होने को तैयार खड़े रहे, वो न आई — शायद इसलिए कि उसके (नज़रों के) तरकश में अब कोई तीर बाक़ी न था।",
+   "ur": "میں مرنے کو کھڑا تھا، وہ پاس نہ آئی — نہ سہی؛ آخر اس شوخ کے ترکش (بھاتھے) میں کوئی تیر بھی تو تھا؟ وہ قتل ہونے کو تیار کھڑے رہے، وہ نہ آئی — شاید اس لیے کہ اس کے (نظروں کے) ترکش میں اب کوئی تیر باقی نہ تھا۔",
+   "words": {
+    "en": [
+     [
+      "shokh",
+      "a coquette"
+     ],
+     [
+      "tarkash",
+      "a quiver"
+     ],
+     [
+      "tir",
+      "an arrow"
+     ]
+    ],
+    "hi": [
+     [
+      "शोख़",
+      "चंचल महबूब"
+     ],
+     [
+      "तरकश",
+      "भाथा, तीरदान"
+     ],
+     [
+      "तीर",
+      "बाण"
+     ]
+    ],
+    "ur": [
+     [
+      "شوخ",
+      "شوخ محبوب"
+     ],
+     [
+      "ترکش",
+      "ترکش، تیر دان"
+     ],
+     [
+      "تیر",
+      "تیر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "We are seized unjustly for what the angels wrote — was any human of ours even present at the time of that writing? He protests being held to account for the recording angels' ledger of deeds: no human witnessed the writing, so how can it be fair? A famous verse.",
+   "hi": "फ़रिश्तों के लिखे पर हम ना-हक़ (बेजा) पकड़े जाते हैं — भला उस दम-ए-तहरीर (लिखते वक़्त) हमारा कोई आदमी (गवाह) भी था? वो किराम-कातिबीन के आमालनामे पर पकड़े जाने को नाइंसाफ़ी कहते हैं: लिखते वक़्त कोई इंसानी गवाह न था, तो ये कैसा इंसाफ़? मशहूर शेर।",
+   "ur": "فرشتوں کے لکھے پر ہم ناحق (بے جا) پکڑے جاتے ہیں — بھلا اس دمِ تحریر (لکھتے وقت) ہمارا کوئی آدمی (گواہ) بھی تھا؟ وہ کرام کاتبین کے اعمال نامے پر پکڑے جانے کو ناانصافی کہتے ہیں: لکھتے وقت کوئی انسانی گواہ نہ تھا، تو یہ کیسا انصاف؟ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "farishton ke likhe",
+      "what the (recording) angels wrote"
+     ],
+     [
+      "na-haq",
+      "unjustly"
+     ],
+     [
+      "dam-e-tahrir",
+      "at the moment of writing"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़रिश्तों के लिखे",
+      "फ़रिश्तों का लिखा (आमालनामा)"
+     ],
+     [
+      "ना-हक़",
+      "नाहक़, बेजा"
+     ],
+     [
+      "दम-ए-तहरीर",
+      "लिखते वक़्त"
+     ]
+    ],
+    "ur": [
+     [
+      "فرشتوں کے لکھے",
+      "فرشتوں کا لکھا (اعمال نامہ)"
+     ],
+     [
+      "ناحق",
+      "ناحق، بے جا"
+     ],
+     [
+      "دمِ تحریر",
+      "لکھتے وقت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You are not the only master of Urdu verse, Ghalib; they say that in an earlier age there was a certain Mir too. The legendary closing verse — a gracious self-deprecation acknowledging the great Mir Taqi Mir as a master who came before him.",
+   "hi": "रेख़्ते (उर्दू शायरी) के तुम्हीं अकेले उस्ताद नहीं हो, ग़ालिब; कहते हैं कि पिछले ज़माने में कोई ‘मीर’ भी था। मशहूर मक़ता — एक शाइस्ता ख़ाकसारी, जिसमें वो अपने से पहले के बड़े उस्ताद मीर तक़ी मीर को तस्लीम करते हैं।",
+   "ur": "ریختے (اردو شاعری) کے تمہیں اکیلے استاد نہیں ہو، غالب؛ کہتے ہیں کہ پچھلے زمانے میں کوئی ‘میر’ بھی تھا۔ مشہور مقطع — ایک شائستہ خاکساری، جس میں وہ اپنے سے پہلے کے بڑے استاد میر تقی میر کو تسلیم کرتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "rekhta",
+      "early Urdu verse"
+     ],
+     [
+      "ustad",
+      "a master"
+     ],
+     [
+      "mir",
+      "Mir Taqi Mir, the earlier master poet"
+     ]
+    ],
+    "hi": [
+     [
+      "रेख़्ता",
+      "शुरुआती उर्दू शायरी"
+     ],
+     [
+      "उस्ताद",
+      "गुरु, माहिर"
+     ],
+     [
+      "मीर",
+      "मीर तक़ी मीर (पुराने उस्ताद)"
+     ]
+    ],
+    "ur": [
+     [
+      "ریختہ",
+      "ابتدائی اردو شاعری"
+     ],
+     [
+      "استاد",
+      "استاد، ماہر"
+     ],
+     [
+      "میر",
+      "میر تقی میر (پرانے استاد)"
+     ]
+    ]
+   }
+  }
+ ],
+ "196": [
+  {
+   "en": "If a few more days of life remain, so be it — in my own heart I have resolved on something else. Even granting that some life is left, he has privately made up his mind on a different course. The opening verse.",
+   "hi": "अगर कुछ दिन ज़िंदगानी और बाक़ी है, तो भी — अपने जी में हम ने कुछ और ही ठान रखा है। माना थोड़ी ज़िंदगी बची हो, पर दिल में उन्होंने कोई और ही फ़ैसला कर लिया है। मतला।",
+   "ur": "اگر کچھ دن زندگانی اور باقی ہے، تو بھی — اپنے جی میں ہم نے کچھ اور ہی ٹھان رکھا ہے۔ مانا تھوڑی زندگی بچی ہو، پر دل میں انہوں نے کوئی اور ہی فیصلہ کر لیا ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "zindagani",
+      "life"
+     ],
+     [
+      "thani",
+      "resolved, determined"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़िंदगानी",
+      "ज़िंदगी"
+     ],
+     [
+      "ठानी",
+      "निश्चय किया"
+     ]
+    ],
+    "ur": [
+     [
+      "زندگانی",
+      "زندگی"
+     ],
+     [
+      "ٹھانی",
+      "ارادہ کیا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Where in the fire of hell is a heat like this? The burning of my hidden griefs is something else altogether. Even hellfire is nothing beside the heat of his secret, unspoken sorrows.",
+   "hi": "आतिश-ए-दोज़ख़ (दोज़ख़ की आग) में ये गर्मी कहाँ? सोज़-ए-ग़म-हा-ए-निहानी (छुपे ग़मों की जलन) तो कुछ और ही है। दोज़ख़ की आग भी उनके पोशीदा ग़मों की तपिश के आगे कुछ नहीं।",
+   "ur": "آتشِ دوزخ (دوزخ کی آگ) میں یہ گرمی کہاں؟ سوزِ غم ہائے نہانی (چھپے غموں کی جلن) تو کچھ اور ہی ہے۔ دوزخ کی آگ بھی ان کے پوشیدہ غموں کی تپش کے آگے کچھ نہیں۔",
+   "words": {
+    "en": [
+     [
+      "atish-e-dozakh",
+      "the fire of hell"
+     ],
+     [
+      "soz",
+      "burning"
+     ],
+     [
+      "gham-ha-e-nihani",
+      "hidden griefs"
+     ]
+    ],
+    "hi": [
+     [
+      "आतिश-ए-दोज़ख़",
+      "दोज़ख़ की आग"
+     ],
+     [
+      "सोज़",
+      "जलन, तपिश"
+     ],
+     [
+      "ग़म-हा-ए-निहानी",
+      "छुपे हुए ग़म"
+     ]
+    ],
+    "ur": [
+     [
+      "آتشِ دوزخ",
+      "دوزخ کی آگ"
+     ],
+     [
+      "سوز",
+      "جلن، تپش"
+     ],
+     [
+      "غم ہائے نہانی",
+      "چھپے ہوئے غم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Many a time I have seen her displeasures; but this time the coldness is something else. He has weathered her sulks often before, yet this estrangement feels graver than any.",
+   "hi": "उनकी रंजिशें (नाराज़गियाँ) बार-बार देखी हैं; पर इस बार की सरगिरानी (बे-रुख़ी) कुछ और ही है। उनके रूठने से वो वाक़िफ़ हैं, पर इस दफ़ा की ख़फ़गी ज़्यादा गहरी लगती है।",
+   "ur": "ان کی رنجشیں (ناراضگیاں) بار بار دیکھی ہیں؛ پر اس بار کی سرگرانی (بے رخی) کچھ اور ہی ہے۔ ان کے روٹھنے سے وہ واقف ہیں، پر اس دفعہ کی خفگی زیادہ گہری لگتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ranjish",
+      "displeasure, a grudge"
+     ],
+     [
+      "sargirani",
+      "coldness, aloofness"
+     ]
+    ],
+    "hi": [
+     [
+      "रंजिश",
+      "नाराज़गी, मनमुटाव"
+     ],
+     [
+      "सरगिरानी",
+      "बे-रुख़ी, ख़फ़गी"
+     ]
+    ],
+    "ur": [
+     [
+      "رنجش",
+      "ناراضگی، رنجش"
+     ],
+     [
+      "سرگرانی",
+      "بے رخی، خفگی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Having handed over the letter, the messenger keeps watching my face — surely there is some further spoken message besides. The courier lingers, eyeing him, as though a verbal message is being withheld or awaited.",
+   "hi": "ख़त देकर नामा-बर (क़ासिद) मेरा मुँह ताक रहा है — कुछ तो पैग़ाम-ए-ज़बानी (ज़बानी संदेश) और भी है। क़ासिद ख़त देकर भी चेहरा देखता रहता है, गोया कोई ज़बानी पैग़ाम बाक़ी हो।",
+   "ur": "خط دے کر نامہ بر (قاصد) میرا منہ تاک رہا ہے — کچھ تو پیغامِ زبانی (زبانی پیغام) اور بھی ہے۔ قاصد خط دے کر بھی چہرہ دیکھتا رہتا ہے، گویا کوئی زبانی پیغام باقی ہو۔",
+   "words": {
+    "en": [
+     [
+      "nama-bar",
+      "a messenger"
+     ],
+     [
+      "paigham-e-zabani",
+      "a verbal/spoken message"
+     ]
+    ],
+    "hi": [
+     [
+      "नामा-बर",
+      "क़ासिद, संदेशवाहक"
+     ],
+     [
+      "पैग़ाम-ए-ज़बानी",
+      "ज़बानी संदेश"
+     ]
+    ],
+    "ur": [
+     [
+      "نامہ بر",
+      "قاصد"
+     ],
+     [
+      "پیغامِ زبانی",
+      "زبانی پیغام"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The stars are often the cutters-short of lifespans — but that heavenly calamity is something else again. The stars may shorten lives, yet she, the 'heavenly affliction,' is a far greater disaster than they.",
+   "hi": "नुजूम (सितारे) अक्सर क़ाता-ए-एमार (उम्रें काटने वाले) होते हैं; पर वो बला-ए-आसमानी (आसमानी आफ़त) कुछ और ही है। सितारे उम्र घटाते होंगे, पर वो ‘आसमानी आफ़त’ (महबूब) उनसे बड़ी बला है।",
+   "ur": "نجوم (ستارے) اکثر قاطعِ اعمار (عمریں کاٹنے والے) ہوتے ہیں؛ پر وہ بلائے آسمانی (آسمانی آفت) کچھ اور ہی ہے۔ ستارے عمر گھٹاتے ہوں گے، پر وہ ‘آسمانی آفت’ (محبوب) ان سے بڑی بلا ہے۔",
+   "words": {
+    "en": [
+     [
+      "qata-e-a'mar",
+      "cutter-short of lifespans"
+     ],
+     [
+      "nujum",
+      "the stars"
+     ],
+     [
+      "bala-e-asmani",
+      "a heavenly calamity"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ाता-ए-एमार",
+      "उम्रें काटने वाला"
+     ],
+     [
+      "नुजूम",
+      "सितारे"
+     ],
+     [
+      "बला-ए-आसमानी",
+      "आसमानी आफ़त"
+     ]
+    ],
+    "ur": [
+     [
+      "قاطعِ اعمار",
+      "عمریں کاٹنے والا"
+     ],
+     [
+      "نجوم",
+      "ستارے"
+     ],
+     [
+      "بلائے آسمانی",
+      "آسمانی آفت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "All the afflictions are over and done with, Ghalib; only one — a sudden death — remains. The closing verse: every calamity has already passed; one last thing, an unlooked-for death, is still to come.",
+   "hi": "ग़ालिब, सब बलाएँ (आफ़तें) तमाम हो चुकीं; बस एक मर्ग-ए-ना-गहानी (अचानक मौत) और बाक़ी है। मक़ता: तमाम मुसीबतें गुज़र गईं; बस एक आख़िरी चीज़ — नागहानी मौत — आनी बाक़ी है।",
+   "ur": "غالب، سب بلائیں (آفتیں) تمام ہو چکیں؛ بس ایک مرگِ ناگہانی (اچانک موت) اور باقی ہے۔ مقطع: تمام مصیبتیں گزر گئیں؛ بس ایک آخری چیز — ناگہانی موت — آنی باقی ہے۔",
+   "words": {
+    "en": [
+     [
+      "balayen",
+      "afflictions, calamities"
+     ],
+     [
+      "marg-e-na-gahani",
+      "a sudden, unexpected death"
+     ]
+    ],
+    "hi": [
+     [
+      "बलाएँ",
+      "आफ़तें, मुसीबतें"
+     ],
+     [
+      "मर्ग-ए-ना-गहानी",
+      "अचानक मौत"
+     ]
+    ],
+    "ur": [
+     [
+      "بلائیں",
+      "آفتیں، مصیبتیں"
+     ],
+     [
+      "مرگِ ناگہانی",
+      "اچانک موت"
+     ]
+    ]
+   }
+  }
+ ],
  "197": [
   {
    "en": "Though the moon's beauty is fine when it is at the full — finer still to me is my sun-faced beloved. He sets her above even the full moon: she has the moon's loveliness and the sun's brilliance at once.",
