@@ -2093,6 +2093,612 @@ export const MEANINGS = {
    }
   }
  ],
+ "199": [
+  {
+   "en": "When there was nothing, God was; were there nothing, God would still be — it was my own being that drowned me; had I not existed, what would I be? The metaphysical opening blames selfhood itself: existence is the fall, and non-being would have left him untroubled in God.",
+   "hi": "जब कुछ न था तब ख़ुदा था, कुछ न होता तब भी ख़ुदा होता — मुझे तो मेरे ‘होने’ ने डुबोया; मैं न होता तो क्या होता? ये फ़लसफ़ियाना मतला ख़ुदी को ही इल्ज़ाम देता है: हस्ती ही गिरावट है, और नेस्ती मुझे ख़ुदा में बे-फ़िक्र छोड़ देती।",
+   "ur": "جب کچھ نہ تھا تب خدا تھا، کچھ نہ ہوتا تب بھی خدا ہوتا — مجھے تو میرے ‘ہونے’ نے ڈبویا؛ میں نہ ہوتا تو کیا ہوتا؟ یہ فلسفیانہ مطلع خودی کو ہی الزام دیتا ہے: ہستی ہی گراوٹ ہے، اور نیستی مجھے خدا میں بے فکر چھوڑ دیتی۔",
+   "words": {
+    "en": [
+     [
+      "hona",
+      "being, existence, selfhood"
+     ],
+     [
+      "duboya",
+      "drowned, sank"
+     ]
+    ],
+    "hi": [
+     [
+      "होना",
+      "अस्तित्व, हस्ती, ख़ुदी"
+     ],
+     [
+      "डुबोया",
+      "डुबा दिया"
+     ]
+    ],
+    "ur": [
+     [
+      "ہونا",
+      "وجود، ہستی، خودی"
+     ],
+     [
+      "ڈبویا",
+      "ڈبو دیا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When grief had made me this numb, what grief is there in my head being cut off? Had it not been severed from the body, it would only be resting on my knee anyway. His sorrow-bowed head, sunk on his knee, is already as good as lost — so even beheading would change nothing.",
+   "hi": "जब ग़म से मैं यूँ बे-हिस हो गया, तो सर कटने का ग़म ही क्या? अगर वो तन से जुदा न होता, तो यूँ भी ज़ानू पर धरा होता। ग़म से झुका उनका सर घुटने पर टिका है, पहले ही खोया-सा — सो सर कटना भी कुछ नहीं बदलता।",
+   "ur": "جب غم سے میں یوں بے حس ہو گیا، تو سر کٹنے کا غم ہی کیا؟ اگر وہ تن سے جدا نہ ہوتا، تو یوں بھی زانو پر دھرا ہوتا۔ غم سے جھکا ان کا سر گھٹنے پر ٹکا ہے، پہلے ہی کھویا سا — سو سر کٹنا بھی کچھ نہیں بدلتا۔",
+   "words": {
+    "en": [
+     [
+      "be-his",
+      "numb, insensible"
+     ],
+     [
+      "zanu",
+      "the knee"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-हिस",
+      "सुन्न, बेहिस"
+     ],
+     [
+      "ज़ानू",
+      "घुटना"
+     ]
+    ],
+    "ur": [
+     [
+      "بے حس",
+      "سن، بے حس"
+     ],
+     [
+      "زانو",
+      "گھٹنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is long since Ghalib died, yet one still remembers that way he had of saying, at every little thing, 'if it were thus, what would it be.' He pictures himself already dead and fondly recalled for his habit of wistful 'what-if' musing — the very phrase that opened the ghazal.",
+   "hi": "मुद्दत हुई कि ग़ालिब मर गया, पर आज भी याद आता है वो हर बात पर कहना — ‘यूँ होता तो क्या होता।’ वो ख़ुद को पहले से मरा हुआ और प्यार से याद किया जाता तसव्वुर करते हैं, अपनी उसी ‘क्या होता’ वाली आदत के लिए — वही फ़िक़रा जिससे ग़ज़ल शुरू हुई।",
+   "ur": "مدت ہوئی کہ غالب مر گیا، پر آج بھی یاد آتا ہے وہ ہر بات پر کہنا — ‘یوں ہوتا تو کیا ہوتا۔’ وہ خود کو پہلے سے مرا ہوا اور پیار سے یاد کیا جاتا تصور کرتے ہیں، اپنی اسی ‘کیا ہوتا’ والی عادت کے لیے — وہی فقرہ جس سے غزل شروع ہوئی۔",
+   "words": {
+    "en": [
+     [
+      "muddat",
+      "a long while"
+     ],
+     [
+      "yaad aana",
+      "to be remembered"
+     ]
+    ],
+    "hi": [
+     [
+      "मुद्दत",
+      "लंबा अरसा"
+     ],
+     [
+      "याद आना",
+      "स्मरण होना"
+     ]
+    ],
+    "ur": [
+     [
+      "مدت",
+      "لمبا عرصہ"
+     ],
+     [
+      "یاد آنا",
+      "یاد آنا"
+     ]
+    ]
+   }
+  }
+ ],
+ "201": [
+  {
+   "en": "It was never in my fate that union with the beloved should come to be — had I gone on living longer, the very same waiting would simply have continued. Fate denied him union; more life would have meant only more waiting, not fulfilment.",
+   "hi": "ये हमारी क़िस्मत में था ही नहीं कि यार से विसाल हो — और जीते रहते तो यही इंतिज़ार चलता रहता। क़िस्मत ने मिलन न दिया; और उम्र मिलती तो बस और इंतज़ार होता, वस्ल नहीं।",
+   "ur": "یہ ہماری قسمت میں تھا ہی نہیں کہ یار سے وصال ہو — اور جیتے رہتے تو یہی انتظار چلتا رہتا۔ قسمت نے ملن نہ دیا؛ اور عمر ملتی تو بس اور انتظار ہوتا، وصل نہیں۔",
+   "words": {
+    "en": [
+     [
+      "visal-e-yar",
+      "union with the beloved"
+     ],
+     [
+      "intizar",
+      "waiting"
+     ]
+    ],
+    "hi": [
+     [
+      "विसाल-ए-यार",
+      "महबूब से मिलन"
+     ],
+     [
+      "इंतिज़ार",
+      "प्रतीक्षा"
+     ]
+    ],
+    "ur": [
+     [
+      "وصالِ یار",
+      "محبوب سے ملن"
+     ],
+     [
+      "انتظار",
+      "انتظار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If you think I lived on by your promise, then count this a lie — for I would have died of sheer joy, had I truly believed it. His survival is proof that he never really trusted her word; genuine belief would have killed him with happiness.",
+   "hi": "अगर समझो कि मैं तेरे वादे पर जिया, तो इसे झूठ जानो — क्योंकि अगर मुझे यक़ीन होता तो मैं ख़ुशी से ही मर न जाता? उनका ज़िंदा रहना ही सबूत है कि उन्हें कभी यक़ीन न था; सच्चा ए'तिबार होता तो ख़ुशी से दम निकल जाता।",
+   "ur": "اگر سمجھو کہ میں تیرے وعدے پر جیا، تو اسے جھوٹ جانو — کیونکہ اگر مجھے یقین ہوتا تو میں خوشی سے ہی مر نہ جاتا؟ ان کا زندہ رہنا ہی ثبوت ہے کہ انہیں کبھی یقین نہ تھا؛ سچا اعتبار ہوتا تو خوشی سے دم نکل جاتا۔",
+   "words": {
+    "en": [
+     [
+      "vaada",
+      "a promise"
+     ],
+     [
+      "etibar",
+      "trust, belief"
+     ]
+    ],
+    "hi": [
+     [
+      "वा'दा",
+      "वचन, वादा"
+     ],
+     [
+      "ए'तिबार",
+      "भरोसा, यक़ीन"
+     ]
+    ],
+    "ur": [
+     [
+      "وعدہ",
+      "وعدہ"
+     ],
+     [
+      "اعتبار",
+      "بھروسا، یقین"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From your very delicacy I knew the vow was flimsy — you could never have broken it, had it been firmly made. Her frailty betrayed that the promise was never solid; a vow of real substance she would have been unable to snap.",
+   "hi": "तेरी नाज़ुकी से ही जान लिया कि अहद बोदा था — तू कभी तोड़ न सकती अगर वो उस्तुवार होता। उसकी नज़ाकत ने ख़बर दे दी कि वादा कभी मज़बूत था ही नहीं; ठोस होता तो वो उसे तोड़ न पाती।",
+   "ur": "تیری نازکی سے ہی جان لیا کہ عہد بودا تھا — تو کبھی توڑ نہ سکتی اگر وہ استوار ہوتا۔ اس کی نزاکت نے خبر دے دی کہ وعدہ کبھی مضبوط تھا ہی نہیں؛ ٹھوس ہوتا تو وہ اسے توڑ نہ پاتی۔",
+   "words": {
+    "en": [
+     [
+      "nazuki",
+      "delicacy, frailty"
+     ],
+     [
+      "ahd",
+      "a vow, a pledge"
+     ],
+     [
+      "boda",
+      "flimsy, weak"
+     ],
+     [
+      "ustuvar",
+      "firm, solid"
+     ]
+    ],
+    "hi": [
+     [
+      "नाज़ुकी",
+      "कोमलता, नज़ाकत"
+     ],
+     [
+      "अहद",
+      "वचन, क़सम"
+     ],
+     [
+      "बोदा",
+      "कमज़ोर, ढीला"
+     ],
+     [
+      "उस्तुवार",
+      "मज़बूत, पक्का"
+     ]
+    ],
+    "ur": [
+     [
+      "نازکی",
+      "نزاکت"
+     ],
+     [
+      "عہد",
+      "عہد، قسم"
+     ],
+     [
+      "بودا",
+      "کمزور، ڈھیلا"
+     ],
+     [
+      "استوار",
+      "مضبوط، پکا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let someone ask my heart about your half-drawn arrow — where would this sweet, lingering sting have come from, had it passed clean through the liver? An arrow lodged halfway leaves a lasting ache; a clean shot would have ended everything. He prizes the prolonging pain over release.",
+   "hi": "कोई मेरे दिल से पूछे तेरे तीर-ए-नीम-कश को — ये ख़लिश कहाँ से होती अगर वो जिगर के पार हो जाता? आधा खिंचा तीर देर तक टीसता है; आर-पार हो जाता तो सब ख़त्म। उन्हें रिहाई से ज़्यादा ये तड़पाती चुभन अज़ीज़ है।",
+   "ur": "کوئی میرے دل سے پوچھے تیرے تیرِ نیم کش کو — یہ خلش کہاں سے ہوتی اگر وہ جگر کے پار ہو جاتا؟ آدھا کھنچا تیر دیر تک ٹیستا ہے؛ آر پار ہو جاتا تو سب ختم۔ انہیں رہائی سے زیادہ یہ تڑپاتی چبھن عزیز ہے۔",
+   "words": {
+    "en": [
+     [
+      "tir-e-nim-kash",
+      "the half-drawn arrow"
+     ],
+     [
+      "khalish",
+      "a pricking, lingering pain"
+     ],
+     [
+      "jigar",
+      "the liver"
+     ]
+    ],
+    "hi": [
+     [
+      "तीर-ए-नीम-कश",
+      "आधा खिंचा तीर"
+     ],
+     [
+      "ख़लिश",
+      "टीस, चुभन"
+     ],
+     [
+      "जिगर",
+      "कलेजा"
+     ]
+    ],
+    "ur": [
+     [
+      "تیرِ نیم کش",
+      "آدھا کھنچا تیر"
+     ],
+     [
+      "خلش",
+      "ٹیس، چبھن"
+     ],
+     [
+      "جگر",
+      "کلیجہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What sort of friendship is this, that my friends have turned into preachers — if only there were some healer, some sharer of my grief. He wanted comfort, not counsel; the ones who should console him lecture him instead.",
+   "hi": "ये कैसी दोस्ती है कि दोस्त नासेह बन गए — काश कोई चारासाज़ होता, कोई ग़म-गुसार होता। उन्हें तसल्ली चाहिए थी, नसीहत नहीं; जिन्हें ढाढस देना था वो उपदेश देने लगे।",
+   "ur": "یہ کیسی دوستی ہے کہ دوست ناصح بن گئے — کاش کوئی چارہ ساز ہوتا، کوئی غم گسار ہوتا۔ انہیں تسلی چاہیے تھی، نصیحت نہیں؛ جنہیں ڈھارس دینا تھا وہ اپدیش دینے لگے۔",
+   "words": {
+    "en": [
+     [
+      "naseh",
+      "an adviser, admonisher"
+     ],
+     [
+      "chara-saz",
+      "a healer"
+     ],
+     [
+      "gham-gusar",
+      "one who shares and eases grief"
+     ]
+    ],
+    "hi": [
+     [
+      "नासेह",
+      "नसीहत करने वाला"
+     ],
+     [
+      "चारासाज़",
+      "इलाज करने वाला"
+     ],
+     [
+      "ग़म-गुसार",
+      "ग़म बाँटने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "ناصح",
+      "نصیحت کرنے والا"
+     ],
+     [
+      "چارہ ساز",
+      "علاج کرنے والا"
+     ],
+     [
+      "غم گسار",
+      "غم بانٹنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Blood would drip from the vein of a stone and never stop — if what you take for grief were, in fact, a spark. His sorrow is really a fire: were it understood for what it is, it would make even stone bleed endlessly.",
+   "hi": "पत्थर की रग से वो लहू टपकता जो फिर न थमता — जिसे तुम ग़म समझ रहे हो, अगर वो शरार होता। उनका ग़म असल में आग है: जो उसकी हक़ीक़त समझे तो पत्थर भी बे-थमे लहू बहाए।",
+   "ur": "پتھر کی رگ سے وہ لہو ٹپکتا جو پھر نہ تھمتا — جسے تم غم سمجھ رہے ہو، اگر وہ شرار ہوتا۔ ان کا غم اصل میں آگ ہے: جو اس کی حقیقت سمجھے تو پتھر بھی بے تھمے لہو بہائے۔",
+   "words": {
+    "en": [
+     [
+      "rag-e-sang",
+      "the vein of a stone"
+     ],
+     [
+      "sharar",
+      "a spark"
+     ]
+    ],
+    "hi": [
+     [
+      "रग-ए-संग",
+      "पत्थर की रग"
+     ],
+     [
+      "शरार",
+      "चिंगारी"
+     ]
+    ],
+    "ur": [
+     [
+      "رگِ سنگ",
+      "پتھر کی رگ"
+     ],
+     [
+      "شرار",
+      "چنگاری"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though grief wears the soul away, where can one escape it, so long as there is a heart — were there no grief of love, there would be the grief of making a living. Sorrow is inescapable while one has a heart; if not the pain of love, then the grind of the world.",
+   "hi": "ग़म अगरचे जान घिसता है, पर कहाँ बचें जब दिल है — इश्क़ का ग़म न होता तो रोज़गार का ग़म होता। जब तक दिल है, ग़म से बचाव नहीं; इश्क़ का दर्द न सही तो दुनियादारी का।",
+   "ur": "غم اگرچہ جان گھستا ہے، پر کہاں بچیں جب دل ہے — عشق کا غم نہ ہوتا تو روزگار کا غم ہوتا۔ جب تک دل ہے، غم سے بچاؤ نہیں؛ عشق کا درد نہ سہی تو دنیاداری کا۔",
+   "words": {
+    "en": [
+     [
+      "jaan-gusil",
+      "soul-wearing, exhausting"
+     ],
+     [
+      "gham-e-rozgar",
+      "the grief of livelihood"
+     ]
+    ],
+    "hi": [
+     [
+      "जाँ-गुसिल",
+      "जान घिसने वाला"
+     ],
+     [
+      "ग़म-ए-रोज़गार",
+      "रोज़ी-रोटी का ग़म"
+     ]
+    ],
+    "ur": [
+     [
+      "جاں گسل",
+      "جان گھسنے والا"
+     ],
+     [
+      "غمِ روزگار",
+      "روزی روٹی کا غم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To whom can I say what the night of grief is — a terrible affliction? Dying would not have been so hard for me, had it only come once. The night of grief kills him again and again; a single death would have been a mercy.",
+   "hi": "किससे कहूँ कि शब-ए-ग़म क्या है — बुरी बला है? मुझे मरना बुरा न लगता, अगर वो एक बार होता। ग़म की रात उन्हें बार-बार मारती है; एक बार की मौत तो रहम होती।",
+   "ur": "کس سے کہوں کہ شبِ غم کیا ہے — بری بلا ہے؟ مجھے مرنا برا نہ لگتا، اگر وہ ایک بار ہوتا۔ غم کی رات انہیں بار بار مارتی ہے؛ ایک بار کی موت تو رحم ہوتی۔",
+   "words": {
+    "en": [
+     [
+      "shab-e-gham",
+      "the night of grief"
+     ],
+     [
+      "bala",
+      "an affliction, a calamity"
+     ]
+    ],
+    "hi": [
+     [
+      "शब-ए-ग़म",
+      "ग़म की रात"
+     ],
+     [
+      "बला",
+      "आफ़त, मुसीबत"
+     ]
+    ],
+    "ur": [
+     [
+      "شبِ غم",
+      "غم کی رات"
+     ],
+     [
+      "بلا",
+      "آفت، مصیبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Dying, I was only disgraced — why did I not instead drown in the river? Then no funeral would be raised and no tomb would stand anywhere. Even his death brought shame; drowning would at least have erased every trace of him.",
+   "hi": "मर कर भी हम रुस्वा ही हुए — क्यों न दरिया में डूब गए? तब न जनाज़ा उठता, न कहीं मज़ार होता। मौत में भी ज़िल्लत मिली; डूब जाते तो कम-से-कम कोई निशान न बचता।",
+   "ur": "مر کر بھی ہم رسوا ہی ہوئے — کیوں نہ دریا میں ڈوب گئے؟ تب نہ جنازہ اٹھتا، نہ کہیں مزار ہوتا۔ موت میں بھی ذلت ملی؛ ڈوب جاتے تو کم از کم کوئی نشان نہ بچتا۔",
+   "words": {
+    "en": [
+     [
+      "rusva",
+      "disgraced, dishonoured"
+     ],
+     [
+      "gharq-e-darya",
+      "drowned in the river"
+     ],
+     [
+      "mazar",
+      "a tomb, a grave"
+     ]
+    ],
+    "hi": [
+     [
+      "रुस्वा",
+      "बदनाम, ज़लील"
+     ],
+     [
+      "ग़र्क़-ए-दरिया",
+      "दरिया में डूबा"
+     ],
+     [
+      "मज़ार",
+      "क़ब्र, मक़बरा"
+     ]
+    ],
+    "ur": [
+     [
+      "رسوا",
+      "بدنام، ذلیل"
+     ],
+     [
+      "غرقِ دریا",
+      "دریا میں ڈوبا"
+     ],
+     [
+      "مزار",
+      "قبر، مقبرہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who could ever see Him, for He is unique, utterly one — were there even a scent of duality, He would be met somewhere. A mystical turn: the One cannot be an object of sight precisely because there is no second; only duality could make Him visible.",
+   "hi": "उसे कौन देख सकता है, कि वो यगाना है, यकता — अगर दुई की ज़रा भी बू होती तो कहीं दो-चार होता। एक सूफ़ियाना नुक्ता: वो वाहिद इसलिए दिखाई नहीं देता कि कोई दूसरा है ही नहीं; दुई होती तभी वो नज़र आता।",
+   "ur": "اسے کون دیکھ سکتا ہے، کہ وہ یگانہ ہے، یکتا — اگر دوئی کی ذرا بھی بو ہوتی تو کہیں دو چار ہوتا۔ ایک صوفیانہ نکتہ: وہ واحد اس لیے دکھائی نہیں دیتا کہ کوئی دوسرا ہے ہی نہیں؛ دوئی ہوتی تبھی وہ نظر آتا۔",
+   "words": {
+    "en": [
+     [
+      "yagana",
+      "unique, without peer"
+     ],
+     [
+      "yakta",
+      "the one and only"
+     ],
+     [
+      "dui",
+      "duality, two-ness"
+     ]
+    ],
+    "hi": [
+     [
+      "यगाना",
+      "अनन्य, बेमिसाल"
+     ],
+     [
+      "यकता",
+      "एकमात्र, अकेला"
+     ],
+     [
+      "दुई",
+      "द्वैत, दोपन"
+     ]
+    ],
+    "ur": [
+     [
+      "یگانہ",
+      "یکتا، بے مثل"
+     ],
+     [
+      "یکتا",
+      "واحد، اکیلا"
+     ],
+     [
+      "دوئی",
+      "دوئی، دو پن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "These questions of mysticism, this eloquent discourse of yours, Ghalib — we would have taken you for a saint, had you not been a wine-drinker. The closing verse's self-mocking wit: his mystical brilliance would pass for sainthood, but for his well-known drinking.",
+   "hi": "ये तसव्वुफ़ के मसले, ये तेरा बयान, ग़ालिब — हम तुझे वली समझ लेते, अगर तू बादा-ख़्वार न होता। आख़िरी शेर की ख़ुद पर चोट: उनकी सूफ़ियाना फ़साहत वली बना देती, अगर उनकी मशहूर मयनोशी न होती।",
+   "ur": "یہ تصوف کے مسئلے، یہ تیرا بیان، غالب — ہم تجھے ولی سمجھ لیتے، اگر تو بادہ خوار نہ ہوتا۔ آخری شعر کی خود پر چوٹ: ان کی صوفیانہ فصاحت ولی بنا دیتی، اگر ان کی مشہور مے نوشی نہ ہوتی۔",
+   "words": {
+    "en": [
+     [
+      "masail-e-tasavvuf",
+      "the questions of Sufism/mysticism"
+     ],
+     [
+      "vali",
+      "a saint, a friend of God"
+     ],
+     [
+      "bada-khwar",
+      "a wine-drinker"
+     ]
+    ],
+    "hi": [
+     [
+      "मसाईल-ए-तसव्वुफ़",
+      "तसव्वुफ़ के सवाल"
+     ],
+     [
+      "वली",
+      "संत, ख़ुदा का दोस्त"
+     ],
+     [
+      "बादा-ख़्वार",
+      "शराब पीने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "مسائلِ تصوف",
+      "تصوف کے سوال"
+     ],
+     [
+      "ولی",
+      "ولی، خدا کا دوست"
+     ],
+     [
+      "بادہ خوار",
+      "شراب پینے والا"
+     ]
+    ]
+   }
+  }
+ ],
  "202": [
   {
    "en": "Ghalib turns to his own heart, half-scolding and half-tender: foolish heart, what has come over you — and after all, is there even a cure for this pain? The sting of the matla (opening verse) is that the question answers itself: the ache of love is a sickness with no medicine, and he half-knows it even as he asks.",
@@ -2885,6 +3491,473 @@ export const MEANINGS = {
      [
       "شرم",
       "لاج، حیا"
+     ]
+    ]
+   }
+  }
+ ],
+ "222": [
+  {
+   "en": "It is only a heart, not stone or brick — why shouldn't it fill up with pain? I will weep a thousand times; why should anyone torment me for it? He claims the plain human right to feel and to grieve, and resents being punished for it.",
+   "hi": "ये तो बस एक दिल है, कोई पत्थर या ईंट नहीं — ये दर्द से क्यों न भर आए? हम हज़ार बार रोएँगे; कोई हमें इस पर सताए क्यों? वो महज़ इंसानी हक़ जताते हैं कि दिल महसूस करे और रोए, और इस पर सितम सहना गवारा नहीं।",
+   "ur": "یہ تو بس ایک دل ہے، کوئی پتھر یا اینٹ نہیں — یہ درد سے کیوں نہ بھر آئے؟ ہم ہزار بار روئیں گے؛ کوئی ہمیں اس پر ستائے کیوں؟ وہ محض انسانی حق جتاتے ہیں کہ دل محسوس کرے اور روئے، اور اس پر ستم سہنا گوارا نہیں۔",
+   "words": {
+    "en": [
+     [
+      "sang-o-khisht",
+      "stone and brick"
+     ],
+     [
+      "satae",
+      "torments, harasses"
+     ]
+    ],
+    "hi": [
+     [
+      "संग-ओ-ख़िश्त",
+      "पत्थर और ईंट"
+     ],
+     [
+      "सताए",
+      "तकलीफ़ दे"
+     ]
+    ],
+    "ur": [
+     [
+      "سنگ و خشت",
+      "پتھر اور اینٹ"
+     ],
+     [
+      "ستائے",
+      "تکلیف دے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Not a temple, not a mosque, not a doorway, not a threshold — I sit on the open road; why should a stranger make me get up? He belongs to no sacred ground that anyone owns, so no one has the right to move him on from the public path.",
+   "hi": "न मंदिर, न मस्जिद, न दर, न आस्ताना — हम तो खुली रहगुज़र पर बैठे हैं; ग़ैर हमें उठाए क्यों? वो किसी के मालिकाना मुक़द्दस ठिकाने पर नहीं, सो खुली राह से उन्हें उठाने का हक़ किसी को नहीं।",
+   "ur": "نہ مندر، نہ مسجد، نہ در، نہ آستانہ — ہم تو کھلی رہگزر پر بیٹھے ہیں؛ غیر ہمیں اٹھائے کیوں؟ وہ کسی کے مالکانہ مقدس ٹھکانے پر نہیں، سو کھلی راہ سے انہیں اٹھانے کا حق کسی کو نہیں۔",
+   "words": {
+    "en": [
+     [
+      "dair",
+      "temple"
+     ],
+     [
+      "haram",
+      "sanctuary, mosque"
+     ],
+     [
+      "astan",
+      "threshold"
+     ],
+     [
+      "rahguzar",
+      "a pathway, a road"
+     ],
+     [
+      "ghair",
+      "a stranger, another"
+     ]
+    ],
+    "hi": [
+     [
+      "दैर",
+      "मंदिर"
+     ],
+     [
+      "हरम",
+      "मस्जिद, पवित्र स्थान"
+     ],
+     [
+      "आस्ताँ",
+      "दहलीज़"
+     ],
+     [
+      "रहगुज़र",
+      "रास्ता"
+     ],
+     [
+      "ग़ैर",
+      "अजनबी, पराया"
+     ]
+    ],
+    "ur": [
+     [
+      "دیر",
+      "مندر"
+     ],
+     [
+      "حرم",
+      "مسجد، مقدس مقام"
+     ],
+     [
+      "آستاں",
+      "دہلیز"
+     ],
+     [
+      "رہگزر",
+      "راستہ"
+     ],
+     [
+      "غیر",
+      "اجنبی، پرایا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When that heart-kindling beauty is like the face of the noonday sun — when she herself dazzles every eye, why hide her face behind a veil? Her radiance cannot be concealed; the veil is pointless before so blinding a light.",
+   "hi": "जब वो दिल रौशन करता हुस्न दोपहर के सूरज-सा हो — जब वो ख़ुद हर निगाह को चौंधिया दे, तो पर्दे में मुँह क्यों छुपाए? उसकी तजल्ली छुपाई नहीं जा सकती; ऐसी चकाचौंध के आगे पर्दा बेमानी है।",
+   "ur": "جب وہ دل روشن کرتا حُسن دوپہر کے سورج سا ہو — جب وہ خود ہر نگاہ کو چوندھیا دے، تو پردے میں منہ کیوں چھپائے؟ اس کی تجلی چھپائی نہیں جا سکتی؛ ایسی چکا چوند کے آگے پردہ بے معنی ہے۔",
+   "words": {
+    "en": [
+     [
+      "jamal-e-dil-faroz",
+      "heart-kindling beauty"
+     ],
+     [
+      "mehr-e-nimroz",
+      "the noonday sun"
+     ],
+     [
+      "nazara-soz",
+      "sight-dazzling, burning to behold"
+     ]
+    ],
+    "hi": [
+     [
+      "जमाल-ए-दिल-फ़रोज़",
+      "दिल रौशन करता हुस्न"
+     ],
+     [
+      "मेहर-ए-नीमरोज़",
+      "दोपहर का सूरज"
+     ],
+     [
+      "नज़ारा-सोज़",
+      "निगाह चौंधियाने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "جمالِ دل فروز",
+      "دل روشن کرتا حُسن"
+     ],
+     [
+      "مہرِ نیم روز",
+      "دوپہر کا سورج"
+     ],
+     [
+      "نظارہ سوز",
+      "نگاہ چوندھیانے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The dagger of your glance takes life, the arrow of your coquetry spares no one — so even your own reflected face, why should it come before you? Her beauty is so deadly that not even her mirror-image dares to meet her eyes.",
+   "hi": "तेरे ग़म्ज़े का ख़ंजर जान लेता है, तेरे नाज़ का तीर किसी को नहीं बख़्शता — सो तेरा अपना अक्स-ए-रुख़ भी तेरे सामने क्यों आए? तेरा हुस्न इतना क़ातिल है कि आईने में तेरी अपनी सूरत तक तुझसे नज़र नहीं मिला सकती।",
+   "ur": "تیرے غمزے کا خنجر جان لیتا ہے، تیرے ناز کا تیر کسی کو نہیں بخشتا — سو تیرا اپنا عکسِ رخ بھی تیرے سامنے کیوں آئے؟ تیرا حُسن اتنا قاتل ہے کہ آئینے میں تیری اپنی صورت تک تجھ سے نظر نہیں ملا سکتی۔",
+   "words": {
+    "en": [
+     [
+      "dashna-e-ghamza",
+      "the dagger of the amorous glance"
+     ],
+     [
+      "jaan-sitan",
+      "life-taking"
+     ],
+     [
+      "navak-e-naz",
+      "the arrow of coquetry"
+     ],
+     [
+      "aks-e-rukh",
+      "the reflection of the face"
+     ]
+    ],
+    "hi": [
+     [
+      "दश्ना-ए-ग़म्ज़ा",
+      "ग़म्ज़े का ख़ंजर"
+     ],
+     [
+      "जाँ-सिताँ",
+      "जान लेने वाला"
+     ],
+     [
+      "नावक-ए-नाज़",
+      "नाज़ का तीर"
+     ],
+     [
+      "अक्स-ए-रुख़",
+      "चेहरे का अक्स"
+     ]
+    ],
+    "ur": [
+     [
+      "دشنۂ غمزہ",
+      "غمزے کا خنجر"
+     ],
+     [
+      "جاں ستاں",
+      "جان لینے والا"
+     ],
+     [
+      "ناوکِ ناز",
+      "ناز کا تیر"
+     ],
+     [
+      "عکسِ رخ",
+      "چہرے کا عکس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The prison of life and the bondage of grief are, in truth, one and the same — so why should a man win release from grief before death? To be alive is itself the sentence; only death can end the grief, because living and grieving are the same captivity.",
+   "hi": "क़ैद-ए-हयात और बंद-ए-ग़म असल में दोनों एक ही हैं — तो आदमी मौत से पहले ग़म से नजात क्यों पाए? ज़िंदा होना ही सज़ा है; ग़म सिर्फ़ मौत से ख़त्म होता है, क्योंकि जीना और ग़म खाना एक ही क़ैद है।",
+   "ur": "قیدِ حیات اور بندِ غم اصل میں دونوں ایک ہی ہیں — تو آدمی موت سے پہلے غم سے نجات کیوں پائے؟ زندہ ہونا ہی سزا ہے؛ غم صرف موت سے ختم ہوتا ہے، کیونکہ جینا اور غم کھانا ایک ہی قید ہے۔",
+   "words": {
+    "en": [
+     [
+      "qaid-e-hayat",
+      "the prison of life"
+     ],
+     [
+      "band-e-gham",
+      "the bondage of grief"
+     ],
+     [
+      "najat",
+      "release, deliverance"
+     ]
+    ],
+    "hi": [
+     [
+      "क़ैद-ए-हयात",
+      "ज़िंदगी की क़ैद"
+     ],
+     [
+      "बंद-ए-ग़म",
+      "ग़म का बंधन"
+     ],
+     [
+      "नजात",
+      "छुटकारा, मुक्ति"
+     ]
+    ],
+    "ur": [
+     [
+      "قیدِ حیات",
+      "زندگی کی قید"
+     ],
+     [
+      "بندِ غم",
+      "غم کا بندھن"
+     ],
+     [
+      "نجات",
+      "چھٹکارا، رہائی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Beauty — and on top of it her good opinion of herself — left the lustful man ashamed; she trusts her own worth, so why would she test a rival? So sure is she of herself that she needs no proof from anyone, and the greedy pretender is put to shame.",
+   "hi": "हुस्न, और उस पर अपने बारे में उसका हुस्न-ए-ज़न — बुल-हवस की शर्म रह गई; उसे अपने आप पर ए'तिमाद है, तो ग़ैर को क्यों आज़माए? वो अपने आप पर इतनी यक़ीन रखती है कि किसी से सबूत नहीं चाहती, और लालची दावेदार शर्मिंदा रह जाता है।",
+   "ur": "حُسن، اور اس پر اپنے بارے میں اس کا حُسنِ ظن — بُل ہوس کی شرم رہ گئی؛ اسے اپنے آپ پر اعتماد ہے، تو غیر کو کیوں آزمائے؟ وہ اپنے آپ پر اتنی یقین رکھتی ہے کہ کسی سے ثبوت نہیں چاہتی، اور لالچی دعویدار شرمندہ رہ جاتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "husn-e-zan",
+      "a good opinion, favourable assumption"
+     ],
+     [
+      "bul-havas",
+      "the lustful, greedy one"
+     ],
+     [
+      "etimad",
+      "trust, self-confidence"
+     ]
+    ],
+    "hi": [
+     [
+      "हुस्न-ए-ज़न",
+      "अच्छा गुमान, भरोसा"
+     ],
+     [
+      "बुल-हवस",
+      "हवस-भरा, लालची"
+     ],
+     [
+      "ए'तिमाद",
+      "भरोसा, आत्मविश्वास"
+     ]
+    ],
+    "ur": [
+     [
+      "حُسنِ ظن",
+      "اچھا گمان، بھروسا"
+     ],
+     [
+      "بُل ہوس",
+      "ہوس بھرا، لالچی"
+     ],
+     [
+      "اعتماد",
+      "بھروسا، خود اعتمادی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, her pride of coy modesty; here, my veil of regard for propriety — so where on the road could we meet, and why would she call me to the gathering? Both are locked inside their own decorum, and that very correctness makes any meeting impossible.",
+   "hi": "वहाँ उसका इज्ज़-ओ-नाज़ का ग़ुरूर, यहाँ मेरा वज़्अ की पासदारी का हिजाब — तो राह में हम कहाँ मिलें, और बज़्म में वो क्यों बुलाए? दोनों अपने-अपने अदब में बँधे हैं, और यही दुरुस्ती किसी मुलाक़ात को नामुमकिन बना देती है।",
+   "ur": "وہاں اس کا عجز و ناز کا غرور، یہاں میرا وضع کی پاسداری کا حجاب — تو راہ میں ہم کہاں ملیں، اور بزم میں وہ کیوں بلائے؟ دونوں اپنے اپنے ادب میں بندھے ہیں، اور یہی درستی کسی ملاقات کو ناممکن بنا دیتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "ghurur-e-ijz-o-naz",
+      "pride of humility and coquetry"
+     ],
+     [
+      "hijab",
+      "a veil, reserve"
+     ],
+     [
+      "pas-e-vaza",
+      "regard for propriety/decorum"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ुरूर",
+      "घमंड, नाज़"
+     ],
+     [
+      "हिजाब",
+      "पर्दा, झिझक"
+     ],
+     [
+      "पास-ए-वज़अ",
+      "आचरण/मर्यादा का लिहाज़"
+     ]
+    ],
+    "ur": [
+     [
+      "غرور",
+      "گھمنڈ، ناز"
+     ],
+     [
+      "حجاب",
+      "پردہ، جھجک"
+     ],
+     [
+      "پاسِ وضع",
+      "وضع/مریادا کا لحاظ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Yes, she does not worship God; very well, grant that she is faithless — but one who holds his faith and his heart dear, why should he walk into her lane? A quiet warning to himself: her street will cost him both his religion and his heart, so he should stay away.",
+   "hi": "हाँ, वो ख़ुदा-परस्त नहीं; चलो मान लो वो बेवफ़ा सही — पर जिसे अपना दीन और दिल अज़ीज़ हो, वो उसकी गली में जाए क्यों? अपने आप को एक हल्की तंबीह: उसकी गली दीन और दिल दोनों ले लेगी, सो वहाँ न जाना ही बेहतर।",
+   "ur": "ہاں، وہ خدا پرست نہیں؛ چلو مان لو وہ بے وفا سہی — پر جسے اپنا دین اور دل عزیز ہو، وہ اس کی گلی میں جائے کیوں؟ اپنے آپ کو ایک ہلکی تنبیہ: اس کی گلی دین اور دل دونوں لے لے گی، سو وہاں نہ جانا ہی بہتر۔",
+   "words": {
+    "en": [
+     [
+      "khuda-parast",
+      "God-worshipping"
+     ],
+     [
+      "bevafa",
+      "faithless"
+     ],
+     [
+      "din",
+      "faith, religion"
+     ],
+     [
+      "aziz",
+      "dear, precious"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुदा-परस्त",
+      "ख़ुदा को पूजने वाला"
+     ],
+     [
+      "बेवफ़ा",
+      "विश्वासघाती"
+     ],
+     [
+      "दीन",
+      "धर्म, मज़हब"
+     ],
+     [
+      "अज़ीज़",
+      "प्यारा, क़ीमती"
+     ]
+    ],
+    "ur": [
+     [
+      "خدا پرست",
+      "خدا کو پوجنے والا"
+     ],
+     [
+      "بے وفا",
+      "بے وفا"
+     ],
+     [
+      "دین",
+      "مذہب"
+     ],
+     [
+      "عزیز",
+      "پیارا، قیمتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Without the broken Ghalib, which tasks of the world come to a stop? So why weep bitterly, why keep wailing 'alas, alas'? The closing verse mocks his own self-pity: the world will not halt for him, so the grand lamenting is wasted.",
+   "hi": "ख़स्ता ग़ालिब के बग़ैर दुनिया के कौन-से काम रुक जाते हैं? तो ज़ार-ज़ार क्यों रोएँ, हाय-हाय क्या करें? आख़िरी शेर उनकी अपनी ख़ुद-तरसी का मज़ाक़ उड़ाता है: दुनिया उनके लिए नहीं रुकेगी, सो ये बड़ा मातम बेकार है।",
+   "ur": "خستہ غالب کے بغیر دنیا کے کون سے کام رک جاتے ہیں؟ تو زار زار کیوں روئیں، ہائے ہائے کیا کریں؟ آخری شعر ان کی اپنی خود ترسی کا مذاق اڑاتا ہے: دنیا ان کے لیے نہیں رکے گی، سو یہ بڑا ماتم بے کار ہے۔",
+   "words": {
+    "en": [
+     [
+      "khasta",
+      "broken, worn-out"
+     ],
+     [
+      "zar zar",
+      "bitterly, profusely (of weeping)"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़स्ता",
+      "टूटा, बेहाल"
+     ],
+     [
+      "ज़ार ज़ार",
+      "फूट-फूट कर (रोना)"
+     ]
+    ],
+    "ur": [
+     [
+      "خستہ",
+      "ٹوٹا، بے حال"
+     ],
+     [
+      "زار زار",
+      "پھوٹ پھوٹ کر (رونا)"
      ]
     ]
    }
