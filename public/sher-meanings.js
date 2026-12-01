@@ -3461,6 +3461,517 @@ export const MEANINGS = {
    }
   }
  ],
+ "173": [
+  {
+   "en": "Be kind and call me whenever you please — I am not a moment, once passed, that can never come again. Unlike a lost opportunity, he is always within reach; she need only call. A famous, oft-sung verse.",
+   "hi": "मेहरबान होकर जब चाहो मुझे बुला लो — मैं कोई बीता हुआ वक़्त नहीं हूँ कि फिर लौट ही न सकूँ। खोए मौक़े की तरह नहीं; वो हमेशा पास हैं, बस महबूब बुला भर ले। एक मशहूर, अक्सर गाया हुआ शेर।",
+   "ur": "مہربان ہو کر جب چاہو مجھے بلا لو — میں کوئی بیتا ہوا وقت نہیں ہوں کہ پھر لوٹ ہی نہ سکوں۔ کھوئے موقع کی طرح نہیں؛ وہ ہمیشہ پاس ہیں، بس محبوب بلا بھر لے۔ ایک مشہور، اکثر گایا ہوا شعر۔",
+   "words": {
+    "en": [
+     [
+      "meherban",
+      "kind, gracious"
+     ],
+     [
+      "gaya vaqt",
+      "a bygone moment, a lost time"
+     ]
+    ],
+    "hi": [
+     [
+      "मेहरबाँ",
+      "दयालु, कृपालु"
+     ],
+     [
+      "गया वक़्त",
+      "बीता हुआ समय, खोया मौक़ा"
+     ]
+    ],
+    "ur": [
+     [
+      "مہرباں",
+      "مہربان، شفیق"
+     ],
+     [
+      "گیا وقت",
+      "بیتا ہوا وقت، کھویا موقع"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In my weakness, why even complain of the rivals' taunts? A taunt is not a heavy head that I'm too feeble to lift. He is frail, yes — but a mere jibe is bearable. A pun on 'sar' (a head / a weighty matter).",
+   "hi": "कमज़ोरी में अग़्यार के तानों का शिकवा क्या करूँ? ताना कोई भारी सर तो नहीं कि उठा ही न सकूँ। वो निढाल ज़रूर हैं, पर महज़ एक ताना झेला जा सकता है। ‘सर’ पर मा'नी-ख़ेज़ी (सिर / भारी बात)।",
+   "ur": "کمزوری میں اغیار کے طعنوں کا شکوہ کیا کروں؟ طعنہ کوئی بھاری سر تو نہیں کہ اٹھا ہی نہ سکوں۔ وہ نڈھال ضرور ہیں، پر محض ایک طعنہ جھیلا جا سکتا ہے۔ ‘سر’ پر معنی خیزی (سر / بھاری بات)۔",
+   "words": {
+    "en": [
+     [
+      "zof",
+      "weakness, frailty"
+     ],
+     [
+      "tana-e-aghyar",
+      "the taunt of rivals/others"
+     ],
+     [
+      "sar",
+      "a head; also a weighty matter"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ोफ़",
+      "कमज़ोरी, निर्बलता"
+     ],
+     [
+      "ताना-ए-अग़्यार",
+      "ग़ैरों/रक़ीबों का ताना"
+     ],
+     [
+      "सर",
+      "सिर; भारी/अहम बात भी"
+     ]
+    ],
+    "ur": [
+     [
+      "ضعف",
+      "کمزوری، ناتوانی"
+     ],
+     [
+      "طعنۂ اغیار",
+      "غیروں/رقیبوں کا طعنہ"
+     ],
+     [
+      "سر",
+      "سر؛ بھاری/اہم بات بھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is only that I cannot get hold of poison, O tyrant — otherwise, is any oath of meeting you one I couldn't 'swallow'? A double pun: swallowing poison, and swearing (an oath). He would gladly take poison; mere lack of it stops him.",
+   "hi": "ज़हर मिलता ही नहीं, ऐ सितमगर — वरना तेरे मिलने की ऐसी कौन-सी क़सम है जो मैं खा न सकूँ? ‘खाना’ पर दोहरा मा'नी: ज़हर खाना और क़सम खाना। ज़हर मिल जाए तो वो ख़ुशी से खा लें; रुकावट बस यही कि मिलता नहीं।",
+   "ur": "زہر ملتا ہی نہیں، اے ستم گر — ورنہ تیرے ملنے کی ایسی کون سی قسم ہے جو میں کھا نہ سکوں؟ ‘کھانا’ پر دوہرا معنی: زہر کھانا اور قسم کھانا۔ زہر مل جائے تو وہ خوشی سے کھا لیں؛ رکاوٹ بس یہی کہ ملتا نہیں۔",
+   "words": {
+    "en": [
+     [
+      "sitamgar",
+      "a tyrant, a cruel one"
+     ],
+     [
+      "qasam khana",
+      "to swear an oath (lit. to eat an oath)"
+     ]
+    ],
+    "hi": [
+     [
+      "सितमगर",
+      "ज़ालिम, सितम ढाने वाला"
+     ],
+     [
+      "क़सम खाना",
+      "शपथ लेना (शा. क़सम खाना)"
+     ]
+    ],
+    "ur": [
+     [
+      "ستم گر",
+      "ظالم، ستم ڈھانے والا"
+     ],
+     [
+      "قسم کھانا",
+      "حلف اٹھانا (لفظاً قسم کھانا)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I hardly have the self-command to keep away and never come; but do not torment me so much that I can no longer even rise. A plea: let the cruelty stop short of breaking him past the power to stand.",
+   "hi": "इतना ज़ब्त मुझ में कहाँ कि कभी आऊँ ही न; पर सितम इतना भी न कीजिए कि मैं उठ भी न सकूँ। गुज़ारिश: ज़ुल्म इस हद तक न पहुँचे कि उठने की ताक़त ही न रहे।",
+   "ur": "اتنا ضبط مجھ میں کہاں کہ کبھی آؤں ہی نہ؛ پر ستم اتنا بھی نہ کیجیے کہ میں اٹھ بھی نہ سکوں۔ گزارش: ظلم اس حد تک نہ پہنچے کہ اٹھنے کی طاقت ہی نہ رہے۔",
+   "words": {
+    "en": [
+     [
+      "zabt",
+      "self-restraint, control"
+     ],
+     [
+      "sitam",
+      "cruelty, torment"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ब्त",
+      "आत्म-संयम, क़ाबू"
+     ],
+     [
+      "सितम",
+      "ज़ुल्म, सितम"
+     ]
+    ],
+    "ur": [
+     [
+      "ضبط",
+      "خود ضبطی، قابو"
+     ],
+     [
+      "ستم",
+      "ظلم، ستم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the house catches fire, where is the worry in that? It is not the flame of my heart, which I could never put out. An ordinary blaze is nothing; only the heart's fire is truly unquenchable.",
+   "hi": "घर को आग लग जाए तो क्या अंदेशा? ये दिल का शो'ला तो नहीं कि बुझा ही न सकूँ। मामूली आग कुछ नहीं; नाक़ाबिल-ए-ख़ामोशी तो सिर्फ़ दिल की आग है।",
+   "ur": "گھر کو آگ لگ جائے تو کیا اندیشہ؟ یہ دل کا شعلہ تو نہیں کہ بجھا ہی نہ سکوں۔ معمولی آگ کچھ نہیں؛ ناقابلِ خاموشی تو صرف دل کی آگ ہے۔",
+   "words": {
+    "en": [
+     [
+      "andesha",
+      "worry, apprehension"
+     ],
+     [
+      "shola-e-dil",
+      "the flame of the heart"
+     ]
+    ],
+    "hi": [
+     [
+      "अंदेशा",
+      "चिंता, डर"
+     ],
+     [
+      "शो'ला-ए-दिल",
+      "दिल की लौ/आग"
+     ]
+    ],
+    "ur": [
+     [
+      "اندیشہ",
+      "فکر، خدشہ"
+     ],
+     [
+      "شعلۂ دل",
+      "دل کی لو/آگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If you will not come, there are a hundred devices for dying; death, at least, is not you — someone I cannot even summon. Bitter wit: death proves more obliging than the beloved, who stays beyond his call.",
+   "hi": "तुम न आओगे तो मरने की सौ तदबीरें हैं; मौत कम-अज़-कम तुम तो नहीं कि बुला ही न सकूँ। कड़वा तंज़: मौत महबूब से ज़्यादा मेहरबान निकली, जो बुलाने पर भी नहीं आता।",
+   "ur": "تم نہ آؤ گے تو مرنے کی سو تدبیریں ہیں؛ موت کم از کم تم تو نہیں کہ بلا ہی نہ سکوں۔ کڑوا طنز: موت محبوب سے زیادہ مہربان نکلی، جو بلانے پر بھی نہیں آتا۔",
+   "words": {
+    "en": [
+     [
+      "tadbir",
+      "a device, a means, a plan"
+     ],
+     [
+      "maut",
+      "death"
+     ]
+    ],
+    "hi": [
+     [
+      "तदबीर",
+      "उपाय, तरकीब"
+     ],
+     [
+      "मौत",
+      "मृत्यु"
+     ]
+    ],
+    "ur": [
+     [
+      "تدبیر",
+      "تدبیر، ترکیب"
+     ],
+     [
+      "موت",
+      "موت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Call me with a smile and all the heart's grievance will be wiped clean; it is not your image, which I could never erase. Her warmth erases his complaints at once — unlike her picture fixed in his mind, which stays forever.",
+   "hi": "हँसकर बुला लो तो दिल का सारा गिला मिट जाएगा; ये तुम्हारा तसव्वुर तो नहीं कि मिटा ही न सकूँ। उनकी गर्मजोशी शिकवे फ़ौरन मिटा देती है — बरख़िलाफ़ उस तस्वीर के जो ज़ेहन में हमेशा के लिए बसी है।",
+   "ur": "ہنس کر بلا لو تو دل کا سارا گلہ مٹ جائے گا؛ یہ تمہارا تصور تو نہیں کہ مٹا ہی نہ سکوں۔ ان کی گرم جوشی شکوے فوراً مٹا دیتی ہے — برخلاف اس تصویر کے جو ذہن میں ہمیشہ کے لیے بسی ہے۔",
+   "words": {
+    "en": [
+     [
+      "gila",
+      "a grievance, a complaint"
+     ],
+     [
+      "tasavvur",
+      "an image held in the mind, a conception"
+     ]
+    ],
+    "hi": [
+     [
+      "गिला",
+      "शिकायत, उलाहना"
+     ],
+     [
+      "तसव्वुर",
+      "ज़ेहन में बसा अक्स, कल्पना"
+     ]
+    ],
+    "ur": [
+     [
+      "گلہ",
+      "شکایت، اولاہنا"
+     ],
+     [
+      "تصور",
+      "ذہن میں بسا عکس، تخیل"
+     ]
+    ]
+   }
+  }
+ ],
+ "174": [
+  {
+   "en": "Let me now go and settle in a place where there is no one at all — no one to talk with, and no one who shares my tongue. Worn out by the world, he longs for a solitude so complete that not even a listener remains. A famous opening.",
+   "hi": "अब चलकर ऐसी जगह रहूँ जहाँ कोई न हो — न कोई बात करने वाला, न कोई मेरी ज़बान समझने वाला। दुनिया से उकताकर वो ऐसी तन्हाई चाहते हैं जहाँ सुनने वाला तक बाक़ी न रहे। एक मशहूर मतला।",
+   "ur": "اب چل کر ایسی جگہ رہوں جہاں کوئی نہ ہو — نہ کوئی بات کرنے والا، نہ کوئی میری زبان سمجھنے والا۔ دنیا سے اکتا کر وہ ایسی تنہائی چاہتے ہیں جہاں سننے والا تک باقی نہ رہے۔ ایک مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "ham-sukhan",
+      "one who converses with you"
+     ],
+     [
+      "ham-zaban",
+      "one who shares your tongue/language"
+     ]
+    ],
+    "hi": [
+     [
+      "हम-सुख़न",
+      "बात करने वाला साथी"
+     ],
+     [
+      "हम-ज़बाँ",
+      "एक ज़बान बोलने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "ہم سخن",
+      "بات کرنے والا ساتھی"
+     ],
+     [
+      "ہم زباں",
+      "ایک زبان بولنے والا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "One should build oneself a house with neither doors nor walls — with no neighbour, and no watchman at the gate. A dwelling utterly open and bare, free of all company and all surveillance.",
+   "hi": "एक ऐसा घर बनाना चाहिए जिसमें न दरवाज़े हों न दीवारें — न कोई पड़ोसी हो, न कोई पहरेदार। खुला और सादा ठिकाना, हर साथ और हर निगरानी से आज़ाद।",
+   "ur": "ایک ایسا گھر بنانا چاہیے جس میں نہ دروازے ہوں نہ دیواریں — نہ کوئی پڑوسی ہو، نہ کوئی پہرے دار۔ کھلا اور سادہ ٹھکانہ، ہر ساتھ اور ہر نگرانی سے آزاد۔",
+   "words": {
+    "en": [
+     [
+      "be-dar-o-divar",
+      "without doors and walls"
+     ],
+     [
+      "ham-saya",
+      "a neighbour"
+     ],
+     [
+      "pasban",
+      "a watchman, a guard"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-दर-ओ-दीवार",
+      "बिना दरवाज़े-दीवार के"
+     ],
+     [
+      "हम-साया",
+      "पड़ोसी"
+     ],
+     [
+      "पासबाँ",
+      "पहरेदार, रखवाला"
+     ]
+    ],
+    "ur": [
+     [
+      "بے در و دیوار",
+      "بغیر دروازے دیوار کے"
+     ],
+     [
+      "ہم سایہ",
+      "پڑوسی"
+     ],
+     [
+      "پاسباں",
+      "پہرے دار، نگہبان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If I fall ill, let there be no one to nurse me; and if I should die, let there be no one to wail in mourning. Solitude pushed to its utter end — no tending in sickness, no lament in death. A famous, desolate close.",
+   "hi": "बीमार पड़ूँ तो कोई तीमारदार न हो; और अगर मर जाऊँ तो कोई नौहा करने वाला न हो। तन्हाई की इंतिहा — न बीमारी में सेवा, न मौत पर मातम। एक मशहूर, वीरान मक़ता।",
+   "ur": "بیمار پڑوں تو کوئی تیمار دار نہ ہو؛ اور اگر مر جاؤں تو کوئی نوحہ کرنے والا نہ ہو۔ تنہائی کی انتہا — نہ بیماری میں خدمت، نہ موت پر ماتم۔ ایک مشہور، ویران مقطع۔",
+   "words": {
+    "en": [
+     [
+      "timardar",
+      "one who nurses the sick"
+     ],
+     [
+      "nauha-khwan",
+      "one who wails a dirge, a mourner"
+     ]
+    ],
+    "hi": [
+     [
+      "तीमारदार",
+      "बीमार की सेवा करने वाला"
+     ],
+     [
+      "नौहा-ख़्वाँ",
+      "मातम/नौहा करने वाला"
+     ]
+    ],
+    "ur": [
+     [
+      "تیمار دار",
+      "بیمار کی خدمت کرنے والا"
+     ],
+     [
+      "نوحہ خواں",
+      "ماتم/نوحہ کرنے والا"
+     ]
+    ]
+   }
+  }
+ ],
+ "175": [
+  {
+   "en": "When my life passed in a shape as wretched as this, Ghalib — how fondly, after all, shall I recall that I once had a God to turn to! Bitter irony edged with doubt: a life this hard makes even the memory of having had God a rueful one.",
+   "hi": "ज़िंदगी जब इस (बुरी) शक्ल में गुज़री, ग़ालिब — तो हम भी क्या ख़ुशी से याद करेंगे कि कभी ख़ुदा रखते थे! शक से भरा कड़वा तंज़: इतनी कठिन ज़िंदगी में ‘ख़ुदा था’ की याद भी हसरत बन जाती है।",
+   "ur": "زندگی جب اس (بری) شکل میں گزری، غالب — تو ہم بھی کیا خوشی سے یاد کریں گے کہ کبھی خدا رکھتے تھے! شک سے بھرا کڑوا طنز: اتنی کٹھن زندگی میں ‘خدا تھا’ کی یاد بھی حسرت بن جاتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "is shakl se",
+      "in this (wretched) manner/shape"
+     ],
+     [
+      "khuda rakhte the",
+      "we once had a God (to rely on)"
+     ]
+    ],
+    "hi": [
+     [
+      "इस शक्ल से",
+      "इस (बुरी) सूरत में"
+     ],
+     [
+      "ख़ुदा रखते थे",
+      "कभी ख़ुदा (का सहारा) था"
+     ]
+    ],
+    "ur": [
+     [
+      "اس شکل سے",
+      "اس (بری) صورت میں"
+     ],
+     [
+      "خدا رکھتے تھے",
+      "کبھی خدا (کا سہارا) تھا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What else, after all, did I have worth keeping in this world? Only this: in a single verse, I held a certain accomplished grace. His one true possession was the elegance of his poetry — nothing material.",
+   "hi": "और इस दुनिया में रखने को हमारे पास था ही क्या? बस इतना कि एक शेर में अंदाज़-ए-रसा (सलीक़ा, ख़ूबी) रखते थे। उनकी इकलौती असल दौलत उनकी शायरी की ख़ूबसूरती थी, कोई माल-ओ-मता नहीं।",
+   "ur": "اور اس دنیا میں رکھنے کو ہمارے پاس تھا ہی کیا؟ بس اتنا کہ ایک شعر میں اندازِ رسا (سلیقہ، خوبی) رکھتے تھے۔ ان کی اکلوتی اصل دولت ان کی شاعری کی خوبصورتی تھی، کوئی مال و متاع نہیں۔",
+   "words": {
+    "en": [
+     [
+      "dahr",
+      "the world, time"
+     ],
+     [
+      "andaz-e-rasa",
+      "an accomplished, reaching style/grace"
+     ]
+    ],
+    "hi": [
+     [
+      "दह्र",
+      "दुनिया, ज़माना"
+     ],
+     [
+      "अंदाज़-ए-रसा",
+      "सलीक़े भरा, असरदार अंदाज़"
+     ]
+    ],
+    "ur": [
+     [
+      "دہر",
+      "دنیا، زمانہ"
+     ],
+     [
+      "اندازِ رسا",
+      "سلیقے بھرا، اثر انگیز انداز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "And even that fared thus: no true connoisseur of its grace was ever found — I myself would write it, and I myself would keep it safe. No appreciative reader existed, so Ghalib was at once the poet and the sole guardian of his own work.",
+   "hi": "और उसका भी ये हाल कि कोई अदा-संज (क़द्रदान) न मिला — आप ही लिखते थे हम, और आप ही उठा रखते थे। कोई समझने-सराहने वाला न था, सो ग़ालिब ख़ुद ही शायर और ख़ुद ही अपने कलाम के निगहबान।",
+   "ur": "اور اس کا بھی یہ حال کہ کوئی ادا سنج (قدردان) نہ ملا — آپ ہی لکھتے تھے ہم، اور آپ ہی اٹھا رکھتے تھے۔ کوئی سمجھنے سراہنے والا نہ تھا، سو غالب خود ہی شاعر اور خود ہی اپنے کلام کے نگہبان۔",
+   "words": {
+    "en": [
+     [
+      "ada-sanj",
+      "a connoisseur, one who weighs grace/nuance"
+     ],
+     [
+      "utha rakhna",
+      "to put away and preserve"
+     ]
+    ],
+    "hi": [
+     [
+      "अदा-संज",
+      "क़द्रदान, नज़ाकत परखने वाला"
+     ],
+     [
+      "उठा रखना",
+      "सँभालकर रख लेना"
+     ]
+    ],
+    "ur": [
+     [
+      "ادا سنج",
+      "قدردان، نزاکت پرکھنے والا"
+     ],
+     [
+      "اٹھا رکھنا",
+      "سنبھال کر رکھ لینا"
+     ]
+    ]
+   }
+  }
+ ],
  "197": [
   {
    "en": "Though the moon's beauty is fine when it is at the full — finer still to me is my sun-faced beloved. He sets her above even the full moon: she has the moon's loveliness and the sun's brilliance at once.",
