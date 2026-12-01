@@ -3826,6 +3826,327 @@ export const MEANINGS = {
    }
   }
  ],
+ "119": [
+  {
+   "en": "Weeping only made me the bolder in love; I was washed by tears so thoroughly that I came out utterly pure. His tears, far from shaming him, emboldened him — and cleansed him so completely that he was made pure (and, in the pun, washed clean away). A famous opening.",
+   "hi": "रोने से मैं इश्क़ में और बेबाक (निडर) हो गया; आँसुओं से इतना धोया गया कि बस पाक (साफ़/ख़त्म) हो गया। आँसुओं ने शर्मिंदा नहीं, और दिलेर किया; और इतना धो डाला कि पाक-साफ़ (या मिटकर ख़त्म) हो गया। मशहूर मतला।",
+   "ur": "رونے سے میں عشق میں اور بے باک (نڈر) ہو گیا؛ آنسوؤں سے اتنا دھویا گیا کہ بس پاک (صاف/ختم) ہو گیا۔ آنسوؤں نے شرمندہ نہیں، اور دلیر کیا؛ اور اتنا دھو ڈالا کہ پاک صاف (یا مٹ کر ختم) ہو گیا۔ مشہور مطلع۔",
+   "words": {
+    "en": [
+     [
+      "bebak",
+      "fearless, bold"
+     ],
+     [
+      "pak",
+      "pure, clean (also: wiped out)"
+     ]
+    ],
+    "hi": [
+     [
+      "बेबाक",
+      "निडर, बेख़ौफ़"
+     ],
+     [
+      "पाक",
+      "पवित्र, साफ़ (मिट जाना भी)"
+     ]
+    ],
+    "ur": [
+     [
+      "بے باک",
+      "نڈر، بے خوف"
+     ],
+     [
+      "پاک",
+      "پاک، صاف (مٹ جانا بھی)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The very implements of drinking went as the price of the wine; these were my only two accounts — and so they were both squared. He sold his cup and gear to pay for wine, so cup and wine, his only two 'ledgers,' were settled at a stroke. Wit on self-ruin.",
+   "hi": "मय-कशी के आलात (बर्तन) ही मय की क़ीमत में ख़र्च हो गए; यही दो हिसाब थे, सो यूँ दोनों पाक (चुकता) हो गए। प्याले-सुराही बेचकर मय ख़रीदी; मय और आलात — बस यही दो खाते थे, दोनों एक साथ बराबर हो गए। ख़ुद-बर्बादी पर तंज़।",
+   "ur": "مے کشی کے آلات (برتن) ہی مے کی قیمت میں خرچ ہو گئے؛ یہی دو حساب تھے، سو یوں دونوں پاک (چکتا) ہو گئے۔ پیالے صراحی بیچ کر مے خریدی؛ مے اور آلات — بس یہی دو کھاتے تھے، دونوں ایک ساتھ برابر ہو گئے۔ خود بربادی پر طنز۔",
+   "words": {
+    "en": [
+     [
+      "sarf",
+      "spent, expended"
+     ],
+     [
+      "baha-e-mai",
+      "the price of wine"
+     ],
+     [
+      "aalat-e-mai-kashi",
+      "the implements of drinking"
+     ]
+    ],
+    "hi": [
+     [
+      "सर्फ़",
+      "ख़र्च"
+     ],
+     [
+      "बहा-ए-मय",
+      "मय की क़ीमत"
+     ],
+     [
+      "आलात-ए-मय-कशी",
+      "मय-नोशी के बर्तन"
+     ]
+    ],
+    "ur": [
+     [
+      "صرف",
+      "خرچ"
+     ],
+     [
+      "بہائے مے",
+      "مے کی قیمت"
+     ],
+     [
+      "آلاتِ مے کشی",
+      "مے نوشی کے برتن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though your vagrancy made you disgraced in the world, at least your wits grew sharp by it. Addressing himself: a dissolute, wandering life brought dishonour, but it did hone his temperament and quickness.",
+   "hi": "आवारगी से भले ही तुम रुस्वा-ए-दहर (दुनिया में बदनाम) हुए, पर कम-से-कम तबीअत के तो चालाक (तेज़) हो गए। ख़ुद से मुख़ातिब: आवारागर्दी ने बदनाम किया, मगर मिज़ाज को तेज़ और होशियार ज़रूर बना दिया।",
+   "ur": "آوارگی سے بھلے ہی تم رسوائے دہر (دنیا میں بدنام) ہوئے، پر کم از کم طبیعت کے تو چالاک (تیز) ہو گئے۔ خود سے مخاطب: آوارہ گردی نے بدنام کیا، مگر مزاج کو تیز اور ہوشیار ضرور بنا دیا۔",
+   "words": {
+    "en": [
+     [
+      "rusva-e-dahr",
+      "disgraced in the world"
+     ],
+     [
+      "aawargi",
+      "vagrancy, dissoluteness"
+     ],
+     [
+      "chalaak",
+      "sharp, quick-witted"
+     ]
+    ],
+    "hi": [
+     [
+      "रुस्वा-ए-दहर",
+      "ज़माने में बदनाम"
+     ],
+     [
+      "आवारगी",
+      "आवारागर्दी"
+     ],
+     [
+      "चालाक",
+      "तेज़, होशियार"
+     ]
+    ],
+    "ur": [
+     [
+      "رسوائے دہر",
+      "زمانے میں بدنام"
+     ],
+     [
+      "آوارگی",
+      "آوارہ گردی"
+     ],
+     [
+      "چالاک",
+      "تیز، ہوشیار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who says the nightingale's lament has no effect? Within the veil of the rose, a hundred thousand hearts were torn. The bulbul's song does work: behind the rose's layered petals lie countless rent hearts — the petals are themselves torn livers.",
+   "hi": "कौन कहता है कि बुलबुल का नाला बे-असर है? गुल के पर्दे (पंखुड़ियों) में लाखों जिगर चाक हो गए। बुलबुल की फ़रियाद असर रखती है: गुल की परतों के पीछे बेशुमार कटे दिल — पंखुड़ियाँ ख़ुद चाक जिगर हैं।",
+   "ur": "کون کہتا ہے کہ بلبل کا نالہ بے اثر ہے؟ گل کے پردے (پنکھڑیوں) میں لاکھوں جگر چاک ہو گئے۔ بلبل کی فریاد اثر رکھتی ہے: گل کی پرتوں کے پیچھے بے شمار کٹے دل — پنکھڑیاں خود چاک جگر ہیں۔",
+   "words": {
+    "en": [
+     [
+      "nala-e-bulbul",
+      "the nightingale's lament"
+     ],
+     [
+      "be-asar",
+      "without effect"
+     ],
+     [
+      "jigar chaak",
+      "the liver/heart torn"
+     ]
+    ],
+    "hi": [
+     [
+      "नाला-ए-बुलबुल",
+      "बुलबुल की फ़रियाद"
+     ],
+     [
+      "बे-असर",
+      "बेअसर"
+     ],
+     [
+      "जिगर चाक",
+      "जिगर का चाक होना"
+     ]
+    ],
+    "ur": [
+     [
+      "نالۂ بلبل",
+      "بلبل کی فریاد"
+     ],
+     [
+      "بے اثر",
+      "بے اثر"
+     ],
+     [
+      "جگر چاک",
+      "جگر کا چاک ہونا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What do you ask of the existence or non-existence of the people of longing? They became the very straw and kindling of their own fire. Don't ask whether lovers are or are not — they are fuel consumed by the flame of their own passion.",
+   "hi": "अहल-ए-शौक़ (चाहत वालों) के वजूद ओ अदम (होने-न-होने) की क्या बात पूछते हो? वो तो ख़ुद अपनी ही आग के ख़स-ओ-ख़ाशाक (तिनके-कूड़े/ईंधन) हो गए। आशिक़ों के होने-न-होने की मत पूछो — वो तो अपने ही इश्क़ की आग का ईंधन बनकर जल गए।",
+   "ur": "اہلِ شوق (چاہت والوں) کے وجود و عدم (ہونے نہ ہونے) کی کیا بات پوچھتے ہو؟ وہ تو خود اپنی ہی آگ کے خس و خاشاک (تنکے کوڑے/ایندھن) ہو گئے۔ عاشقوں کے ہونے نہ ہونے کی مت پوچھو — وہ تو اپنے ہی عشق کی آگ کا ایندھن بن کر جل گئے۔",
+   "words": {
+    "en": [
+     [
+      "vujud-o-adam",
+      "existence and non-existence"
+     ],
+     [
+      "ahl-e-shauq",
+      "the people of longing"
+     ],
+     [
+      "khas-o-khashak",
+      "straw and twigs, kindling"
+     ]
+    ],
+    "hi": [
+     [
+      "वजूद ओ अदम",
+      "होना और न होना"
+     ],
+     [
+      "अहल-ए-शौक़",
+      "चाहत वाले"
+     ],
+     [
+      "ख़स-ओ-ख़ाशाक",
+      "तिनके और कूड़ा, ईंधन"
+     ]
+    ],
+    "ur": [
+     [
+      "وجود و عدم",
+      "ہونا اور نہ ہونا"
+     ],
+     [
+      "اہلِ شوق",
+      "چاہت والے"
+     ],
+     [
+      "خس و خاشاک",
+      "تنکے اور کوڑا، ایندھن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I had gone to complain to her of her neglect; she cast a single glance, and that was it — I was reduced to dust. He set out to protest her indifference, but one look from her annihilated him on the spot.",
+   "hi": "मैं उससे तग़ाफ़ुल (बे-रुख़ी) का गिला करने गया था; उसने एक ही निगाह की, और बस — मैं ख़ाक हो गया। बे-रुख़ी की शिकायत करने गए, पर उसकी एक नज़र ने वहीं राख कर दिया।",
+   "ur": "میں اس سے تغافل (بے رخی) کا گلہ کرنے گیا تھا؛ اس نے ایک ہی نگاہ کی، اور بس — میں خاک ہو گیا۔ بے رخی کی شکایت کرنے گئے، پر اس کی ایک نظر نے وہیں راکھ کر دیا۔",
+   "words": {
+    "en": [
+     [
+      "taghaful",
+      "neglect, indifference"
+     ],
+     [
+      "gila",
+      "a complaint"
+     ],
+     [
+      "khak ho jana",
+      "to be reduced to dust"
+     ]
+    ],
+    "hi": [
+     [
+      "तग़ाफ़ुल",
+      "बे-रुख़ी, अनदेखी"
+     ],
+     [
+      "गिला",
+      "शिकायत"
+     ],
+     [
+      "ख़ाक होना",
+      "राख/मिट्टी हो जाना"
+     ]
+    ],
+    "ur": [
+     [
+      "تغافل",
+      "بے رخی، نظر انداز"
+     ],
+     [
+      "گلہ",
+      "شکایت"
+     ],
+     [
+      "خاک ہونا",
+      "راکھ/مٹی ہو جانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In such a manner did she lift up Asad's bier yesterday that even his enemies, seeing it, were stricken with grief. The way the beloved bore his corpse was so moving that it brought even his foes to sorrow. The closing verse.",
+   "hi": "कल उसने असद की ना'श (अर्थी) इस अंदाज़ से उठाई कि देखकर दुश्मन भी ग़मनाक हो गए। महबूब ने जिस तरह उसकी अर्थी उठाई, वो मंज़र देखकर उसके दुश्मन तक रो पड़े। मक़ता।",
+   "ur": "کل اس نے اسد کی نعش (ارتھی) اس انداز سے اٹھائی کہ دیکھ کر دشمن بھی غمناک ہو گئے۔ محبوب نے جس طرح اس کی نعش اٹھائی، وہ منظر دیکھ کر اس کے دشمن تک رو پڑے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "naash",
+      "a corpse, a bier"
+     ],
+     [
+      "ghamnaak",
+      "grief-stricken"
+     ]
+    ],
+    "hi": [
+     [
+      "ना'श",
+      "अर्थी, शव"
+     ],
+     [
+      "ग़मनाक",
+      "ग़म में डूबा"
+     ]
+    ],
+    "ur": [
+     [
+      "نعش",
+      "ارتھی، نعش"
+     ],
+     [
+      "غمناک",
+      "غم میں ڈوبا"
+     ]
+    ]
+   }
+  }
+ ],
  "120": [
   {
    "en": "Where now is that fierce separation and that union; where are those nights and days, those months and years? He looks back on the vivid extremes of young love, all of it now dimmed and gone. A famous opening.",
@@ -6690,6 +7011,841 @@ export const MEANINGS = {
      [
       "گریباں",
       "گریبان، کالر"
+     ]
+    ]
+   }
+  }
+ ],
+ "127": [
+  {
+   "en": "An age has passed since I last made the beloved my guest and lit up the whole gathering with the blaze of the wine-cup. He pines for the bygone days of hosting her, the assembly aglow with the sparkle of wine. The opening verse.",
+   "hi": "यार को मेहमान किए हुए मुद्दत हो गई — जब जोश-ए-क़दह (प्याले की चमक) से बज़्म (महफ़िल) चराग़ाँ होती थी। वो महबूब की मेहमाननवाज़ी के पुराने दिन याद करते हैं, जब मय की चमक से महफ़िल रौशन हो उठती थी। मतला।",
+   "ur": "یار کو مہمان کیے ہوئے مدت ہو گئی — جب جوشِ قدح (پیالے کی چمک) سے بزم (محفل) چراغاں ہوتی تھی۔ وہ محبوب کی مہمان نوازی کے پرانے دن یاد کرتے ہیں، جب مے کی چمک سے محفل روشن ہو اٹھتی تھی۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "muddat",
+      "a long while"
+     ],
+     [
+      "josh-e-qadah",
+      "the ferment/sparkle of the cup"
+     ],
+     [
+      "bazm charaghan",
+      "the gathering lit up"
+     ]
+    ],
+    "hi": [
+     [
+      "मुद्दत",
+      "लंबा अरसा"
+     ],
+     [
+      "जोश-ए-क़दह",
+      "प्याले का जोश/चमक"
+     ],
+     [
+      "बज़्म चराग़ाँ",
+      "महफ़िल रौशन"
+     ]
+    ],
+    "ur": [
+     [
+      "مدت",
+      "لمبا عرصہ"
+     ],
+     [
+      "جوشِ قدح",
+      "پیالے کا جوش/چمک"
+     ],
+     [
+      "بزم چراغاں",
+      "محفل روشن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again I am gathering up the shredded fragments of my liver — it has been a while since I last laid out a feast for her eyelashes. He collects the torn pieces of his liver, long since served up as a banquet to her piercing lashes.",
+   "hi": "फिर जिगर के लख़्त-लख़्त (टुकड़े-टुकड़े) जमा कर रहा हूँ; मिज़्गाँ (पलकों) की दावत किए हुए अरसा हो गया। वो फिर अपने चूर-चूर जिगर के टुकड़े बटोरते हैं, जो कभी उसकी पलकों की दावत में पेश हुए थे।",
+   "ur": "پھر جگر کے لخت لخت (ٹکڑے ٹکڑے) جمع کر رہا ہوں؛ مژگاں (پلکوں) کی دعوت کیے ہوئے عرصہ ہو گیا۔ وہ پھر اپنے چور چور جگر کے ٹکڑے بٹورتے ہیں، جو کبھی اس کی پلکوں کی دعوت میں پیش ہوئے تھے۔",
+   "words": {
+    "en": [
+     [
+      "jigar-e-lakht-lakht",
+      "the liver in shreds"
+     ],
+     [
+      "daavat-e-mizhgan",
+      "a feast for the eyelashes"
+     ]
+    ],
+    "hi": [
+     [
+      "जिगर-ए-लख़्त-लख़्त",
+      "टुकड़े-टुकड़े जिगर"
+     ],
+     [
+      "दावत-ए-मिज़्गाँ",
+      "पलकों की दावत"
+     ]
+    ],
+    "ur": [
+     [
+      "جگرِ لخت لخت",
+      "ٹکڑے ٹکڑے جگر"
+     ],
+     [
+      "دعوتِ مژگاں",
+      "پلکوں کی دعوت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again, with the resumed habit of caution, my breath has begun to catch; it has been years since I last tore my collar. Prudence is stifling him once more — it is years since he last gave his madness free rein by rending his collar.",
+   "hi": "फिर वज़'-ए-एहतियात (एहतियात की आदत) से दम रुकने लगा है; गरेबाँ चाक किए हुए बरसों हो गए। एहतियात फिर दम घोंटने लगी; जुनून में गरेबाँ फाड़े हुए बरसों बीत गए।",
+   "ur": "پھر وضعِ احتیاط (احتیاط کی عادت) سے دم رکنے لگا ہے؛ گریباں چاک کیے ہوئے برسوں ہو گئے۔ احتیاط پھر دم گھونٹنے لگی؛ جنون میں گریباں پھاڑے ہوئے برسوں بیت گئے۔",
+   "words": {
+    "en": [
+     [
+      "waz'-e-ehtiyat",
+      "the habit/manner of caution"
+     ],
+     [
+      "dam rukna",
+      "the breath to choke"
+     ],
+     [
+      "chaak gareban",
+      "a torn collar"
+     ]
+    ],
+    "hi": [
+     [
+      "वज़'-ए-एहतियात",
+      "एहतियात का तरीक़ा"
+     ],
+     [
+      "दम रुकना",
+      "साँस घुटना"
+     ],
+     [
+      "चाक गरेबाँ",
+      "फटा गिरेबान"
+     ]
+    ],
+    "ur": [
+     [
+      "وضعِ احتیاط",
+      "احتیاط کا طریقہ"
+     ],
+     [
+      "دم رکنا",
+      "سانس گھٹنا"
+     ],
+     [
+      "چاک گریباں",
+      "پھٹا گریبان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my breath is full of hot, spark-scattering laments; it has been long since I last strolled through a festival of lights. His sighs once more throw off sparks — bright as an illumination he has not walked through in an age.",
+   "hi": "फिर मेरा नफ़स (साँस) गर्म, शरर-बार (चिंगारियाँ बरसाते) नालों से भरा है; सैर-ए-चराग़ाँ किए मुद्दत हो गई। उसकी आहें फिर चिंगारियाँ बिखेरती हैं — उस चराग़ाँ-सी रौशन, जिसमें टहले ज़माना हुआ।",
+   "ur": "پھر میرا نفس (سانس) گرم، شرر بار (چنگاریاں برساتے) نالوں سے بھرا ہے؛ سیرِ چراغاں کیے مدت ہو گئی۔ اس کی آہیں پھر چنگاریاں بکھیرتی ہیں — اس چراغاں سی روشن، جس میں ٹہلے زمانہ ہوا۔",
+   "words": {
+    "en": [
+     [
+      "garm-nala-ha-e-sharar-bar",
+      "hot, spark-raining laments"
+     ],
+     [
+      "nafas",
+      "the breath"
+     ],
+     [
+      "sair-e-charaghan",
+      "a stroll through illuminations"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्म-नाला-हा-ए-शरर-बार",
+      "चिंगारियाँ बरसाते गर्म नाले"
+     ],
+     [
+      "नफ़स",
+      "साँस"
+     ],
+     [
+      "सैर-ए-चराग़ाँ",
+      "रौशनी में टहलना"
+     ]
+    ],
+    "ur": [
+     [
+      "گرم نالہ ہائے شرر بار",
+      "چنگاریاں برساتے گرم نالے"
+     ],
+     [
+      "نفس",
+      "سانس"
+     ],
+     [
+      "سیرِ چراغاں",
+      "روشنی میں ٹہلنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again love has set out to inquire after the heart's wounds — equipped with a hundred thousand salt-cellars. Love comes to 'tend' his wounds, but armed with endless salt to rub into them; its nursing is only fresh torment.",
+   "hi": "फिर इश्क़ दिल की जराहत (ज़ख़्मों) की पुर्सिश (ख़बरगीरी) को चला है — लाखों नमक-दान साथ लिए हुए। इश्क़ ज़ख़्मों का हाल पूछने आता है, पर बेशुमार नमक लेकर — उसकी तीमारदारी नया सितम है।",
+   "ur": "پھر عشق دل کی جراحت (زخموں) کی پرسش (خبر گیری) کو چلا ہے — لاکھوں نمک دان ساتھ لیے ہوئے۔ عشق زخموں کا حال پوچھنے آتا ہے، پر بے شمار نمک لے کر — اس کی تیمار داری نیا ستم ہے۔",
+   "words": {
+    "en": [
+     [
+      "pursish",
+      "inquiry, visiting the sick"
+     ],
+     [
+      "jarahat",
+      "a wound"
+     ],
+     [
+      "namak-dan",
+      "a salt-cellar"
+     ]
+    ],
+    "hi": [
+     [
+      "पुर्सिश",
+      "ख़बरगीरी, हाल पूछना"
+     ],
+     [
+      "जराहत",
+      "ज़ख़्म"
+     ],
+     [
+      "नमक-दाँ",
+      "नमकदान"
+     ]
+    ],
+    "ur": [
+     [
+      "پرسش",
+      "خبر گیری، حال پوچھنا"
+     ],
+     [
+      "جراحت",
+      "زخم"
+     ],
+     [
+      "نمک داں",
+      "نمک دان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again I am filling the pen of my eyelashes with the blood of my heart, making ready to embroider my skirt-hem into a garden. He dips the 'pen' of his lashes in heart's blood to paint his garment-hem into a flowering garden of bloody tears.",
+   "hi": "फिर ख़ामा-ए-मिज़्गाँ (पलकों की क़लम) को ख़ून-ए-दिल से भर रहा हूँ; दामन को चमन की तरह सजाने (तराज़ी) की तैयारी किए हुए। वो पलकों की क़लम दिल के ख़ून में डुबोकर अपने दामन को ख़ूनी आँसुओं के फूलों-सा गुलज़ार बनाते हैं।",
+   "ur": "پھر خامۂ مژگاں (پلکوں کی قلم) کو خونِ دل سے بھر رہا ہوں؛ دامن کو چمن کی طرح سجانے (طرازی) کی تیاری کیے ہوئے۔ وہ پلکوں کی قلم دل کے خون میں ڈبو کر اپنے دامن کو خونی آنسوؤں کے پھولوں سا گلزار بناتے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "khama-e-mizhgan",
+      "the pen of the eyelashes"
+     ],
+     [
+      "ba-khun-e-dil",
+      "with the heart's blood"
+     ],
+     [
+      "chaman-tarazi-e-daaman",
+      "adorning the hem like a garden"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ामा-ए-मिज़्गाँ",
+      "पलकों की क़लम"
+     ],
+     [
+      "ब-ख़ून-ए-दिल",
+      "दिल के ख़ून से"
+     ],
+     [
+      "चमन तराज़ी-ए-दामाँ",
+      "दामन को चमन-सा सजाना"
+     ]
+    ],
+    "ur": [
+     [
+      "خامۂ مژگاں",
+      "پلکوں کی قلم"
+     ],
+     [
+      "بہ خونِ دل",
+      "دل کے خون سے"
+     ],
+     [
+      "چمن طرازیِ داماں",
+      "دامن کو چمن سا سجانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the heart and the eye have become rivals to one another, each readying its means — the eye for beholding, the heart for imagining. They compete for the beloved: the eye wants to see her, the heart to picture her within.",
+   "hi": "फिर दिल और दीदा (आँख) बाहम-दिगर (आपस में) रक़ीब हो गए हैं — एक नज़्ज़ारे (देखने) का सामान किए, दूसरा ख़याल (कल्पना) का। महबूब के लिए दोनों में होड़: आँख देखना चाहे, दिल ख़याल में बसाना।",
+   "ur": "پھر دل اور دیدہ (آنکھ) باہم دگر (آپس میں) رقیب ہو گئے ہیں — ایک نظارے (دیکھنے) کا سامان کیے، دوسرا خیال (تصور) کا۔ محبوب کے لیے دونوں میں ہوڑ: آنکھ دیکھنا چاہے، دل خیال میں بسانا۔",
+   "words": {
+    "en": [
+     [
+      "baham-digar",
+      "with one another"
+     ],
+     [
+      "nazzara",
+      "beholding, the sight"
+     ],
+     [
+      "khayal",
+      "imagining, thought"
+     ]
+    ],
+    "hi": [
+     [
+      "बाहम-दिगर",
+      "आपस में"
+     ],
+     [
+      "नज़्ज़ारा",
+      "देखना, नज़ारा"
+     ],
+     [
+      "ख़याल",
+      "कल्पना, ध्यान"
+     ]
+    ],
+    "ur": [
+     [
+      "باہم دگر",
+      "آپس میں"
+     ],
+     [
+      "نظارہ",
+      "دیکھنا، نظارہ"
+     ],
+     [
+      "خیال",
+      "تصور، خیال"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the heart sets off to circle the lane of reproach, having first laid waste the idol-temple of its own conceit. The heart, having demolished the shrine of its pride, goes on pilgrimage around the street of blame — welcoming disgrace.",
+   "hi": "फिर दिल कू-ए-मलामत (निंदा की गली) के तवाफ़ (चक्कर) को जाता है, पिंदार (ग़ुरूर) का सनम-कदा (बुतख़ाना) वीरान करके। दिल अपने ग़ुरूर का मंदिर ढाकर मलामत की गली का तवाफ़ करने चलता है — रुस्वाई को गले लगाते हुए।",
+   "ur": "پھر دل کوئے ملامت (نندا کی گلی) کے طواف (چکر) کو جاتا ہے، پندار (غرور) کا صنم کدہ (بت خانہ) ویران کر کے۔ دل اپنے غرور کا مندر ڈھا کر ملامت کی گلی کا طواف کرنے چلتا ہے — رسوائی کو گلے لگاتے ہوئے۔",
+   "words": {
+    "en": [
+     [
+      "tawaf",
+      "circumambulation"
+     ],
+     [
+      "ku-e-malamat",
+      "the lane of reproach"
+     ],
+     [
+      "pindar",
+      "conceit, vanity"
+     ],
+     [
+      "sanam-kada",
+      "an idol-temple"
+     ]
+    ],
+    "hi": [
+     [
+      "तवाफ़",
+      "परिक्रमा"
+     ],
+     [
+      "कू-ए-मलामत",
+      "निंदा की गली"
+     ],
+     [
+      "पिंदार",
+      "ग़ुरूर, अहंकार"
+     ],
+     [
+      "सनम-कदा",
+      "बुतख़ाना, मंदिर"
+     ]
+    ],
+    "ur": [
+     [
+      "طواف",
+      "طواف، چکر"
+     ],
+     [
+      "کوئے ملامت",
+      "ملامت کی گلی"
+     ],
+     [
+      "پندار",
+      "غرور، پندار"
+     ],
+     [
+      "صنم کدہ",
+      "بت خانہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again desire is seeking a buyer, having spread out for sale the merchandise of reason, heart and life. Passion once more hawks its wares — intellect, heart, soul — looking for the one purchaser, the beloved.",
+   "hi": "फिर शौक़ ख़रीदार की तलब कर रहा है, अक़्ल-ओ-दिल-ओ-जाँ के माल (मता) को पेश (अर्ज़) किए हुए। चाहत फिर अपना सौदा — अक़्ल, दिल, जान — सजाकर कोई ख़रीदार (महबूब) ढूँढती है।",
+   "ur": "پھر شوق خریدار کی طلب کر رہا ہے، عقل و دل و جاں کے مال (متاع) کو پیش (عرض) کیے ہوئے۔ چاہت پھر اپنا سودا — عقل، دل، جان — سجا کر کوئی خریدار (محبوب) ڈھونڈتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "shauq",
+      "desire, longing"
+     ],
+     [
+      "kharidar",
+      "a buyer"
+     ],
+     [
+      "arz-e-mata",
+      "displaying merchandise"
+     ],
+     [
+      "aql-o-dil-o-jaan",
+      "reason, heart and life"
+     ]
+    ],
+    "hi": [
+     [
+      "शौक़",
+      "चाहत, लगन"
+     ],
+     [
+      "ख़रीदार",
+      "ख़रीदने वाला"
+     ],
+     [
+      "अर्ज़-ए-मता",
+      "माल पेश करना"
+     ],
+     [
+      "अक़्ल-ओ-दिल-ओ-जाँ",
+      "अक़्ल, दिल, जान"
+     ]
+    ],
+    "ur": [
+     [
+      "شوق",
+      "چاہت، لگن"
+     ],
+     [
+      "خریدار",
+      "خریدنے والا"
+     ],
+     [
+      "عرضِ متاع",
+      "مال پیش کرنا"
+     ],
+     [
+      "عقل و دل و جاں",
+      "عقل، دل، جان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my thought runs out to every rose and tulip, its gaze equipped with a hundred gardens. His imagination races to each flower, carrying an eye that sees a hundred gardens in it — the beloved's beauty glimpsed everywhere.",
+   "hi": "फिर हर गुल-ओ-लाला पर ख़याल दौड़ता है, निगाह को सद-गुलसिताँ (सौ बाग़ों) का सामान किए हुए। उसकी कल्पना हर फूल की ओर दौड़ती है, ऐसी नज़र लिए जो हर फूल में सौ गुलज़ार देख ले।",
+   "ur": "پھر ہر گل و لالہ پر خیال دوڑتا ہے، نگاہ کو صد گلستاں (سو باغوں) کا سامان کیے ہوئے۔ اس کی تخیل ہر پھول کی اور دوڑتی ہے، ایسی نظر لیے جو ہر پھول میں سو گلزار دیکھ لے۔",
+   "words": {
+    "en": [
+     [
+      "gul-o-lala",
+      "rose and tulip"
+     ],
+     [
+      "sad-gulsitan",
+      "a hundred gardens"
+     ],
+     [
+      "nigah ka saman",
+      "the apparatus of the gaze"
+     ]
+    ],
+    "hi": [
+     [
+      "गुल-ओ-लाला",
+      "गुलाब और लाला"
+     ],
+     [
+      "सद-गुलसिताँ",
+      "सौ गुलिस्तान"
+     ],
+     [
+      "निगाह का सामाँ",
+      "निगाह का सामान"
+     ]
+    ],
+    "ur": [
+     [
+      "گل و لالہ",
+      "گلاب اور لالہ"
+     ],
+     [
+      "صد گلستاں",
+      "سو گلستان"
+     ],
+     [
+      "نگاہ کا ساماں",
+      "نگاہ کا سامان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again I long to open the beloved's letter, having offered my life as a sacrifice to the heart-beguiling charm of its very heading. He yearns to break the seal of her letter, ready to give his life for nothing more than the alluring opening lines.",
+   "hi": "फिर नामा-ए-दिलदार (महबूब का ख़त) खोलना चाहता हूँ, जाँ को उनवान (सिरनामे) की दिल-फ़रेबी (दिल लुभाने) पर नज़्र (क़ुर्बान) किए हुए। वो महबूब का ख़त खोलने को बेक़रार, महज़ उसके दिलकश सिरनामे पर जान वारने को तैयार।",
+   "ur": "پھر نامۂ دلدار (محبوب کا خط) کھولنا چاہتا ہوں، جاں کو عنوان (سرنامے) کی دل فریبی (دل لبھانے) پر نذر (قربان) کیے ہوئے۔ وہ محبوب کا خط کھولنے کو بے قرار، محض اس کے دلکش سرنامے پر جان وارنے کو تیار۔",
+   "words": {
+    "en": [
+     [
+      "nama-e-dildar",
+      "the beloved's letter"
+     ],
+     [
+      "nazr",
+      "an offering, a sacrifice"
+     ],
+     [
+      "dil-farebi",
+      "heart-beguiling charm"
+     ],
+     [
+      "unvan",
+      "the heading, the title"
+     ]
+    ],
+    "hi": [
+     [
+      "नामा-ए-दिलदार",
+      "महबूब का ख़त"
+     ],
+     [
+      "नज़्र",
+      "भेंट, क़ुर्बानी"
+     ],
+     [
+      "दिल-फ़रेबी",
+      "दिल लुभाना"
+     ],
+     [
+      "उनवाँ",
+      "सिरनामा, शीर्षक"
+     ]
+    ],
+    "ur": [
+     [
+      "نامۂ دلدار",
+      "محبوب کا خط"
+     ],
+     [
+      "نذر",
+      "نذر، قربانی"
+     ],
+     [
+      "دل فریبی",
+      "دل لبھانا"
+     ],
+     [
+      "عنواں",
+      "سرنامہ، عنوان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my longing begs for someone to appear at the edge of the rooftop, black tresses scattered over her face. Desire craves once more the sight of her at the roof's edge, dark hair tumbling loose across her cheek.",
+   "hi": "फिर हवस (चाहत) किसी को लब-ए-बाम (छत के किनारे) पर माँगती है, ज़ुल्फ़-ए-सियाह (काली लट) रुख़ (चेहरे) पर परेशाँ (बिखरी) किए हुए। चाहत फिर उसे छत के किनारे देखना चाहती है, काली ज़ुल्फ़ें चेहरे पर बिखरी हुईं।",
+   "ur": "پھر ہوس (چاہت) کسی کو لبِ بام (چھت کے کنارے) پر مانگتی ہے، زلفِ سیاہ (کالی لٹ) رخ (چہرے) پر پریشاں (بکھری) کیے ہوئے۔ چاہت پھر اسے چھت کے کنارے دیکھنا چاہتی ہے، کالی زلفیں چہرے پر بکھری ہوئیں۔",
+   "words": {
+    "en": [
+     [
+      "lab-e-baam",
+      "the edge of the roof"
+     ],
+     [
+      "zulf-e-siyah",
+      "black tresses"
+     ],
+     [
+      "pareshan",
+      "scattered, disheveled"
+     ]
+    ],
+    "hi": [
+     [
+      "लब-ए-बाम",
+      "छत का किनारा"
+     ],
+     [
+      "ज़ुल्फ़-ए-सियाह",
+      "काली ज़ुल्फ़"
+     ],
+     [
+      "परेशाँ",
+      "बिखरी हुई"
+     ]
+    ],
+    "ur": [
+     [
+      "لبِ بام",
+      "چھت کا کنارہ"
+     ],
+     [
+      "زلفِ سیاہ",
+      "کالی زلف"
+     ],
+     [
+      "پریشاں",
+      "بکھری ہوئی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again desire wants someone facing me, her dagger of eyelashes whetted keen with kohl. Longing wishes her placed before him, the blades of her lashes sharpened the finer by their line of surma.",
+   "hi": "फिर आरज़ू किसी को मुक़ाबिल (सामने) चाहती है, सुरमे से मिज़्गाँ के दश्ना (ख़ंजर) को तेज़ किए हुए। चाहत उसे सामने देखना चाहती है, जिसकी पलकों के ख़ंजर सुरमे से और धारदार हों।",
+   "ur": "پھر آرزو کسی کو مقابل (سامنے) چاہتی ہے، سرمے سے مژگاں کے دشنہ (خنجر) کو تیز کیے ہوئے۔ چاہت اسے سامنے دیکھنا چاہتی ہے، جس کی پلکوں کے خنجر سرمے سے اور دھار دار ہوں۔",
+   "words": {
+    "en": [
+     [
+      "muqabil",
+      "facing, opposite"
+     ],
+     [
+      "dashna-e-mizhgan",
+      "the dagger of the eyelashes"
+     ],
+     [
+      "surma",
+      "kohl"
+     ]
+    ],
+    "hi": [
+     [
+      "मुक़ाबिल",
+      "सामने"
+     ],
+     [
+      "दश्ना-ए-मिज़्गाँ",
+      "पलकों का ख़ंजर"
+     ],
+     [
+      "सुरमा",
+      "काजल"
+     ]
+    ],
+    "ur": [
+     [
+      "مقابل",
+      "سامنے"
+     ],
+     [
+      "دشنۂ مژگاں",
+      "پلکوں کا خنجر"
+     ],
+     [
+      "سرمہ",
+      "کاجل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my gaze watches for a fresh springtime of coquetry — her face turned into a garden by the glow of wine. The eye waits for a new spring of grace: her cheek flushed garden-bright with the warmth of wine.",
+   "hi": "फिर निगाह एक नौ-बहार-ए-नाज़ (नाज़ की नई बहार) को ताकती है — चेहरा फ़रोग़-ए-मय (मय की आभा) से गुलिस्ताँ किए हुए। आँख नाज़ की नई बहार की राह देखती है: मय की गर्मी से दमकता, गुलज़ार-सा चेहरा।",
+   "ur": "پھر نگاہ ایک نو بہارِ ناز (ناز کی نئی بہار) کو تاکتی ہے — چہرہ فروغِ مے (مے کی آبہ) سے گلستاں کیے ہوئے۔ آنکھ ناز کی نئی بہار کی راہ دیکھتی ہے: مے کی گرمی سے دمکتا، گلزار سا چہرہ۔",
+   "words": {
+    "en": [
+     [
+      "nau-bahar-e-naz",
+      "a new spring of coquetry"
+     ],
+     [
+      "farogh-e-mai",
+      "the glow of wine"
+     ],
+     [
+      "gulistan",
+      "a garden"
+     ]
+    ],
+    "hi": [
+     [
+      "नौ-बहार-ए-नाज़",
+      "नाज़ की नई बहार"
+     ],
+     [
+      "फ़रोग़-ए-मय",
+      "मय की आभा"
+     ],
+     [
+      "गुलिस्ताँ",
+      "बाग़"
+     ]
+    ],
+    "ur": [
+     [
+      "نو بہارِ ناز",
+      "ناز کی نئی بہار"
+     ],
+     [
+      "فروغِ مے",
+      "مے کی آبہ"
+     ],
+     [
+      "گلستاں",
+      "باغ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again my heart wishes to lie fallen at someone's door, its head bowed under the burden of the doorkeeper's grudging favour. He longs once more to lie prostrate at her threshold, enduring even the condescension of her gatekeeper.",
+   "hi": "फिर जी चाहता है किसी के दर पर पड़े रहें, सर दरबाँ (दरबान) की मिन्नत (एहसान) के बोझ तले झुकाए हुए। वो फिर महबूब की दहलीज़ पर पड़े रहना चाहते हैं, दरबान के एहसान का बोझ उठाते हुए भी।",
+   "ur": "پھر جی چاہتا ہے کسی کے در پر پڑے رہیں، سر درباں (دربان) کی منت (احسان) کے بوجھ تلے جھکائے ہوئے۔ وہ پھر محبوب کی دہلیز پر پڑے رہنا چاہتے ہیں، دربان کے احسان کا بوجھ اٹھاتے ہوئے بھی۔",
+   "words": {
+    "en": [
+     [
+      "zer-bar",
+      "under the burden"
+     ],
+     [
+      "minnat-e-darban",
+      "the doorkeeper's grudging favour"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ेर-बार",
+      "बोझ तले"
+     ],
+     [
+      "मिन्नत-ए-दरबाँ",
+      "दरबान का एहसान"
+     ]
+    ],
+    "ur": [
+     [
+      "زیر بار",
+      "بوجھ تلے"
+     ],
+     [
+      "منتِ درباں",
+      "دربان کا احسان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My heart seeks again that same old leisure — to sit night and day lost in imagining the beloved. He craves the lost freedom to do nothing but dwell, dawn to dusk, on her image. A famous verse.",
+   "hi": "जी फिर वही फ़ुर्सत ढूँढता है कि रात-दिन तसव्वुर-ए-जानाँ (महबूब का ख़याल) किए बैठे रहें। वो फिर वही खोई मोहलत चाहते हैं जिसमें दिन-रात बस महबूब के ख़याल में डूबे बैठे रहें। मशहूर शेर।",
+   "ur": "جی پھر وہی فرصت ڈھونڈتا ہے کہ رات دن تصورِ جاناں (محبوب کا خیال) کیے بیٹھے رہیں۔ وہ پھر وہی کھوئی مہلت چاہتے ہیں جس میں دن رات بس محبوب کے خیال میں ڈوبے بیٹھے رہیں۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "fursat",
+      "leisure, free time"
+     ],
+     [
+      "tasavvur-e-janan",
+      "imagining the beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़ुर्सत",
+      "फ़ुरसत, अवकाश"
+     ],
+     [
+      "तसव्वुर-ए-जानाँ",
+      "महबूब का ख़याल"
+     ]
+    ],
+    "ur": [
+     [
+      "فرصت",
+      "فرصت، فراغت"
+     ],
+     [
+      "تصورِ جاناں",
+      "محبوب کا خیال"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib, do not provoke me — for once more, with a surge of tears, I sit poised and ready for a storm. The closing verse: leave him be, for his pent-up weeping is primed to break into a deluge.",
+   "hi": "ग़ालिब, हमें मत छेड़ — कि फिर जोश-ए-अश्क (आँसुओं के उबाल) से हम तूफ़ान की तैयारी (तहय्या) किए बैठे हैं। उन्हें मत उकसाओ, क्योंकि रुके आँसू फिर एक सैलाब बनकर फूटने को तैयार हैं। मक़ता।",
+   "ur": "غالب، ہمیں مت چھیڑ — کہ پھر جوشِ اشک (آنسوؤں کے ابال) سے ہم طوفان کی تیاری (تہیہ) کیے بیٹھے ہیں۔ انہیں مت اکساؤ، کیونکہ رکے آنسو پھر ایک سیلاب بن کر پھوٹنے کو تیار ہیں۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "josh-e-ashk",
+      "a surge of tears"
+     ],
+     [
+      "tahayya",
+      "readiness, preparation"
+     ],
+     [
+      "tufan",
+      "a storm"
+     ]
+    ],
+    "hi": [
+     [
+      "जोश-ए-अश्क",
+      "आँसुओं का उबाल"
+     ],
+     [
+      "तहय्या",
+      "तैयारी, आमादगी"
+     ],
+     [
+      "तूफ़ाँ",
+      "तूफ़ान"
+     ]
+    ],
+    "ur": [
+     [
+      "جوشِ اشک",
+      "آنسوؤں کا ابال"
+     ],
+     [
+      "تہیہ",
+      "تیاری، آمادگی"
+     ],
+     [
+      "طوفاں",
+      "طوفان"
      ]
     ]
    }
