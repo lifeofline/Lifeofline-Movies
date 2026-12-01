@@ -2992,6 +2992,402 @@ export const MEANINGS = {
    }
   }
  ],
+ "198": [
+  {
+   "en": "Let someone be the Son of Mary if they wish — let someone just cure this pain of mine. He is unmoved by miracle-workers; the reviving Messiah is no use to him unless he can heal this particular grief.",
+   "hi": "कोई इब्न-ए-मरियम (ईसा) हुआ करे — मुझे तो कोई मेरे दुख की दवा करे। उन्हें मोजज़े दिखाने वालों से ग़रज़ नहीं; ज़िंदा करने वाला मसीहा भी बेकार अगर वो इस ख़ास ग़म का इलाज न कर सके।",
+   "ur": "کوئی ابنِ مریم (عیسیٰ) ہوا کرے — مجھے تو کوئی میرے دکھ کی دوا کرے۔ انہیں معجزے دکھانے والوں سے غرض نہیں؛ زندہ کرنے والا مسیحا بھی بے کار اگر وہ اس خاص غم کا علاج نہ کر سکے۔",
+   "words": {
+    "en": [
+     [
+      "ibn-e-maryam",
+      "the Son of Mary, i.e. Jesus the Messiah"
+     ],
+     [
+      "dava",
+      "cure, remedy"
+     ]
+    ],
+    "hi": [
+     [
+      "इब्न-ए-मरियम",
+      "मरियम का बेटा, यानी ईसा"
+     ],
+     [
+      "दवा",
+      "इलाज"
+     ]
+    ],
+    "ur": [
+     [
+      "ابنِ مریم",
+      "مریم کا بیٹا، یعنی عیسیٰ"
+     ],
+     [
+      "دوا",
+      "علاج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted that law and custom rest on their rules — but what is anyone to do about such a killer? The beloved murders her lovers and yet stands wholly outside the reach of any law or statute.",
+   "hi": "माना कि शरअ' और आईन अपने क़ायदों पर क़ायम हैं — पर ऐसे क़ातिल का कोई क्या करे? महबूब आशिक़ों को क़त्ल करती है, फिर भी किसी शरीयत या क़ानून की पकड़ में नहीं आती।",
+   "ur": "مانا کہ شرع اور آئین اپنے قاعدوں پر قائم ہیں — پر ایسے قاتل کا کوئی کیا کرے؟ محبوب عاشقوں کو قتل کرتی ہے، پھر بھی کسی شریعت یا قانون کی پکڑ میں نہیں آتی۔",
+   "words": {
+    "en": [
+     [
+      "shara",
+      "religious law"
+     ],
+     [
+      "ain",
+      "statute, custom"
+     ],
+     [
+      "madar",
+      "basis, dependence"
+     ],
+     [
+      "qatil",
+      "killer; here, the beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "शरअ'",
+      "शरीयत, धर्म-विधान"
+     ],
+     [
+      "आईन",
+      "क़ानून, दस्तूर"
+     ],
+     [
+      "मदार",
+      "आधार, निर्भरता"
+     ],
+     [
+      "क़ातिल",
+      "हत्यारा; यहाँ महबूब"
+     ]
+    ],
+    "ur": [
+     [
+      "شرع",
+      "شریعت، دین کا قانون"
+     ],
+     [
+      "آئین",
+      "قانون، دستور"
+     ],
+     [
+      "مدار",
+      "بنیاد، انحصار"
+     ],
+     [
+      "قاتل",
+      "قاتل؛ یہاں محبوب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Her gait is like an arrow loosed from a taut bow — would that one could lodge in the heart the way it does. Her walk shoots straight to the heart; he wishes he could take hold of a heart as surely as she does.",
+   "hi": "उसकी चाल जैसे कड़ी कमान का तीर — काश कोई दिल में उसी तरह जगह कर पाए। उसका चलना सीधे दिल में उतर जाता है; काश कोई दिल में यूँ ही पैठ बना सके जैसे वो बनाती है।",
+   "ur": "اس کی چال جیسے کڑی کمان کا تیر — کاش کوئی دل میں اسی طرح جگہ کر پائے۔ اس کا چلنا سیدھے دل میں اتر جاتا ہے؛ کاش کوئی دل میں یوں ہی پیٹھ بنا سکے جیسے وہ بناتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "kadi kaman",
+      "a stiff, taut bow"
+     ],
+     [
+      "ja karna",
+      "to lodge, to find a place"
+     ]
+    ],
+    "hi": [
+     [
+      "कड़ी कमान",
+      "कसी हुई धनुष"
+     ],
+     [
+      "जा करना",
+      "जगह बनाना, समाना"
+     ]
+    ],
+    "ur": [
+     [
+      "کڑی کمان",
+      "کسی ہوئی کمان"
+     ],
+     [
+      "جا کرنا",
+      "جگہ بنانا، سمانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, a tongue is cut off at a single word — she alone may speak, and one must only listen. She tolerates no reply: the lover is reduced to silence while she says what she pleases.",
+   "hi": "वहाँ (उसके पास) एक बात पर ज़बान कट जाती है — वो कहें और सुनने वाला बस सुना करे। वो कोई जवाब गवारा नहीं करती; आशिक़ ख़ामोश रहे और वो जो चाहे कहे।",
+   "ur": "وہاں (اس کے پاس) ایک بات پر زبان کٹ جاتی ہے — وہ کہیں اور سننے والا بس سنا کرے۔ وہ کوئی جواب گوارا نہیں کرتی؛ عاشق خاموش رہے اور وہ جو چاہے کہے۔",
+   "words": {
+    "en": [
+     [
+      "zaban katna",
+      "to have one's tongue cut off; to be silenced"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़बान कटना",
+      "ज़बान कट जाना; चुप करा दिया जाना"
+     ]
+    ],
+    "ur": [
+     [
+      "زبان کٹنا",
+      "زبان کٹ جانا؛ خاموش کرا دینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In my madness I am babbling who knows what — God grant that no one makes sense of a word of it. In his frenzy he blurts out his secrets, and anxiously prays they stay unintelligible to everyone.",
+   "hi": "जुनून में मैं क्या-क्या बके जा रहा हूँ — ख़ुदा करे कोई कुछ न समझे। दीवानगी में वो अपने राज़ उगल रहे हैं, और घबराकर दुआ करते हैं कि कोई एक लफ़्ज़ भी न समझे।",
+   "ur": "جنون میں میں کیا کیا بکے جا رہا ہوں — خدا کرے کوئی کچھ نہ سمجھے۔ دیوانگی میں وہ اپنے راز اگل رہے ہیں، اور گھبرا کر دعا کرتے ہیں کہ کوئی ایک لفظ بھی نہ سمجھے۔",
+   "words": {
+    "en": [
+     [
+      "bak raha hun",
+      "I am raving, babbling"
+     ],
+     [
+      "junun",
+      "madness, frenzy"
+     ]
+    ],
+    "hi": [
+     [
+      "बक रहा हूँ",
+      "बड़बड़ा रहा हूँ"
+     ],
+     [
+      "जुनूँ",
+      "पागलपन, दीवानगी"
+     ]
+    ],
+    "ur": [
+     [
+      "بک رہا ہوں",
+      "بڑبڑا رہا ہوں"
+     ],
+     [
+      "جنوں",
+      "پاگل پن، دیوانگی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not listen if someone speaks ill; do not speak if someone acts ill. A verse of plain moral counsel: turn a deaf ear to slander, and do not retaliate against another's wrongdoing.",
+   "hi": "अगर कोई बुरा कहे तो सुनो मत; अगर कोई बुरा करे तो कहो मत। एक सीधी अख़लाक़ी नसीहत: बदगोई को अनसुना करो, और किसी की बुराई का बदला ज़बान से मत लो।",
+   "ur": "اگر کوئی برا کہے تو سنو مت؛ اگر کوئی برا کرے تو کہو مت۔ ایک سیدھی اخلاقی نصیحت: بدگوئی کو ان سنا کرو، اور کسی کی برائی کا بدلہ زبان سے مت لو۔",
+   "words": {
+    "en": [
+     [
+      "bura kahe",
+      "speaks ill, slanders"
+     ],
+     [
+      "bura kare",
+      "does wrong"
+     ]
+    ],
+    "hi": [
+     [
+      "बुरा कहे",
+      "बुरा बोले, निंदा करे"
+     ],
+     [
+      "बुरा करे",
+      "बुरा काम करे"
+     ]
+    ],
+    "ur": [
+     [
+      "برا کہے",
+      "برا بولے، بدگوئی کرے"
+     ],
+     [
+      "برا کرے",
+      "برا کام کرے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Hold someone back if they go astray; forgive them if they commit a fault. The gentle ethical counsel continues: restrain the one who errs, and pardon the one who slips.",
+   "hi": "अगर कोई ग़लत चले तो रोक लो; अगर कोई ख़ता करे तो बख़्श दो। नरम अख़लाक़ी नसीहत जारी है: भटकने वाले को रोको, और ख़ता करने वाले को माफ़ कर दो।",
+   "ur": "اگر کوئی غلط چلے تو روک لو؛ اگر کوئی خطا کرے تو بخش دو۔ نرم اخلاقی نصیحت جاری ہے: بھٹکنے والے کو روکو، اور خطا کرنے والے کو معاف کر دو۔",
+   "words": {
+    "en": [
+     [
+      "ghalat chale",
+      "goes astray"
+     ],
+     [
+      "khata",
+      "a fault, an error"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़लत चले",
+      "भटके, ग़लत राह जाए"
+     ],
+     [
+      "ख़ता",
+      "ग़लती, चूक"
+     ]
+    ],
+    "ur": [
+     [
+      "غلط چلے",
+      "بھٹکے، غلط راہ جائے"
+     ],
+     [
+      "خطا",
+      "غلطی، چوک"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who is there that is not in need — so whose need, then, could anyone ever fulfil? Everyone alike is wanting; no one stands secure enough to satisfy another's need. A levelling truth.",
+   "hi": "कौन है जो हाजत-मंद नहीं — तो किसकी हाजत कोई रवा करे? हर कोई मोहताज है; कोई इतना बे-नियाज़ नहीं कि दूसरे की ज़रूरत पूरी कर सके। एक बराबरी दिखाता सच।",
+   "ur": "کون ہے جو حاجت مند نہیں — تو کس کی حاجت کوئی روا کرے؟ ہر کوئی محتاج ہے؛ کوئی اتنا بے نیاز نہیں کہ دوسرے کی ضرورت پوری کر سکے۔ ایک برابری دکھاتا سچ۔",
+   "words": {
+    "en": [
+     [
+      "hajat-mand",
+      "needy, in want"
+     ],
+     [
+      "hajat rava",
+      "fulfilling a need"
+     ]
+    ],
+    "hi": [
+     [
+      "हाजत-मंद",
+      "ज़रूरतमंद"
+     ],
+     [
+      "हाजत रवा",
+      "ज़रूरत पूरी करना"
+     ]
+    ],
+    "ur": [
+     [
+      "حاجت مند",
+      "ضرورت مند"
+     ],
+     [
+      "حاجت روا",
+      "ضرورت پوری کرنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What good did Khizr do for Alexander — so now whom should anyone take as a guide? Even the deathless guide Khizr could not win Alexander the water of life; so to trust any guide is pointless. (Draws on the Khizr–Sikandar legend.)",
+   "hi": "ख़िज़्र ने सिकंदर के साथ किया ही क्या — अब किसी को रहनुमा कोई क्यों बनाए? अमर रहनुमा ख़िज़्र भी सिकंदर को आब-ए-हयात न दिला सका; सो किसी रहबर पर भरोसा बेकार है। (ख़िज़्र-सिकंदर की दास्तान पर।)",
+   "ur": "خضر نے سکندر کے ساتھ کیا ہی کیا — اب کسی کو رہنما کوئی کیوں بنائے؟ امر رہنما خضر بھی سکندر کو آبِ حیات نہ دلا سکا؛ سو کسی رہبر پر بھروسا بے کار ہے۔ (خضر سکندر کی داستان پر۔)",
+   "words": {
+    "en": [
+     [
+      "khizr",
+      "the deathless guide of legend"
+     ],
+     [
+      "sikandar",
+      "Alexander"
+     ],
+     [
+      "rahnuma",
+      "a guide, a leader"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़िज़्र",
+      "दास्तान का अमर रहनुमा"
+     ],
+     [
+      "सिकंदर",
+      "सिकंदर, एलेक्ज़ेंडर"
+     ],
+     [
+      "रहनुमा",
+      "मार्गदर्शक, रहबर"
+     ]
+    ],
+    "ur": [
+     [
+      "خضر",
+      "داستان کا امر رہنما"
+     ],
+     [
+      "سکندر",
+      "سکندر"
+     ],
+     [
+      "رہنما",
+      "رہبر، رہنما"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When expectation itself has fallen away, Ghalib — why should anyone complain of anyone? Once you expect nothing from people, there is no ground left for grievance. A resigned, strangely freeing close.",
+   "hi": "जब तवक़्क़ो' ही उठ गई, ग़ालिब — तो कोई किसी का गिला क्यों करे? जब लोगों से कोई उम्मीद ही न रहे, तो शिकायत की कोई बुनियाद नहीं बचती। एक सब्र-भरा, अजीब तरह आज़ाद करता मक़्ता।",
+   "ur": "جب توقع ہی اٹھ گئی، غالب — تو کوئی کسی کا گلہ کیوں کرے؟ جب لوگوں سے کوئی امید ہی نہ رہے، تو شکایت کی کوئی بنیاد نہیں بچتی۔ ایک صبر بھرا، عجیب طرح آزاد کرتا مقطع۔",
+   "words": {
+    "en": [
+     [
+      "tavaqqo",
+      "expectation, hope"
+     ],
+     [
+      "gila",
+      "a complaint, a reproach"
+     ]
+    ],
+    "hi": [
+     [
+      "तवक़्क़ो'",
+      "उम्मीद, आशा"
+     ],
+     [
+      "गिला",
+      "शिकायत, उलाहना"
+     ]
+    ],
+    "ur": [
+     [
+      "توقع",
+      "امید، آس"
+     ],
+     [
+      "گلہ",
+      "شکایت، شکوہ"
+     ]
+    ]
+   }
+  }
+ ],
  "199": [
   {
    "en": "When there was nothing, God was; were there nothing, God would still be — it was my own being that drowned me; had I not existed, what would I be? The metaphysical opening blames selfhood itself: existence is the fall, and non-being would have left him untroubled in God.",
@@ -4774,6 +5170,317 @@ export const MEANINGS = {
      [
       "شرم",
       "لاج، حیا"
+     ]
+    ]
+   }
+  }
+ ],
+ "215": [
+  {
+   "en": "She is a fault-finder, so the grief of my heart cannot be told to her — how can anything come right where even careful speech fails? She picks at every word, so he can never voice his sorrow; nothing can be arranged with one so critical.",
+   "hi": "वो नुक्ता-चीं है, सो दिल का ग़म उसे सुनाया नहीं जाता — बात कैसे बने जहाँ बात बनाए भी न बने? वो हर लफ़्ज़ में ऐब निकालती है, सो वो अपना ग़म कह ही नहीं पाते; ऐसी नुक्ता-चीं से कुछ तय नहीं होता।",
+   "ur": "وہ نکتہ چیں ہے، سو دل کا غم اسے سنایا نہیں جاتا — بات کیسے بنے جہاں بات بنائے بھی نہ بنے؟ وہ ہر لفظ میں عیب نکالتی ہے، سو وہ اپنا غم کہہ ہی نہیں پاتے؛ ایسی نکتہ چیں سے کچھ طے نہیں ہوتا۔",
+   "words": {
+    "en": [
+     [
+      "nukta-chin",
+      "a fault-finder, a nitpicker"
+     ],
+     [
+      "baat banana",
+      "to put something well, to manage a matter"
+     ]
+    ],
+    "hi": [
+     [
+      "नुक्ता-चीं",
+      "नुक्ताचीनी करने वाला, ऐब निकालने वाला"
+     ],
+     [
+      "बात बनाना",
+      "बात सँवारना, मामला सुलझाना"
+     ]
+    ],
+    "ur": [
+     [
+      "نکتہ چیں",
+      "عیب نکالنے والا"
+     ],
+     [
+      "بات بنانا",
+      "بات سنوارنا، معاملہ سلجھانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I do call her, yet O passion of my heart — may something come over her such that she cannot help but come. He summons her; but he wishes his own heart's longing could put her in a state where coming is her only choice.",
+   "hi": "मैं बुलाता तो हूँ उसे, मगर ऐ जज़्बा-ए-दिल — उस पर कुछ ऐसी बन जाए कि बिन आए न रहे। वो उसे बुलाते हैं; पर चाहते हैं कि उनके दिल की तड़प महबूब को ऐसी हालत में डाल दे कि आए बग़ैर चारा ही न रहे।",
+   "ur": "میں بلاتا تو ہوں اسے، مگر اے جذبۂ دل — اس پر کچھ ایسی بن جائے کہ بن آئے نہ رہے۔ وہ اسے بلاتے ہیں؛ پر چاہتے ہیں کہ ان کے دل کی تڑپ محبوب کو ایسی حالت میں ڈال دے کہ آئے بغیر چارہ ہی نہ رہے۔",
+   "words": {
+    "en": [
+     [
+      "jazba-e-dil",
+      "the passion, the pull of the heart"
+     ]
+    ],
+    "hi": [
+     [
+      "जज़्बा-ए-दिल",
+      "दिल का जज़्बा, कशिश"
+     ]
+    ],
+    "ur": [
+     [
+      "جذبۂ دل",
+      "دل کا جذبہ، کشش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She thinks it a game — I fear she may drop me, forget me; would it were even so that she could not do without tormenting me. He would rather be tortured than forgotten; let her at least need to keep tormenting him.",
+   "hi": "उसने इसे खेल समझा है — कहीं छोड़ न दे, भूल न जाए; काश यूँ भी हो कि मेरे सताए बिना उसे चैन न पड़े। वो भूले जाने से बेहतर सताया जाना समझते हैं; कम-से-कम उसे उन्हें तड़पाने की ज़रूरत तो रहे।",
+   "ur": "اس نے اسے کھیل سمجھا ہے — کہیں چھوڑ نہ دے، بھول نہ جائے؛ کاش یوں بھی ہو کہ میرے ستائے بنا اسے چین نہ پڑے۔ وہ بھولے جانے سے بہتر ستایا جانا سمجھتے ہیں؛ کم از کم اسے انہیں تڑپانے کی ضرورت تو رہے۔",
+   "words": {
+    "en": [
+     [
+      "khel samajhna",
+      "to take as a game"
+     ],
+     [
+      "satana",
+      "to torment, to tease"
+     ]
+    ],
+    "hi": [
+     [
+      "खेल समझना",
+      "खेल समझ लेना"
+     ],
+     [
+      "सताना",
+      "तकलीफ़ देना, छेड़ना"
+     ]
+    ],
+    "ur": [
+     [
+      "کھیل سمجھنا",
+      "کھیل سمجھ لینا"
+     ],
+     [
+      "ستانا",
+      "تکلیف دینا، چھیڑنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The rival wanders about carrying your letter so openly that, if anyone asked 'what is this,' he could not hide it. A pang of jealousy: the rival flaunts the beloved's letter shamelessly, unable and unwilling to conceal the favour.",
+   "hi": "ग़ैर तेरा ख़त यूँ लिए फिरता है कि अगर कोई पूछे ‘ये क्या है’ तो छुपाए न बने। एक रश्क की चुभन: रक़ीब महबूब का ख़त बे-शर्मी से दिखाता फिरता है, न छुपा सकता है न छुपाना चाहता है।",
+   "ur": "غیر تیرا خط یوں لیے پھرتا ہے کہ اگر کوئی پوچھے ‘یہ کیا ہے’ تو چھپائے نہ بنے۔ ایک رشک کی چبھن: رقیب محبوب کا خط بے شرمی سے دکھاتا پھرتا ہے، نہ چھپا سکتا ہے نہ چھپانا چاہتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "ghair",
+      "the rival, the other"
+     ],
+     [
+      "khat",
+      "a letter"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ैर",
+      "रक़ीब, ग़ैर"
+     ],
+     [
+      "ख़त",
+      "पत्र, चिट्ठी"
+     ]
+    ],
+    "ur": [
+     [
+      "غیر",
+      "رقیب، غیر"
+     ],
+     [
+      "خط",
+      "خط، چٹھی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A curse on this delicacy of hers — fine, she is lovely, but so what? Even if she came to hand, one could not lay a hand on her. She is so fragile that her very attainability is useless: to touch her would be to break her.",
+   "hi": "इस नज़ाकत का बुरा हो — वो ख़ूबसूरत हैं तो क्या? हाथ भी आ जाएँ तो उन्हें हाथ लगाए न बने। वो इतनी नाज़ुक हैं कि पास आ जाना भी बेकार: छूना मानो तोड़ देना हो।",
+   "ur": "اس نزاکت کا برا ہو — وہ خوبصورت ہیں تو کیا؟ ہاتھ بھی آ جائیں تو انہیں ہاتھ لگائے نہ بنے۔ وہ اتنی نازک ہیں کہ پاس آ جانا بھی بے کار: چھونا مانو توڑ دینا ہو۔",
+   "words": {
+    "en": [
+     [
+      "nazakat",
+      "delicacy, fragility"
+     ]
+    ],
+    "hi": [
+     [
+      "नज़ाकत",
+      "कोमलता, नज़ुकी"
+     ]
+    ],
+    "ur": [
+     [
+      "نزاکت",
+      "نزاکت، نرمی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who can say whose display of splendour this is — she has let fall such a veil that it cannot be lifted. The divine or beloved manifestation fills everything yet stays so veiled that none can unveil or even name it. A mystical turn.",
+   "hi": "कौन कह सके कि ये जल्वागरी किसकी है — उसने ऐसा पर्दा डाला है कि उठाए न उठे। वो ख़ुदाई/महबूब की तजल्ली हर ओर है फिर भी ऐसे पर्दे में कि कोई उसे न उठा सके, न नाम दे सके। एक सूफ़ियाना मोड़।",
+   "ur": "کون کہہ سکے کہ یہ جلوہ گری کس کی ہے — اس نے ایسا پردہ ڈالا ہے کہ اٹھائے نہ اٹھے۔ وہ خدائی/محبوب کی تجلی ہر اور ہے پھر بھی ایسے پردے میں کہ کوئی اسے نہ اٹھا سکے، نہ نام دے سکے۔ ایک صوفیانہ موڑ۔",
+   "words": {
+    "en": [
+     [
+      "jalva-gari",
+      "a display of splendour, a manifestation"
+     ],
+     [
+      "parda",
+      "a veil"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वागरी",
+      "जल्वा दिखाना, तजल्ली"
+     ],
+     [
+      "पर्दा",
+      "आवरण, पर्दा"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوہ گری",
+      "جلوہ دکھانا، تجلی"
+     ],
+     [
+      "پردہ",
+      "پردہ، حجاب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I need not watch for death, for it never fails to come — but I long for you, who, if you will not come, cannot even be summoned. Death arrives unbidden; the beloved will not, and cannot be compelled — the whole cruelty held in that contrast.",
+   "hi": "मौत की राह क्या देखूँ, वो तो बिन बुलाए आ ही जाती है — पर तुम्हें चाहूँ, जो न आओ तो बुलाए भी न बने। मौत ख़ुद चली आती है; महबूब नहीं आता और उसे मजबूर भी नहीं किया जा सकता — सारा सितम इसी फ़र्क़ में है।",
+   "ur": "موت کی راہ کیا دیکھوں، وہ تو بن بلائے آ ہی جاتی ہے — پر تمہیں چاہوں، جو نہ آؤ تو بلائے بھی نہ بنے۔ موت خود چلی آتی ہے؛ محبوب نہیں آتا اور اسے مجبور بھی نہیں کیا جا سکتا — سارا ستم اسی فرق میں ہے۔",
+   "words": {
+    "en": [
+     [
+      "maut ki rah dekhna",
+      "to watch and wait for death"
+     ],
+     [
+      "bulana",
+      "to call, to summon"
+     ]
+    ],
+    "hi": [
+     [
+      "मौत की राह देखना",
+      "मौत का इंतज़ार करना"
+     ],
+     [
+      "बुलाना",
+      "पुकारना, बुलावा देना"
+     ]
+    ],
+    "ur": [
+     [
+      "موت کی راہ دیکھنا",
+      "موت کا انتظار کرنا"
+     ],
+     [
+      "بلانا",
+      "پکارنا، بلاوا دینا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Such a burden has slipped from my head that it cannot be lifted; such a task has befallen me that it cannot be set right. He is utterly overwhelmed — a weight he can neither carry nor put down, a matter he can neither finish nor mend.",
+   "hi": "सर से ऐसा बोझ गिरा है कि उठाए न उठे — ऐसा काम आन पड़ा है कि बनाए न बने। वो बिलकुल बेबस हैं — एक बोझ जो न उठता है न उतरता, एक काम जो न सँवरता है न पूरा होता।",
+   "ur": "سر سے ایسا بوجھ گرا ہے کہ اٹھائے نہ اٹھے — ایسا کام آن پڑا ہے کہ بنائے نہ بنے۔ وہ بالکل بے بس ہیں — ایک بوجھ جو نہ اٹھتا ہے نہ اترتا، ایک کام جو نہ سنورتا ہے نہ پورا ہوتا۔",
+   "words": {
+    "en": [
+     [
+      "bojh",
+      "a burden, a weight"
+     ],
+     [
+      "aan padna",
+      "to befall suddenly"
+     ]
+    ],
+    "hi": [
+     [
+      "बोझ",
+      "भार, बोझ"
+     ],
+     [
+      "आन पड़ना",
+      "अचानक आ पड़ना"
+     ]
+    ],
+    "ur": [
+     [
+      "بوجھ",
+      "بوجھ، بار"
+     ],
+     [
+      "آن پڑنا",
+      "اچانک آ پڑنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Love is not within one's power, Ghalib — it is that fire which will not catch when you set it, nor be put out when you try. The famous close: love is a flame beyond the will, impossible to kindle at command or to quench once lit.",
+   "hi": "इश्क़ पर किसी का ज़ोर नहीं, ग़ालिब — ये वो आग है जो लगाए न लगे, और बुझाए न बुझे। मशहूर मक़्ता: इश्क़ इरादे से परे एक आग है, न हुक्म से जलती है, न जल उठने के बाद बुझती है।",
+   "ur": "عشق پر کسی کا زور نہیں، غالب — یہ وہ آگ ہے جو لگائے نہ لگے، اور بجھائے نہ بجھے۔ مشہور مقطع: عشق ارادے سے پرے ایک آگ ہے، نہ حکم سے جلتی ہے، نہ جل اٹھنے کے بعد بجھتی ہے۔",
+   "words": {
+    "en": [
+     [
+      "atish",
+      "fire"
+     ],
+     [
+      "bujhana",
+      "to extinguish, to put out"
+     ]
+    ],
+    "hi": [
+     [
+      "आतिश",
+      "आग"
+     ],
+     [
+      "बुझाना",
+      "बुझा देना"
+     ]
+    ],
+    "ur": [
+     [
+      "آتش",
+      "آگ"
+     ],
+     [
+      "بجھانا",
+      "بجھا دینا"
      ]
     ]
    }
