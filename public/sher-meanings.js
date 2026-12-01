@@ -16713,6 +16713,1546 @@ export const MEANINGS = {
    }
   }
  ],
+ "32": [
+  {
+   "en": "From fear of the rival I do not bid my senses farewell; alas, O my own will, that I have been reduced to such helplessness! He cannot even afford to faint in her presence, lest the rival profit — and he grieves that his free will has come to this. The opening verse.",
+   "hi": "बीम-ए-रक़ीब (रक़ीब के डर) से हम विदा'-ए-होश (होश को अलविदा, यानी बेहोशी) नहीं करते; ऐ इख़्तियार (अपने इरादे), याँ तलक (यहाँ तक) मजबूर हुए — हैफ़ (अफ़सोस)! रक़ीब के डर से मैं बेहोश तक नहीं हो सकता; ऐ मेरे इख़्तियार, मैं इस क़दर मजबूर हो गया — अफ़सोस! मतला।",
+   "ur": "بیمِ رقیب (رقیب کے ڈر) سے ہم وداعِ ہوش (ہوش کو الوداع، یعنی بے ہوشی) نہیں کرتے؛ اے اختیار (اپنے ارادے)، یاں تلک (یہاں تک) مجبور ہوئے — ہیف (افسوس)! رقیب کے ڈر سے میں بے ہوش تک نہیں ہو سکتا؛ اے میرے اختیار، میں اس قدر مجبور ہو گیا — افسوس! مطلع۔",
+   "words": {
+    "en": [
+     [
+      "bim-e-raqib",
+      "fear of the rival"
+     ],
+     [
+      "vida'-e-hosh",
+      "bidding farewell to the senses (swooning)"
+     ],
+     [
+      "majbur",
+      "helpless, compelled"
+     ],
+     [
+      "ikhtiyar",
+      "free will, volition"
+     ],
+     [
+      "haif",
+      "alas"
+     ]
+    ],
+    "hi": [
+     [
+      "बीम-ए-रक़ीब",
+      "रक़ीब का डर"
+     ],
+     [
+      "विदा'-ए-होश",
+      "होश को अलविदा (बेहोशी)"
+     ],
+     [
+      "मजबूर",
+      "बेबस"
+     ],
+     [
+      "इख़्तियार",
+      "इरादा, वश"
+     ],
+     [
+      "हैफ़",
+      "अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "بیمِ رقیب",
+      "رقیب کا ڈر"
+     ],
+     [
+      "وداعِ ہوش",
+      "ہوش کو الوداع (بے ہوشی)"
+     ],
+     [
+      "مجبور",
+      "بے بس"
+     ],
+     [
+      "اختیار",
+      "ارادہ، وش"
+     ],
+     [
+      "ہیف",
+      "افسوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heart smarts: why did we not burn up once and for all? Alas, O incompleteness of the fire-raining breath! He is vexed that he did not simply burn away in one stroke — his flame-breathing sighs keep smouldering without consuming him.",
+   "hi": "दिल जलता है कि हम एक बार ही क्यूँ न जल गए? ऐ ना-तमामी-ए-नफ़स-ए-शोला-बार (शोले बरसाती साँस के अधूरेपन), हैफ़! दिल कुढ़ता है कि एक ही बार में क्यूँ न जल मिटे — ऐ शोले उगलती साँस के अधूरेपन, अफ़सोस!",
+   "ur": "دل جلتا ہے کہ ہم ایک بار ہی کیوں نہ جل گئے؟ اے نا تمامیِ نفسِ شعلہ بار (شعلے برساتی سانس کے ادھورے پن)، ہیف! دل کڑھتا ہے کہ ایک ہی بار میں کیوں نہ جل مٹے — اے شعلے اگلتی سانس کے ادھورے پن، افسوس!",
+   "words": {
+    "en": [
+     [
+      "jalta hai dil",
+      "the heart burns/smarts"
+     ],
+     [
+      "ik bar jal gaye",
+      "burned up once and for all"
+     ],
+     [
+      "na-tamami",
+      "incompleteness"
+     ],
+     [
+      "nafas-e-shola-bar",
+      "the fire-raining breath"
+     ],
+     [
+      "haif",
+      "alas"
+     ]
+    ],
+    "hi": [
+     [
+      "जलता है दिल",
+      "दिल जलता है"
+     ],
+     [
+      "इक बार जल गए",
+      "एक बार में जल मिटे"
+     ],
+     [
+      "ना-तमामी",
+      "अधूरापन"
+     ],
+     [
+      "नफ़स-ए-शोला-बार",
+      "शोले बरसाती साँस"
+     ],
+     [
+      "हैफ़",
+      "अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "جلتا ہے دل",
+      "دل جلتا ہے"
+     ],
+     [
+      "اک بار جل گئے",
+      "ایک بار میں جل مٹے"
+     ],
+     [
+      "نا تمامی",
+      "ادھورا پن"
+     ],
+     [
+      "نفسِ شعلہ بار",
+      "شعلے برساتی سانس"
+     ],
+     [
+      "ہیف",
+      "افسوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even when you write a letter, alas, it is in the faint dust-script; you bear such rancour against me — a thousand pities! When she deigns to write, her hand is the barely-legible 'ghubar' script — a sign of the coldness she bears him. The title verse (a pun: ghubar = faint script / dust, kudurat = rancour / murkiness).",
+   "hi": "नामा (ख़त) भी लिखते हो तो ब-ख़त-ए-ग़ुबार (धुँधली ग़ुबार-लिखावट में) — हैफ़! मुझ से इतनी कुदूरत (रंजिश/मैल) रखते हो — हज़ार हैफ़! ख़त भी लिखो तो महीन, धुँधली लिखावट में — अफ़सोस! मुझसे इतनी रंजिश रखते हो — हज़ार अफ़सोस! (ग़ुबार=धुँधली लिखावट/धूल, कुदूरत=रंजिश/मैल पर खेल।) उन्वानी शेर।",
+   "ur": "نامہ (خط) بھی لکھتے ہو تو بہ خطِ غبار (دھندلی غبار لکھاوٹ میں) — ہیف! مجھ سے اتنی کدورت (رنجش/میل) رکھتے ہو — ہزار ہیف! خط بھی لکھو تو مہین، دھندلی لکھاوٹ میں — افسوس! مجھ سے اتنی رنجش رکھتے ہو — ہزار افسوس! (غبار=دھندلی لکھاوٹ/دھول، کدورت=رنجش/میل پر کھیل۔) عنوانی شعر۔",
+   "words": {
+    "en": [
+     [
+      "nama",
+      "a letter"
+     ],
+     [
+      "ba-khat-e-ghubar",
+      "in the faint 'dust' script"
+     ],
+     [
+      "kudurat",
+      "rancour, resentment (also: murkiness)"
+     ],
+     [
+      "hazar haif",
+      "a thousand pities"
+     ]
+    ],
+    "hi": [
+     [
+      "नामा",
+      "ख़त"
+     ],
+     [
+      "ब-ख़त-ए-ग़ुबार",
+      "धुँधली ग़ुबार-लिखावट में"
+     ],
+     [
+      "कुदूरत",
+      "रंजिश, मैल"
+     ],
+     [
+      "हज़ार हैफ़",
+      "हज़ार अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "نامہ",
+      "خط"
+     ],
+     [
+      "بہ خطِ غبار",
+      "دھندلی غبار لکھاوٹ میں"
+     ],
+     [
+      "کدورت",
+      "رنجش، میل"
+     ],
+     [
+      "ہزار ہیف",
+      "ہزار افسوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The beauties' grace kept no faith beyond a breath; alas, the litter of their glance rode on the shoulder of a spark! Their kindness lasted no longer than a breath — their glance borne off as fleetingly as a spark flies up and dies.",
+   "hi": "बुताँ (हसीनों) के करम ने बेश अज़ नफ़स (एक साँस से ज़्यादा) वफ़ा न की; महमिल-ए-निगाह (निगाह की महमिल/पालकी) ब-दोश-ए-शरार (चिंगारी के काँधे पर) था — हैफ़! हसीनों की मेहरबानी एक साँस से ज़्यादा न टिकी; उनकी निगाह की पालकी तो चिंगारी के काँधे पर सवार थी — पल में ग़ायब। अफ़सोस।",
+   "ur": "بتاں (حسینوں) کے کرم نے بیش از نفس (ایک سانس سے زیادہ) وفا نہ کی؛ محملِ نگاہ (نگاہ کی محمل/پالکی) بہ دوشِ شرار (چنگاری کے کاندھے پر) تھا — ہیف! حسینوں کی مہربانی ایک سانس سے زیادہ نہ ٹکی؛ ان کی نگاہ کی پالکی تو چنگاری کے کاندھے پر سوار تھی — پل میں غائب۔ افسوس۔",
+   "words": {
+    "en": [
+     [
+      "besh az nafas",
+      "beyond a breath"
+     ],
+     [
+      "butaN ke karam",
+      "the favour of the beauties"
+     ],
+     [
+      "vafa na ki",
+      "kept no faith"
+     ],
+     [
+      "mahmil-e-nigah",
+      "the litter of the glance"
+     ],
+     [
+      "ba-dosh-e-sharar",
+      "on the shoulder of a spark"
+     ]
+    ],
+    "hi": [
+     [
+      "बेश अज़ नफ़स",
+      "एक साँस से ज़्यादा"
+     ],
+     [
+      "बुताँ के करम",
+      "हसीनों की मेहरबानी"
+     ],
+     [
+      "वफ़ा न की",
+      "वफ़ा न निभाई"
+     ],
+     [
+      "महमिल-ए-निगाह",
+      "निगाह की पालकी"
+     ],
+     [
+      "ब-दोश-ए-शरार",
+      "चिंगारी के काँधे पर"
+     ]
+    ],
+    "ur": [
+     [
+      "بیش از نفس",
+      "ایک سانس سے زیادہ"
+     ],
+     [
+      "بتاں کے کرم",
+      "حسینوں کی مہربانی"
+     ],
+     [
+      "وفا نہ کی",
+      "وفا نہ نبھائی"
+     ],
+     [
+      "محملِ نگاہ",
+      "نگاہ کی پالکی"
+     ],
+     [
+      "بہ دوشِ شرار",
+      "چنگاری کے کاندھے پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It was meant to burn only me, O flame-scattering sigh; alas, not a single spark ever fell on the rival's house! His fiery sighs consume only himself — never once harming the rival. A bitterly comic verse.",
+   "hi": "ऐ आह-ए-शो'ला-रेज़ (शोले बिखेरती आह), (ये) मेरे ही जलाने को थी; ग़ैर (रक़ीब) के घर पर कोई शरार (चिंगारी) न पड़ा — हैफ़! ऐ शोले बरसाती आह, तू बस मुझी को जलाने आई; रक़ीब के घर तो एक चिंगारी भी न गिरी — अफ़सोस!",
+   "ur": "اے آہِ شعلہ ریز (شعلے بکھیرتی آہ)، (یہ) میرے ہی جلانے کو تھی؛ غیر (رقیب) کے گھر پر کوئی شرار (چنگاری) نہ پڑا — ہیف! اے شعلے برساتی آہ، تو بس مجھی کو جلانے آئی؛ رقیب کے گھر تو ایک چنگاری بھی نہ گری — افسوس!",
+   "words": {
+    "en": [
+     [
+      "ah-e-shola-rez",
+      "the flame-scattering sigh"
+     ],
+     [
+      "ghair ke ghar",
+      "the rival's house"
+     ],
+     [
+      "sharar",
+      "a spark"
+     ],
+     [
+      "haif",
+      "alas"
+     ]
+    ],
+    "hi": [
+     [
+      "आह-ए-शो'ला-रेज़",
+      "शोले बिखेरती आह"
+     ],
+     [
+      "ग़ैर के घर",
+      "रक़ीब का घर"
+     ],
+     [
+      "शरार",
+      "चिंगारी"
+     ],
+     [
+      "हैफ़",
+      "अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "آہِ شعلہ ریز",
+      "شعلے بکھیرتی آہ"
+     ],
+     [
+      "غیر کے گھر",
+      "رقیب کا گھر"
+     ],
+     [
+      "شرار",
+      "چنگاری"
+     ],
+     [
+      "ہیف",
+      "افسوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The rose is the face of some anxiety-prone temperament; alas, spring itself is panicking from the fear of autumn! Even in bloom, transience makes spring tremble — the rose wears the look of a nervous disposition.",
+   "hi": "गुल किसी ख़फ़क़ानी मिज़ाज (घबराहट-भरे मिज़ाज) का चेहरा है; बहार बीम-ए-ख़िज़ाँ (ख़िज़ाँ के ख़ौफ़) से घबरा रही है — हैफ़! गुल तो गोया किसी घबराए मिज़ाज का चेहरा; बहार ख़ुद ख़िज़ाँ के डर से घबराई — अफ़सोस!",
+   "ur": "گل کسی خفقانی مزاج (گھبراہٹ بھرے مزاج) کا چہرہ ہے؛ بہار بیمِ خزاں (خزاں کے خوف) سے گھبرا رہی ہے — ہیف! گل تو گویا کسی گھبرائے مزاج کا چہرہ؛ بہار خود خزاں کے ڈر سے گھبرائی — افسوس!",
+   "words": {
+    "en": [
+     [
+      "gul chehra",
+      "the rose is the face (of)"
+     ],
+     [
+      "khafaqani mizaj",
+      "an anxiety-prone temperament"
+     ],
+     [
+      "ghabra rahi hai",
+      "is flustered, panicking"
+     ],
+     [
+      "bim-e-khizaN",
+      "fear of autumn"
+     ],
+     [
+      "bahar",
+      "spring"
+     ]
+    ],
+    "hi": [
+     [
+      "गुल चेहरा",
+      "गुल का चेहरा"
+     ],
+     [
+      "ख़फ़क़ानी मिज़ाज",
+      "घबराहट-भरा मिज़ाज"
+     ],
+     [
+      "घबरा रही है",
+      "घबरा रही है"
+     ],
+     [
+      "बीम-ए-ख़िज़ाँ",
+      "ख़िज़ाँ का ख़ौफ़"
+     ],
+     [
+      "बहार",
+      "वसंत"
+     ]
+    ],
+    "ur": [
+     [
+      "گل چہرہ",
+      "گل کا چہرہ"
+     ],
+     [
+      "خفقانی مزاج",
+      "گھبراہٹ بھرا مزاج"
+     ],
+     [
+      "گھبرا رہی ہے",
+      "گھبرا رہی ہے"
+     ],
+     [
+      "بیمِ خزاں",
+      "خزاں کا خوف"
+     ],
+     [
+      "بہار",
+      "بہار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She bears grudges even against my fistful of dust; alas, even when I found a place in her heart, it was only as a speck of dust! Her rancour reaches even his humble remains — and his one 'place' in her heart was merely as a resented mote. (A pun on ghubar/kudurat = dust / resentment.)",
+   "hi": "उसको मेरी मुश्त-ए-ख़ाक (मुट्ठी भर धूल) से भी कुदूरतें (रंजिशें) हैं; दिल में जगह पाई भी तो ग़ुबार (धूल/मैल) बनकर — हैफ़! उसे मेरी मुट्ठी-भर ख़ाक से भी शिकायतें; दिल में जगह मिली भी तो बस एक धूल के ज़र्रे (रंजिश) की तरह — अफ़सोस! (ग़ुबार/कुदूरत = धूल/रंजिश पर खेल।)",
+   "ur": "اس کو میری مشتِ خاک (مٹھی بھر دھول) سے بھی کدورتیں (رنجشیں) ہیں؛ دل میں جگہ پائی بھی تو غبار (دھول/میل) بن کر — ہیف! اسے میری مٹھی بھر خاک سے بھی شکایتیں؛ دل میں جگہ ملی بھی تو بس ایک دھول کے ذرے (رنجش) کی طرح — افسوس! (غبار/کدورت = دھول/رنجش پر کھیل۔)",
+   "words": {
+    "en": [
+     [
+      "musht-e-khak",
+      "a fistful of dust"
+     ],
+     [
+      "kudurat",
+      "rancour (pun: dustiness)"
+     ],
+     [
+      "pai jagah",
+      "found a place"
+     ],
+     [
+      "ho kar ghubar",
+      "having become dust/a mote"
+     ],
+     [
+      "haif",
+      "alas"
+     ]
+    ],
+    "hi": [
+     [
+      "मुश्त-ए-ख़ाक",
+      "मुट्ठी भर धूल"
+     ],
+     [
+      "कुदूरत",
+      "रंजिश, मैल"
+     ],
+     [
+      "पाई जगह",
+      "जगह मिली"
+     ],
+     [
+      "हो कर ग़ुबार",
+      "धूल/ज़र्रा बनकर"
+     ],
+     [
+      "हैफ़",
+      "अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "مشتِ خاک",
+      "مٹھی بھر دھول"
+     ],
+     [
+      "کدورت",
+      "رنجش، میل"
+     ],
+     [
+      "پائی جگہ",
+      "جگہ ملی"
+     ],
+     [
+      "ہو کر غبار",
+      "دھول/ذرہ بن کر"
+     ],
+     [
+      "ہیف",
+      "افسوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I would have become the collyrium for the eye of the beloved's stirrup, Asad; alas, that royal rider never came upon my dust! He longed to be ground to kohl-dust beneath her mount — the ultimate devotion — but the rider never passed over his grave. The closing verse.",
+   "hi": "असद, मैं सुर्मा-ए-चश्म-ए-रिकाब-ए-यार (यार की रिकाब की आँख का सुर्मा) बनता; (पर) वो शह-सवार (शाही सवार) मेरी ख़ाक पर आया ही नहीं — हैफ़! मैं महबूब की रिकाब की ‘आँख’ का सुर्मा बन जाता, पर वो शाही सवार मेरी ख़ाक (क़ब्र) पर गुज़रा ही नहीं — अफ़सोस! मक़ता।",
+   "ur": "اسد، میں سرمۂ چشمِ رکابِ یار (یار کی رکاب کی آنکھ کا سرمہ) بنتا؛ (پر) وہ شہ سوار (شاہی سوار) میری خاک پر آیا ہی نہیں — ہیف! میں محبوب کی رکاب کی ‘آنکھ’ کا سرمہ بن جاتا، پر وہ شاہی سوار میری خاک (قبر) پر گزرا ہی نہیں — افسوس! مقطع۔",
+   "words": {
+    "en": [
+     [
+      "surma-e-chashm-e-rikab-e-yar",
+      "the kohl for the eye of the beloved's stirrup"
+     ],
+     [
+      "shah-savar",
+      "the royal rider (the beloved)"
+     ],
+     [
+      "meri khak",
+      "my dust (grave)"
+     ],
+     [
+      "haif",
+      "alas"
+     ]
+    ],
+    "hi": [
+     [
+      "सुर्मा-ए-चश्म-ए-रिकाब-ए-यार",
+      "यार की रिकाब की आँख का सुर्मा"
+     ],
+     [
+      "शह-सवार",
+      "शाही सवार"
+     ],
+     [
+      "मेरी ख़ाक",
+      "मेरी ख़ाक (क़ब्र)"
+     ],
+     [
+      "हैफ़",
+      "अफ़सोस"
+     ]
+    ],
+    "ur": [
+     [
+      "سرمۂ چشمِ رکابِ یار",
+      "یار کی رکاب کی آنکھ کا سرمہ"
+     ],
+     [
+      "شہ سوار",
+      "شاہی سوار"
+     ],
+     [
+      "میری خاک",
+      "میری خاک (قبر)"
+     ],
+     [
+      "ہیف",
+      "افسوس"
+     ]
+    ]
+   }
+  }
+ ],
+ "33": [
+  {
+   "en": "I am the parched lip of those who have died of thirst; I am the shrine of the broken-hearted. He is the very emblem of unquenched longing, and a place of pilgrimage where the heart-sore come to grieve. The opening verse of a highly Persianate ghazal.",
+   "hi": "मैं तिश्नगी में मरने वालों (दर-तिश्नगी-मुर्दगाँ) का लब-ए-ख़ुश्क (सूखा होंठ) हूँ; दिल-आज़ुर्दगाँ (दिल के मारे, रंजीदा) की ज़ियारत-कदा (ज़ियारतगाह) हूँ। मैं प्यास से मरे लोगों का सूखा होंठ; और दिल-शिकस्तों की ज़ियारतगाह। ख़ालिस फ़ारसी-रंग ग़ज़ल का मतला।",
+   "ur": "میں تشنگی میں مرنے والوں (در تشنگی مردگاں) کا لبِ خشک (سوکھا ہونٹ) ہوں؛ دل آزردگاں (دل کے مارے، رنجیدہ) کی زیارت کدہ (زیارت گاہ) ہوں۔ میں پیاس سے مرے لوگوں کا سوکھا ہونٹ؛ اور دل شکستوں کی زیارت گاہ۔ خالص فارسی رنگ غزل کا مطلع۔",
+   "words": {
+    "en": [
+     [
+      "lab-e-khushk",
+      "a parched lip"
+     ],
+     [
+      "dar-tishnagi-murdagaN",
+      "those dead of thirst"
+     ],
+     [
+      "ziyarat-kada",
+      "a shrine, place of pilgrimage"
+     ],
+     [
+      "dil-azurdagaN",
+      "the broken-hearted"
+     ]
+    ],
+    "hi": [
+     [
+      "लब-ए-ख़ुश्क",
+      "सूखा होंठ"
+     ],
+     [
+      "दर-तिश्नगी-मुर्दगाँ",
+      "प्यास में मरने वाले"
+     ],
+     [
+      "ज़ियारत-कदा",
+      "ज़ियारतगाह"
+     ],
+     [
+      "दिल-आज़ुर्दगाँ",
+      "दिल के मारे, रंजीदा"
+     ]
+    ],
+    "ur": [
+     [
+      "لبِ خشک",
+      "سوکھا ہونٹ"
+     ],
+     [
+      "در تشنگی مردگاں",
+      "پیاس میں مرنے والے"
+     ],
+     [
+      "زیارت کدہ",
+      "زیارت گاہ"
+     ],
+     [
+      "دل آزردگاں",
+      "دل کے مارے، رنجیدہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "All hopelessness, all suspicion — I am the heart of those deceived by promises of fidelity. Utterly without hope and full of mistrust, he is the very heart of all who were betrayed despite being promised faithfulness.",
+   "hi": "हमा ना-उमीदी (सरासर नाउम्मीदी), हमा बद-गुमानी (सरासर बदगुमानी); मैं फ़रेब-ए-वफ़ा-ख़ुर्दगाँ (वफ़ा के धोखे खाए लोगों) का दिल हूँ। सरासर नाउम्मीद, सरासर बदगुमान — मैं उन लोगों का दिल हूँ जिन्हें वफ़ा का झाँसा देकर ठगा गया।",
+   "ur": "ہمہ نا امیدی (سراسر نا امیدی)، ہمہ بد گمانی (سراسر بد گمانی)؛ میں فریبِ وفا خوردگاں (وفا کے دھوکے کھائے لوگوں) کا دل ہوں۔ سراسر نا امید، سراسر بد گمان — میں ان لوگوں کا دل ہوں جنہیں وفا کا جھانسا دے کر ٹھگا گیا۔",
+   "words": {
+    "en": [
+     [
+      "hama",
+      "all, entirely"
+     ],
+     [
+      "na-umidi",
+      "hopelessness"
+     ],
+     [
+      "bad-gumani",
+      "suspicion, ill-thought"
+     ],
+     [
+      "farib-e-vafa-khurdagaN",
+      "those deceived by (promises of) fidelity"
+     ]
+    ],
+    "hi": [
+     [
+      "हमा",
+      "सरासर, पूरा"
+     ],
+     [
+      "ना-उमीदी",
+      "नाउम्मीदी"
+     ],
+     [
+      "बद-गुमानी",
+      "बदगुमानी, शक"
+     ],
+     [
+      "फ़रेब-ए-वफ़ा-ख़ुर्दगाँ",
+      "वफ़ा के धोखे खाए लोग"
+     ]
+    ],
+    "ur": [
+     [
+      "ہمہ",
+      "سراسر، پورا"
+     ],
+     [
+      "نا امیدی",
+      "نا امیدی"
+     ],
+     [
+      "بد گمانی",
+      "بد گمانی، شک"
+     ],
+     [
+      "فریبِ وفا خوردگاں",
+      "وفا کے دھوکے کھائے لوگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Blossoming is the ambush-place of seeking a pretext; I am the imagining of those grieved without cause. The very act of blooming lies in wait as an occasion for sorrow — and he is the brooding thought of those who grieve for no reason. A recondite verse.",
+   "hi": "शगुफ़्तन (खिलना) तक़रीब-जूई (बहाना/क़ुर्बत तलाशने) की कमीं-गाह (घात) है; मैं बे-मोजिब आज़ुर्दगाँ (बे-सबब रंजीदा लोगों) का तसव्वुर (ख़याल) हूँ। खिलना ही मानो ग़म का बहाना ढूँढने की घात; और मैं बे-वजह रंजीदा लोगों का तसव्वुर हूँ। पेचीदा शेर।",
+   "ur": "شگفتن (کھلنا) تقریب جوئی (بہانہ/قربت تلاشنے) کی کمیں گاہ (گھات) ہے؛ میں بے موجب آزردگاں (بے سبب رنجیدہ لوگوں) کا تصور (خیال) ہوں۔ کھلنا ہی مانو غم کا بہانہ ڈھونڈنے کی گھات؛ اور میں بے وجہ رنجیدہ لوگوں کا تصور ہوں۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "shaguftan",
+      "blossoming"
+     ],
+     [
+      "kamin-gah",
+      "an ambush-place"
+     ],
+     [
+      "taqrib-jui",
+      "seeking an occasion/pretext"
+     ],
+     [
+      "tasavvur",
+      "imagining, conception"
+     ],
+     [
+      "be-mojib azurdagaN",
+      "those grieved without cause"
+     ]
+    ],
+    "hi": [
+     [
+      "शगुफ़्तन",
+      "खिलना"
+     ],
+     [
+      "कमीं-गाह",
+      "घात"
+     ],
+     [
+      "तक़रीब-जूई",
+      "बहाना/क़ुर्बत तलाशना"
+     ],
+     [
+      "तसव्वुर",
+      "ख़याल"
+     ],
+     [
+      "बे-मोजिब आज़ुर्दगाँ",
+      "बे-सबब रंजीदा"
+     ]
+    ],
+    "ur": [
+     [
+      "شگفتن",
+      "کھلنا"
+     ],
+     [
+      "کمیں گاہ",
+      "گھات"
+     ],
+     [
+      "تقریب جوئی",
+      "بہانہ/قربت تلاشنا"
+     ],
+     [
+      "تصور",
+      "خیال"
+     ],
+     [
+      "بے موجب آزردگاں",
+      "بے سبب رنجیدہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "A poor, cruelty-worn one of turning-back; I am the speech of those who brought words only to their lips. A wretched, suffering returner — he is the unspoken utterance of those who got words as far as their lips but could not say them. A recondite verse.",
+   "hi": "ग़रीब-ए-सितम-दीदा-ए-बाज़-गश्तन (लौटने के सितम-ज़दा मुसाफ़िर); मैं सुख़न बर लब-आवुर्दगाँ (बात को होंठ तक लाने वालों) का सुख़न (बात) हूँ। लौट आने का सितम सहा एक ग़रीब; मैं उनकी बात हूँ जो लफ़्ज़ होंठ तक तो लाए, कह न सके। पेचीदा शेर।",
+   "ur": "غریبِ ستم دیدۂ باز گشتن (لوٹنے کے ستم زدہ مسافر)؛ میں سخن بر لب آوردگاں (بات کو ہونٹ تک لانے والوں) کا سخن (بات) ہوں۔ لوٹ آنے کا ستم سہا ایک غریب؛ میں ان کی بات ہوں جو لفظ ہونٹ تک تو لائے، کہہ نہ سکے۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "gharib",
+      "poor one, stranger"
+     ],
+     [
+      "sitam-dida",
+      "one who has suffered cruelty"
+     ],
+     [
+      "baz-gashtan",
+      "turning back, returning"
+     ],
+     [
+      "sukhan",
+      "speech, utterance"
+     ],
+     [
+      "bar lab-avurdagaN",
+      "those who brought (it) to their lips"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़रीब",
+      "ग़रीब, मुसाफ़िर"
+     ],
+     [
+      "सितम-दीदा",
+      "सितम सहा"
+     ],
+     [
+      "बाज़-गश्तन",
+      "लौटना"
+     ],
+     [
+      "सुख़न",
+      "बात, कलाम"
+     ],
+     [
+      "बर लब-आवुर्दगाँ",
+      "होंठ तक लाने वाले"
+     ]
+    ],
+    "ur": [
+     [
+      "غریب",
+      "غریب، مسافر"
+     ],
+     [
+      "ستم دیدہ",
+      "ستم سہا"
+     ],
+     [
+      "باز گشتن",
+      "لوٹنا"
+     ],
+     [
+      "سخن",
+      "بات، کلام"
+     ],
+     [
+      "بر لب آوردگاں",
+      "ہونٹ تک لانے والے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From head to foot a bearer of the mirror of breaking; I am the resolve of a whole world of the dejected. Wholly a mirror held up to shattering, he embodies the very will of a world full of the withered and downcast.",
+   "hi": "सरापा (सर से पाँव तक) एक आईना-दार-ए-शिकस्तन (टूटने का आईना थामे); मैं यक-आलम-अफ़्सुर्दगाँ (एक पूरे जहान के अफ़्सुर्दा लोगों) का इरादा हूँ। सर से पाँव तक शिकस्त का आईना थामे; मैं एक पूरे जहान के मायूसों का इरादा हूँ।",
+   "ur": "سراپا (سر سے پاؤں تک) ایک آئینہ دارِ شکستن (ٹوٹنے کا آئینہ تھامے)؛ میں یک عالم افسردگاں (ایک پورے جہان کے افسردہ لوگوں) کا ارادہ ہوں۔ سر سے پاؤں تک شکست کا آئینہ تھامے؛ میں ایک پورے جہان کے مایوسوں کا ارادہ ہوں۔",
+   "words": {
+    "en": [
+     [
+      "sarapa",
+      "head to foot, entirely"
+     ],
+     [
+      "aaina-dar-e-shikastan",
+      "a bearer of the mirror of breaking"
+     ],
+     [
+      "irada",
+      "resolve, intent"
+     ],
+     [
+      "yak-alam-afsurdagaN",
+      "a whole world of the dejected"
+     ]
+    ],
+    "hi": [
+     [
+      "सरापा",
+      "सर से पाँव तक"
+     ],
+     [
+      "आईना-दार-ए-शिकस्तन",
+      "टूटने का आईना थामे"
+     ],
+     [
+      "इरादा",
+      "इरादा, अज़्म"
+     ],
+     [
+      "यक-आलम-अफ़्सुर्दगाँ",
+      "एक जहान के मायूस"
+     ]
+    ],
+    "ur": [
+     [
+      "سراپا",
+      "سر سے پاؤں تک"
+     ],
+     [
+      "آئینہ دارِ شکستن",
+      "ٹوٹنے کا آئینہ تھامے"
+     ],
+     [
+      "ارادہ",
+      "ارادہ، عزم"
+     ],
+     [
+      "یک عالم افسردگاں",
+      "ایک جہان کے مایوس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In form a courtesy, in meaning a regret — Asad, I am the smile of the withered. Outwardly a polite smile, inwardly pure sorrow: he is the smile that the faded and drooping wear. The closing verse.",
+   "hi": "ब-सूरत (ज़ाहिर में) तकल्लुफ़ (मुजामला), ब-मअ'नी (हक़ीक़त में) तअस्सुफ़ (अफ़सोस); असद, मैं पज़मुर्दगाँ (मुरझाए लोगों) का तबस्सुम (मुस्कान) हूँ। ऊपर से मुजामला, अंदर से अफ़सोस — असद, मैं मुरझाए लोगों की मुस्कान हूँ। मक़ता।",
+   "ur": "بہ صورت (ظاہر میں) تکلف (مجاملہ)، بہ معنی (حقیقت میں) تاسف (افسوس)؛ اسد، میں پژمردگاں (مرجھائے لوگوں) کا تبسم (مسکان) ہوں۔ اوپر سے مجاملہ، اندر سے افسوس — اسد، میں مرجھائے لوگوں کی مسکان ہوں۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "ba-surat",
+      "in outward form"
+     ],
+     [
+      "takalluf",
+      "courtesy, ceremony"
+     ],
+     [
+      "ba-ma'ni",
+      "in meaning, in essence"
+     ],
+     [
+      "ta'assuf",
+      "regret, sorrow"
+     ],
+     [
+      "tabassum",
+      "a smile"
+     ],
+     [
+      "pazmurdagaN",
+      "the withered, the faded"
+     ]
+    ],
+    "hi": [
+     [
+      "ब-सूरत",
+      "ज़ाहिर में"
+     ],
+     [
+      "तकल्लुफ़",
+      "मुजामला, रस्म"
+     ],
+     [
+      "ब-मअ'नी",
+      "हक़ीक़त में"
+     ],
+     [
+      "तअस्सुफ़",
+      "अफ़सोस"
+     ],
+     [
+      "तबस्सुम",
+      "मुस्कान"
+     ],
+     [
+      "पज़मुर्दगाँ",
+      "मुरझाए लोग"
+     ]
+    ],
+    "ur": [
+     [
+      "بہ صورت",
+      "ظاہر میں"
+     ],
+     [
+      "تکلف",
+      "مجاملہ، رسم"
+     ],
+     [
+      "بہ معنی",
+      "حقیقت میں"
+     ],
+     [
+      "تاسف",
+      "افسوس"
+     ],
+     [
+      "تبسم",
+      "مسکان"
+     ],
+     [
+      "پژمردگاں",
+      "مرجھائے لوگ"
+     ]
+    ]
+   }
+  }
+ ],
+ "34": [
+  {
+   "en": "Do not take these glances to live in the pupil of the eye; it is sighs that are massed in the black core of the eye's heart. His looks are really sighs — gathered not in the pupil but in the dark central point of the eye's own heart. The opening verse.",
+   "hi": "इन निगाहों को मर्दुमक-ए-दीदा (आँख की पुतली) में मत समझो; सुवैदा-ए-दिल-ए-चश्म (आँख के दिल के काले नुक़्ते) में आहें जम्अ (इकट्ठा) हैं। ये निगाहें पुतली में नहीं — आँख के दिल के काले नुक़्ते में तो आहें जमा हैं। मतला।",
+   "ur": "ان نگاہوں کو مردمکِ دیدہ (آنکھ کی پتلی) میں مت سمجھو؛ سویدائے دلِ چشم (آنکھ کے دل کے کالے نقطے) میں آہیں جمع (اکٹھا) ہیں۔ یہ نگاہیں پتلی میں نہیں — آنکھ کے دل کے کالے نقطے میں تو آہیں جمع ہیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "mardumak-e-dida",
+      "the pupil of the eye"
+     ],
+     [
+      "nigahen",
+      "glances"
+     ],
+     [
+      "jam'",
+      "gathered, massed"
+     ],
+     [
+      "suvaida-e-dil-e-chashm",
+      "the black core of the eye's heart"
+     ],
+     [
+      "ahen",
+      "sighs"
+     ]
+    ],
+    "hi": [
+     [
+      "मर्दुमक-ए-दीदा",
+      "आँख की पुतली"
+     ],
+     [
+      "निगाहें",
+      "निगाहें"
+     ],
+     [
+      "जम्अ",
+      "इकट्ठा"
+     ],
+     [
+      "सुवैदा-ए-दिल-ए-चश्म",
+      "आँख के दिल का काला नुक़्ता"
+     ],
+     [
+      "आहें",
+      "आहें"
+     ]
+    ],
+    "ur": [
+     [
+      "مردمکِ دیدہ",
+      "آنکھ کی پتلی"
+     ],
+     [
+      "نگاہیں",
+      "نگاہیں"
+     ],
+     [
+      "جمع",
+      "اکٹھا"
+     ],
+     [
+      "سویدائے دلِ چشم",
+      "آنکھ کے دل کا کالا نقطہ"
+     ],
+     [
+      "آہیں",
+      "آہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Just as glances are gathered by the pupil of the eye, so sighs lie asleep in the wonder-chamber of the scar. As the pupil collects what it sees, his sighs lie dormant in the astonished chamber of his branded scar. A recondite verse.",
+   "hi": "जूँ (जैसे) मर्दुमक-ए-चश्म (आँख की पुतली) से निगाहें जम्अ' हों, (वैसे) हैरत-कदा-ए-दाग़ (दाग़ के हैरतख़ाने) में आहें ख़्वाबीदा (सोई हुई) हैं। जैसे पुतली निगाहें बटोरे, वैसे दाग़ के हैरतख़ाने में आहें सोई पड़ी हैं। पेचीदा शेर।",
+   "ur": "جوں (جیسے) مردمکِ چشم (آنکھ کی پتلی) سے نگاہیں جمع ہوں، (ویسے) حیرت کدۂ داغ (داغ کے حیرت خانے) میں آہیں خوابیدہ (سوئی ہوئی) ہیں۔ جیسے پتلی نگاہیں بٹورے، ویسے داغ کے حیرت خانے میں آہیں سوئی پڑی ہیں۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "jun",
+      "just as"
+     ],
+     [
+      "mardumak-e-chashm",
+      "the pupil of the eye"
+     ],
+     [
+      "khwabida",
+      "asleep, dormant"
+     ],
+     [
+      "hairat-kada-e-dagh",
+      "the wonder-chamber of the scar"
+     ],
+     [
+      "ahen",
+      "sighs"
+     ]
+    ],
+    "hi": [
+     [
+      "जूँ",
+      "जैसे"
+     ],
+     [
+      "मर्दुमक-ए-चश्म",
+      "आँख की पुतली"
+     ],
+     [
+      "ख़्वाबीदा",
+      "सोई हुई"
+     ],
+     [
+      "हैरत-कदा-ए-दाग़",
+      "दाग़ का हैरतख़ाना"
+     ],
+     [
+      "आहें",
+      "आहें"
+     ]
+    ],
+    "ur": [
+     [
+      "جوں",
+      "جیسے"
+     ],
+     [
+      "مردمکِ چشم",
+      "آنکھ کی پتلی"
+     ],
+     [
+      "خوابیدہ",
+      "سوئی ہوئی"
+     ],
+     [
+      "حیرت کدۂ داغ",
+      "داغ کا حیرت خانہ"
+     ],
+     [
+      "آہیں",
+      "آہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the paths of sight fell into the ring of the curl; like smoke, the glances gathered in the window-slit. His lines of sight get caught in her coiling tress, and his glances, like smoke, mass in the chink of her locks.",
+   "hi": "फिर दीद की राहें (देखने के रास्ते) हल्क़ा-ए-काकुल (ज़ुल्फ़ के घेरे) में पड़ीं; जूँ दूद (धुएँ की तरह) निगाहें रौज़न (झरोखे/दरार) में फ़राहम (जमा) हुईं। फिर नज़र के रास्ते ज़ुल्फ़ के घेरे में उलझे; और निगाहें धुएँ-सी झरोखे में जमा हो गईं।",
+   "ur": "پھر دید کی راہیں (دیکھنے کے راستے) حلقۂ کاکل (زلف کے گھیرے) میں پڑیں؛ جوں دود (دھوئیں کی طرح) نگاہیں روزن (جھروکے/دراڑ) میں فراہم (جمع) ہوئیں۔ پھر نظر کے راستے زلف کے گھیرے میں الجھے؛ اور نگاہیں دھوئیں سی جھروکے میں جمع ہو گئیں۔",
+   "words": {
+    "en": [
+     [
+      "halqa-e-kakul",
+      "the ring of the forelock/curl"
+     ],
+     [
+      "did ki rahen",
+      "the paths of sight"
+     ],
+     [
+      "jun dud",
+      "like smoke"
+     ],
+     [
+      "faraham huin",
+      "gathered, collected"
+     ],
+     [
+      "rauzan",
+      "a window, a chink"
+     ]
+    ],
+    "hi": [
+     [
+      "हल्क़ा-ए-काकुल",
+      "ज़ुल्फ़ का घेरा"
+     ],
+     [
+      "दीद की राहें",
+      "देखने के रास्ते"
+     ],
+     [
+      "जूँ दूद",
+      "धुएँ की तरह"
+     ],
+     [
+      "फ़राहम हुईं",
+      "जमा हुईं"
+     ],
+     [
+      "रौज़न",
+      "झरोखा, दरार"
+     ]
+    ],
+    "ur": [
+     [
+      "حلقۂ کاکل",
+      "زلف کا گھیرا"
+     ],
+     [
+      "دید کی راہیں",
+      "دیکھنے کے راستے"
+     ],
+     [
+      "جوں دود",
+      "دھوئیں کی طرح"
+     ],
+     [
+      "فراہم ہوئیں",
+      "جمع ہوئیں"
+     ],
+     [
+      "روزن",
+      "جھروکہ، دراڑ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I found the head of every atom to be a darling-child of frenzy; the caps of the wild tulips are packed brim-full with the scar. Every speck is a cherished child of madness, and each wild tulip's cap is crowned, filled, with its branded black heart. A recondite verse.",
+   "hi": "हर-ज़र्रा का सर (हर ज़र्रे का सिरा) जिगर-गोशा-ए-वहशत (वहशत का लख़्त-ए-जिगर) पाया; शक़ाइक़ (जंगली लाला/गुल-ए-लाला) की कुलाहें (टोपियाँ) दाग़ से मामूर (भरी) हैं। हर ज़र्रा वहशत का लाड़ला; और जंगली लाला की टोपियाँ दाग़ से लबरेज़। पेचीदा शेर।",
+   "ur": "ہر ذرہ کا سر (ہر ذرے کا سرا) جگر گوشۂ وحشت (وحشت کا لختِ جگر) پایا؛ شقائق (جنگلی لالہ/گلِ لالہ) کی کلاہیں (ٹوپیاں) داغ سے معمور (بھری) ہیں۔ ہر ذرہ وحشت کا لاڈلا؛ اور جنگلی لالہ کی ٹوپیاں داغ سے لبریز۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "sar-e-har-zarra",
+      "the head of every atom"
+     ],
+     [
+      "jigar-gosha-e-vahshat",
+      "a darling-child of frenzy"
+     ],
+     [
+      "mamur",
+      "filled, populated"
+     ],
+     [
+      "shaqaiq",
+      "wild tulips/anemones"
+     ],
+     [
+      "kulahen",
+      "caps"
+     ]
+    ],
+    "hi": [
+     [
+      "सर-ए-हर-ज़र्रा",
+      "हर ज़र्रे का सिरा"
+     ],
+     [
+      "जिगर-गोशा-ए-वहशत",
+      "वहशत का लख़्त-ए-जिगर"
+     ],
+     [
+      "मामूर",
+      "भरी हुई"
+     ],
+     [
+      "शक़ाइक़",
+      "जंगली लाला"
+     ],
+     [
+      "कुलाहें",
+      "टोपियाँ"
+     ]
+    ],
+    "ur": [
+     [
+      "سر ہر ذرہ",
+      "ہر ذرے کا سرا"
+     ],
+     [
+      "جگر گوشۂ وحشت",
+      "وحشت کا لختِ جگر"
+     ],
+     [
+      "معمور",
+      "بھری ہوئی"
+     ],
+     [
+      "شقائق",
+      "جنگلی لالہ"
+     ],
+     [
+      "کلاہیں",
+      "ٹوپیاں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Upon which heart is the self-adorning army of eyelashes bent? The troops have waded down into the ford of the mirror. The ranked, preening lashes march on some heart — descending even through the shallows of the mirror's reflection. A recondite verse.",
+   "hi": "किस दिल पर सफ़-ए-मिज़्गान-ए-ख़ुद-आरा (ख़ुद सँवरती पलकों की सफ़) का अज़्म (इरादा) है? सिपाहें (फ़ौजें) आईने के पायाब (उथले पानी, गुज़रगाह) से उतरी हैं। किस दिल पर इन सँवरती पलकों की फ़ौज चढ़ाई को तुली? सिपाहें आईने की उथली गुज़रगाह से उतर आईं। पेचीदा शेर।",
+   "ur": "کس دل پر صفِ مژگانِ خود آرا (خود سنورتی پلکوں کی صف) کا عزم (ارادہ) ہے؟ سپاہیں (فوجیں) آئینے کے پایاب (اتھلے پانی، گزرگاہ) سے اتری ہیں۔ کس دل پر ان سنورتی پلکوں کی فوج چڑھائی کو تلی؟ سپاہیں آئینے کی اتھلی گزرگاہ سے اتر آئیں۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "azm",
+      "resolve, intent to march"
+     ],
+     [
+      "saf-e-mizhgan-e-khud-ara",
+      "the rank of self-adorning eyelashes"
+     ],
+     [
+      "aaine ke payab",
+      "the ford/shallows of the mirror"
+     ],
+     [
+      "utri hain",
+      "have descended"
+     ],
+     [
+      "sipahen",
+      "troops, armies"
+     ]
+    ],
+    "hi": [
+     [
+      "अज़्म",
+      "इरादा, चढ़ाई"
+     ],
+     [
+      "सफ़-ए-मिज़्गान-ए-ख़ुद-आरा",
+      "ख़ुद सँवरती पलकों की सफ़"
+     ],
+     [
+      "आईने के पायाब",
+      "आईने की उथली गुज़रगाह"
+     ],
+     [
+      "उतरी हैं",
+      "उतरी हैं"
+     ],
+     [
+      "सिपाहें",
+      "फ़ौजें"
+     ]
+    ],
+    "ur": [
+     [
+      "عزم",
+      "ارادہ، چڑھائی"
+     ],
+     [
+      "صفِ مژگانِ خود آرا",
+      "خود سنورتی پلکوں کی صف"
+     ],
+     [
+      "آئینے کے پایاب",
+      "آئینے کی اتھلی گزرگاہ"
+     ],
+     [
+      "اتری ہیں",
+      "اتری ہیں"
+     ],
+     [
+      "سپاہیں",
+      "فوجیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Temple and Kaaba are a mirror of desire endlessly repeating itself; it is the exhaustion of longing that carves out these refuges. Places of worship merely reflect desire reiterating, and it is tired ardour that hews them out as resting-places. A verse of religious unity/skepticism.",
+   "hi": "दैर-ओ-हरम (मंदिर और काबा) आईना-ए-तकरार-ए-तमन्ना (तमन्ना के बार-बार दोहराने का आईना) हैं; वामांदगी-ए-शौक़ (शौक़ की थकन) पनाहें (पनाहगाहें) तराशे है। मंदिर-मस्जिद महज़ तमन्ना की तकरार का आईना; और थकी हुई आरज़ू ही ये पनाहगाहें गढ़ती है। मज़हबी वहदत/शक का शेर।",
+   "ur": "دیر و حرم (مندر اور کعبہ) آئینۂ تکرارِ تمنا (تمنا کے بار بار دہرانے کا آئینہ) ہیں؛ واماندگیِ شوق (شوق کی تھکن) پناہیں (پناہ گاہیں) تراشے ہے۔ مندر مسجد محض تمنا کی تکرار کا آئینہ؛ اور تھکی ہوئی آرزو ہی یہ پناہ گاہیں گڑھتی ہے۔ مذہبی وحدت/شک کا شعر۔",
+   "words": {
+    "en": [
+     [
+      "dair-o-haram",
+      "temple and Kaaba"
+     ],
+     [
+      "aaina-e-takrar-e-tamanna",
+      "a mirror of the repetition of desire"
+     ],
+     [
+      "vamandagi-e-shauq",
+      "the exhaustion of longing"
+     ],
+     [
+      "tarashe hai",
+      "carves, fashions"
+     ],
+     [
+      "panahen",
+      "refuges, shelters"
+     ]
+    ],
+    "hi": [
+     [
+      "दैर-ओ-हरम",
+      "मंदिर और काबा"
+     ],
+     [
+      "आईना-ए-तकरार-ए-तमन्ना",
+      "तमन्ना की तकरार का आईना"
+     ],
+     [
+      "वामांदगी-ए-शौक़",
+      "शौक़ की थकन"
+     ],
+     [
+      "तराशे है",
+      "गढ़ती है"
+     ],
+     [
+      "पनाहें",
+      "पनाहगाहें"
+     ]
+    ],
+    "ur": [
+     [
+      "دیر و حرم",
+      "مندر اور کعبہ"
+     ],
+     [
+      "آئینۂ تکرارِ تمنا",
+      "تمنا کی تکرار کا آئینہ"
+     ],
+     [
+      "واماندگیِ شوق",
+      "شوق کی تھکن"
+     ],
+     [
+      "تراشے ہے",
+      "گڑھتی ہے"
+     ],
+     [
+      "پناہیں",
+      "پناہ گاہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "This opening verse, Asad, could be the very gem of poetry's magic — if they wished for a display of a burnt heart's warmth. A self-referential verse: his matla would be the essence of poetic enchantment, if only the reader craved the ardour of a scorched soul.",
+   "hi": "असद, ये मतला जौहर-ए-अफ़्सून-ए-सुख़न (शायरी के जादू का जौहर) हो सकता है; अगर अर्ज़-ए-तपाक-ए-जिगर-ए-सोख़्ता (जले जिगर की गर्मजोशी की नुमाइश) चाहें। असद, ये मतला शायरी के जादू का जौहर बने — अगर कोई जले दिल की तपिश की नुमाइश चाहे। ख़ुद-कलामी शेर।",
+   "ur": "اسد، یہ مطلع جوہرِ افسونِ سخن (شاعری کے جادو کا جوہر) ہو سکتا ہے؛ اگر عرضِ تپاکِ جگرِ سوختہ (جلے جگر کی گرم جوشی کی نمائش) چاہیں۔ اسد، یہ مطلع شاعری کے جادو کا جوہر بنے — اگر کوئی جلے دل کی تپش کی نمائش چاہے۔ خود کلامی شعر۔",
+   "words": {
+    "en": [
+     [
+      "ye matla",
+      "this opening verse"
+     ],
+     [
+      "jauhar-e-afsun-e-sukhan",
+      "the gem of the enchantment of poetry"
+     ],
+     [
+      "arz-e-tapak",
+      "a display of warmth/ardour"
+     ],
+     [
+      "jigar-e-sokhta",
+      "a burnt heart/liver"
+     ]
+    ],
+    "hi": [
+     [
+      "ये मतला",
+      "ये मतला"
+     ],
+     [
+      "जौहर-ए-अफ़्सून-ए-सुख़न",
+      "शायरी के जादू का जौहर"
+     ],
+     [
+      "अर्ज़-ए-तपाक",
+      "गर्मजोशी की नुमाइश"
+     ],
+     [
+      "जिगर-ए-सोख़्ता",
+      "जला जिगर"
+     ]
+    ],
+    "ur": [
+     [
+      "یہ مطلع",
+      "یہ مطلع"
+     ],
+     [
+      "جوہرِ افسونِ سخن",
+      "شاعری کے جادو کا جوہر"
+     ],
+     [
+      "عرضِ تپاک",
+      "گرم جوشی کی نمائش"
+     ],
+     [
+      "جگرِ سوختہ",
+      "جلا جگر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The glances hang wonder-struck at a single flash of meaning; I draw sighs up from the black core of the eye's heart. His looks are transfixed by one glimpse of inner meaning, while he pulls sighs from the dark centre of his eye's heart. A variant closing couplet mirroring the opening.",
+   "hi": "निगाहें हैरत-कश-ए-यक-जल्वा-ए-मअनी (मा'नी के एक जल्वे पर हैरान) हैं; मैं सुवैदा-ए-दिल-ए-चश्म (आँख के दिल के काले नुक़्ते) से आहें खींचता हूँ। निगाहें मा'नी के एक जल्वे पर ठगी-सी; और मैं आँख के दिल के काले नुक़्ते से आहें खींचता हूँ। मतले-नुमा इख़्तताम।",
+   "ur": "نگاہیں حیرت کشِ یک جلوۂ معنی (معنی کے ایک جلوے پر حیران) ہیں؛ میں سویدائے دلِ چشم (آنکھ کے دل کے کالے نقطے) سے آہیں کھینچتا ہوں۔ نگاہیں معنی کے ایک جلوے پر ٹھگی سی؛ اور میں آنکھ کے دل کے کالے نقطے سے آہیں کھینچتا ہوں۔ مطلع نما اختتام۔",
+   "words": {
+    "en": [
+     [
+      "hairat-kash",
+      "struck/drawn by wonder"
+     ],
+     [
+      "yak-jalwa-e-ma'ni",
+      "a single manifestation of meaning"
+     ],
+     [
+      "nigahen",
+      "glances"
+     ],
+     [
+      "suvaida-e-dil-e-chashm",
+      "the black core of the eye's heart"
+     ],
+     [
+      "ahen",
+      "sighs"
+     ]
+    ],
+    "hi": [
+     [
+      "हैरत-कश",
+      "हैरान, हैरत में खिंचा"
+     ],
+     [
+      "यक-जल्वा-ए-मअनी",
+      "मा'नी का एक जल्वा"
+     ],
+     [
+      "निगाहें",
+      "निगाहें"
+     ],
+     [
+      "सुवैदा-ए-दिल-ए-चश्म",
+      "आँख के दिल का काला नुक़्ता"
+     ],
+     [
+      "आहें",
+      "आहें"
+     ]
+    ],
+    "ur": [
+     [
+      "حیرت کش",
+      "حیران، حیرت میں کھنچا"
+     ],
+     [
+      "یک جلوۂ معنی",
+      "معنی کا ایک جلوہ"
+     ],
+     [
+      "نگاہیں",
+      "نگاہیں"
+     ],
+     [
+      "سویدائے دلِ چشم",
+      "آنکھ کے دل کا کالا نقطہ"
+     ],
+     [
+      "آہیں",
+      "آہیں"
+     ]
+    ]
+   }
+  }
+ ],
  "113": [
   {
    "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
