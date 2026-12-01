@@ -11810,6 +11810,551 @@ export const MEANINGS = {
    }
   }
  ],
+ "190": [
+  {
+   "en": "That I might tease her and she would say nothing back — things would have gone somewhere, had she only been drunk on wine. If she had taken wine and loosened up, his teasing might have met no rebuff and actually led somewhere. The opening verse.",
+   "hi": "मैं उन्हें छेड़ूँ और वो कुछ न कहें — बात चल निकलती, अगर वो मय पिए होते (नशे में होते)। काश वो शराब पिए होते तो झिझक छोड़ देते, और मेरी छेड़छाड़ रंग लाती।",
+   "ur": "میں انہیں چھیڑوں اور وہ کچھ نہ کہیں — بات چل نکلتی، اگر وہ مے پیے ہوتے (نشے میں ہوتے)۔ کاش وہ شراب پیے ہوتے تو جھجک چھوڑ دیتے، اور میری چھیڑ چھاڑ رنگ لاتی۔",
+   "words": {
+    "en": [
+     [
+      "chhedna",
+      "to tease"
+     ],
+     [
+      "chal nikalna",
+      "to take off, to progress"
+     ],
+     [
+      "mai piye hote",
+      "had (she) drunk wine"
+     ]
+    ],
+    "hi": [
+     [
+      "छेड़ना",
+      "छेड़छाड़ करना"
+     ],
+     [
+      "चल निकलना",
+      "आगे बढ़ना, रंग लाना"
+     ],
+     [
+      "मय पिए होते",
+      "शराब पी होती"
+     ]
+    ],
+    "ur": [
+     [
+      "چھیڑنا",
+      "چھیڑ چھاڑ کرنا"
+     ],
+     [
+      "چل نکلنا",
+      "آگے بڑھنا"
+     ],
+     [
+      "مے پیے ہوتے",
+      "شراب پی ہوتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Be it wrath, or a calamity, or whatever you are — if only you had been mine! However dreadful she may be, he wishes only that she had belonged to him.",
+   "hi": "क़हर हो या बला हो, जो कुछ भी हो — काश कि तुम मेरे लिए होते! तुम चाहे जितनी आफ़त हो, बस आरज़ू यही कि तुम मेरे होते।",
+   "ur": "قہر ہو یا بلا ہو، جو کچھ بھی ہو — کاش کہ تم میرے لیے ہوتے! تم چاہے جتنی آفت ہو، بس آرزو یہی کہ تم میرے ہوتے۔",
+   "words": {
+    "en": [
+     [
+      "qahr",
+      "wrath, fury"
+     ],
+     [
+      "bala",
+      "a calamity"
+     ]
+    ],
+    "hi": [
+     [
+      "क़हर",
+      "प्रकोप, ग़ुस्सा"
+     ],
+     [
+      "बला",
+      "आफ़त, मुसीबत"
+     ]
+    ],
+    "ur": [
+     [
+      "قہر",
+      "قہر، غصہ"
+     ],
+     [
+      "بلا",
+      "آفت، مصیبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If this much grief was written in my fate, then, O Lord, you ought to have given me several hearts too. One heart cannot hold so vast a sorrow; he wishes God had issued him extra hearts to bear it.",
+   "hi": "अगर मेरी क़िस्मत में इतना ग़म था, तो या रब, मुझे कई दिल भी दे देते! इतना दुख एक दिल में समाता नहीं; काश ख़ुदा ने सहने को कई दिल दिए होते।",
+   "ur": "اگر میری قسمت میں اتنا غم تھا، تو یا رب، مجھے کئی دل بھی دے دیتے! اتنا دکھ ایک دل میں سماتا نہیں؛ کاش خدا نے سہنے کو کئی دل دیے ہوتے۔",
+   "words": {
+    "en": [
+     [
+      "qismat",
+      "fate, destiny"
+     ],
+     [
+      "gham",
+      "grief"
+     ]
+    ],
+    "hi": [
+     [
+      "क़िस्मत",
+      "भाग्य, नसीब"
+     ],
+     [
+      "ग़म",
+      "दुख"
+     ]
+    ],
+    "ur": [
+     [
+      "قسمت",
+      "قسمت، نصیب"
+     ],
+     [
+      "غم",
+      "دکھ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "She would surely have come round to the right path, Ghalib — if only I had lived a few days more. The famous, poignant close: given just a little more time, the beloved would have relented; but he died too soon to see it.",
+   "hi": "वो राह पर आ ही जाता, ग़ालिब — अगर कुछ दिन और जिए होते। मशहूर, दर्द-भरा मक़ता: थोड़ा और वक़्त मिलता तो महबूब मान ही जाता; पर वो इससे पहले ही चल बसे।",
+   "ur": "وہ راہ پر آ ہی جاتا، غالب — اگر کچھ دن اور جیے ہوتے۔ مشہور، درد بھرا مقطع: تھوڑا اور وقت ملتا تو محبوب مان ہی جاتا؛ پر وہ اس سے پہلے ہی چل بسے۔",
+   "words": {
+    "en": [
+     [
+      "raah par aana",
+      "to come round, to relent"
+     ],
+     [
+      "jiye hote",
+      "had (I) lived"
+     ]
+    ],
+    "hi": [
+     [
+      "राह पर आना",
+      "मान जाना, सही रास्ते पर आना"
+     ],
+     [
+      "जिए होते",
+      "जिया होता"
+     ]
+    ],
+    "ur": [
+     [
+      "راہ پر آنا",
+      "مان جانا، راہ پر آنا"
+     ],
+     [
+      "جیے ہوتے",
+      "جیا ہوتا"
+     ]
+    ]
+   }
+  }
+ ],
+ "191": [
+  {
+   "en": "Now that I have built my house at your door without a word of leave, will you even now refuse to know my house unless I say so? He has settled, uninvited, at her threshold — and asks whether she will keep pretending not to recognize his dwelling. The opening verse.",
+   "hi": "जब मैंने तेरे दर पर, कहे बग़ैर (इजाज़त लिए बिना), घर बना ही लिया — तो क्या अब भी तू मेरा घर कहे बग़ैर न जानेगा? वो बिन बुलाए उसकी दहलीज़ पर बस गए; पूछते हैं कि क्या वो अब भी बताए बिना उनका घर पहचानने से इनकार करेगी? मतला।",
+   "ur": "جب میں نے تیرے در پر، کہے بغیر (اجازت لیے بنا)، گھر بنا ہی لیا — تو کیا اب بھی تو میرا گھر کہے بغیر نہ جانے گا؟ وہ بن بلائے اس کی دہلیز پر بس گئے؛ پوچھتے ہیں کہ کیا وہ اب بھی بتائے بنا ان کا گھر پہچاننے سے انکار کرے گی؟ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "kahe baghair",
+      "without saying/telling"
+     ],
+     [
+      "dar",
+      "a door, threshold"
+     ]
+    ],
+    "hi": [
+     [
+      "कहे बग़ैर",
+      "कहे बिना, बताए बिना"
+     ],
+     [
+      "दर",
+      "दरवाज़ा, दहलीज़"
+     ]
+    ],
+    "ur": [
+     [
+      "کہے بغیر",
+      "کہے بنا، بتائے بنا"
+     ],
+     [
+      "در",
+      "دروازہ، دہلیز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "They say: now that I have no strength left for speech, how am I to know another's heart without its being spoken? Too weak now even to speak, he can neither read another's unspoken heart nor voice his own.",
+   "hi": "कहते हैं: जब मुझ में सुख़न (बोलने) की ताक़त ही न रही, तो किसी के दिल की बात कहे बग़ैर मैं कैसे जानूँ? अब इतने निढाल कि बोल नहीं सकते — न किसी का अनकहा दिल पढ़ सकें, न अपना कह सकें।",
+   "ur": "کہتے ہیں: جب مجھ میں سخن (بولنے) کی طاقت ہی نہ رہی، تو کسی کے دل کی بات کہے بغیر میں کیسے جانوں؟ اب اتنے نڈھال کہ بول نہیں سکتے — نہ کسی کا ان کہا دل پڑھ سکیں، نہ اپنا کہہ سکیں۔",
+   "words": {
+    "en": [
+     [
+      "taqat-e-sukhan",
+      "the strength for speech"
+     ],
+     [
+      "kyunkar",
+      "how, in what way"
+     ]
+    ],
+    "hi": [
+     [
+      "ताक़त-ए-सुख़न",
+      "बोलने की ताक़त"
+     ],
+     [
+      "क्यूँकर",
+      "कैसे"
+     ]
+    ],
+    "ur": [
+     [
+      "طاقتِ سخن",
+      "بولنے کی طاقت"
+     ],
+     [
+      "کیونکر",
+      "کیسے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I have come to need one whose name no one in the world will utter without adding 'tyrant.' He is dependent on a beloved so cruel that people cannot so much as name her without calling her a tyrant.",
+   "hi": "मुझे उससे काम आ पड़ा है जिसका नाम दुनिया में कोई सितमगर कहे बग़ैर नहीं लेता। वो ऐसे महबूब के मोहताज हैं जो इतना ज़ालिम है कि लोग उसका नाम भी ‘सितमगर’ कहे बिना नहीं लेते।",
+   "ur": "مجھے اس سے کام آ پڑا ہے جس کا نام دنیا میں کوئی ستم گر کہے بغیر نہیں لیتا۔ وہ ایسے محبوب کے محتاج ہیں جو اتنا ظالم ہے کہ لوگ اس کا نام بھی ‘ستم گر’ کہے بنا نہیں لیتے۔",
+   "words": {
+    "en": [
+     [
+      "kaam aa padna",
+      "to have to depend on"
+     ],
+     [
+      "sitamgar",
+      "a tyrant"
+     ]
+    ],
+    "hi": [
+     [
+      "काम आ पड़ना",
+      "मोहताज हो जाना"
+     ],
+     [
+      "सितमगर",
+      "ज़ालिम"
+     ]
+    ],
+    "ur": [
+     [
+      "کام آ پڑنا",
+      "محتاج ہو جانا"
+     ],
+     [
+      "ستم گر",
+      "ظالم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is simply nothing left in my heart — otherwise I would not hold back from speaking, whether my head went for it or not. Had any spirit remained in him, he would have spoken out regardless of the cost; but he is utterly spent.",
+   "hi": "हमारे जी में अब कुछ (हौसला) बचा ही नहीं, वगरना हम — सर जाए या रहे — कहे बग़ैर न रहते। अगर ज़रा भी दम बाक़ी होता तो वो बोल ही देते, चाहे इसके लिए जान ही क्यों न जाती; पर अब तो ख़ाली हो चुके हैं।",
+   "ur": "ہمارے جی میں اب کچھ (حوصلہ) بچا ہی نہیں، ورنہ ہم — سر جائے یا رہے — کہے بغیر نہ رہتے۔ اگر ذرا بھی دم باقی ہوتا تو وہ بول ہی دیتے، چاہے اس کے لیے جان ہی کیوں نہ جاتی؛ پر اب تو خالی ہو چکے ہیں۔",
+   "words": {
+    "en": [
+     [
+      "ji mein kuchh hona",
+      "to have spirit/courage in one"
+     ],
+     [
+      "sar jaye",
+      "the head to be lost (killed)"
+     ]
+    ],
+    "hi": [
+     [
+      "जी में कुछ होना",
+      "हौसला/दम होना"
+     ],
+     [
+      "सर जाए",
+      "सर क़लम हो, जान जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "جی میں کچھ ہونا",
+      "حوصلہ/دم ہونا"
+     ],
+     [
+      "سر جائے",
+      "سر قلم ہو، جان جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I will not give up worshipping that infidel idol, even if the world will not leave off calling me an infidel for it. He will keep adoring the 'kafir' beloved, and accepts that people will brand him a kafir in turn.",
+   "hi": "मैं उस बुत-ए-काफ़िर (काफ़िर सनम) का पूजना न छोड़ूँगा, चाहे ख़ल्क़ (दुनिया) मुझे काफ़िर कहे बग़ैर न छोड़े। वो उस ‘काफ़िर’ महबूब की परस्तिश नहीं छोड़ेंगे, भले दुनिया उन्हें भी काफ़िर कहती रहे।",
+   "ur": "میں اس بتِ کافر (کافر صنم) کا پوجنا نہ چھوڑوں گا، چاہے خلق (دنیا) مجھے کافر کہے بغیر نہ چھوڑے۔ وہ اس ‘کافر’ محبوب کی پرستش نہیں چھوڑیں گے، بھلے دنیا انہیں بھی کافر کہتی رہے۔",
+   "words": {
+    "en": [
+     [
+      "but-e-kafir",
+      "the infidel idol (the beloved)"
+     ],
+     [
+      "khalq",
+      "people, the world"
+     ],
+     [
+      "kafir",
+      "an infidel"
+     ]
+    ],
+    "hi": [
+     [
+      "बुत-ए-काफ़िर",
+      "काफ़िर सनम (महबूब)"
+     ],
+     [
+      "ख़ल्क़",
+      "लोग, दुनिया"
+     ],
+     [
+      "काफ़र",
+      "काफ़िर, नास्तिक"
+     ]
+    ],
+    "ur": [
+     [
+      "بتِ کافر",
+      "کافر صنم (محبوب)"
+     ],
+     [
+      "خلق",
+      "لوگ، دنیا"
+     ],
+     [
+      "کافر",
+      "کافر، منکر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Her aim is coquetry and amorous glancing — yet in conversation her work does not get done without mentioning dagger and knife. Her real intent is flirtation, but her very talk is laced with threats of blade and dagger; cruelty runs through her charm.",
+   "hi": "मक़सद तो नाज़-ओ-ग़म्ज़ा (अदा और नाज़) है, पर गुफ़्तुगू में उसका काम दशना-ओ-ख़ंजर (छुरी-ख़ंजर) कहे बग़ैर चलता ही नहीं। चाहती तो नाज़-ओ-अदा है, पर उसकी बात छुरी-ख़ंजर के ज़िक्र बिना पूरी नहीं होती — नाज़ में भी सितम घुला।",
+   "ur": "مقصد تو ناز و غمزہ (ادا اور ناز) ہے، پر گفتگو میں اس کا کام دشنہ و خنجر (چھری خنجر) کہے بغیر چلتا ہی نہیں۔ چاہتی تو ناز و ادا ہے، پر اس کی بات چھری خنجر کے ذکر بنا پوری نہیں ہوتی — ناز میں بھی ستم گھلا۔",
+   "words": {
+    "en": [
+     [
+      "naz-o-ghamza",
+      "coquetry and amorous glancing"
+     ],
+     [
+      "guftugu",
+      "conversation"
+     ],
+     [
+      "dashna-o-khanjar",
+      "dagger and knife"
+     ]
+    ],
+    "hi": [
+     [
+      "नाज़-ओ-ग़म्ज़ा",
+      "नाज़ और नख़रा/निगाह"
+     ],
+     [
+      "गुफ़्तुगू",
+      "बातचीत"
+     ],
+     [
+      "दशना-ओ-ख़ंजर",
+      "छुरी और ख़ंजर"
+     ]
+    ],
+    "ur": [
+     [
+      "ناز و غمزہ",
+      "ناز اور نخرہ/نگاہ"
+     ],
+     [
+      "گفتگو",
+      "بات چیت"
+     ],
+     [
+      "دشنہ و خنجر",
+      "چھری اور خنجر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "However much there be talk of the direct vision of Truth, it does not come off without mentioning wine and cup. Even the loftiest discourse on witnessing the Divine will not work without the imagery of wine and goblet — mystic intoxication.",
+   "hi": "चाहे कितनी ही मुशाहिदा-ए-हक़ (हक़/ख़ुदा के दीदार) की गुफ़्तुगू हो, बादा-ओ-साग़र (मय और प्याला) कहे बग़ैर बात बनती नहीं। हक़ के दीदार की ऊँची बात भी मय और जाम (सूफ़ियाना मस्ती) के इस्तआरे बिना मुकम्मल नहीं होती।",
+   "ur": "چاہے کتنی ہی مشاہدۂ حق (حق/خدا کے دیدار) کی گفتگو ہو، بادہ و ساغر (مے اور پیالہ) کہے بغیر بات بنتی نہیں۔ حق کے دیدار کی اونچی بات بھی مے اور جام (صوفیانہ مستی) کے استعارے بنا مکمل نہیں ہوتی۔",
+   "words": {
+    "en": [
+     [
+      "mushahida-e-haq",
+      "the direct vision of Truth/God"
+     ],
+     [
+      "bada-o-saghar",
+      "wine and cup"
+     ]
+    ],
+    "hi": [
+     [
+      "मुशाहिदा-ए-हक़",
+      "हक़/ख़ुदा का दीदार"
+     ],
+     [
+      "बादा-ओ-साग़र",
+      "मय और प्याला"
+     ]
+    ],
+    "ur": [
+     [
+      "مشاہدۂ حق",
+      "حق/خدا کا دیدار"
+     ],
+     [
+      "بادہ و ساغر",
+      "مے اور پیالہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I am deaf, so the attention shown me ought to be doubled — I do not catch a thing unless it is said twice. A playful plea: his deafness entitles him to double kindness, since she must repeat everything for him to hear.",
+   "hi": "मैं बहरा हूँ, सो इल्तिफ़ात (तवज्जोह/मेहरबानी) दूना होना चाहिए; मैं बात मुकर्रर (दोबारा) कहे बग़ैर सुनता ही नहीं। एक शरारती गुज़ारिश: बहरेपन के नाते दुगनी तवज्जोह का हक़, क्योंकि हर बात दोहरानी पड़ेगी।",
+   "ur": "میں بہرا ہوں، سو التفات (توجہ/مہربانی) دونا ہونا چاہیے؛ میں بات مکرر (دوبارہ) کہے بغیر سنتا ہی نہیں۔ ایک شرارتی گزارش: بہرے پن کے ناتے دگنی توجہ کا حق، کیونکہ ہر بات دہرانی پڑے گی۔",
+   "words": {
+    "en": [
+     [
+      "bahra",
+      "deaf"
+     ],
+     [
+      "iltifat",
+      "kindness, attention"
+     ],
+     [
+      "mukarrar",
+      "repeated, again"
+     ]
+    ],
+    "hi": [
+     [
+      "बहरा",
+      "श्रवण-बाधित"
+     ],
+     [
+      "इल्तिफ़ात",
+      "तवज्जोह, मेहरबानी"
+     ],
+     [
+      "मुकर्रर",
+      "दोबारा"
+     ]
+    ],
+    "ur": [
+     [
+      "بہرا",
+      "بہرا"
+     ],
+     [
+      "التفات",
+      "توجہ، مہربانی"
+     ],
+     [
+      "مکرر",
+      "دوبارہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib, do not keep petitioning her again and again in her presence; your whole condition is plain to her without your saying a word. The closing verse: stop pleading repeatedly — she already sees your state clearly.",
+   "hi": "ग़ालिब, हुज़ूर (महबूब के सामने) बार-बार अर्ज़ (गुज़ारिश) मत कर; तेरा सारा हाल उन पर कहे बग़ैर ही ज़ाहिर है। मक़ता: बार-बार मिन्नत मत करो — तुम्हारी पूरी कैफ़ियत उसे बिन कहे ही मालूम है।",
+   "ur": "غالب، حضور (محبوب کے سامنے) بار بار عرض (گزارش) مت کر؛ تیرا سارا حال ان پر کہے بغیر ہی ظاہر ہے۔ مقطع: بار بار منت مت کرو — تمہاری پوری کیفیت اسے بن کہے ہی معلوم ہے۔",
+   "words": {
+    "en": [
+     [
+      "huzur",
+      "the presence (of the beloved)"
+     ],
+     [
+      "arz",
+      "a petition, submission"
+     ],
+     [
+      "zahir",
+      "evident, plain"
+     ]
+    ],
+    "hi": [
+     [
+      "हुज़ूर",
+      "महबूब की मौजूदगी"
+     ],
+     [
+      "अर्ज़",
+      "गुज़ारिश, निवेदन"
+     ],
+     [
+      "ज़ाहिर",
+      "स्पष्ट, प्रकट"
+     ]
+    ],
+    "ur": [
+     [
+      "حضور",
+      "محبوب کی موجودگی"
+     ],
+     [
+      "عرض",
+      "گزارش، درخواست"
+     ],
+     [
+      "ظاہر",
+      "ظاہر، عیاں"
+     ]
+    ]
+   }
+  }
+ ],
  "194": [
   {
    "en": "If there was a delay, there was some cause for the delay too; you were on your way, but something was holding back the reins. An indulgent excuse for the beloved's lateness: she had set out, but some restraint checked her. The opening verse.",
