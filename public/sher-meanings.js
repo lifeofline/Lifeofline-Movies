@@ -3461,6 +3461,795 @@ export const MEANINGS = {
    }
   }
  ],
+ "153": [
+  {
+   "en": "Out of sheer madness there isn't even an infidel's thread left on my shoulder — meaning, in the collar of my shirt there isn't a single thread at all. His frenzy has torn his garment to shreds; not a thread remains, let alone the sacred cord.",
+   "hi": "दीवानगी के मारे कंधे पर ज़ुन्नार तक नहीं — या'नी मेरे गिरेबान में एक धागा भी बाक़ी नहीं। जुनून ने कपड़े तार-तार कर दिए; ज़ुन्नार तो दूर, एक तार तक नहीं बचा।",
+   "ur": "دیوانگی کے مارے کندھے پر زنار تک نہیں — یعنی میرے گریبان میں ایک دھاگا بھی باقی نہیں۔ جنون نے کپڑے تار تار کر دیے؛ زنار تو دور، ایک تار تک نہیں بچا۔",
+   "words": {
+    "en": [
+     [
+      "divangi",
+      "madness, frenzy"
+     ],
+     [
+      "dosh",
+      "the shoulder"
+     ],
+     [
+      "zunnar",
+      "the sacred thread worn by non-Muslims"
+     ],
+     [
+      "jeb",
+      "the collar/opening of the shirt"
+     ]
+    ],
+    "hi": [
+     [
+      "दीवानगी",
+      "पागलपन, जुनून"
+     ],
+     [
+      "दोश",
+      "कंधा"
+     ],
+     [
+      "ज़ुन्नार",
+      "ग़ैर-मुस्लिमों का जनेऊ/धागा"
+     ],
+     [
+      "जेब",
+      "गिरेबान, कुर्ते का गला"
+     ]
+    ],
+    "ur": [
+     [
+      "دیوانگی",
+      "پاگل پن، جنون"
+     ],
+     [
+      "دوش",
+      "کندھا"
+     ],
+     [
+      "زنار",
+      "غیر مسلموں کا مقدس دھاگا"
+     ],
+     [
+      "جیب",
+      "گریبان، کرتے کا گلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I have already offered up my heart to the longing to behold her — and then found I don't even have the strength left to behold. He sacrificed the heart for the wish to see her, only to discover the power of sight itself is gone.",
+   "hi": "दिल को तो मैं दीदार की हसरत पर क़ुर्बान कर चुका — और देखा तो मुझ में दीदार की ताक़त ही नहीं। देखने की आरज़ू में दिल वार दिया, और अब देखने का दम ही बाक़ी न रहा।",
+   "ur": "دل کو تو میں دیدار کی حسرت پر قربان کر چکا — اور دیکھا تو مجھ میں دیدار کی طاقت ہی نہیں۔ دیکھنے کی آرزو میں دل وار دیا، اور اب دیکھنے کا دم ہی باقی نہ رہا۔",
+   "words": {
+    "en": [
+     [
+      "niyaz",
+      "an offering, a devotion"
+     ],
+     [
+      "hasrat-e-didar",
+      "the longing to behold"
+     ],
+     [
+      "taqat-e-didar",
+      "the strength to behold"
+     ]
+    ],
+    "hi": [
+     [
+      "नियाज़",
+      "भेंट, समर्पण"
+     ],
+     [
+      "हसरत-ए-दीदार",
+      "देखने की आरज़ू"
+     ],
+     [
+      "ताक़त-ए-दीदार",
+      "देखने की ताक़त"
+     ]
+    ],
+    "ur": [
+     [
+      "نیاز",
+      "بھینٹ، نذر"
+     ],
+     [
+      "حسرتِ دیدار",
+      "دیکھنے کی آرزو"
+     ],
+     [
+      "طاقتِ دیدار",
+      "دیکھنے کی طاقت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If meeting you is not easy, that at least is bearable; the real hardship is that it isn't even merely difficult. Her union is not just hard — it is flatly impossible, and that is worse than any difficulty.",
+   "hi": "तेरा मिलना अगर आसान नहीं, तो भी ग़नीमत है; असल मुश्किल तो यही है कि वो दुश्वार भी नहीं (यानी नामुमकिन है)। मिलना महज़ कठिन होता तो सहा जाता; यहाँ तो वो मुहाल है, और यही सबसे बड़ी तकलीफ़ है।",
+   "ur": "تیرا ملنا اگر آسان نہیں، تو بھی غنیمت ہے؛ اصل مشکل تو یہی ہے کہ وہ دشوار بھی نہیں (یعنی ناممکن ہے)۔ ملنا محض کٹھن ہوتا تو سہا جاتا؛ یہاں تو وہ محال ہے، اور یہی سب سے بڑی تکلیف ہے۔",
+   "words": {
+    "en": [
+     [
+      "sahl",
+      "easy, light"
+     ],
+     [
+      "dushvar",
+      "difficult, hard"
+     ]
+    ],
+    "hi": [
+     [
+      "सहल",
+      "आसान, हल्का"
+     ],
+     [
+      "दुश्वार",
+      "कठिन, मुश्किल"
+     ]
+    ],
+    "ur": [
+     [
+      "سہل",
+      "آسان، ہلکا"
+     ],
+     [
+      "دشوار",
+      "کٹھن، مشکل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Life cannot be passed without love — and yet here I don't even have strength enough to match the pleasure of its torment. He cannot live loveless, but is too drained now even to savour the sweet pain love brings.",
+   "hi": "इश्क़ के बग़ैर उम्र कट नहीं सकती — और यहाँ इतनी ताक़त भी नहीं कि उसके आज़ार (तकलीफ़) की लज़्ज़त जितनी हो। बे-इश्क़ जिया नहीं जाता, पर अब इतने निढाल कि इश्क़ के मीठे दर्द का मज़ा उठाने का भी दम नहीं।",
+   "ur": "عشق کے بغیر عمر کٹ نہیں سکتی — اور یہاں اتنی طاقت بھی نہیں کہ اس کے آزار (تکلیف) کی لذت جتنی ہو۔ بے عشق جیا نہیں جاتا، پر اب اتنے نڈھال کہ عشق کے میٹھے درد کا مزا اٹھانے کا بھی دم نہیں۔",
+   "words": {
+    "en": [
+     [
+      "lazzat-e-azar",
+      "the pleasure of torment/pain"
+     ]
+    ],
+    "hi": [
+     [
+      "लज़्ज़त-ए-आज़ार",
+      "तकलीफ़ का मज़ा"
+     ]
+    ],
+    "ur": [
+     [
+      "لذتِ آزار",
+      "تکلیف کا مزا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Because of my frenzy my own head is a burden on my shoulders — but, O God, in this wilderness there isn't even a wall to dash it against. Madness makes his head a torment he longs to break, yet the desert offers nothing to strike it on.",
+   "hi": "शोरीदगी के मारे मेरा सर कंधे पर बोझ बना है (उसे फोड़ देना चाहता हूँ) — पर ऐ ख़ुदा, इस सहरा में तो कोई दीवार भी नहीं। जुनून सर को अज़ाब बना देता है, और वीराने में उसे मारने को दीवार तक नहीं।",
+   "ur": "شوریدگی کے مارے میرا سر کندھے پر بوجھ بنا ہے (اسے پھوڑ دینا چاہتا ہوں) — پر اے خدا، اس صحرا میں تو کوئی دیوار بھی نہیں۔ جنون سر کو عذاب بنا دیتا ہے، اور ویرانے میں اسے مارنے کو دیوار تک نہیں۔",
+   "words": {
+    "en": [
+     [
+      "shoridagi",
+      "frenzy, distraction"
+     ],
+     [
+      "vabal-e-dosh",
+      "a burden on the shoulder"
+     ],
+     [
+      "sahra",
+      "a desert, a wilderness"
+     ]
+    ],
+    "hi": [
+     [
+      "शोरीदगी",
+      "जुनून, बेचैनी"
+     ],
+     [
+      "वबाल-ए-दोश",
+      "कंधे का बोझ"
+     ],
+     [
+      "सहरा",
+      "वीराना, रेगिस्तान"
+     ]
+    ],
+    "ur": [
+     [
+      "شوریدگی",
+      "جنون، بے چینی"
+     ],
+     [
+      "وبالِ دوش",
+      "کندھے کا بوجھ"
+     ],
+     [
+      "صحرا",
+      "ویرانہ، ریگستان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Set the capacity for enmity toward rivals aside — here, from sheer weakness, there isn't even any desire for the beloved left in my heart. He is so spent that longing for her, let alone hating rivals, has drained away.",
+   "hi": "अग़्यार से दुश्मनी की गुंजाइश तो एक तरफ़ — यहाँ तो ज़ोफ़ के मारे दिल में यार की हवस (चाहत) तक नहीं। इतने निढाल कि रक़ीबों से बैर तो दूर, महबूब की आरज़ू भी बाक़ी नहीं।",
+   "ur": "اغیار سے دشمنی کی گنجائش تو ایک طرف — یہاں تو ضعف کے مارے دل میں یار کی ہوس (چاہت) تک نہیں۔ اتنے نڈھال کہ رقیبوں سے بیر تو دور، محبوب کی آرزو بھی باقی نہیں۔",
+   "words": {
+    "en": [
+     [
+      "gunjaish",
+      "room, capacity"
+     ],
+     [
+      "adavat",
+      "enmity, hostility"
+     ],
+     [
+      "zof",
+      "weakness"
+     ],
+     [
+      "havas-e-yar",
+      "desire for the beloved"
+     ]
+    ],
+    "hi": [
+     [
+      "गुंजाइश",
+      "जगह, समाई"
+     ],
+     [
+      "अदावत",
+      "दुश्मनी"
+     ],
+     [
+      "ज़ोफ़",
+      "कमज़ोरी"
+     ],
+     [
+      "हवस-ए-यार",
+      "महबूब की चाहत"
+     ]
+    ],
+    "ur": [
+     [
+      "گنجائش",
+      "جگہ، سمائی"
+     ],
+     [
+      "عداوت",
+      "دشمنی"
+     ],
+     [
+      "ضعف",
+      "کمزوری"
+     ],
+     [
+      "ہوسِ یار",
+      "محبوب کی چاہت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Fear my piteous wailings — acknowledge my God through them; after all, this is no mere song of a caged bird. His laments are so piercing they ought to make even the cruel own that God exists — far more than a captive bird's chirping.",
+   "hi": "मेरे ज़ार नालों से डर, मेरे ख़ुदा को मान — आख़िर ये किसी क़ैदी परिंदे की महज़ चहक नहीं है। उनकी फ़रियाद इतनी असरदार कि संगदिल को भी ख़ुदा का इक़रार करा दे; ये गिरफ़्तार मुर्ग़ की साधारण आवाज़ नहीं।",
+   "ur": "میرے زار نالوں سے ڈر، میرے خدا کو مان — آخر یہ کسی قیدی پرندے کی محض چہک نہیں ہے۔ ان کی فریاد اتنی اثر دار کہ سنگ دل کو بھی خدا کا اقرار کرا دے؛ یہ گرفتار مرغ کی سادہ آواز نہیں۔",
+   "words": {
+    "en": [
+     [
+      "nala-ha-e-zar",
+      "piteous laments"
+     ],
+     [
+      "nava-e-murgh-e-giraftar",
+      "the song of a caged bird"
+     ]
+    ],
+    "hi": [
+     [
+      "नाला-हा-ए-ज़ार",
+      "दर्द भरी फ़रियादें"
+     ],
+     [
+      "नवा-ए-मुर्ग़-ए-गिरफ़्तार",
+      "क़ैदी परिंदे की आवाज़"
+     ]
+    ],
+    "ur": [
+     [
+      "نالہ ہائے زار",
+      "درد بھری فریادیں"
+     ],
+     [
+      "نوائے مرغِ گرفتار",
+      "قیدی پرندے کی آواز"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In my heart there is a bold rivalry with the ranked rows of the beloved's eyelashes — although I don't even have the strength to bear the prick of a single thorn. His heart dares to face her piercing lashes, yet cannot withstand a thorn's scratch.",
+   "hi": "दिल में यार की पलकों की सफ़ से मुक़ाबले की हिम्मत है — हालाँकि मुझ में काँटे की ख़लिश (चुभन) सहने की ताक़त भी नहीं। दिल उसकी तीर-सी पलकों से टक्कर लेना चाहता है, जबकि एक काँटे की चुभन तक बर्दाश्त नहीं।",
+   "ur": "دل میں یار کی پلکوں کی صف سے مقابلے کی ہمت ہے — حالانکہ مجھ میں کانٹے کی خلش (چبھن) سہنے کی طاقت بھی نہیں۔ دل اس کی تیر سی پلکوں سے ٹکر لینا چاہتا ہے، جبکہ ایک کانٹے کی چبھن تک برداشت نہیں۔",
+   "words": {
+    "en": [
+     [
+      "saf-e-mizhgan",
+      "the ranks/rows of eyelashes"
+     ],
+     [
+      "ru-kashi",
+      "facing off, rivalry"
+     ],
+     [
+      "khalish-e-khar",
+      "the prick of a thorn"
+     ]
+    ],
+    "hi": [
+     [
+      "सफ़-ए-मिज़्गाँ",
+      "पलकों की क़तार"
+     ],
+     [
+      "रू-कशी",
+      "मुक़ाबला, टक्कर"
+     ],
+     [
+      "ख़लिश-ए-ख़ार",
+      "काँटे की चुभन"
+     ]
+    ],
+    "ur": [
+     [
+      "صفِ مژگاں",
+      "پلکوں کی قطار"
+     ],
+     [
+      "رو کشی",
+      "مقابلہ، ٹکر"
+     ],
+     [
+      "خلشِ خار",
+      "کانٹے کی چبھن"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Who would not die for this artless simplicity of hers, O God — she comes to fight, and there isn't even a sword in her hand! Her guileless way — quarrelling with no weapon at all — is so enchanting that one would gladly die for it. A famous verse.",
+   "hi": "इस सादगी पर कौन न मर जाए, ऐ ख़ुदा — लड़ने आती है और हाथ में तलवार तक नहीं! उसका भोलापन — बिना किसी हथियार के झगड़ना — इतना दिलकश कि उस पर जान दे दी जाए। एक मशहूर शेर।",
+   "ur": "اس سادگی پر کون نہ مر جائے، اے خدا — لڑنے آتی ہے اور ہاتھ میں تلوار تک نہیں! اس کا بھولا پن — بغیر کسی ہتھیار کے جھگڑنا — اتنا دلکش کہ اس پر جان دے دی جائے۔ ایک مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "sadgi",
+      "simplicity, artlessness"
+     ],
+     [
+      "talvar",
+      "a sword"
+     ]
+    ],
+    "hi": [
+     [
+      "सादगी",
+      "भोलापन, सरलता"
+     ],
+     [
+      "तलवार",
+      "तलवार"
+     ]
+    ],
+    "ur": [
+     [
+      "سادگی",
+      "بھولا پن، سادگی"
+     ],
+     [
+      "تلوار",
+      "تلوار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I have watched Asad many times, both in solitude and in company: if he is not mad, he is not quite in his senses either. He hovers forever between madness and sanity, belonging fully to neither. The closing verse.",
+   "hi": "असद को मैंने ख़ल्वत (तन्हाई) और जल्वत (महफ़िल) में बार-बार देखा: अगर दीवाना नहीं, तो होशियार (होश में) भी नहीं। वो हमेशा जुनून और होश के बीच झूलता है, पूरी तरह किसी का नहीं। मक़ता।",
+   "ur": "اسد کو میں نے خلوت (تنہائی) اور جلوت (محفل) میں بار بار دیکھا: اگر دیوانہ نہیں، تو ہوشیار (ہوش میں) بھی نہیں۔ وہ ہمیشہ جنون اور ہوش کے بیچ جھولتا ہے، پوری طرح کسی کا نہیں۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "khalvat",
+      "solitude"
+     ],
+     [
+      "jalvat",
+      "company, the public gathering"
+     ],
+     [
+      "hushyar",
+      "alert, in one's senses"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ल्वत",
+      "तन्हाई, एकांत"
+     ],
+     [
+      "जल्वत",
+      "महफ़िल, लोगों के बीच"
+     ],
+     [
+      "हुश्यार",
+      "होश में, चौकस"
+     ]
+    ],
+    "ur": [
+     [
+      "خلوت",
+      "تنہائی، خلوت"
+     ],
+     [
+      "جلوت",
+      "محفل، لوگوں کے بیچ"
+     ],
+     [
+      "ہوشیار",
+      "ہوش میں، چوکس"
+     ]
+    ]
+   }
+  }
+ ],
+ "161": [
+  {
+   "en": "In my heart is the longing to die for her artless simplicity — but I am helpless, for the dagger is, once again, in the killer's own hand. He yearns to die for her guilelessness, yet cannot bring it about, since the weapon rests entirely with her. The opening verse.",
+   "hi": "उसकी सादगी पर मर मिटने की हसरत दिल में है — पर बस नहीं चलता, कि ख़ंजर तो फिर क़ातिल ही के हाथ में है। उसके भोलेपन पर जान देने को जी चाहता है, पर कर नहीं पाते, क्योंकि हथियार महबूब के ही पास है। मतला।",
+   "ur": "اس کی سادگی پر مر مٹنے کی حسرت دل میں ہے — پر بس نہیں چلتا، کہ خنجر تو پھر قاتل ہی کے ہاتھ میں ہے۔ اس کے بھولے پن پر جان دینے کو جی چاہتا ہے، پر کر نہیں پاتے، کیونکہ ہتھیار محبوب کے ہی پاس ہے۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "hasrat",
+      "a longing, an unfulfilled wish"
+     ],
+     [
+      "kaf-e-qatil",
+      "the palm/hand of the killer"
+     ]
+    ],
+    "hi": [
+     [
+      "हसरत",
+      "अधूरी आरज़ू"
+     ],
+     [
+      "कफ़-ए-क़ातिल",
+      "क़ातिल की हथेली/हाथ"
+     ]
+    ],
+    "ur": [
+     [
+      "حسرت",
+      "ادھوری آرزو"
+     ],
+     [
+      "کفِ قاتل",
+      "قاتل کی ہتھیلی/ہاتھ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Look at the sheer delight of her speech — whatever she said, I felt as though this too was already there inside my own heart. Her words voiced his feelings so exactly that they seemed to rise from within him. A celebrated verse.",
+   "hi": "उसकी तक़रीर (बात) की लज़्ज़त तो देखो — जो उसने कहा, मैंने जाना कि गोया ये भी मेरे ही दिल में है। उसके लफ़्ज़ उनके जज़्बात को इतना ठीक कह गए कि लगा जैसे ये बात ख़ुद उनके भीतर से उठी हो। एक मशहूर शेर।",
+   "ur": "اس کی تقریر (بات) کی لذت تو دیکھو — جو اس نے کہا، میں نے جانا کہ گویا یہ بھی میرے ہی دل میں ہے۔ اس کے لفظ ان کے جذبات کو اتنا ٹھیک کہہ گئے کہ لگا جیسے یہ بات خود ان کے بھیتر سے اٹھی ہو۔ ایک مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "taqrir",
+      "speech, utterance"
+     ],
+     [
+      "lazzat",
+      "delight, savour"
+     ],
+     [
+      "goya",
+      "as if, as though"
+     ]
+    ],
+    "hi": [
+     [
+      "तक़रीर",
+      "बात, कथन"
+     ],
+     [
+      "लज़्ज़त",
+      "मज़ा, लुत्फ़"
+     ],
+     [
+      "गोया",
+      "मानो, जैसे"
+     ]
+    ],
+    "ur": [
+     [
+      "تقریر",
+      "بات، کہنا"
+     ],
+     [
+      "لذت",
+      "مزا، لطف"
+     ],
+     [
+      "گویا",
+      "مانو، جیسے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted I am spoken of with all kinds of ill — yet, for all that, my mention is better off than I am, since it (at least) reaches her gathering. His name is maligned, but even so it is luckier than he, because it enters her assembly where he cannot.",
+   "hi": "माना किस-किस बुराई के साथ, पर इस सबके बावजूद — मेरा ज़िक्र मुझसे बेहतर है, कि वो (कम-अज़-कम) उसकी महफ़िल में तो है। नाम भले बदनामी के साथ लिया जाए, फिर भी वो ख़ुश-क़िस्मत, क्योंकि महबूब की महफ़िल तक पहुँचता है, जहाँ वो ख़ुद नहीं।",
+   "ur": "مانا کس کس برائی کے ساتھ، پر اس سب کے باوجود — میرا ذکر مجھ سے بہتر ہے، کہ وہ (کم از کم) اس کی محفل میں تو ہے۔ نام بھلے بدنامی کے ساتھ لیا جائے، پھر بھی وہ خوش قسمت، کیونکہ محبوب کی محفل تک پہنچتا ہے، جہاں وہ خود نہیں۔",
+   "words": {
+    "en": [
+     [
+      "bain-hama",
+      "for all that, nonetheless"
+     ],
+     [
+      "zikr",
+      "mention, being spoken of"
+     ],
+     [
+      "mehfil",
+      "a gathering, an assembly"
+     ]
+    ],
+    "hi": [
+     [
+      "बाईं-हमा",
+      "इस सबके बावजूद"
+     ],
+     [
+      "ज़िक्र",
+      "चर्चा, नाम लिया जाना"
+     ],
+     [
+      "महफ़िल",
+      "सभा, मजलिस"
+     ]
+    ],
+    "ur": [
+     [
+      "بایں ہمہ",
+      "اس سب کے باوجود"
+     ],
+     [
+      "ذکر",
+      "چرچا، نام لیا جانا"
+     ],
+     [
+      "محفل",
+      "مجلس، محفل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Soon this whole throng of hopelessness will be ground into dust — this one strange pleasure that lies in my fruitless striving. There is an odd relish in his futile effort, even though all his despair must finally come to nothing.",
+   "hi": "बस, ना-उम्मीदी का ये सारा हुजूम एक दिन ख़ाक में मिल जाएगा — ये जो एक अजीब लज़्ज़त मेरी बे-हासिल कोशिश में है। उसकी बेकार कोशिश में भी एक अनोखा मज़ा है, हालाँकि सारी मायूसी आख़िर मिट्टी हो जाएगी।",
+   "ur": "بس، ناامیدی کا یہ سارا ہجوم ایک دن خاک میں مل جائے گا — یہ جو ایک عجیب لذت میری بے حاصل کوشش میں ہے۔ اس کی بے کار کوشش میں بھی ایک انوکھا مزا ہے، حالانکہ ساری مایوسی آخر مٹی ہو جائے گی۔",
+   "words": {
+    "en": [
+     [
+      "hujum-e-na-umidi",
+      "the throng of hopelessness"
+     ],
+     [
+      "sai-e-be-hasil",
+      "fruitless striving/effort"
+     ]
+    ],
+    "hi": [
+     [
+      "हुजूम-ए-ना-उमीदी",
+      "मायूसी का हुजूम"
+     ],
+     [
+      "सई-ए-बे-हासिल",
+      "बेकार कोशिश"
+     ]
+    ],
+    "ur": [
+     [
+      "ہجومِ ناامیدی",
+      "مایوسی کا ہجوم"
+     ],
+     [
+      "سعیِ بے حاصل",
+      "بے کار کوشش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why endure the pains of the road? My very exhaustion is love; the foot of mine that is already at the destination cannot rise to walk. His weariness itself is love, and his foot — as good as arrived — has neither the need nor the power to take another step.",
+   "hi": "राह का रंज क्यों उठाऊँ? मेरी वामांदगी (थकन) ही इश्क़ है; मेरा जो क़दम मंज़िल में है, वो उठ ही नहीं सकता। उनकी थकन ख़ुद इश्क़ है, और जो क़दम मानो पहुँच चुका, उसे आगे बढ़ने की न ज़रूरत न ताक़त।",
+   "ur": "راہ کا رنج کیوں اٹھاؤں؟ میری واماندگی (تھکن) ہی عشق ہے؛ میرا جو قدم منزل میں ہے، وہ اٹھ ہی نہیں سکتا۔ ان کی تھکن خود عشق ہے، اور جو قدم مانو پہنچ چکا، اسے آگے بڑھنے کی نہ ضرورت نہ طاقت۔",
+   "words": {
+    "en": [
+     [
+      "ranj-e-rah",
+      "the pain/hardship of the journey"
+     ],
+     [
+      "vamandagi",
+      "exhaustion, lagging behind"
+     ],
+     [
+      "manzil",
+      "the destination"
+     ]
+    ],
+    "hi": [
+     [
+      "रंज-ए-रह",
+      "सफ़र का दुख"
+     ],
+     [
+      "वामांदगी",
+      "थकन, पिछड़ जाना"
+     ],
+     [
+      "मंज़िल",
+      "गंतव्य"
+     ]
+    ],
+    "ur": [
+     [
+      "رنجِ راہ",
+      "سفر کا دکھ"
+     ],
+     [
+      "واماندگی",
+      "تھکن، پیچھے رہ جانا"
+     ],
+     [
+      "منزل",
+      "منزل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Granted my heart is a blazing field of hell-fire — but in whose clay and water does the tumult and uproar of Doomsday reside? Even if his heart holds hellfire, a far greater catastrophe — the din of resurrection — lies within her very making.",
+   "hi": "माना मेरा दिल दोज़ख़ की आग का जल्वा-ज़ार (भड़कता मैदान) है — पर क़यामत के शोर का फ़ित्ना किसके आब-ओ-गिल (वुजूद) में है? दिल में दोज़ख़ भी हो, तो उससे बड़ी आफ़त — हश्र का हंगामा — तो महबूब की सरिश्त में बसा है।",
+   "ur": "مانا میرا دل دوزخ کی آگ کا جلوہ زار (بھڑکتا میدان) ہے — پر قیامت کے شور کا فتنہ کس کے آب و گل (وجود) میں ہے؟ دل میں دوزخ بھی ہو، تو اس سے بڑی آفت — حشر کا ہنگامہ — تو محبوب کی سرشت میں بسا ہے۔",
+   "words": {
+    "en": [
+     [
+      "jalva-zar",
+      "a field of blazing display"
+     ],
+     [
+      "atish-e-dozakh",
+      "the fire of hell"
+     ],
+     [
+      "fitna-e-shor-e-qayamat",
+      "the mischief of Doomsday's uproar"
+     ],
+     [
+      "aab-o-gil",
+      "water and clay; one's very being"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा-ज़ार",
+      "भड़कती तजल्ली का मैदान"
+     ],
+     [
+      "आतिश-ए-दोज़ख़",
+      "दोज़ख़ की आग"
+     ],
+     [
+      "फ़ित्ना-ए-शोर-ए-क़यामत",
+      "क़यामत के शोर का फ़साद"
+     ],
+     [
+      "आब-ओ-गिल",
+      "पानी और मिट्टी; वुजूद"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوہ زار",
+      "بھڑکتی تجلی کا میدان"
+     ],
+     [
+      "آتشِ دوزخ",
+      "دوزخ کی آگ"
+     ],
+     [
+      "فتنۂ شورِ قیامت",
+      "قیامت کے شور کا فساد"
+     ],
+     [
+      "آب و گل",
+      "پانی اور مٹی؛ وجود"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib's frenzied heart is a labyrinth of writhing and turmoil; have mercy on your own longing — see what a plight it is caught in. He pities even his own desire, trapped as it is in the maze of his restless heart. The closing verse.",
+   "hi": "ग़ालिब का शोरीदा (बेक़रार) दिल पेच-ओ-ताब का तिलिस्म है; अपनी तमन्ना पर रहम कर, कि वो किस मुश्किल में फँसी है। वो अपनी आरज़ू पर भी तरस खाते हैं, जो उनके बेचैन दिल की भूल-भुलैया में उलझी है। मक़ता।",
+   "ur": "غالب کا شوریدہ (بے قرار) دل پیچ و تاب کا طلسم ہے؛ اپنی تمنا پر رحم کر، کہ وہ کس مشکل میں پھنسی ہے۔ وہ اپنی آرزو پر بھی ترس کھاتے ہیں، جو ان کے بے چین دل کی بھول بھلیاں میں الجھی ہے۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "dil-e-shorida",
+      "the frenzied, restless heart"
+     ],
+     [
+      "tilism-e-pech-o-tab",
+      "a labyrinth of writhing and turmoil"
+     ],
+     [
+      "tamanna",
+      "longing, desire"
+     ]
+    ],
+    "hi": [
+     [
+      "दिल-ए-शोरीदा",
+      "बेचैन, बेक़रार दिल"
+     ],
+     [
+      "तिलिस्म-ए-पेच-ओ-ताब",
+      "उलझन और तड़प का तिलिस्म"
+     ],
+     [
+      "तमन्ना",
+      "आरज़ू, चाह"
+     ]
+    ],
+    "ur": [
+     [
+      "دلِ شوریدہ",
+      "بے چین، بے قرار دل"
+     ],
+     [
+      "طلسمِ پیچ و تاب",
+      "الجھن اور تڑپ کا طلسم"
+     ],
+     [
+      "تمنا",
+      "آرزو، چاہ"
+     ]
+    ]
+   }
+  }
+ ],
  "173": [
   {
    "en": "Be kind and call me whenever you please — I am not a moment, once passed, that can never come again. Unlike a lost opportunity, he is always within reach; she need only call. A famous, oft-sung verse.",
