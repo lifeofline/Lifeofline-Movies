@@ -9247,6 +9247,2045 @@ export const MEANINGS = {
    }
   }
  ],
+ "20": [
+  {
+   "en": "The night when, from the lightning of the heart's burning, the cloud's very gall turned to water, and every ring of the whirlpool was a revolving flame. His fiery sighs so terrified the storm-cloud that it melted into rain, and the water's every whirl spun like fire. The opening verse sets the storm-wracked night this whole ghazal contrasts.",
+   "hi": "वो रात, जब बर्क़-ए-सोज़-ए-दिल (दिल की जलन की बिजली) से ज़हरा-ए-अब्र (बादल का पित्ता/हौसला) पानी हो गया; और हर एक हल्क़ा-ए-गिर्दाब (भँवर का घेरा) शोला-ए-जव्वाला (घूमता शोला) था। आहों की आग से बादल का पित्ता पानी (बरस पड़ा), और पानी का हर भँवर आग-सा घूमता। मतला — तूफ़ानी रात का मंज़र जिस पर पूरी ग़ज़ल का ‘याँ/वाँ’ तक़ाबुल खड़ा है।",
+   "ur": "وہ رات، جب برقِ سوزِ دل (دل کی جلن کی بجلی) سے زہرۂ ابر (بادل کا پتہ/حوصلہ) پانی ہو گیا؛ اور ہر ایک حلقۂ گرداب (بھنور کا گھیرا) شعلۂ جوالہ (گھومتا شعلہ) تھا۔ آہوں کی آگ سے بادل کا پتہ پانی (برس پڑا)، اور پانی کا ہر بھنور آگ سا گھومتا۔ مطلع — طوفانی رات کا منظر جس پر پوری غزل کا ‘یاں/واں’ تقابل کھڑا ہے۔",
+   "words": {
+    "en": [
+     [
+      "barq-e-soz-e-dil",
+      "the lightning of the heart's burning"
+     ],
+     [
+      "zahra-e-abr",
+      "the cloud's gall/courage (zahra ab = to lose nerve)"
+     ],
+     [
+      "shola-e-jawwala",
+      "a whirling flame"
+     ],
+     [
+      "halqa-e-girdab",
+      "the ring of a whirlpool"
+     ]
+    ],
+    "hi": [
+     [
+      "बर्क़-ए-सोज़-ए-दिल",
+      "दिल की जलन की बिजली"
+     ],
+     [
+      "ज़हरा-ए-अब्र",
+      "बादल का पित्ता/हौसला"
+     ],
+     [
+      "शोला-ए-जव्वाला",
+      "घूमता शोला"
+     ],
+     [
+      "हल्क़ा-ए-गिर्दाब",
+      "भँवर का घेरा"
+     ]
+    ],
+    "ur": [
+     [
+      "برقِ سوزِ دل",
+      "دل کی جلن کی بجلی"
+     ],
+     [
+      "زہرۂ ابر",
+      "بادل کا پتہ/حوصلہ"
+     ],
+     [
+      "شعلۂ جوالہ",
+      "گھومتا شعلہ"
+     ],
+     [
+      "حلقۂ گرداب",
+      "بھنور کا گھیرا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, rain's excuse held back the rein of her gracious step; here, from weeping, the cotton of my pillow was the froth of a flood. The rain gave the beloved a pretext not to come out; the same rain, in the lover's room, soaked his pillow-stuffing into flood-foam. The first of the night's 'there' (she) versus 'here' (I) contrasts.",
+   "hi": "वाँ (महबूब के यहाँ) करम (मेहरबानी से निकलने) को बारिश का उज़्र (बहाना) इनाँ-गीर-ए-ख़िराम (चाल की लगाम थामे) था; याँ (मेरे यहाँ) गिर्ये (रोने) से पुम्बा-ए-बालिश (तकिये की रुई) कफ़-ए-सैलाब (सैलाब का झाग) थी। बारिश ने उसे न निकलने का बहाना दिया; उसी बारिश में मेरे रोने से तकिये की रुई सैलाब का झाग बन गई। रात के ‘वाँ/याँ’ तक़ाबुल का पहला शेर।",
+   "ur": "واں (محبوب کے یہاں) کرم (مہربانی سے نکلنے) کو بارش کا عذر (بہانہ) عناں گیرِ خرام (چال کی لگام تھامے) تھا؛ یاں (میرے یہاں) گریے (رونے) سے پمبۂ بالش (تکیے کی روئی) کفِ سیلاب (سیلاب کا جھاگ) تھی۔ بارش نے اسے نہ نکلنے کا بہانہ دیا؛ اسی بارش میں میرے رونے سے تکیے کی روئی سیلاب کا جھاگ بن گئی۔ رات کے ‘واں/یاں’ تقابل کا پہلا شعر۔",
+   "words": {
+    "en": [
+     [
+      "karam",
+      "graciousness, favour (her stepping out)"
+     ],
+     [
+      "uzr-e-barish",
+      "the excuse of rain"
+     ],
+     [
+      "inan-gir-e-khiram",
+      "that which seizes the rein of (her) step"
+     ],
+     [
+      "pumba-e-balish",
+      "the cotton of the pillow"
+     ],
+     [
+      "kaf-e-sailab",
+      "the froth of a flood"
+     ]
+    ],
+    "hi": [
+     [
+      "करम",
+      "मेहरबानी (उसका निकलना)"
+     ],
+     [
+      "उज़्र-ए-बारिश",
+      "बारिश का बहाना"
+     ],
+     [
+      "इनाँ-गीर-ए-ख़िराम",
+      "चाल की लगाम थामना"
+     ],
+     [
+      "पुम्बा-ए-बालिश",
+      "तकिये की रुई"
+     ],
+     [
+      "कफ़-ए-सैलाब",
+      "सैलाब का झाग"
+     ]
+    ],
+    "ur": [
+     [
+      "کرم",
+      "مہربانی (اس کا نکلنا)"
+     ],
+     [
+      "عذرِ بارش",
+      "بارش کا بہانہ"
+     ],
+     [
+      "عناں گیرِ خرام",
+      "چال کی لگام تھامنا"
+     ],
+     [
+      "پمبۂ بالش",
+      "تکیے کی روئی"
+     ],
+     [
+      "کفِ سیلاب",
+      "سیلاب کا جھاگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, self-adornment was busy with the thought of stringing pearls; here, in the crowding of my tears, the very thread of sight was nowhere to be found. She threaded pearls to deck herself; my tears so thronged that I lost even the thread of vision to see by.",
+   "hi": "वाँ ख़ुद-आराई (सिंगार) को मोती पिरोने का ख़याल था; याँ हुजूम-ए-अश्क (आँसुओं की भीड़) में तार-ए-निगह (नज़र का धागा) नायाब (नापैद) था। उसने सिंगार को मोती पिरोए; मेरे आँसू इतने उमड़े कि देखने का धागा ही गुम।",
+   "ur": "واں خود آرائی (سنگار) کو موتی پرونے کا خیال تھا؛ یاں ہجومِ اشک (آنسوؤں کی بھیڑ) میں تارِ نگہ (نظر کا دھاگا) نایاب (ناپید) تھا۔ اس نے سنگار کو موتی پروئے؛ میرے آنسو اتنے امڈے کہ دیکھنے کا دھاگا ہی گم۔",
+   "words": {
+    "en": [
+     [
+      "khud-arai",
+      "self-adornment"
+     ],
+     [
+      "moti pirona",
+      "to string pearls"
+     ],
+     [
+      "hujum-e-ashk",
+      "the throng of tears"
+     ],
+     [
+      "tar-e-nigah",
+      "the thread of sight"
+     ],
+     [
+      "nayab",
+      "not to be found"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुद-आराई",
+      "सिंगार"
+     ],
+     [
+      "मोती पिरोना",
+      "मोती पिरोना"
+     ],
+     [
+      "हुजूम-ए-अश्क",
+      "आँसुओं की भीड़"
+     ],
+     [
+      "तार-ए-निगह",
+      "नज़र का धागा"
+     ],
+     [
+      "नायाब",
+      "नापैद"
+     ]
+    ],
+    "ur": [
+     [
+      "خود آرائی",
+      "سنگار"
+     ],
+     [
+      "موتی پرونا",
+      "موتی پرونا"
+     ],
+     [
+      "ہجومِ اشک",
+      "آنسوؤں کی بھیڑ"
+     ],
+     [
+      "تارِ نگہ",
+      "نظر کا دھاگا"
+     ],
+     [
+      "نایاب",
+      "ناپید"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, the rose's splendour had lit the stream with lamps; here, pure blood ran from the lashes of my weeping eye. Her garden-stream glittered with rose-light; my wet lashes streamed unmixed blood.",
+   "hi": "वाँ जल्वा-ए-गुल (गुल की आब-ओ-ताब) ने आबजू (नहर) को चराग़ाँ कर दिया था; याँ मिज़्गान-ए-चश्म-ए-तर (गीली आँख की पलकों) से ख़ून-ए-नाब (ख़ालिस ख़ून) रवाँ था। उसका नहर गुल की रौशनी से जगमगाया; मेरी भीगी पलकों से ख़ालिस ख़ून बहा।",
+   "ur": "واں جلوۂ گل (گل کی آب و تاب) نے آبجو (نہر) کو چراغاں کر دیا تھا؛ یاں مژگانِ چشمِ تر (گیلی آنکھ کی پلکوں) سے خونِ ناب (خالص خون) رواں تھا۔ اس کا نہر گل کی روشنی سے جگمگایا؛ میری بھیگی پلکوں سے خالص خون بہا۔",
+   "words": {
+    "en": [
+     [
+      "jalwa-e-gul",
+      "the splendour of the rose"
+     ],
+     [
+      "charaghaN",
+      "illumination with lamps"
+     ],
+     [
+      "aabju",
+      "a stream, rivulet"
+     ],
+     [
+      "mizhgan-e-chashm-e-tar",
+      "the lashes of the moist eye"
+     ],
+     [
+      "khun-e-nab",
+      "pure/unmixed blood"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा-ए-गुल",
+      "गुल की आब-ओ-ताब"
+     ],
+     [
+      "चराग़ाँ",
+      "रौशनी, जगमग"
+     ],
+     [
+      "आबजू",
+      "नहर, जूए"
+     ],
+     [
+      "मिज़्गान-ए-चश्म-ए-तर",
+      "गीली आँख की पलकें"
+     ],
+     [
+      "ख़ून-ए-नाब",
+      "ख़ालिस ख़ून"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوۂ گل",
+      "گل کی آب و تاب"
+     ],
+     [
+      "چراغاں",
+      "روشنی، جگمگ"
+     ],
+     [
+      "آبجو",
+      "نہر، جوئے"
+     ],
+     [
+      "مژگانِ چشمِ تر",
+      "گیلی آنکھ کی پلکیں"
+     ],
+     [
+      "خونِ ناب",
+      "خالص خون"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here, my tumult-filled head, sleepless, kept seeking the wall; there, that proud, coquettish head lay sunk in a pillow of silk-brocade. I beat my restless head against the wall from want of sleep, while she rested her haughty head on brocade.",
+   "hi": "याँ सर-ए-पुर-शोर (हंगामा-भरा सर) बे-ख़्वाबी (नींद न आने) से दीवार-जू (दीवार ढूँढता) था; वाँ वो फ़र्क़-ए-नाज़ (नाज़ीला सर) महव-ए-बालिश-ए-किम-ख़्वाब (कमख़्वाब के तकिये में डूबा) था। मैं बेख़्वाबी में सर दीवार से टकराता रहा; वो अपना नख़रीला सर रेशमी तकिये पर टिकाए।",
+   "ur": "یاں سرِ پُر شور (ہنگامہ بھرا سر) بے خوابی (نیند نہ آنے) سے دیوار جو (دیوار ڈھونڈتا) تھا؛ واں وہ فرقِ ناز (نازیلا سر) محوِ بالشِ کمخواب (کمخواب کے تکیے میں ڈوبا) تھا۔ میں بے خوابی میں سر دیوار سے ٹکراتا رہا؛ وہ اپنا نخریلا سر ریشمی تکیے پر ٹکائے۔",
+   "words": {
+    "en": [
+     [
+      "sar-e-pur-shor",
+      "a tumult-filled head"
+     ],
+     [
+      "be-khwabi",
+      "sleeplessness"
+     ],
+     [
+      "diwar-ju",
+      "seeking the wall (to beat against)"
+     ],
+     [
+      "farq-e-naz",
+      "the coquettish crown of the head"
+     ],
+     [
+      "balish-e-kim-khwab",
+      "a pillow of silk-brocade"
+     ]
+    ],
+    "hi": [
+     [
+      "सर-ए-पुर-शोर",
+      "हंगामा-भरा सर"
+     ],
+     [
+      "बे-ख़्वाबी",
+      "नींद न आना"
+     ],
+     [
+      "दीवार-जू",
+      "दीवार ढूँढना"
+     ],
+     [
+      "फ़र्क़-ए-नाज़",
+      "नाज़ीला सर"
+     ],
+     [
+      "बालिश-ए-किम-ख़्वाब",
+      "कमख़्वाब का तकिया"
+     ]
+    ],
+    "ur": [
+     [
+      "سرِ پُر شور",
+      "ہنگامہ بھرا سر"
+     ],
+     [
+      "بے خوابی",
+      "نیند نہ آنا"
+     ],
+     [
+      "دیوار جو",
+      "دیوار ڈھونڈنا"
+     ],
+     [
+      "فرقِ ناز",
+      "نازیلا سر"
+     ],
+     [
+      "بالشِ کمخواب",
+      "کمخواب کا تکیہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here, my breath kept the candle of the assembly of self-oblivion alight; there, the rose's splendour was the carpet of the company of friends. My sighing breath lit the lonely candle of my ecstatic trance, while roses graced her gathering of friends.",
+   "hi": "याँ नफ़स (साँस) शम-ए-बज़्म-ए-बे-ख़ुदी (बेख़ुदी की महफ़िल की शमा) को रौशन करता था; वाँ जल्वा-ए-गुल बिसात-ए-सोहबत-ए-अहबाब (दोस्तों की सोहबत का फ़र्श) था। मेरी आह की साँस ने तन्हा बेख़ुदी की शमा जलाई; वहाँ गुल ने यारों की महफ़िल सजाई।",
+   "ur": "یاں نفس (سانس) شمعِ بزمِ بے خودی (بے خودی کی محفل کی شمع) کو روشن کرتا تھا؛ واں جلوۂ گل بساطِ صحبتِ احباب (دوستوں کی صحبت کا فرش) تھا۔ میری آہ کی سانس نے تنہا بے خودی کی شمع جلائی؛ وہاں گل نے یاروں کی محفل سجائی۔",
+   "words": {
+    "en": [
+     [
+      "nafas",
+      "breath"
+     ],
+     [
+      "sham-e-bazm-e-be-khudi",
+      "the candle of the assembly of self-oblivion"
+     ],
+     [
+      "bisat",
+      "a spread, carpet"
+     ],
+     [
+      "sohbat-e-ahbab",
+      "the company of friends"
+     ]
+    ],
+    "hi": [
+     [
+      "नफ़स",
+      "साँस"
+     ],
+     [
+      "शम-ए-बज़्म-ए-बे-ख़ुदी",
+      "बेख़ुदी की महफ़िल की शमा"
+     ],
+     [
+      "बिसात",
+      "फ़र्श, बिछावन"
+     ],
+     [
+      "सोहबत-ए-अहबाब",
+      "दोस्तों की सोहबत"
+     ]
+    ],
+    "ur": [
+     [
+      "نفس",
+      "سانس"
+     ],
+     [
+      "شمعِ بزمِ بے خودی",
+      "بے خودی کی محفل کی شمع"
+     ],
+     [
+      "بساط",
+      "فرش، بچھاون"
+     ],
+     [
+      "صحبتِ احباب",
+      "دوستوں کی صحبت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There, from floor to the highest heaven, was a storm of waves of colour; here, from earth to sky, it was all one long chapter of burning. Her world, floor to empyrean, a tempest of colour; mine, ground to heaven, nothing but fire.",
+   "hi": "वाँ फ़र्श से ता अर्श (ज़मीन से अर्श तक) मौज-ए-रंग (रंग की लहर) का तूफ़ाँ था; याँ ज़मीं से आसमाँ तक सोख़्तन (जलने) का बाब (बाब, सिलसिला) था। उसकी दुनिया फ़र्श से अर्श तक रंग का तूफ़ान; मेरी ज़मीन से आसमान तक बस जलना।",
+   "ur": "واں فرش سے تا عرش (زمین سے عرش تک) موجِ رنگ (رنگ کی لہر) کا طوفاں تھا؛ یاں زمیں سے آسماں تک سوختن (جلنے) کا باب (باب، سلسلہ) تھا۔ اس کی دنیا فرش سے عرش تک رنگ کا طوفان؛ میری زمین سے آسمان تک بس جلنا۔",
+   "words": {
+    "en": [
+     [
+      "farsh ta arsh",
+      "from floor to the empyrean"
+     ],
+     [
+      "mauj-e-rang",
+      "a wave of colour"
+     ],
+     [
+      "tufaN",
+      "a storm"
+     ],
+     [
+      "sokhtan",
+      "burning"
+     ],
+     [
+      "bab",
+      "a chapter, an affair"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़र्श ता अर्श",
+      "ज़मीन से अर्श तक"
+     ],
+     [
+      "मौज-ए-रंग",
+      "रंग की लहर"
+     ],
+     [
+      "तूफ़ाँ",
+      "तूफ़ान"
+     ],
+     [
+      "सोख़्तन",
+      "जलना"
+     ],
+     [
+      "बाब",
+      "बाब, सिलसिला"
+     ]
+    ],
+    "ur": [
+     [
+      "فرش تا عرش",
+      "زمین سے عرش تک"
+     ],
+     [
+      "موجِ رنگ",
+      "رنگ کی لہر"
+     ],
+     [
+      "طوفاں",
+      "طوفان"
+     ],
+     [
+      "سوختن",
+      "جلنا"
+     ],
+     [
+      "باب",
+      "باب، سلسلہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Suddenly, in such a way, the heart began to drip tears of blood — the heart that had been relishing the pleasure of the nail's digging. The heart, which took delight in being clawed open, all at once wept blood.",
+   "hi": "ना-गहाँ (अचानक) इस रंग से दिल ख़ूनाबा (ख़ून के आँसू) टपकाने लगा — वो दिल जो ज़ौक़-ए-काविश-ए-नाख़ुन (नाख़ुन की खुदाई के मज़े) से लज़्ज़त-याब (लुत्फ़ पाता) था। जो दिल नाख़ुन से खुदवाने में मज़ा लेता था, वो यकायक ख़ून रोने लगा।",
+   "ur": "ناگہاں (اچانک) اس رنگ سے دل خوناٹبہ (خون کے آنسو) ٹپکانے لگا — وہ دل جو ذوقِ کاوشِ ناخن (ناخن کی کھدائی کے مزے) سے لذت یاب (لطف پاتا) تھا۔ جو دل ناخن سے کھدوانے میں مزہ لیتا تھا، وہ یکایک خون رونے لگا۔",
+   "words": {
+    "en": [
+     [
+      "na-gahaN",
+      "suddenly"
+     ],
+     [
+      "khunaba",
+      "tears of blood"
+     ],
+     [
+      "zauq-e-kavish-e-nakhun",
+      "the relish of the nail's digging"
+     ],
+     [
+      "lazzat-yab",
+      "finding pleasure"
+     ]
+    ],
+    "hi": [
+     [
+      "ना-गहाँ",
+      "अचानक"
+     ],
+     [
+      "ख़ूनाबा",
+      "ख़ून के आँसू"
+     ],
+     [
+      "ज़ौक़-ए-काविश-ए-नाख़ुन",
+      "नाख़ुन की खुदाई का मज़ा"
+     ],
+     [
+      "लज़्ज़त-याब",
+      "लुत्फ़ पाना"
+     ]
+    ],
+    "ur": [
+     [
+      "ناگہاں",
+      "اچانک"
+     ],
+     [
+      "خوناٹبہ",
+      "خون کے آنسو"
+     ],
+     [
+      "ذوقِ کاوشِ ناخن",
+      "ناخن کی کھدائی کا مزہ"
+     ],
+     [
+      "لذت یاب",
+      "لطف پانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The night the heart was restless with the relish of talking to you, out of the playfulness of frenzy the whole tale became the magic of a dream. Longing to converse with her, his frenzied fancy turned the entire story into a dream-spell.",
+   "hi": "वो रात, जब ज़ौक़-ए-गुफ़्तुगू (बात करने के चाव) से तेरा दिल बेताब था; शोख़ी-ए-वहशत (वहशत की शरारत) से अफ़्साना फ़ुसून-ए-ख़्वाब (ख़्वाब का जादू) था। तुझसे बात करने की चाह में, दीवानगी की शोख़ी ने सारा क़िस्सा एक ख़्वाब का जादू बना दिया।",
+   "ur": "وہ رات، جب ذوقِ گفتگو (بات کرنے کے چاؤ) سے تیرا دل بے تاب تھا؛ شوخیِ وحشت (وحشت کی شرارت) سے افسانہ فسونِ خواب (خواب کا جادو) تھا۔ تجھ سے بات کرنے کی چاہ میں، دیوانگی کی شوخی نے سارا قصہ ایک خواب کا جادو بنا دیا۔",
+   "words": {
+    "en": [
+     [
+      "zauq-e-guftugu",
+      "the relish of conversation"
+     ],
+     [
+      "betab",
+      "restless"
+     ],
+     [
+      "shokhi-e-vahshat",
+      "the playfulness of frenzy"
+     ],
+     [
+      "afsana",
+      "a tale"
+     ],
+     [
+      "fusun-e-khwab",
+      "the magic of a dream"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ौक़-ए-गुफ़्तुगू",
+      "बात करने का चाव"
+     ],
+     [
+      "बेताब",
+      "बेक़रार"
+     ],
+     [
+      "शोख़ी-ए-वहशत",
+      "वहशत की शरारत"
+     ],
+     [
+      "अफ़्साना",
+      "कहानी"
+     ],
+     [
+      "फ़ुसून-ए-ख़्वाब",
+      "ख़्वाब का जादू"
+     ]
+    ],
+    "ur": [
+     [
+      "ذوقِ گفتگو",
+      "بات کرنے کا چاؤ"
+     ],
+     [
+      "بے تاب",
+      "بے قرار"
+     ],
+     [
+      "شوخیِ وحشت",
+      "وحشت کی شرارت"
+     ],
+     [
+      "افسانہ",
+      "کہانی"
+     ],
+     [
+      "فسونِ خواب",
+      "خواب کا جادو"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From earth to sky, restlessnesses lay spread like a carpet; from the playfulness of the rain, the moon was a fountain of quicksilver. Agitation carpeted the whole world, and the mischievous rain made the moon shimmer like a jet of mercury.",
+   "hi": "ज़मीं से आसमाँ तक बेताबियाँ फ़र्श (बिछी) थीं; शोख़ी-ए-बारिश (बारिश की शरारत) से मह (चाँद) फ़व्वारा-ए-सीमाब (पारे का फ़व्वारा) था। बेक़रारी ने पूरी कायनात को फ़र्श कर दिया; और शोख़ बारिश ने चाँद को पारे के फ़व्वारे-सा झिलमिला दिया।",
+   "ur": "زمیں سے آسماں تک بے تابیاں فرش (بچھی) تھیں؛ شوخیِ بارش (بارش کی شرارت) سے مہ (چاند) فوارۂ سیماب (پارے کا فوارہ) تھا۔ بے قراری نے پوری کائنات کو فرش کر دیا؛ اور شوخ بارش نے چاند کو پارے کے فوارے سا جھلملا دیا۔",
+   "words": {
+    "en": [
+     [
+      "betabiyaN",
+      "restlessnesses"
+     ],
+     [
+      "farsh",
+      "spread like a carpet"
+     ],
+     [
+      "shokhi-e-barish",
+      "the playfulness of rain"
+     ],
+     [
+      "mah",
+      "the moon"
+     ],
+     [
+      "fawwara-e-simab",
+      "a fountain of quicksilver"
+     ]
+    ],
+    "hi": [
+     [
+      "बेताबियाँ",
+      "बेक़रारियाँ"
+     ],
+     [
+      "फ़र्श",
+      "बिछी हुई"
+     ],
+     [
+      "शोख़ी-ए-बारिश",
+      "बारिश की शरारत"
+     ],
+     [
+      "मह",
+      "चाँद"
+     ],
+     [
+      "फ़व्वारा-ए-सीमाब",
+      "पारे का फ़व्वारा"
+     ]
+    ],
+    "ur": [
+     [
+      "بے تابیاں",
+      "بے قراریاں"
+     ],
+     [
+      "فرش",
+      "بچھی ہوئی"
+     ],
+     [
+      "شوخیِ بارش",
+      "بارش کی شرارت"
+     ],
+     [
+      "مہ",
+      "چاند"
+     ],
+     [
+      "فوارۂ سیماب",
+      "پارے کا فوارہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There was a throng of melodies from the instrument of pleasure, Asad; here, the nail of grief was the plectrum upon the string-head of my breath. Her night brimmed with the music of joy; mine was grief striking its plectrum on the taut string of my own breathing. The closing verse.",
+   "hi": "वाँ हुजूम-ए-नग़्मा-हाए साज़-ए-इशरत (ऐश के साज़ के नग़्मों की भीड़) था, असद; याँ नाख़ुन-ए-ग़म (ग़म का नाख़ुन) सर-ए-तार-ए-नफ़स (साँस के तार के सिरे) पर मिज़राब (मिज़राब) था। उसकी रात ऐश के नग़्मों से भरी; मेरी रात ग़म की मिज़राब साँस के तार पर बजती। मक़ता।",
+   "ur": "واں ہجومِ نغمہ ہائے سازِ عشرت (عیش کے ساز کے نغموں کی بھیڑ) تھا، اسد؛ یاں ناخنِ غم (غم کا ناخن) سرِ تارِ نفس (سانس کے تار کے سرے) پر مضراب (مضراب) تھا۔ اس کی رات عیش کے نغموں سے بھری؛ میری رات غم کی مضراب سانس کے تار پر بجتی۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "hujum-e-naghma-ha",
+      "a throng of melodies"
+     ],
+     [
+      "saz-e-ishrat",
+      "the instrument of pleasure"
+     ],
+     [
+      "nakhun-e-gham",
+      "the nail/plectrum of grief"
+     ],
+     [
+      "sar-e-tar-e-nafas",
+      "the head of the string of breath"
+     ],
+     [
+      "mizrab",
+      "a plectrum"
+     ]
+    ],
+    "hi": [
+     [
+      "हुजूम-ए-नग़्मा-हा",
+      "नग़्मों की भीड़"
+     ],
+     [
+      "साज़-ए-इशरत",
+      "ऐश का साज़"
+     ],
+     [
+      "नाख़ुन-ए-ग़म",
+      "ग़म का नाख़ुन"
+     ],
+     [
+      "सर-ए-तार-ए-नफ़स",
+      "साँस के तार का सिरा"
+     ],
+     [
+      "मिज़राब",
+      "मिज़राब"
+     ]
+    ],
+    "ur": [
+     [
+      "ہجومِ نغمہ ہا",
+      "نغموں کی بھیڑ"
+     ],
+     [
+      "سازِ عشرت",
+      "عیش کا ساز"
+     ],
+     [
+      "ناخنِ غم",
+      "غم کا ناخن"
+     ],
+     [
+      "سرِ تارِ نفس",
+      "سانس کے تار کا سرا"
+     ],
+     [
+      "مضراب",
+      "مضراب"
+     ]
+    ]
+   }
+  }
+ ],
+ "21": [
+  {
+   "en": "As an offering for your grace, my gift is the shame of never having reached you; drenched in a hundred hues of blood lies my claim to piety. All he can lay before her is the shame of unattainment — and his claim to chastity lies bloodied a hundredfold, the cost of his restraint. The opening verse of a dense early ghazal.",
+   "hi": "पए-नज़्र-ए-करम (तेरे करम के नज़राने के लिए) मेरा तोहफ़ा शर्म-ए-ना-रसाई (तुझ तक न पहुँचने की शर्म) है; ब-ख़ूँ-ग़ल्तीदा-ए-सद-रंग (सौ रंग के ख़ून में लिथड़ा) मेरा दा'वा-ए-पारसाई (पारसाई का दावा) है। पेश करने को बस न पहुँच पाने की शर्म; और पारसाई का दावा सौ रंगों के ख़ून में लथपथ। एक पेचीदा, इब्तिदाई ग़ज़ल का मतला।",
+   "ur": "پئے نذرِ کرم (تیرے کرم کے نذرانے کے لیے) میرا تحفہ شرمِ نا رسائی (تجھ تک نہ پہنچنے کی شرم) ہے؛ بہ خوں غلطیدۂ صد رنگ (سو رنگ کے خون میں لتھڑا) میرا دعوائے پارسائی (پارسائی کا دعویٰ) ہے۔ پیش کرنے کو بس نہ پہنچ پانے کی شرم؛ اور پارسائی کا دعویٰ سو رنگوں کے خون میں لت پت۔ ایک پیچیدہ، ابتدائی غزل کا مطلع۔",
+   "words": {
+    "en": [
+     [
+      "pae-nazr-e-karam",
+      "for the sake of an offering to your grace"
+     ],
+     [
+      "tohfa",
+      "a gift"
+     ],
+     [
+      "sharm-e-na-rasai",
+      "the shame of non-attainment"
+     ],
+     [
+      "khun-ghaltida",
+      "rolling/soaked in blood"
+     ],
+     [
+      "da'wa-e-parsai",
+      "the claim of piety"
+     ]
+    ],
+    "hi": [
+     [
+      "पए-नज़्र-ए-करम",
+      "करम के नज़राने के लिए"
+     ],
+     [
+      "तोहफ़ा",
+      "भेंट"
+     ],
+     [
+      "शर्म-ए-ना-रसाई",
+      "न पहुँचने की शर्म"
+     ],
+     [
+      "ख़ूँ-ग़ल्तीदा",
+      "ख़ून में लिथड़ा"
+     ],
+     [
+      "दा'वा-ए-पारसाई",
+      "पारसाई का दावा"
+     ]
+    ],
+    "ur": [
+     [
+      "پئے نذرِ کرم",
+      "کرم کے نذرانے کے لیے"
+     ],
+     [
+      "تحفہ",
+      "بھینٹ"
+     ],
+     [
+      "شرمِ نا رسائی",
+      "نہ پہنچنے کی شرم"
+     ],
+     [
+      "خوں غلطیدہ",
+      "خون میں لتھڑا"
+     ],
+     [
+      "دعوائے پارسائی",
+      "پارسائی کا دعویٰ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let spectacle-loving beauty not be disgraced as faithless; sealed with a hundred glances, the claim of chastity stands proven. Beauty that loves to be gazed upon should not be shamed as unfaithful — a hundred admiring eyes are the very seal that witnesses its purity. (A variant twin of the opening, playing on 'the claim of piety'.)",
+   "hi": "हुस्न-ए-तमाशा-दोस्त (तमाशे का शौक़ीन हुस्न) बेवफ़ाई का रुस्वा न हो; ब-मोहर-ए-सद-नज़र (सौ निगाहों की मुहर से) दा'वा-ए-पारसाई साबित है। जिस हुस्न को दिखावे का चाव हो, उसे बेवफ़ा कहकर बदनाम न करो — सौ चाहती निगाहें ही उसकी पाकी की गवाह मुहर हैं। (मतले का हमशक्ल शेर, ‘दा'वा-ए-पारसाई’ पर।)",
+   "ur": "حسنِ تماشا دوست (تماشے کا شوقین حسن) بے وفائی کا رسوا نہ ہو؛ بہ مہرِ صد نظر (سو نگاہوں کی مہر سے) دعوائے پارسائی ثابت ہے۔ جس حسن کو دکھاوے کا چاؤ ہو، اسے بے وفا کہہ کر بدنام نہ کرو — سو چاہتی نگاہیں ہی اس کی پاکی کی گواہ مہر ہیں۔ (مطلع کا ہم شکل شعر، ‘دعوائے پارسائی’ پر۔)",
+   "words": {
+    "en": [
+     [
+      "husn-e-tamasha-dost",
+      "beauty that loves to be gazed at"
+     ],
+     [
+      "rusva",
+      "disgraced"
+     ],
+     [
+      "bewafai",
+      "faithlessness"
+     ],
+     [
+      "ba-mohr-e-sad-nazar",
+      "with the seal of a hundred glances"
+     ],
+     [
+      "sabit",
+      "proven"
+     ]
+    ],
+    "hi": [
+     [
+      "हुस्न-ए-तमाशा-दोस्त",
+      "दिखावे का शौक़ीन हुस्न"
+     ],
+     [
+      "रुस्वा",
+      "बदनाम"
+     ],
+     [
+      "बेवफ़ाई",
+      "बेवफ़ाई"
+     ],
+     [
+      "ब-मोहर-ए-सद-नज़र",
+      "सौ निगाहों की मुहर"
+     ],
+     [
+      "साबित",
+      "साबित"
+     ]
+    ],
+    "ur": [
+     [
+      "حسنِ تماشا دوست",
+      "دکھاوے کا شوقین حسن"
+     ],
+     [
+      "رسوا",
+      "بدنام"
+     ],
+     [
+      "بے وفائی",
+      "بے وفائی"
+     ],
+     [
+      "بہ مہرِ صد نظر",
+      "سو نگاہوں کی مہر"
+     ],
+     [
+      "ثابت",
+      "ثابت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Pay the alms-tax of beauty, O splendour of vision, so that — sun-like — the beggar's bowl may become the lamp of the dervish's house. He begs beauty for the mere glance that is its due charity, that it may turn the poor lover's begging-bowl into a glowing lamp, as the sun fills a dark room.",
+   "hi": "ज़कात-ए-हुस्न (हुस्न की ज़कात) दे, ऐ जल्वा-ए-बीनिश (नज़र के जल्वे); कि मेहर-आसा (सूरज की तरह) दर्वेश के घर का चराग़ कासा-ए-गदाई (भीख का कासा) हो जाए। हुस्न अपनी ज़कात (एक निगाह) दे, ताकि सूरज की तरह फ़क़ीर का भीख-कासा रौशन चराग़ बन जाए।",
+   "ur": "زکاتِ حسن (حسن کی زکات) دے، اے جلوۂ بینش (نظر کے جلوے)؛ کہ مہر آسا (سورج کی طرح) درویش کے گھر کا چراغ کاسۂ گدائی (بھیک کا کاسہ) ہو جائے۔ حسن اپنی زکات (ایک نگاہ) دے، تاکہ سورج کی طرح فقیر کا بھیک کاسہ روشن چراغ بن جائے۔",
+   "words": {
+    "en": [
+     [
+      "zakat-e-husn",
+      "the alms-tax of beauty"
+     ],
+     [
+      "jalwa-e-binish",
+      "the splendour of vision"
+     ],
+     [
+      "mehr-asa",
+      "sun-like"
+     ],
+     [
+      "charagh-e-khana-e-darvesh",
+      "the lamp of the dervish's house"
+     ],
+     [
+      "kasa-e-gadai",
+      "a begging-bowl"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़कात-ए-हुस्न",
+      "हुस्न की ज़कात"
+     ],
+     [
+      "जल्वा-ए-बीनिश",
+      "नज़र का जल्वा"
+     ],
+     [
+      "मेहर-आसा",
+      "सूरज की तरह"
+     ],
+     [
+      "चराग़-ए-ख़ाना-ए-दर्वेश",
+      "दर्वेश के घर का चराग़"
+     ],
+     [
+      "कासा-ए-गदाई",
+      "भीख का कासा"
+     ]
+    ],
+    "ur": [
+     [
+      "زکاتِ حسن",
+      "حسن کی زکات"
+     ],
+     [
+      "جلوۂ بینش",
+      "نظر کا جلوہ"
+     ],
+     [
+      "مہر آسا",
+      "سورج کی طرح"
+     ],
+     [
+      "چراغِ خانۂ درویش",
+      "درویش کے گھر کا چراغ"
+     ],
+     [
+      "کاسۂ گدائی",
+      "بھیک کا کاسہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You did not even deign to slay me knowingly, heedless one, though I was blameless; so, like an innocent's blood, the debt of our acquaintance rests on your neck. She killed him so carelessly she did not even grant it deliberate attention — and the blood-guilt of that bond is still charged to her.",
+   "hi": "ऐ ग़ाफ़िल, तूने बे-जुर्म (बेक़सूर) मुझे जान-बूझकर भी न मारा; सो मानिंद-ए-ख़ून-ए-बे-गुनह (बेगुनाह के ख़ून की तरह) हक़-ए-आश्नाई (जान-पहचान का हक़) तेरी गर्दन पर रहा। तूने इतनी बेपरवाई से मारा कि क़स्दन ध्यान भी न दिया — सो बेगुनाह के ख़ून-सा, हमारी आश्नाई का क़र्ज़ तुझ पर बाक़ी।",
+   "ur": "اے غافل، تو نے بے جرم (بے قصور) مجھے جان بوجھ کر بھی نہ مارا؛ سو مانندِ خونِ بے گنہ (بے گناہ کے خون کی طرح) حقِ آشنائی (جان پہچان کا حق) تیری گردن پر رہا۔ تو نے اتنی بے پروائی سے مارا کہ قصداً دھیان بھی نہ دیا — سو بے گناہ کے خون سا، ہماری آشنائی کا قرض تجھ پر باقی۔",
+   "words": {
+    "en": [
+     [
+      "be-jurm",
+      "blameless, without crime"
+     ],
+     [
+      "ghafil",
+      "the heedless one"
+     ],
+     [
+      "gardan par",
+      "upon the neck (as a blood-debt)"
+     ],
+     [
+      "khun-e-be-gunah",
+      "the blood of the innocent"
+     ],
+     [
+      "haq-e-ashnai",
+      "the due of acquaintance"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-जुर्म",
+      "बेक़सूर"
+     ],
+     [
+      "ग़ाफ़िल",
+      "बेपरवा"
+     ],
+     [
+      "गर्दन पर",
+      "गर्दन पर (ख़ून का क़र्ज़)"
+     ],
+     [
+      "ख़ून-ए-बे-गुनह",
+      "बेगुनाह का ख़ून"
+     ],
+     [
+      "हक़-ए-आश्नाई",
+      "आश्नाई का हक़"
+     ]
+    ],
+    "ur": [
+     [
+      "بے جرم",
+      "بے قصور"
+     ],
+     [
+      "غافل",
+      "بے پروا"
+     ],
+     [
+      "گردن پر",
+      "گردن پر (خون کا قرض)"
+     ],
+     [
+      "خونِ بے گنہ",
+      "بے گناہ کا خون"
+     ],
+     [
+      "حقِ آشنائی",
+      "آشنائی کا حق"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The longing for a tongue is lost in thanksgiving for tonguelessness — the very muteness by which the urge to voice the complaint of helplessness was erased. Even his wish to speak now gratefully embraces its own silence, since being mute spared him from ever uttering the complaint of his helplessness. A recondite verse.",
+   "hi": "तमन्ना-ए-ज़बान (बोलने की तमन्ना) महव-ए-सिपास-ए-बे-ज़बानी (बेज़बानी के शुक्र में गुम) है; जिससे तक़ाज़ा-ए-शिकवा-ए-बे-दस्त-ओ-पाई (बेबसी की शिकायत का तक़ाज़ा) मिट गया। बोलने की चाह भी अपनी ख़ामोशी का शुक्र करती है — क्योंकि गूँगेपन ने बेबसी की शिकायत कहने से बचा लिया। पेचीदा शेर।",
+   "ur": "تمنائے زبان (بولنے کی تمنا) محوِ سپاسِ بے زبانی (بے زبانی کے شکر میں گم) ہے؛ جس سے تقاضائے شکوۂ بے دست و پائی (بے بسی کی شکایت کا تقاضا) مٹ گیا۔ بولنے کی چاہ بھی اپنی خاموشی کا شکر کرتی ہے — کیونکہ گونگے پن نے بے بسی کی شکایت کہنے سے بچا لیا۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "tamanna-e-zaban",
+      "the desire for a tongue/speech"
+     ],
+     [
+      "sipas",
+      "thanksgiving"
+     ],
+     [
+      "be-zabani",
+      "speechlessness"
+     ],
+     [
+      "taqaza",
+      "demand, urge"
+     ],
+     [
+      "shikwa-e-be-dast-o-pai",
+      "the complaint of helplessness"
+     ]
+    ],
+    "hi": [
+     [
+      "तमन्ना-ए-ज़बान",
+      "बोलने की तमन्ना"
+     ],
+     [
+      "सिपास",
+      "शुक्र"
+     ],
+     [
+      "बे-ज़बानी",
+      "बेज़बानी"
+     ],
+     [
+      "तक़ाज़ा",
+      "माँग, तक़ाज़ा"
+     ],
+     [
+      "शिकवा-ए-बे-दस्त-ओ-पाई",
+      "बेबसी की शिकायत"
+     ]
+    ],
+    "ur": [
+     [
+      "تمنائے زبان",
+      "بولنے کی تمنا"
+     ],
+     [
+      "سپاس",
+      "شکر"
+     ],
+     [
+      "بے زبانی",
+      "بے زبانی"
+     ],
+     [
+      "تقاضا",
+      "مانگ، تقاضا"
+     ],
+     [
+      "شکوۂ بے دست و پائی",
+      "بے بسی کی شکایت"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is one and the same thing — what here is my breath and there is the scent of the rose; the garden's splendour is the cause of my colourful song. His breath and the rose's perfume share one essence, and it is the beauty of the garden that gives his singing its colour.",
+   "hi": "वही एक बात है जो याँ नफ़स (मेरी साँस) और वाँ निकहत-ए-गुल (गुल की ख़ुश्बू) है; चमन का जल्वा मेरी रंगीं-नवाई (रंगीन नग़्मगी) का बाइ'स (सबब) है। मेरी साँस और गुल की ख़ुश्बू एक ही जौहर; और चमन का हुस्न ही मेरे गीत को रंगीन करता है।",
+   "ur": "وہی ایک بات ہے جو یاں نفس (میری سانس) اور واں نکہتِ گل (گل کی خوشبو) ہے؛ چمن کا جلوہ میری رنگیں نوائی (رنگین نغمگی) کا باعث (سبب) ہے۔ میری سانس اور گل کی خوشبو ایک ہی جوہر؛ اور چمن کا حسن ہی میرے گیت کو رنگین کرتا ہے۔",
+   "words": {
+    "en": [
+     [
+      "nafas",
+      "breath"
+     ],
+     [
+      "nikhat-e-gul",
+      "the scent of the rose"
+     ],
+     [
+      "jalwa",
+      "splendour"
+     ],
+     [
+      "bais",
+      "cause"
+     ],
+     [
+      "rangin-navai",
+      "colourful song"
+     ]
+    ],
+    "hi": [
+     [
+      "नफ़स",
+      "साँस"
+     ],
+     [
+      "निकहत-ए-गुल",
+      "गुल की ख़ुश्बू"
+     ],
+     [
+      "जल्वा",
+      "जल्वा"
+     ],
+     [
+      "बाइ'स",
+      "सबब"
+     ],
+     [
+      "रंगीं-नवाई",
+      "रंगीन नग़्मगी"
+     ]
+    ],
+    "ur": [
+     [
+      "نفس",
+      "سانس"
+     ],
+     [
+      "نکہتِ گل",
+      "گل کی خوشبو"
+     ],
+     [
+      "جلوہ",
+      "جلوہ"
+     ],
+     [
+      "باعث",
+      "سبب"
+     ],
+     [
+      "رنگیں نوائی",
+      "رنگین نغمگی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The mouth of every reproach-seeking idol is a chain of disgrace; O faithless one, the talk of your faithlessness reaches even into non-existence. Every taunting beauty's mouth forges a fresh link of scandal, and the beloved's inconstancy is so notorious it is spoken of even in the realm of nothingness.",
+   "hi": "दहान-ए-हर-बुत-ए-पैग़ारा-जू (हर ताना-जू बुत का मुँह) ज़ंजीर-ए-रुस्वाई (रुस्वाई की ज़ंजीर) है; ऐ बेवफ़ा, अदम (नेस्ती) तक तेरी बेवफ़ाई का चर्चा है। हर ताना देने वाले हुस्न का मुँह बदनामी की कड़ी; और तेरी बेवफ़ाई का ज़िक्र नेस्ती तक पहुँचा।",
+   "ur": "دہانِ ہر بتِ پیغارہ جو (ہر طعنہ جو بت کا منہ) زنجیرِ رسوائی (رسوائی کی زنجیر) ہے؛ اے بے وفا، عدم (نیستی) تک تیری بے وفائی کا چرچا ہے۔ ہر طعنہ دینے والے حسن کا منہ بدنامی کی کڑی؛ اور تیری بے وفائی کا ذکر نیستی تک پہنچا۔",
+   "words": {
+    "en": [
+     [
+      "dahan",
+      "mouth"
+     ],
+     [
+      "but-e-paighara-ju",
+      "a reproach-seeking idol/beloved"
+     ],
+     [
+      "zanjir-e-rusvai",
+      "a chain of disgrace"
+     ],
+     [
+      "adam",
+      "non-existence"
+     ],
+     [
+      "charcha",
+      "talk, rumour"
+     ]
+    ],
+    "hi": [
+     [
+      "दहान",
+      "मुँह"
+     ],
+     [
+      "बुत-ए-पैग़ारा-जू",
+      "ताना-जू बुत"
+     ],
+     [
+      "ज़ंजीर-ए-रुस्वाई",
+      "रुस्वाई की ज़ंजीर"
+     ],
+     [
+      "अदम",
+      "नेस्ती"
+     ],
+     [
+      "चर्चा",
+      "ज़िक्र, चर्चा"
+     ]
+    ],
+    "ur": [
+     [
+      "دہان",
+      "منہ"
+     ],
+     [
+      "بتِ پیغارہ جو",
+      "طعنہ جو بت"
+     ],
+     [
+      "زنجیرِ رسوائی",
+      "رسوائی کی زنجیر"
+     ],
+     [
+      "عدم",
+      "نیستی"
+     ],
+     [
+      "چرچا",
+      "ذکر، چرچا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not let the letter run so long, Ghalib — write it short: that I am one who aches to recount the cruelties of separation. He checks his own love-letter: keep it brief, and simply say he longs to tell all the torments of parting. A Ghalib-signed verse.",
+   "hi": "नामे (ख़त) को इतना तूल (लंबाई) न दे, ग़ालिब, मुख़्तसर (संक्षेप में) लिख दे; कि मैं अर्ज़-ए-सितम-हा-ए-जुदाई (जुदाई के सितमों के बयान) का हसरत-संज (हसरत रखने वाला) हूँ। ख़त को लंबा न खींच, बस इतना लिख कि मैं जुदाई के सितम कहने को तरसता हूँ। ग़ालिब के नाम का शेर।",
+   "ur": "نامے (خط) کو اتنا طول (لمبائی) نہ دے، غالب، مختصر (مختصر میں) لکھ دے؛ کہ میں عرضِ ستم ہائے جدائی (جدائی کے ستموں کے بیان) کا حسرت سنج (حسرت رکھنے والا) ہوں۔ خط کو لمبا نہ کھینچ، بس اتنا لکھ کہ میں جدائی کے ستم کہنے کو ترستا ہوں۔ غالب کے نام کا شعر۔",
+   "words": {
+    "en": [
+     [
+      "nama",
+      "a letter"
+     ],
+     [
+      "tul",
+      "length"
+     ],
+     [
+      "mukhtasar",
+      "brief"
+     ],
+     [
+      "hasrat-sanj",
+      "one who nurses/weighs longing"
+     ],
+     [
+      "arz-e-sitam-ha-e-judai",
+      "the recounting of the cruelties of separation"
+     ]
+    ],
+    "hi": [
+     [
+      "नामा",
+      "ख़त"
+     ],
+     [
+      "तूल",
+      "लंबाई"
+     ],
+     [
+      "मुख़्तसर",
+      "संक्षेप"
+     ],
+     [
+      "हसरत-संज",
+      "हसरत रखने वाला"
+     ],
+     [
+      "अर्ज़-ए-सितम-हा-ए-जुदाई",
+      "जुदाई के सितमों का बयान"
+     ]
+    ],
+    "ur": [
+     [
+      "نامہ",
+      "خط"
+     ],
+     [
+      "طول",
+      "لمبائی"
+     ],
+     [
+      "مختصر",
+      "مختصر"
+     ],
+     [
+      "حسرت سنج",
+      "حسرت رکھنے والا"
+     ],
+     [
+      "عرضِ ستم ہائے جدائی",
+      "جدائی کے ستموں کا بیان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Where the striving of sight is erased lies the Khizr-abode of ease; in the pocket of every glance is hidden the fruit of true guidance. When the effort of seeing dissolves into self-effacement, one reaches the restful realm of the guide Khizr — and every glance secretly carries the reward of being guided. A Sufi-tinged, recondite verse.",
+   "hi": "जहाँ सई-ए-दीद (देखने की कोशिश) मिट जाए, वहीं ख़िज़्रआबाद-ए-आसाइश (ख़िज़्र का सुकून-आबाद) है; ब-जेब-ए-हर-निगह (हर निगाह के दामन में) हासिल-ए-रहनुमाई (रहनुमाई का फल) पिन्हाँ (छुपा) है। देखने की जद्दोजहद मिटे तो ख़िज़्र का आरामगाह मिले; हर निगाह में रहनुमाई का इनाम छुपा। सूफ़ियाना, पेचीदा शेर।",
+   "ur": "جہاں سعیِ دید (دیکھنے کی کوشش) مٹ جائے، وہیں خضرآبادِ آسائش (خضر کا سکون آباد) ہے؛ بہ جیبِ ہر نگہ (ہر نگاہ کے دامن میں) حاصلِ رہنمائی (رہنمائی کا پھل) پنہاں (چھپا) ہے۔ دیکھنے کی جدوجہد مٹے تو خضر کا آرام گاہ ملے؛ ہر نگاہ میں رہنمائی کا انعام چھپا۔ صوفیانہ، پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "sai-e-did",
+      "the striving of sight"
+     ],
+     [
+      "Khizrabad-e-asaish",
+      "the Khizr-abode of ease"
+     ],
+     [
+      "ba-jeb-e-har-nigah",
+      "in the pocket of every glance"
+     ],
+     [
+      "pinhaN",
+      "hidden"
+     ],
+     [
+      "hasil-e-rahnumai",
+      "the fruit of guidance"
+     ]
+    ],
+    "hi": [
+     [
+      "सई-ए-दीद",
+      "देखने की कोशिश"
+     ],
+     [
+      "ख़िज़्रआबाद-ए-आसाइश",
+      "ख़िज़्र का सुकून-आबाद"
+     ],
+     [
+      "ब-जेब-ए-हर-निगह",
+      "हर निगाह के दामन में"
+     ],
+     [
+      "पिन्हाँ",
+      "छुपा"
+     ],
+     [
+      "हासिल-ए-रहनुमाई",
+      "रहनुमाई का फल"
+     ]
+    ],
+    "ur": [
+     [
+      "سعیِ دید",
+      "دیکھنے کی کوشش"
+     ],
+     [
+      "خضرآبادِ آسائش",
+      "خضر کا سکون آباد"
+     ],
+     [
+      "بہ جیبِ ہر نگہ",
+      "ہر نگاہ کے دامن میں"
+     ],
+     [
+      "پنہاں",
+      "چھپا"
+     ],
+     [
+      "حاصلِ رہنمائی",
+      "رہنمائی کا پھل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the abode of humility, the very illusion of having a claim is already a surrender to your coquetry; do not keep your indifference busy testing my composure. In utter self-abasement, even to imagine one has a demand is to yield to her playful power — so she need not use her studied neglect to try his steadiness. A recondite verse.",
+   "hi": "ब-इज्ज़-आबाद (आजिज़ी के शहर में) वहम-ए-मुद्दआ (दावे का वहम) ही तस्लीम-ए-शोख़ी (शोख़ी के आगे सर झुकाना) है; तग़ाफ़ुल (बे-इल्तिफ़ाती) को तमकीन-आज़माई (वक़ार आज़माने) में मसरूफ़ न कर। आजिज़ी में तो दावे का ख़याल भी उसकी शोख़ी के आगे झुकना है; सो वो अपनी बेरुख़ी से मेरी संजीदगी न आज़माए। पेचीदा शेर।",
+   "ur": "بہ عجز آباد (عاجزی کے شہر میں) وہمِ مدعا (دعوے کا وہم) ہی تسلیمِ شوخی (شوخی کے آگے سر جھکانا) ہے؛ تغافل (بے التفاتی) کو تمکین آزمائی (وقار آزمانے) میں مصروف نہ کر۔ عاجزی میں تو دعوے کا خیال بھی اس کی شوخی کے آگے جھکنا ہے؛ سو وہ اپنی بے رخی سے میری سنجیدگی نہ آزمائے۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "ba-ijz-abad",
+      "in the abode of humility"
+     ],
+     [
+      "wahm-e-mudda'a",
+      "the illusion of a claim"
+     ],
+     [
+      "taslim-e-shokhi",
+      "submission to coquetry"
+     ],
+     [
+      "taghaful",
+      "studied indifference"
+     ],
+     [
+      "tamkin-azmai",
+      "the testing of composure"
+     ]
+    ],
+    "hi": [
+     [
+      "ब-इज्ज़-आबाद",
+      "आजिज़ी का शहर"
+     ],
+     [
+      "वहम-ए-मुद्दआ",
+      "दावे का वहम"
+     ],
+     [
+      "तस्लीम-ए-शोख़ी",
+      "शोख़ी के आगे झुकना"
+     ],
+     [
+      "तग़ाफ़ुल",
+      "बे-इल्तिफ़ाती"
+     ],
+     [
+      "तमकीन-आज़माई",
+      "वक़ार आज़माना"
+     ]
+    ],
+    "ur": [
+     [
+      "بہ عجز آباد",
+      "عاجزی کا شہر"
+     ],
+     [
+      "وہمِ مدعا",
+      "دعوے کا وہم"
+     ],
+     [
+      "تسلیمِ شوخی",
+      "شوخی کے آگے جھکنا"
+     ],
+     [
+      "تغافل",
+      "بے التفاتی"
+     ],
+     [
+      "تمکین آزمائی",
+      "وقار آزمانا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Asad's tale is long, but in brief it is this: that he stayed one who bore the longing to recount the cruelties of separation. The whole long story reduces to a single unfulfilled wish — to tell the torments of parting. (The Asad-signed twin of the earlier Ghalib verse.)",
+   "hi": "असद का क़िस्सा तूलानी (लंबा) है, लेकिन मुख़्तसर ये है कि वो अर्ज़-ए-सितम-हा-ए-जुदाई (जुदाई के सितमों के बयान) का हसरत-कश (हसरत उठाने वाला) रहा। सारी लंबी कहानी बस एक अधूरी चाह — जुदाई के सितम कह पाने की। (ग़ालिब वाले शेर का ‘असद’ हमशक्ल।)",
+   "ur": "اسد کا قصہ طولانی (لمبا) ہے، لیکن مختصر یہ ہے کہ وہ عرضِ ستم ہائے جدائی (جدائی کے ستموں کے بیان) کا حسرت کش (حسرت اٹھانے والا) رہا۔ ساری لمبی کہانی بس ایک ادھوری چاہ — جدائی کے ستم کہہ پانے کی۔ (غالب والے شعر کا ‘اسد’ ہم شکل۔)",
+   "words": {
+    "en": [
+     [
+      "qissa",
+      "a tale"
+     ],
+     [
+      "tulani",
+      "lengthy"
+     ],
+     [
+      "mukhtasar",
+      "in brief"
+     ],
+     [
+      "hasrat-kash",
+      "one who bears longing"
+     ],
+     [
+      "arz-e-sitam-ha-e-judai",
+      "the recounting of separation's cruelties"
+     ]
+    ],
+    "hi": [
+     [
+      "क़िस्सा",
+      "कहानी"
+     ],
+     [
+      "तूलानी",
+      "लंबा"
+     ],
+     [
+      "मुख़्तसर",
+      "संक्षेप"
+     ],
+     [
+      "हसरत-कश",
+      "हसरत उठाने वाला"
+     ],
+     [
+      "अर्ज़-ए-सितम-हा-ए-जुदाई",
+      "जुदाई के सितमों का बयान"
+     ]
+    ],
+    "ur": [
+     [
+      "قصہ",
+      "کہانی"
+     ],
+     [
+      "طولانی",
+      "لمبا"
+     ],
+     [
+      "مختصر",
+      "مختصر"
+     ],
+     [
+      "حسرت کش",
+      "حسرت اٹھانے والا"
+     ],
+     [
+      "عرضِ ستم ہائے جدائی",
+      "جدائی کے ستموں کا بیان"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Craving is the mirror's impudence, the affliction of gaze-play; in the pocket of desire lies hidden the gain of heart-ravishing. Lust is the mirror's boldness and the burden of ogling — yet the whole reward of beauty's heart-stealing is concealed within desire itself. A recondite verse.",
+   "hi": "हवस (चाह) आईने की गुस्ताख़ी, नज़र-बाज़ी (ताक-झाँक) की तकलीफ़ है; ब-जेब-ए-आरज़ू (आरज़ू के दामन में) हासिल-ए-दिलरुबाई (दिल लुभाने का फल) पिन्हाँ है। हवस आईने की जुर्रत और ताकने की ज़हमत; पर हुस्न के दिल-लुभाने का सारा फल ख़ुद आरज़ू में छुपा। पेचीदा शेर।",
+   "ur": "ہوس (چاہ) آئینے کی گستاخی، نظر بازی (تاک جھانک) کی تکلیف ہے؛ بہ جیبِ آرزو (آرزو کے دامن میں) حاصلِ دلربائی (دل لبھانے کا پھل) پنہاں ہے۔ ہوس آئینے کی جرأت اور تاکنے کی زحمت؛ پر حسن کے دل لبھانے کا سارا پھل خود آرزو میں چھپا۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "havas",
+      "craving, lust"
+     ],
+     [
+      "gustakhi-e-aaina",
+      "the impudence of the mirror"
+     ],
+     [
+      "taklif-e-nazar-bazi",
+      "the affliction of gaze-play"
+     ],
+     [
+      "ba-jeb-e-arzu",
+      "in the pocket of desire"
+     ],
+     [
+      "hasil-e-dilrubai",
+      "the gain of heart-ravishing"
+     ]
+    ],
+    "hi": [
+     [
+      "हवस",
+      "चाह, हवस"
+     ],
+     [
+      "गुस्ताख़ी-ए-आईना",
+      "आईने की गुस्ताख़ी"
+     ],
+     [
+      "तकलीफ़-ए-नज़र-बाज़ी",
+      "ताक-झाँक की तकलीफ़"
+     ],
+     [
+      "ब-जेब-ए-आरज़ू",
+      "आरज़ू के दामन में"
+     ],
+     [
+      "हासिल-ए-दिलरुबाई",
+      "दिल लुभाने का फल"
+     ]
+    ],
+    "ur": [
+     [
+      "ہوس",
+      "چاہ، ہوس"
+     ],
+     [
+      "گستاخیِ آئینہ",
+      "آئینے کی گستاخی"
+     ],
+     [
+      "تکلیفِ نظر بازی",
+      "تاک جھانک کی تکلیف"
+     ],
+     [
+      "بہ جیبِ آرزو",
+      "آرزو کے دامن میں"
+     ],
+     [
+      "حاصلِ دلربائی",
+      "دل لبھانے کا پھل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Gaze-play is the talisman of the frenzy-city of fairyland; the spell of (seeking) acquaintance remained a stranger to all effect. Exchanging glances is an enchantment of the peris' wild realm — and yet the charm of trying to grow close produced no effect at all. A recondite verse.",
+   "hi": "नज़र-बाज़ी तिलिस्म-ए-वहशत-आबाद-ए-परिस्ताँ (परियों के वहशत-आबाद का तिलिस्म) है; अफ़्सूँ-ए-आश्नाई (आश्नाई का जादू) बेगाना-ए-तासीर (असर से अनजान) रहा। निगाहों का खेल परियों की वहशी बस्ती का तिलिस्म; पर क़ुर्बत चाहने का जादू बे-असर रहा। पेचीदा शेर।",
+   "ur": "نظر بازی طلسمِ وحشت آبادِ پریستاں (پریوں کے وحشت آباد کا طلسم) ہے؛ افسونِ آشنائی (آشنائی کا جادو) بیگانۂ تاثیر (اثر سے انجان) رہا۔ نگاہوں کا کھیل پریوں کی وحشی بستی کا طلسم؛ پر قربت چاہنے کا جادو بے اثر رہا۔ پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "nazar-bazi",
+      "gaze-play, ogling"
+     ],
+     [
+      "tilism",
+      "a talisman, enchantment"
+     ],
+     [
+      "vahshat-abad-e-paristaN",
+      "the wilderness-city of the fairies"
+     ],
+     [
+      "begana-e-tasir",
+      "a stranger to effect"
+     ],
+     [
+      "afsun-e-ashnai",
+      "the spell of acquaintance"
+     ]
+    ],
+    "hi": [
+     [
+      "नज़र-बाज़ी",
+      "ताक-झाँक"
+     ],
+     [
+      "तिलिस्म",
+      "तिलिस्म, जादू"
+     ],
+     [
+      "वहशत-आबाद-ए-परिस्ताँ",
+      "परियों का वहशत-आबाद"
+     ],
+     [
+      "बेगाना-ए-तासीर",
+      "असर से अनजान"
+     ],
+     [
+      "अफ़्सूँ-ए-आश्नाई",
+      "आश्नाई का जादू"
+     ]
+    ],
+    "ur": [
+     [
+      "نظر بازی",
+      "تاک جھانک"
+     ],
+     [
+      "طلسم",
+      "طلسم، جادو"
+     ],
+     [
+      "وحشت آبادِ پریستاں",
+      "پریوں کا وحشت آباد"
+     ],
+     [
+      "بیگانۂ تاثیر",
+      "اثر سے انجان"
+     ],
+     [
+      "افسونِ آشنائی",
+      "آشنائی کا جادو"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The one grieving at distance from single-hearted friends did not find, in the dark script of his forehead's lines, the prescription of mummy-balm. His fate-lines read like a doctor's script, yet nowhere in them was the healing mummia for the pain of parting from true friends. A rich, recondite image.",
+   "hi": "दर्दमंद-ए-दूरी-ए-यारान-ए-यक-दिल (एक-दिल यारों की दूरी के मारे) ने सवाद-ए-ख़त्त-ए-पेशानी (माथे की लकीरों की सियाही) से नुस्ख़ा-ए-मोम्याई (मोम्याई का नुस्ख़ा) न पाया। सच्चे यारों से जुदा दुखियारे ने माथे की तक़दीर-लकीरों में भी ज़ख़्म का मरहम (मोम्या) न पाया। गहरा, पेचीदा शेर।",
+   "ur": "دردمندِ دوریِ یارانِ یک دل (ایک دل یاروں کی دوری کے مارے) نے سوادِ خطِ پیشانی (ماتھے کی لکیروں کی سیاہی) سے نسخۂ مومیائی (مومیائی کا نسخہ) نہ پایا۔ سچے یاروں سے جدا دکھیارے نے ماتھے کی تقدیر لکیروں میں بھی زخم کا مرہم (مومیا) نہ پایا۔ گہرا، پیچیدہ شعر۔",
+   "words": {
+    "en": [
+     [
+      "dardmand",
+      "the afflicted one"
+     ],
+     [
+      "duri-e-yaran-e-yak-dil",
+      "distance from single-hearted friends"
+     ],
+     [
+      "savad-e-khatt-e-peshani",
+      "the dark script of the forehead's lines (fate)"
+     ],
+     [
+      "nuskha-e-momiyai",
+      "the prescription of mummy-balm (a legendary healing wax)"
+     ]
+    ],
+    "hi": [
+     [
+      "दर्दमंद",
+      "दुखियारा"
+     ],
+     [
+      "दूरी-ए-यारान-ए-यक-दिल",
+      "एक-दिल यारों की दूरी"
+     ],
+     [
+      "सवाद-ए-ख़त्त-ए-पेशानी",
+      "माथे की लकीरों की सियाही (तक़दीर)"
+     ],
+     [
+      "नुस्ख़ा-ए-मोम्याई",
+      "मोम्याई का नुस्ख़ा (ज़ख़्म का मरहम)"
+     ]
+    ],
+    "ur": [
+     [
+      "دردمند",
+      "دکھیارا"
+     ],
+     [
+      "دوریِ یارانِ یک دل",
+      "ایک دل یاروں کی دوری"
+     ],
+     [
+      "سوادِ خطِ پیشانی",
+      "ماتھے کی لکیروں کی سیاہی (تقدیر)"
+     ],
+     [
+      "نسخۂ مومیائی",
+      "مومیائی کا نسخہ (زخم کا مرہم)"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Asad, this humility and destitution is a twin-Pharaoh: what you call servitude is itself a claim to godhood. A startling paradox — extreme self-abasement secretly conceals the ego's claim to divinity, so what looks like the humblest worship is a hidden Pharaoh. The closing verse.",
+   "hi": "असद, ये इज्ज़-ओ-बे-सामानी (आजिज़ी और बे-सर-ओ-सामानी) फ़िरऔन-ए-तौअम (जुड़वाँ फ़िरऔन) है; जिसे तू बंदगी कहता है, वो दा'वा-ए-ख़ुदाई (ख़ुदाई का दावा) है। हैरतअंगेज़ तज़ाद — हद दर्जा आजिज़ी में भी अना का ख़ुदाई-दावा छुपा; जो सबसे आजिज़ बंदगी दिखे, वो पोशीदा फ़िरऔन। मक़ता।",
+   "ur": "اسد، یہ عجز و بے سامانی (عاجزی اور بے سر و سامانی) فرعونِ توام (جڑواں فرعون) ہے؛ جسے تو بندگی کہتا ہے، وہ دعوائے خدائی (خدائی کا دعویٰ) ہے۔ حیرت انگیز تضاد — حد درجہ عاجزی میں بھی انا کا خدائی دعویٰ چھپا؛ جو سب سے عاجز بندگی دکھے، وہ پوشیدہ فرعون۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "ijz",
+      "humility"
+     ],
+     [
+      "be-samani",
+      "destitution, want of means"
+     ],
+     [
+      "Firaun-e-tauam",
+      "a twin Pharaoh"
+     ],
+     [
+      "bandagi",
+      "servitude, worship"
+     ],
+     [
+      "da'wa-e-khudai",
+      "a claim to godhood"
+     ]
+    ],
+    "hi": [
+     [
+      "इज्ज़",
+      "आजिज़ी"
+     ],
+     [
+      "बे-सामानी",
+      "बे-सर-ओ-सामानी"
+     ],
+     [
+      "फ़िरऔन-ए-तौअम",
+      "जुड़वाँ फ़िरऔन"
+     ],
+     [
+      "बंदगी",
+      "बंदगी, इबादत"
+     ],
+     [
+      "दा'वा-ए-ख़ुदाई",
+      "ख़ुदाई का दावा"
+     ]
+    ],
+    "ur": [
+     [
+      "عجز",
+      "عاجزی"
+     ],
+     [
+      "بے سامانی",
+      "بے سر و سامانی"
+     ],
+     [
+      "فرعونِ توام",
+      "جڑواں فرعون"
+     ],
+     [
+      "بندگی",
+      "بندگی، عبادت"
+     ],
+     [
+      "دعوائے خدائی",
+      "خدائی کا دعویٰ"
+     ]
+    ]
+   }
+  }
+ ],
+ "22": [
+  {
+   "en": "Intoxication is dying of delight at the cup-bearer's drowsy heedlessness; the ripple on the wine is a single sleep-laden eyelash. Drunkenness swoons at the saqi's dreamy inattention, and the wine's own wave droops like one heavy, half-closed eyelash. The opening verse.",
+   "hi": "मस्ती ब-ज़ौक़-ए-ग़फ़लत-ए-साक़ी (साक़ी की ग़फ़लत के मज़े से) हलाक (फ़िदा) है; मौज-ए-शराब (शराब की लहर) यक-मिज़ा-ए-ख़्वाब-नाक (एक नींद-भरी पलक) है। साक़ी की ख़्वाबीदा बेख़बरी पर मस्ती निसार; और शराब की लहर एक बोझल, नींद-भरी पलक-सी। मतला।",
+   "ur": "مستی بہ ذوقِ غفلتِ ساقی (ساقی کی غفلت کے مزے سے) ہلاک (فدا) ہے؛ موجِ شراب (شراب کی لہر) یک مژۂ خواب ناک (ایک نیند بھری پلک) ہے۔ ساقی کی خوابیدہ بے خبری پر مستی نثار؛ اور شراب کی لہر ایک بوجھل، نیند بھری پلک سی۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "masti",
+      "intoxication"
+     ],
+     [
+      "zauq-e-ghaflat-e-saqi",
+      "the relish of the cup-bearer's heedlessness"
+     ],
+     [
+      "halak",
+      "slain, utterly given over"
+     ],
+     [
+      "mauj-e-sharab",
+      "the wave of wine"
+     ],
+     [
+      "mizha-e-khwab-nak",
+      "a sleep-laden eyelash"
+     ]
+    ],
+    "hi": [
+     [
+      "मस्ती",
+      "सुरूर"
+     ],
+     [
+      "ज़ौक़-ए-ग़फ़लत-ए-साक़ी",
+      "साक़ी की ग़फ़लत का मज़ा"
+     ],
+     [
+      "हलाक",
+      "फ़िदा, निसार"
+     ],
+     [
+      "मौज-ए-शराब",
+      "शराब की लहर"
+     ],
+     [
+      "मिज़ा-ए-ख़्वाब-नाक",
+      "नींद-भरी पलक"
+     ]
+    ],
+    "ur": [
+     [
+      "مستی",
+      "سرور"
+     ],
+     [
+      "ذوقِ غفلتِ ساقی",
+      "ساقی کی غفلت کا مزہ"
+     ],
+     [
+      "ہلاک",
+      "فدا، نثار"
+     ],
+     [
+      "موجِ شراب",
+      "شراب کی لہر"
+     ],
+     [
+      "مژۂ خواب ناک",
+      "نیند بھری پلک"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the heart there is no desire except the wound of the sword of coquetry; even the collar of my imagination is torn by your hands. His heart wants nothing but her coquettish blade's wound — and she has rent even the collar of his thoughts, maddening them (torn collars being the lover's sign of frenzy).",
+   "hi": "दिल में जुज़ ज़ख़्म-ए-तेग़-ए-नाज़ (नाज़ की तलवार के ज़ख़्म के सिवा) कोई आरज़ू नहीं; जेब-ए-ख़याल (ख़याल का गिरेबान) भी तेरे हाथों से चाक (फटा) है। दिल को बस तेरे नाज़ की तलवार का ज़ख़्म चाहिए; और मेरे ख़याल का गिरेबान तक तेरे हाथों चाक। (गिरेबान-चाक दीवानगी की अलामत।)",
+   "ur": "دل میں جز زخمِ تیغِ ناز (ناز کی تلوار کے زخم کے سوا) کوئی آرزو نہیں؛ جیبِ خیال (خیال کا گریبان) بھی تیرے ہاتھوں سے چاک (پھٹا) ہے۔ دل کو بس تیرے ناز کی تلوار کا زخم چاہیے؛ اور میرے خیال کا گریبان تک تیرے ہاتھوں چاک۔ (گریبان چاک دیوانگی کی علامت۔)",
+   "words": {
+    "en": [
+     [
+      "juz",
+      "except"
+     ],
+     [
+      "zakhm-e-tegh-e-naz",
+      "the wound of the sword of coquetry"
+     ],
+     [
+      "jeb-e-khayal",
+      "the collar of imagination"
+     ],
+     [
+      "chak",
+      "torn open"
+     ]
+    ],
+    "hi": [
+     [
+      "जुज़",
+      "सिवा"
+     ],
+     [
+      "ज़ख़्म-ए-तेग़-ए-नाज़",
+      "नाज़ की तलवार का ज़ख़्म"
+     ],
+     [
+      "जेब-ए-ख़याल",
+      "ख़याल का गिरेबान"
+     ],
+     [
+      "चाक",
+      "फटा"
+     ]
+    ],
+    "ur": [
+     [
+      "جز",
+      "سوا"
+     ],
+     [
+      "زخمِ تیغِ ناز",
+      "ناز کی تلوار کا زخم"
+     ],
+     [
+      "جیبِ خیال",
+      "خیال کا گریبان"
+     ],
+     [
+      "چاک",
+      "پھٹا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From the surge of madness nothing comes into view, Asad; the whole desert, to our eye, is but a single fistful of dust. His frenzy is so vast that the entire wilderness shrinks, in his sight, to one handful of dust. The closing verse.",
+   "hi": "जोश-ए-जुनूँ (दीवानगी के उबाल) से कुछ नज़र नहीं आता, असद; सहरा (रेगिस्तान) हमारी आँख में यक-मुश्त-ए-ख़ाक (एक मुट्ठी ख़ाक) है। जुनून का ऐसा जोश कि कुछ दिखता ही नहीं; सारा सहरा हमारी नज़र में बस एक मुट्ठी धूल। मक़ता।",
+   "ur": "جوشِ جنوں (دیوانگی کے ابال) سے کچھ نظر نہیں آتا، اسد؛ صحرا (ریگستان) ہماری آنکھ میں یک مشتِ خاک (ایک مٹھی خاک) ہے۔ جنون کا ایسا جوش کہ کچھ دکھتا ہی نہیں؛ سارا صحرا ہماری نظر میں بس ایک مٹھی دھول۔ مقطع۔",
+   "words": {
+    "en": [
+     [
+      "josh-e-junun",
+      "the surge of madness"
+     ],
+     [
+      "sahra",
+      "a desert, wilderness"
+     ],
+     [
+      "yak-musht-e-khak",
+      "a single fistful of dust"
+     ]
+    ],
+    "hi": [
+     [
+      "जोश-ए-जुनूँ",
+      "दीवानगी का उबाल"
+     ],
+     [
+      "सहरा",
+      "रेगिस्तान"
+     ],
+     [
+      "यक-मुश्त-ए-ख़ाक",
+      "एक मुट्ठी ख़ाक"
+     ]
+    ],
+    "ur": [
+     [
+      "جوشِ جنوں",
+      "دیوانگی کا ابال"
+     ],
+     [
+      "صحرا",
+      "ریگستان"
+     ],
+     [
+      "یک مشتِ خاک",
+      "ایک مٹھی خاک"
+     ]
+    ]
+   }
+  }
+ ],
  "113": [
   {
    "en": "Open up and be candid with me one day, over the wine — or else, one day, I'll make the excuse of drunkenness and tease you into it. He coaxes the beloved to drop her reserve while drinking; failing that, he'll use being drunk as a pretext to make advances.",
