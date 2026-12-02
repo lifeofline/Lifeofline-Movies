@@ -1101,10 +1101,10 @@ body.playing .backpill { display: none; }
 .epgap .gn { font-family: var(--f-display); font-weight: 700; color: var(--gold); opacity: .7; }
 @media (max-width: 640px) { .epgap > summary { grid-template-columns: 64px minmax(0, 1fr); } .epgap li { grid-template-columns: 44px minmax(0, 1fr) auto; } }
 
-/* Works not made yet, one card each, in the same grid as episodes */
-.ep.soonw { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 14px 16px; border: 1px dashed rgba(255,255,255,.14); border-radius: 14px; cursor: default; }
-.ep.soonw .swn { font-family: var(--f-display); font-weight: 700; font-size: 22px; color: var(--gold); opacity: .75; }
-.ep.soonw .gapt b { font-size: 16px; }
-.ep.soonw .swdev { font-family: "Tiro Devanagari Hindi", serif; font-size: 15px; opacity: .85; }
-.ep.soonw .swtag { align-self: flex-start; margin-top: 4px; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); opacity: .8; }
-@media (max-width: 640px) { .ep.soonw { grid-template-columns: 44px minmax(0, 1fr) auto; padding: 12px; } }
+/* Works not made yet, laid out like episodes */
+.ep.soon { cursor: default; }
+.ep.soon .ethumb { filter: saturate(.55) brightness(.75); position: relative; }
+.ep.soon .esoon { position: absolute; left: 8px; bottom: 8px; padding: 3px 8px; border-radius: 6px; background: rgba(0,0,0,.65); color: var(--gold); font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.ep.soon .en { opacity: .7; }
+.ep.soon .edev { display: block; font-family: "Tiro Devanagari Hindi", serif; font-size: 15px; opacity: .85; margin: 2px 0; }
+.ep.soon .ereq { margin-top: 8px; align-self: flex-start; }
