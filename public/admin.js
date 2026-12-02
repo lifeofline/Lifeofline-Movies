@@ -300,7 +300,7 @@ export async function mountAdmin(root, { api, reload }) {
   // they're joined back into the original MP4, uploaded to Cloudflare and attached to the episode with that number.
   function partsCard() {
     return `<div class="card" style="display:grid;gap:8px;margin-top:12px"><h3 style="margin:0">⇪ Upload videos in pieces</h3>
-      <p class="small" style="margin:0">For big batches: choose the pieces of one or more videos (names like <code>E123.p01of10.bin</code>). Each video is joined, uploaded and attached to episode 123 as soon as all its pieces are in. Keep this page open.</p>
+      <p class="small" style="margin:0">For big batches: choose the pieces of one or more videos (names like <code>E123.p01of10.bin</code>), or whole finished videos named like <code>Episode 123 - Title - 16x9.mp4</code> / <code>- 9x16.mp4</code> (both shapes go on the same episode) or <code>Chapter 2 Opening - Title - 16x9.mp4</code> (the episode with plan key CH2). Each video is uploaded and attached as soon as it's complete. Keep this page open.</p>
       <input type="file" id="partsin" multiple data-nav>
       <div class="small" id="partslog" style="display:grid;gap:2px;max-height:220px;overflow:auto">${(A.partsLog || []).slice(-40).map((l) => `<div>${esc(l)}</div>`).join("")}</div>
     </div>`;
@@ -311,9 +311,23 @@ export async function mountAdmin(root, { api, reload }) {
   function plog(m) { (A.partsLog = A.partsLog || []).push(m); const el = $("#partslog"); if (el) { const d = document.createElement("div"); d.textContent = m; el.appendChild(d); el.scrollTop = el.scrollHeight; } }
   async function partsAdd(files) {
     for (const f of files) {
+      // Whole finished videos: "Episode 123 - … - 16x9.mp4" or "Chapter 2 Opening - … - 9x16.mp4". The title's own shape
+      // goes on videoUid; the other shape on videoUidW (vertical titles) or videoUidV (wide titles).
+      const w = f.name.match(/^(Episode|Chapter) (\d+)( Opening)?\b.*?(16x9|9x16)\.mp4$/i);
+      if (w) {
+        const isCh = /^chapter/i.test(w[1]);
+        const ep = isCh ? A.eps.find((e) => e.key === `CH${Number(w[2])}`) : A.eps.find((e) => e.n === Number(w[2]));
+        if (!ep) { plog(`✗ ${f.name}: no matching episode in this title. Apply the plan first.`); continue; }
+        const own = (A.editing.format || "h") === "v" ? "9x16" : "16x9";
+        const sfx = w[4].toLowerCase() === own ? "" : own === "9x16" ? "W" : "V";
+        const k = `${ep.n}${sfx}`;
+        PARTS[k] = { of: 1, got: { 1: f }, size: f.size, n: ep.n, sfx, queued: true }; partsQueue.push(k);
+        plog(`· E${ep.n}${sfx ? " (" + w[4] + ")" : ""}: whole video ${(f.size / 1048576).toFixed(1)} MB`);
+        continue;
+      }
       const m = f.name.match(/^E(\d+)\.p(\d+)of(\d+)\.bin$/i); if (!m) { plog(`✗ ${f.name}: name not understood`); continue; }
       const n = Number(m[1]), i = Number(m[2]), of = Number(m[3]);
-      const P = (PARTS[n] = PARTS[n] || { of, got: {}, size: 0 });
+      const P = (PARTS[n] = PARTS[n] || { of, got: {}, size: 0, n, sfx: "" });
       if (!P.got[i]) { P.got[i] = f; P.size += f.size; }
       const have = Object.keys(P.got).length;
       plog(`· E${n}: piece ${i}/${of} (${have}/${of})`);
@@ -325,7 +339,7 @@ export async function mountAdmin(root, { api, reload }) {
     if (partsBusy) return; partsBusy = true;
     try {
       while (partsQueue.length) {
-        const n = partsQueue.shift(), P = PARTS[n];
+        const key = partsQueue.shift(), P = PARTS[key], n = P.n ?? Number(key), sfx = P.sfx || "";
         const ep = A.eps.find((e) => e.n === n);
         if (!ep) { plog(`✗ E${n}: no episode ${n} in this title. Apply the plan first.`); delete PARTS[n]; continue; }
         const blobs = []; for (let i = 1; i <= P.of; i++) blobs.push(P.got[i]);
@@ -334,18 +348,20 @@ export async function mountAdmin(root, { api, reload }) {
         A.busy = true;
         try {
           let last = -10; const uid = await api.uploadVideo(file, (p) => { if (p - last >= 25) { last = p; plog(`  E${n}: ${p}%`); } });
-          await api.saveEpisode(A.editing.id, { id: ep.id, videoUid: uid, duration: 0, previewUid: "", previewSec: 0, protectedAt: 0 });
-          ep.videoUid = uid; plog(`✓ E${n}: uploaded (${uid})`);
-        } catch (er) { plog(`✗ E${n}: ${er.message}`); P.queued = false; continue; } finally { A.busy = false; }
-        delete PARTS[n];
+          await api.saveEpisode(A.editing.id, { id: ep.id, ["videoUid" + sfx]: uid, ["duration" + sfx]: 0, ["previewUid" + sfx]: "", previewSec: 0, ["protectedAt" + sfx]: 0 });
+          ep["videoUid" + sfx] = uid; ep["duration" + sfx] = 0; plog(`✓ E${n}${sfx ? " (" + sfx + ")" : ""}: uploaded (${uid})`);
+        } catch (er) { plog(`✗ E${n}${sfx}: ${er.message}`); P.queued = false; continue; } finally { A.busy = false; }
+        delete PARTS[key];
       }
     } finally { partsBusy = false; }
   }
   // Fill in durations for every episode whose video Cloudflare has finished preparing.
   async function checkAll(b) {
-    const todo = A.eps.filter((e) => e.videoUid && !e.duration); let k = 0, ready = 0; b.disabled = true;
-    for (const e of todo) {
-      try { const s = await api.videoStatus(e.videoUid); if (s.ready) { await api.saveEpisode(A.editing.id, { id: e.id, duration: s.duration || 1 }); ready++; } } catch {}
+    const todo = [];
+    for (const e of A.eps) for (const x of ["", "W", "V"]) if (e["videoUid" + x] && !e["duration" + x]) todo.push([e, x]);
+    let k = 0, ready = 0; b.disabled = true;
+    for (const [e, x] of todo) {
+      try { const s = await api.videoStatus(e["videoUid" + x]); if (s.ready) { await api.saveEpisode(A.editing.id, { id: e.id, ["duration" + x]: s.duration || 1 }); ready++; } } catch {}
       b.textContent = `Checking… ${++k}/${todo.length}`;
     }
     toast(`${ready} of ${todo.length} videos ready`); A.eps = await api.episodes(A.editing.id); render();
@@ -371,7 +387,7 @@ export async function mountAdmin(root, { api, reload }) {
         <div class="bar" id="nepbar" hidden><i></i></div></div>`}
       ${shersOn && A.eps.length ? sherBulk() : ""}
       ${movie ? "" : planCard() + partsCard()}
-      ${A.eps.some((e) => e.videoUid && !e.duration) ? `<div class="row" style="margin-top:8px"><button class="btn sm ghost" data-checkall data-nav>Check all processing videos (${A.eps.filter((e) => e.videoUid && !e.duration).length})</button></div>` : ""}
+      ${(() => { const c = A.eps.reduce((k, e) => k + ["", "W", "V"].filter((x) => e["videoUid" + x] && !e["duration" + x]).length, 0); return c ? `<div class="row" style="margin-top:8px"><button class="btn sm ghost" data-checkall data-nav>Check all processing videos (${c})</button></div>` : ""; })()}
       <p class="small">Videos go straight to Cloudflare Stream. Keep this page open until the bar is full; a dropped connection resumes when you upload the same file again. After upload, Cloudflare needs a few minutes to prepare the video: press “Check video” to see when it's ready.</p>
     </section>`;
   }
