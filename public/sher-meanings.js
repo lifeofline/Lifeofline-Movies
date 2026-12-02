@@ -75006,6 +75006,679 @@ export const MEANINGS = {
    }
   }
  ],
+ "131": [
+  {
+   "en": "Jealousy says: alas, her sincere devotion to the rival!; Reason says: that loveless one — whose intimate is she ever? The inner debate of jealousy and reason. The opening verse.",
+   "hi": "रश्क (जलन) कहता है कि उस का ग़ैर से इख़्लास (ख़ुलूस/मोहब्बत) हैफ़ (अफ़सोस)!; अक़्ल कहती है कि वो बे-मेहर (बे-मोहब्बत) किस का आश्ना (दोस्त)? रश्क कहता है — हाय, वो ग़ैर से सच्ची मोहब्बत रखती है!; और अक़्ल कहती है — वो बे-मेहर तो किसी की भी सच्ची आश्ना नहीं। मतला।",
+   "ur": "رشک (جلن) کہتا ہے کہ اس کا غیر سے اخلاص (خلوص/محبت) حیف (افسوس)!؛ عقل کہتی ہے کہ وہ بے مہر (بے محبت) کس کا آشنا (دوست)؟ رشک کہتا ہے — ہائے، وہ غیر سے سچی محبت رکھتی ہے!؛ اور عقل کہتی ہے — وہ بے مہر تو کسی کی بھی سچی آشنا نہیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "rashk kahta hai",
+      "jealousy says"
+     ],
+     [
+      "us ka ghair se ikhlas haif",
+      "alas, her sincere affection for the rival"
+     ],
+     [
+      "aql kahti hai",
+      "reason says"
+     ],
+     [
+      "vo be-mehr kis ka aashna",
+      "that loveless one — whose intimate is she?"
+     ]
+    ],
+    "hi": [
+     [
+      "रश्क कहता है",
+      "जलन कहती है"
+     ],
+     [
+      "उस का ग़ैर से इख़्लास हैफ़",
+      "अफ़सोस, ग़ैर से उसका ख़ुलूस"
+     ],
+     [
+      "अक़्ल कहती है",
+      "अक़्ल कहती है"
+     ],
+     [
+      "वो बे-मेहर किस का आश्ना",
+      "वो बे-मेहर किसकी आश्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "رشک کہتا ہے",
+      "جلن کہتی ہے"
+     ],
+     [
+      "اس کا غیر سے اخلاص حیف",
+      "افسوس، غیر سے اس کا خلوص"
+     ],
+     [
+      "عقل کہتی ہے",
+      "عقل کہتی ہے"
+     ],
+     [
+      "وہ بے مہر کس کا آشنا",
+      "وہ بے مہر کس کی آشنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Every mote is a goblet of the wine-house of wonder; Majnun's wandering is intimate with the winking glances of Laila. In this magical tavern-world each atom is drunk; the lover's circling answers the beloved's signals. A fine, intricate verse; tentative reading.",
+   "hi": "ज़र्रा-ज़र्रा साग़र-ए-मय-ख़ाना-ए-नै-रंग (नै-रंग के मय-ख़ाने का जाम) है; गर्दिश-ए-मजनूँ (मजनूँ का भटकना/गर्दिश) ब-चश्मक-हा-ए-लैला (लैली के इशारों/चश्मक से) आश्ना है। हर ज़र्रा तिलिस्म-ए-नै-रंग के मय-ख़ाने का जाम है; और मजनूँ की गर्दिश लैली की चश्मकों (इशारों) से आश्ना है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ذرہ ذرہ ساغرِ مے خانۂ نیرنگ (نیرنگ کے مے خانے کا جام) ہے؛ گردشِ مجنوں (مجنوں کا بھٹکنا/گردش) بہ چشمک ہائے لیلیٰ (لیلیٰ کے اشاروں/چشمک سے) آشنا ہے۔ ہر ذرہ طلسمِ نیرنگ کے مے خانے کا جام ہے؛ اور مجنوں کی گردش لیلیٰ کی چشمکوں (اشاروں) سے آشنا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "zarra zarra",
+      "every single mote"
+     ],
+     [
+      "saghar-e-mai-khana-e-nai-rang",
+      "a goblet of the wine-house of wonder/illusion"
+     ],
+     [
+      "gardish-e-majnun",
+      "Majnun's wandering/circling"
+     ],
+     [
+      "ba-chashmak-ha-e-laila aashna",
+      "acquainted with the winking glances of Laila"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़र्रा-ज़र्रा",
+      "हर ज़र्रा"
+     ],
+     [
+      "साग़र-ए-मय-ख़ाना-ए-नै-रंग",
+      "नै-रंग के मय-ख़ाने का जाम"
+     ],
+     [
+      "गर्दिश-ए-मजनूँ",
+      "मजनूँ का भटकना"
+     ],
+     [
+      "ब-चश्मक-हा-ए-लैला आश्ना",
+      "लैली की चश्मकों से आश्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "ذرہ ذرہ",
+      "ہر ذرہ"
+     ],
+     [
+      "ساغرِ مے خانۂ نیرنگ",
+      "نیرنگ کے مے خانے کا جام"
+     ],
+     [
+      "گردشِ مجنوں",
+      "مجنوں کا بھٹکنا"
+     ],
+     [
+      "بہ چشمک ہائے لیلیٰ آشنا",
+      "لیلیٰ کی چشمکوں سے آشنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is ardour that furnishes the glory of the helpless; by its power the mote gains a desert's expanse and the drop is made intimate with the sea. Longing ennobles the weak, swelling the small to the vast. A fine verse; tentative reading.",
+   "hi": "शौक़ है सामाँ-तराज़-ए-नाज़िश-ए-अरबाब-ए-अज्ज़ (आजिज़ों के फ़ख़्र का सामान जुटाने वाला); ज़र्रा सहरा-दस्त-गाह (सहरा-भर वसी'अ) और क़तरा दरिया-आश्ना (दरिया से आश्ना)। शौक़ ही आजिज़ों (कमज़ोरों) के फ़ख़्र का सामान जुटाता है — (इसी से) ज़र्रा सहरा-भर वसी' हो जाता है और क़तरा दरिया का आश्ना बन जाता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شوق ہے ساماں طرازِ نازشِ اربابِ عجز (عاجزوں کے فخر کا سامان جٹانے والا)؛ ذرہ صحرا دست گاہ (صحرا بھر وسیع) اور قطرہ دریا آشنا (دریا سے آشنا)۔ شوق ہی عاجزوں (کمزوروں) کے فخر کا سامان جٹاتا ہے — (اسی سے) ذرہ صحرا بھر وسیع ہو جاتا ہے اور قطرہ دریا کا آشنا بن جاتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shauq hai saman-taraz",
+      "ardour is the furnisher of the means"
+     ],
+     [
+      "nazish-e-arbab-e-ajz",
+      "of the glory/pride of the people of helplessness"
+     ],
+     [
+      "zarra sahra-dast-gah",
+      "the mote (gains) a desert's resources/expanse"
+     ],
+     [
+      "qatra darya-aashna",
+      "the drop is made intimate with the sea"
+     ]
+    ],
+    "hi": [
+     [
+      "शौक़ है सामाँ-तराज़",
+      "शौक़ सामान जुटाने वाला है"
+     ],
+     [
+      "नाज़िश-ए-अरबाब-ए-अज्ज़",
+      "आजिज़ों के फ़ख़्र का"
+     ],
+     [
+      "ज़र्रा सहरा-दस्त-गाह",
+      "ज़र्रा सहरा-भर वसी'"
+     ],
+     [
+      "क़तरा दरिया-आश्ना",
+      "क़तरा दरिया से आश्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "شوق ہے ساماں طراز",
+      "شوق سامان جٹانے والا ہے"
+     ],
+     [
+      "نازشِ اربابِ عجز",
+      "عاجزوں کے فخر کا"
+     ],
+     [
+      "ذرہ صحرا دست گاہ",
+      "ذرہ صحرا بھر وسیع"
+     ],
+     [
+      "قطرہ دریا آشنا",
+      "قطرہ دریا سے آشنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Here am I, and that wild heart — a sheer piece of calamity — which is the enemy of safety and the friend of vagrancy. The lover rues his ungovernable heart. A fine verse.",
+   "hi": "मैं और एक आफ़त का टुकड़ा — वो दिल-ए-वहशी (जंगली/वहशी दिल) कि है आफ़ियत (आराम/सलामती) का दुश्मन और आवारगी (भटकन) का आश्ना। मैं और वो वहशी दिल — आफ़त का एक टुकड़ा! — जो सलामती का दुश्मन और आवारगी का दोस्त है। ख़ूबसूरत शेर।",
+   "ur": "میں اور ایک آفت کا ٹکڑا — وہ دلِ وحشی (جنگلی/وحشی دل) کہ ہے آفیت (آرام/سلامتی) کا دشمن اور آوارگی (بھٹکن) کا آشنا۔ میں اور وہ وحشی دل — آفت کا ایک ٹکڑا! — جو سلامتی کا دشمن اور آوارگی کا دوست ہے۔ خوبصورت شعر۔",
+   "words": {
+    "en": [
+     [
+      "main aur ek aafat ka tukda",
+      "I, and a (very) piece of calamity"
+     ],
+     [
+      "vo dil-e-vahshi",
+      "that wild/savage heart"
+     ],
+     [
+      "aafiyat ka dushman",
+      "the enemy of well-being/safety"
+     ],
+     [
+      "aavaragi ka aashna",
+      "the friend of vagrancy"
+     ]
+    ],
+    "hi": [
+     [
+      "मैं और एक आफ़त का टुकड़ा",
+      "मैं और आफ़त का टुकड़ा"
+     ],
+     [
+      "वो दिल-ए-वहशी",
+      "वो वहशी दिल"
+     ],
+     [
+      "आफ़ियत का दुश्मन",
+      "सलामती का दुश्मन"
+     ],
+     [
+      "आवारगी का आश्ना",
+      "आवारगी का दोस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "میں اور ایک آفت کا ٹکڑا",
+      "میں اور آفت کا ٹکڑا"
+     ],
+     [
+      "وہ دلِ وحشی",
+      "وہ وحشی دل"
+     ],
+     [
+      "آفیت کا دشمن",
+      "سلامتی کا دشمن"
+     ],
+     [
+      "آوارگی کا آشنا",
+      "آوارگی کا دوست"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "We ought not to go on complaining of being jealous of each other; my knee is my companion, and the mirror is your intimate. Each of us is self-absorbed, so neither has cause for jealousy. A fine verse; tentative reading.",
+   "hi": "शिकवा-संज-ए-रश्क-ए-हम-दीगर (एक-दूसरे की रश्क की शिकायत करने वाले) न रहना चाहिए; मेरा ज़ानू (घुटना) मोनिस (हमदम) और आईना तेरा आश्ना। हमें एक-दूसरे की जलन का शिकवा न करना चाहिए — मेरा हमदम मेरा ज़ानू (तन्हाई) है, और तेरा आश्ना तेरा आईना। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شکوہ سنجِ رشکِ ہم دیگر (ایک دوسرے کی رشک کی شکایت کرنے والے) نہ رہنا چاہیے؛ میرا زانو (گھٹنا) مونس (ہمدم) اور آئینہ تیرا آشنا۔ ہمیں ایک دوسرے کی جلن کا شکوہ نہ کرنا چاہیے — میرا ہمدم میرا زانو (تنہائی) ہے، اور تیرا آشنا تیرا آئینہ۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shikwa-sanj-e-rashk-e-ham-digar",
+      "given to complaining of mutual jealousy"
+     ],
+     [
+      "na rahna chahiye",
+      "we ought not to remain"
+     ],
+     [
+      "mera zanu monis",
+      "my knee is my companion"
+     ],
+     [
+      "aaina tera aashna",
+      "the mirror is your intimate"
+     ]
+    ],
+    "hi": [
+     [
+      "शिकवा-संज-ए-रश्क-ए-हम-दीगर",
+      "एक-दूसरे की रश्क की शिकायत"
+     ],
+     [
+      "न रहना चाहिए",
+      "न करना चाहिए"
+     ],
+     [
+      "मेरा ज़ानू मोनिस",
+      "मेरा घुटना हमदम"
+     ],
+     [
+      "आईना तेरा आश्ना",
+      "आईना तेरा दोस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "شکوہ سنجِ رشکِ ہم دیگر",
+      "ایک دوسرے کی رشک کی شکایت"
+     ],
+     [
+      "نہ رہنا چاہیے",
+      "نہ کرنا چاہیے"
+     ],
+     [
+      "میرا زانو مونس",
+      "میرا گھٹنا ہمدم"
+     ],
+     [
+      "آئینہ تیرا آشنا",
+      "آئینہ تیرا دوست"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Farhad the mountain-carver was the engraver of but a single image — Shirin's, Asad; by dashing one's head against the stone, no (true) intimate is ever produced. Love's self-destruction against the rock yields only an image. A fine verse; tentative reading.",
+   "hi": "कोहकन (फ़रहाद) नक़्क़ाश-ए-यक-तिम्साल-ए-शीरीं (बस शीरीं की एक तस्वीर का नक़्क़ाश) था, असद; संग (पत्थर) से सर मार कर आश्ना (दोस्त) पैदा न होवे। फ़रहाद तो बस शीरीं की एक ही तस्वीर तराशता रहा, असद — पत्थर से सर टकरा-टकरा कर कोई सच्चा आश्ना पैदा नहीं होता। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "کوہکن (فرہاد) نقاشِ یک تمثالِ شیریں (بس شیریں کی ایک تصویر کا نقاش) تھا، اسد؛ سنگ (پتھر) سے سر مار کر آشنا (دوست) پیدا نہ ہووے۔ فرہاد تو بس شیریں کی ایک ہی تصویر تراشتا رہا، اسد — پتھر سے سر ٹکرا ٹکرا کر کوئی سچا آشنا پیدا نہیں ہوتا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kohkan",
+      "the mountain-digger (Farhad)"
+     ],
+     [
+      "naqqash-e-yak-timsal-e-shirin tha",
+      "was the engraver of a single image of Shirin"
+     ],
+     [
+      "sang se sar mar kar",
+      "by striking (one's) head against the stone"
+     ],
+     [
+      "hove na paida aashna",
+      "no (true) intimate is produced"
+     ]
+    ],
+    "hi": [
+     [
+      "कोहकन",
+      "फ़रहाद"
+     ],
+     [
+      "नक़्क़ाश-ए-यक-तिम्साल-ए-शीरीं था",
+      "शीरीं की एक तस्वीर का नक़्क़ाश था"
+     ],
+     [
+      "संग से सर मार कर",
+      "पत्थर से सर टकरा कर"
+     ],
+     [
+      "होवे न पैदा आश्ना",
+      "कोई आश्ना पैदा न हो"
+     ]
+    ],
+    "ur": [
+     [
+      "کوہکن",
+      "فرہاد"
+     ],
+     [
+      "نقاشِ یک تمثالِ شیریں تھا",
+      "شیریں کی ایک تصویر کا نقاش تھا"
+     ],
+     [
+      "سنگ سے سر مار کر",
+      "پتھر سے سر ٹکرا کر"
+     ],
+     [
+      "ہووے نہ پیدا آشنا",
+      "کوئی آشنا پیدا نہ ہو"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Out of self-absorption we remained strangers to each other; my friendlessness is my partner, as the mirror is your intimate. Each keeps company only with a reflection of self. A fine verse; tentative reading.",
+   "hi": "ख़ुद-परस्ती (ख़ुद-पसंदी) से रहे बाहम-दिगर (एक-दूसरे से) ना-आश्ना; बेकसी (बे-यारी) मेरी शरीक, आईना तेरा आश्ना। अपनी-अपनी ख़ुद-परस्ती के मारे हम एक-दूसरे से अजनबी ही रहे — मेरी साथी मेरी बेकसी है, और तेरा आश्ना तेरा आईना। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "خود پرستی (خود پسندی) سے رہے باہم دگر (ایک دوسرے سے) نا آشنا؛ بے کسی (بے یاری) میری شریک، آئینہ تیرا آشنا۔ اپنی اپنی خود پرستی کے مارے ہم ایک دوسرے سے اجنبی ہی رہے — میری ساتھی میری بے کسی ہے، اور تیرا آشنا تیرا آئینہ۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "khud-parasti se",
+      "out of self-worship/self-absorption"
+     ],
+     [
+      "rahe baham-digar na-aashna",
+      "we remained strangers to each other"
+     ],
+     [
+      "bekasi meri sharik",
+      "my helplessness is my partner"
+     ],
+     [
+      "aaina tera aashna",
+      "the mirror is your intimate"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुद-परस्ती से",
+      "ख़ुद-पसंदी से"
+     ],
+     [
+      "रहे बाहम-दिगर ना-आश्ना",
+      "एक-दूसरे से अजनबी रहे"
+     ],
+     [
+      "बेकसी मेरी शरीक",
+      "बेकसी मेरी साथी"
+     ],
+     [
+      "आईना तेरा आश्ना",
+      "आईना तेरा दोस्त"
+     ]
+    ],
+    "ur": [
+     [
+      "خود پرستی سے",
+      "خود پسندی سے"
+     ],
+     [
+      "رہے باہم دگر نا آشنا",
+      "ایک دوسرے سے اجنبی رہے"
+     ],
+     [
+      "بے کسی میری شریک",
+      "بے کسی میری ساتھی"
+     ],
+     [
+      "آئینہ تیرا آشنا",
+      "آئینہ تیرا دوست"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is your warmth that is the fire kindling the finest filament of ardour's brain; otherwise, O scar of longing, to whom are we intimate? Only the beloved's warmth inflames the lover's ardent mind. A recondite verse; tentative reading.",
+   "hi": "आतिश-ए-मू-ए-दिमाग़-ए-शौक़ (शौक़ के दिमाग़ के बाल की आग) है तेरा तपाक (गर्म-जोशी); वर्ना हम किस के हैं, ऐ दाग़-ए-तमन्ना, आश्ना? तेरी गर्म-जोशी ही मेरे शौक़ के दिमाग़ की बारीक रग तक को आग लगाती है — वर्ना, ऐ दाग़-ए-तमन्ना, हम किसके आश्ना हैं? ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "آتشِ موئے دماغِ شوق (شوق کے دماغ کے بال کی آگ) ہے تیرا تپاک (گرم جوشی)؛ ورنہ ہم کس کے ہیں، اے داغِ تمنا، آشنا؟ تیری گرم جوشی ہی میرے شوق کے دماغ کی باریک رگ تک کو آگ لگاتی ہے — ورنہ، اے داغِ تمنا، ہم کس کے آشنا ہیں؟ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "atish-e-mu-e-dimagh-e-shauq",
+      "the fire of the finest filament of ardour's brain"
+     ],
+     [
+      "hai tera tapak",
+      "is your warmth/cordiality"
+     ],
+     [
+      "varna hum kis ke hain",
+      "otherwise, to whom do we belong"
+     ],
+     [
+      "ai dagh-e-tamanna aashna",
+      "O scar of longing, intimate"
+     ]
+    ],
+    "hi": [
+     [
+      "आतिश-ए-मू-ए-दिमाग़-ए-शौक़",
+      "शौक़ के दिमाग़ की रग की आग"
+     ],
+     [
+      "है तेरा तपाक",
+      "तेरी गर्म-जोशी है"
+     ],
+     [
+      "वर्ना हम किस के हैं",
+      "वर्ना हम किसके हैं"
+     ],
+     [
+      "ऐ दाग़-ए-तमन्ना आश्ना",
+      "ऐ दाग़-ए-तमन्ना, आश्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "آتشِ موئے دماغِ شوق",
+      "شوق کے دماغ کی رگ کی آگ"
+     ],
+     [
+      "ہے تیرا تپاک",
+      "تیری گرم جوشی ہے"
+     ],
+     [
+      "ورنہ ہم کس کے ہیں",
+      "ورنہ ہم کس کے ہیں"
+     ],
+     [
+      "اے داغِ تمنا آشنا",
+      "اے داغِ تمنا، آشنا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My ill-humour is not one to complain of our being jealous of each other; friend, your companion is the wine-cup, mine is the (empty) hangover-stretch. You have the full cup, I have only the morning-after. A fine verse; tentative reading.",
+   "hi": "बे-दिमाग़ी (बद-मिज़ाजी/बे-दिमाग़पन) शिकवा-संज-ए-रश्क-ए-हम-दीगर नहीं; यार, तेरा (आश्ना) जाम-ए-मय, ख़म्याज़ा (ख़ुमार की अंगड़ाई) मेरा आश्ना। मेरी बे-दिमाग़ी एक-दूसरे की जलन का शिकवा नहीं करती; ऐ यार, तेरा आश्ना जाम-ए-मय है, और मेरा आश्ना (बस) ख़म्याज़ा (ख़ुमार) है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "بے دماغی (بد مزاجی/بے دماغ پن) شکوہ سنجِ رشکِ ہم دیگر نہیں؛ یار، تیرا (آشنا) جامِ مے، خمیازہ (خمار کی انگڑائی) میرا آشنا۔ میری بے دماغی ایک دوسرے کی جلن کا شکوہ نہیں کرتی؛ اے یار، تیرا آشنا جامِ مے ہے، اور میرا آشنا (بس) خمیازہ (خمار) ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "be-dimaghi",
+      "ill-humour / lack of spirits"
+     ],
+     [
+      "shikwa-sanj-e-rashk-e-ham-digar nahin",
+      "is not given to complaining of mutual jealousy"
+     ],
+     [
+      "yar tera jam-e-mai",
+      "friend, your companion is the wine-cup"
+     ],
+     [
+      "khamyaza mera aashna",
+      "the hangover-stretch is my intimate"
+     ]
+    ],
+    "hi": [
+     [
+      "बे-दिमाग़ी",
+      "बद-मिज़ाजी"
+     ],
+     [
+      "शिकवा-संज-ए-रश्क-ए-हम-दीगर नहीं",
+      "आपसी जलन का शिकवा नहीं"
+     ],
+     [
+      "यार तेरा जाम-ए-मय",
+      "तेरा आश्ना जाम-ए-मय"
+     ],
+     [
+      "ख़म्याज़ा मेरा आश्ना",
+      "मेरा आश्ना ख़ुमार"
+     ]
+    ],
+    "ur": [
+     [
+      "بے دماغی",
+      "بد مزاجی"
+     ],
+     [
+      "شکوہ سنجِ رشکِ ہم دیگر نہیں",
+      "آپسی جلن کا شکوہ نہیں"
+     ],
+     [
+      "یار تیرا جامِ مے",
+      "تیرا آشنا جامِ مے"
+     ],
+     [
+      "خمیازہ میرا آشنا",
+      "میرا آشنا خمار"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The mirror's grain is nothing but the cipher of eyelash-tips; one intimate reads the silent hint of another. A genuinely obscure verse; this reading is tentative — only the initiated read the mirror's secret signs.",
+   "hi": "जौहर-ए-आईना (आईने का जौहर) जुज़ रम्ज़-ए-सर-ए-मिज़गाँ (पलकों की नोक के इशारे के सिवा) नहीं; आश्ना की हम-दिगर, समझे है ईमा (ख़ामोश इशारा) आश्ना। आईने का जौहर तो बस पलकों की नोकों के राज़ (इशारे) की तरह है — और एक आश्ना दूसरे आश्ना का ख़ामोश इशारा ही समझता है। (ये शेर बहुत मुब्हम है।) पेचीदा शेर; तशरीह ज़न्नी।",
+   "ur": "جوہرِ آئینہ (آئینے کا جوہر) جز رمزِ سرِ مژگاں (پلکوں کی نوک کے اشارے کے سوا) نہیں؛ آشنا کی ہم دگر، سمجھے ہے ایما (خاموش اشارہ) آشنا۔ آئینے کا جوہر تو بس پلکوں کی نوکوں کے راز (اشارے) کی طرح ہے — اور ایک آشنا دوسرے آشنا کا خاموش اشارہ ہی سمجھتا ہے۔ (یہ شعر بہت مبہم ہے۔) پیچیدہ شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jauhar-e-aaina",
+      "the grain/temper-specks of the mirror"
+     ],
+     [
+      "juz ramz-e-sar-e-mizhgaN nahin",
+      "is nothing but the cipher of eyelash-tips"
+     ],
+     [
+      "aashna ki ham-digar",
+      "of/to the mutual intimate"
+     ],
+     [
+      "samjhe hai ima aashna",
+      "the intimate understands the silent hint"
+     ]
+    ],
+    "hi": [
+     [
+      "जौहर-ए-आईना",
+      "आईने का जौहर"
+     ],
+     [
+      "जुज़ रम्ज़-ए-सर-ए-मिज़गाँ नहीं",
+      "पलकों की नोक के इशारे के सिवा नहीं"
+     ],
+     [
+      "आश्ना की हम-दिगर",
+      "एक आश्ना दूसरे का"
+     ],
+     [
+      "समझे है ईमा आश्ना",
+      "आश्ना ख़ामोश इशारा समझे"
+     ]
+    ],
+    "ur": [
+     [
+      "جوہرِ آئینہ",
+      "آئینے کا جوہر"
+     ],
+     [
+      "جز رمزِ سرِ مژگاں نہیں",
+      "پلکوں کی نوک کے اشارے کے سوا نہیں"
+     ],
+     [
+      "آشنا کی ہم دگر",
+      "ایک آشنا دوسرے کا"
+     ],
+     [
+      "سمجھے ہے ایما آشنا",
+      "آشنا خاموش اشارہ سمجھے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The parts of spring are bound by a single binding-thread of wildness; the grass a stranger, the breeze a vagrant, the rose unacquainted. Spring's unity is merely a unity of shared restlessness and estrangement. A fine, profound verse; tentative reading.",
+   "hi": "रब्त-ए-यक-शीराज़ा-ए-वहशत (वहशत के एक ही शीराज़े का जोड़) हैं अजज़ा-ए-बहार (बहार के अजज़ा/हिस्से); सब्ज़ा बेगाना, सबा आवारा, गुल ना-आश्ना। बहार के सब हिस्से बस एक ही वहशत के शीराज़े (जिल्द-बंद) से जुड़े हैं — सब्ज़ा अजनबी है, सबा आवारा है, और गुल भी ना-आश्ना। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ربطِ یک شیرازۂ وحشت (وحشت کے ایک ہی شیرازے کا جوڑ) ہیں اجزائے بہار (بہار کے اجزا/حصے)؛ سبزہ بیگانہ، صبا آوارہ، گل نا آشنا۔ بہار کے سب حصے بس ایک ہی وحشت کے شیرازے (جلد بند) سے جڑے ہیں — سبزہ اجنبی ہے، صبا آوارہ ہے، اور گل بھی نا آشنا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "rabt-e-yak-shiraza-e-vahshat hain",
+      "are bound by a single binding-thread of wildness"
+     ],
+     [
+      "ajza-e-bahar",
+      "the parts/components of spring"
+     ],
+     [
+      "sabza begana saba aavara",
+      "the greenery a stranger, the breeze a vagrant"
+     ],
+     [
+      "gul na-aashna",
+      "the rose unacquainted"
+     ]
+    ],
+    "hi": [
+     [
+      "रब्त-ए-यक-शीराज़ा-ए-वहशत हैं",
+      "एक ही वहशत के शीराज़े से जुड़े"
+     ],
+     [
+      "अजज़ा-ए-बहार",
+      "बहार के हिस्से"
+     ],
+     [
+      "सब्ज़ा बेगाना सबा आवारा",
+      "सब्ज़ा अजनबी, सबा आवारा"
+     ],
+     [
+      "गुल ना-आश्ना",
+      "गुल भी ना-आश्ना"
+     ]
+    ],
+    "ur": [
+     [
+      "ربطِ یک شیرازۂ وحشت ہیں",
+      "ایک ہی وحشت کے شیرازے سے جڑے"
+     ],
+     [
+      "اجزائے بہار",
+      "بہار کے حصے"
+     ],
+     [
+      "سبزہ بیگانہ صبا آوارہ",
+      "سبزہ اجنبی، صبا آوارہ"
+     ],
+     [
+      "گل نا آشنا",
+      "گل بھی نا آشنا"
+     ]
+    ]
+   }
+  }
+ ],
  "133": [
   {
    "en": "Looking into the mirror, the beloved was left crestfallen — such pride she had taken in never giving her heart to anyone! She boasted of her heartlessness, then fell for her own reflection and stood abashed: her pride in giving no heart undone by self-love. A famous opening.",
@@ -75443,6 +76116,435 @@ export const MEANINGS = {
      [
       "مژگانِ حور",
       "حوروں کی پلکیں"
+     ]
+    ]
+   }
+  }
+ ],
+ "134": [
+  {
+   "en": "The sapling-form kept me ceaselessly lamenting; then the cold of the (long) nights gave me refuge in separation. Rooted and swaying like a plant, I wailed — till the chill of the nights sheltered me. The opening verse; tentative reading.",
+   "hi": "गर्म-ए-फ़रियाद (फ़रियाद में मसरूफ़) रखा शक्ल-ए-निहाली (निहाल/पौधे की शक्ल) ने मुझे; तब अमाँ (पनाह) हिज्र में दी बर्द-ए-लयाली (रातों की सर्दी) ने मुझे। पौधे-सी शक्ल (जमे-जड़े रहने) ने मुझे मुसलसल फ़रियाद में रखा; फिर हिज्र में पनाह मुझे रातों की सर्दी ने दी। मतला; तशरीह ज़न्नी।",
+   "ur": "گرمِ فریاد (فریاد میں مصروف) رکھا شکلِ نہالی (نہال/پودے کی شکل) نے مجھے؛ تب اماں (پناہ) ہجر میں دی بردِ لیالی (راتوں کی سردی) نے مجھے۔ پودے سی شکل (جمے جڑے رہنے) نے مجھے مسلسل فریاد میں رکھا؛ پھر ہجر میں پناہ مجھے راتوں کی سردی نے دی۔ مطلع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "garm-e-fariyad rakha",
+      "kept me fervently lamenting"
+     ],
+     [
+      "shakl-e-nihali ne",
+      "the form of the sapling"
+     ],
+     [
+      "tab amaN hijr mein di",
+      "then gave me refuge in separation"
+     ],
+     [
+      "bard-e-layali ne",
+      "the cold of the (long) nights"
+     ]
+    ],
+    "hi": [
+     [
+      "गर्म-ए-फ़रियाद रखा",
+      "फ़रियाद में मसरूफ़ रखा"
+     ],
+     [
+      "शक्ल-ए-निहाली ने",
+      "पौधे की शक्ल ने"
+     ],
+     [
+      "तब अमाँ हिज्र में दी",
+      "फिर हिज्र में पनाह दी"
+     ],
+     [
+      "बर्द-ए-लयाली ने",
+      "रातों की सर्दी ने"
+     ]
+    ],
+    "ur": [
+     [
+      "گرمِ فریاد رکھا",
+      "فریاد میں مصروف رکھا"
+     ],
+     [
+      "شکلِ نہالی نے",
+      "پودے کی شکل نے"
+     ],
+     [
+      "تب اماں ہجر میں دی",
+      "پھر ہجر میں پناہ دی"
+     ],
+     [
+      "بردِ لیالی نے",
+      "راتوں کی سردی نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The reality of both the credit and the cash of the two worlds is known to me; my own lofty courage has taken me away from myself. Disdaining both worlds' profit, high aspiration abstracts me beyond selfhood. A fine, proud verse; tentative reading.",
+   "hi": "निस्यह-ओ-नक़्द-ए-दो-आलम (दोनों जहाँ का उधार और नक़द) की हक़ीक़त मालूम (है); ले लिया मुझ से मिरी हिम्मत-ए-आली (बुलंद हिम्मत) ने मुझे। दोनों जहाँ के उधार (आख़िरत) और नक़द (दुनिया) की हक़ीक़त मुझ पर खुल चुकी है; और मेरी बुलंद हिम्मत ने मुझे मुझ ही से छीन लिया। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نسیہ و نقدِ دو عالم (دونوں جہاں کا ادھار اور نقد) کی حقیقت معلوم (ہے)؛ لے لیا مجھ سے مری ہمتِ عالی (بلند ہمت) نے مجھے۔ دونوں جہاں کے ادھار (آخرت) اور نقد (دنیا) کی حقیقت مجھ پر کھل چکی ہے؛ اور میری بلند ہمت نے مجھے مجھ ہی سے چھین لیا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "nisyah-o-naqd-e-do-alam",
+      "the credit and cash of the two worlds"
+     ],
+     [
+      "ki haqiqat malum",
+      "the reality (of these) is known"
+     ],
+     [
+      "le liya mujh se",
+      "took (me) away from myself"
+     ],
+     [
+      "meri himmat-e-aali ne",
+      "my lofty courage/aspiration"
+     ]
+    ],
+    "hi": [
+     [
+      "निस्यह-ओ-नक़्द-ए-दो-आलम",
+      "दोनों जहाँ का उधार और नक़द"
+     ],
+     [
+      "की हक़ीक़त मालूम",
+      "की हक़ीक़त मालूम है"
+     ],
+     [
+      "ले लिया मुझ से",
+      "मुझ से छीन लिया"
+     ],
+     [
+      "मिरी हिम्मत-ए-आली ने",
+      "मेरी बुलंद हिम्मत ने"
+     ]
+    ],
+    "ur": [
+     [
+      "نسیہ و نقدِ دو عالم",
+      "دونوں جہاں کا ادھار اور نقد"
+     ],
+     [
+      "کی حقیقت معلوم",
+      "کی حقیقت معلوم ہے"
+     ],
+     [
+      "لے لیا مجھ سے",
+      "مجھ سے چھین لیا"
+     ],
+     [
+      "مری ہمتِ عالی نے",
+      "میری بلند ہمت نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To deck out Unity as multiplicity is the worship of illusion; these idols of my own imagining have made me an infidel. To see the One as Many — to take plurality for real — is idolatry. A fine, mystical verse; tentative reading.",
+   "hi": "कसरत-आराइ-ए-वहदत (वहदत को कसरत की सूरत में सजाना) है परस्तारी-ए-वहम (वहम की परस्तिश); कर दिया काफ़िर इन असनाम-ए-ख़याली (ख़याली बुतों) ने मुझे। वहदत (एक) को कसरत (बहुत) की शक्ल में सजाना तो वहम की परस्तिश है — इन्हीं ख़याली बुतों ने मुझे काफ़िर कर दिया। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "کثرت آرائیِ وحدت (وحدت کو کثرت کی صورت میں سجانا) ہے پرستاریِ وہم (وہم کی پرستش)؛ کر دیا کافر ان اصنامِ خیالی (خیالی بتوں) نے مجھے۔ وحدت (ایک) کو کثرت (بہت) کی شکل میں سجانا تو وہم کی پرستش ہے — انہی خیالی بتوں نے مجھے کافر کر دیا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kasrat-arai-e-vahdat",
+      "decking out Unity as multiplicity"
+     ],
+     [
+      "hai parastari-e-vahm",
+      "is the worship of illusion"
+     ],
+     [
+      "kar diya kafir",
+      "has made me an infidel"
+     ],
+     [
+      "in asnam-e-khayali ne",
+      "these idols of imagination"
+     ]
+    ],
+    "hi": [
+     [
+      "कसरत-आराइ-ए-वहदत",
+      "वहदत को कसरत बनाना"
+     ],
+     [
+      "है परस्तारी-ए-वहम",
+      "वहम की परस्तिश है"
+     ],
+     [
+      "कर दिया काफ़िर",
+      "काफ़िर कर दिया"
+     ],
+     [
+      "इन असनाम-ए-ख़याली ने",
+      "इन ख़याली बुतों ने"
+     ]
+    ],
+    "ur": [
+     [
+      "کثرت آرائیِ وحدت",
+      "وحدت کو کثرت بنانا"
+     ],
+     [
+      "ہے پرستاریِ وہم",
+      "وہم کی پرستش ہے"
+     ],
+     [
+      "کر دیا کافر",
+      "کافر کر دیا"
+     ],
+     [
+      "ان اصنامِ خیالی نے",
+      "ان خیالی بتوں نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even in imagining my craving for the rose, no misgiving remained; my wing-and-feather-lessness gave me a strange peace. Utterly unable to act, I am freed even from the anxiety of desire. A fine verse; tentative reading.",
+   "hi": "हवस-ए-गुल (गुल की हवस) के तसव्वुर में भी खटका (खटक/अंदेशा) न रहा; अजब आराम दिया बे-पर-ओ-बाली (बे-पर-ओ-बाल होने) ने मुझे। गुल की हवस के तसव्वुर में भी अब कोई खटक न रही — मेरी बे-पर-ओ-बाली (बेबसी) ने मुझे अजीब आराम दे दिया। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ہوسِ گل (گل کی ہوس) کے تصور میں بھی کھٹکا (کھٹک/اندیشہ) نہ رہا؛ عجب آرام دیا بے پر و بالی (بے پر و بال ہونے) نے مجھے۔ گل کی ہوس کے تصور میں بھی اب کوئی کھٹک نہ رہی — میری بے پر و بالی (بے بسی) نے مجھے عجیب آرام دے دیا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "havas-e-gul ke tasavvur mein bhi",
+      "even in imagining the craving for the rose"
+     ],
+     [
+      "khatka na raha",
+      "no misgiving/prick remained"
+     ],
+     [
+      "ajab aram diya",
+      "gave (me) a strange peace"
+     ],
+     [
+      "be-par-o-bali ne",
+      "(my) being without wings and feathers"
+     ]
+    ],
+    "hi": [
+     [
+      "हवस-ए-गुल के तसव्वुर में भी",
+      "गुल की हवस के ख़याल में भी"
+     ],
+     [
+      "खटका न रहा",
+      "कोई अंदेशा न रहा"
+     ],
+     [
+      "अजब आराम दिया",
+      "अजीब आराम दिया"
+     ],
+     [
+      "बे-पर-ओ-बाली ने",
+      "बे-पर-ओ-बाल होने ने"
+     ]
+    ],
+    "ur": [
+     [
+      "ہوسِ گل کے تصور میں بھی",
+      "گل کی ہوس کے خیال میں بھی"
+     ],
+     [
+      "کھٹکا نہ رہا",
+      "کوئی اندیشہ نہ رہا"
+     ],
+     [
+      "عجب آرام دیا",
+      "عجیب آرام دیا"
+     ],
+     [
+      "بے پر و بالی نے",
+      "بے پر و بال ہونے نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even in life I stayed a victim of the longing for annihilation; that empty goblet gave me a terrific intoxication. The void itself — non-being — was the most potent wine of all. A fine, intense verse; tentative reading.",
+   "hi": "ज़िंदगी में भी रहा ज़ौक़-ए-फ़ना (फ़ना के शौक़) का मारा; नश्शा बख़्शा ग़ज़ब (ग़ज़ब का) उस साग़र-ए-ख़ाली (ख़ाली जाम) ने मुझे। ज़िंदगी में भी मैं फ़ना के शौक़ का मारा रहा — उस ख़ाली जाम (अदम/फ़ना) ने मुझे ग़ज़ब का नशा बख़्शा। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "زندگی میں بھی رہا ذوقِ فنا (فنا کے شوق) کا مارا؛ نشہ بخشا غضب (غضب کا) اس ساغرِ خالی (خالی جام) نے مجھے۔ زندگی میں بھی میں فنا کے شوق کا مارا رہا — اس خالی جام (عدم/فنا) نے مجھے غضب کا نشہ بخشا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "zindagi mein bhi",
+      "even in (the midst of) life"
+     ],
+     [
+      "raha zauq-e-fana ka mara",
+      "I remained smitten by the longing for annihilation"
+     ],
+     [
+      "nashsha bakhsha ghazab",
+      "granted (me) a tremendous intoxication"
+     ],
+     [
+      "us saghar-e-khali ne",
+      "that empty goblet"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़िंदगी में भी",
+      "ज़िंदगी में भी"
+     ],
+     [
+      "रहा ज़ौक़-ए-फ़ना का मारा",
+      "फ़ना के शौक़ का मारा रहा"
+     ],
+     [
+      "नश्शा बख़्शा ग़ज़ब",
+      "ग़ज़ब का नशा बख़्शा"
+     ],
+     [
+      "उस साग़र-ए-ख़ाली ने",
+      "उस ख़ाली जाम ने"
+     ]
+    ],
+    "ur": [
+     [
+      "زندگی میں بھی",
+      "زندگی میں بھی"
+     ],
+     [
+      "رہا ذوقِ فنا کا مارا",
+      "فنا کے شوق کا مارا رہا"
+     ],
+     [
+      "نشہ بخشا غضب",
+      "غضب کا نشہ بخشا"
+     ],
+     [
+      "اس ساغرِ خالی نے",
+      "اس خالی جام نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Since it was the autumn of the garden of poetry, my freshness of imagination won me no colour of fame. The age was a poetic autumn, unfit to prize original thought. A fine verse; tentative reading.",
+   "hi": "बस-कि (चूँकि) थी फ़स्ल-ए-ख़िज़ान-ए-चमानिस्तान-ए-सुख़न (सुख़न के चमन का ख़िज़ाँ का मौसम); रंग-ए-शोहरत न दिया ताज़ा-ख़याली (ताज़गी-ए-ख़याल) ने मुझे। चूँकि सुख़न के चमन में ख़िज़ाँ का मौसम था, इसलिए मेरी ताज़ा-ख़याली ने मुझे शोहरत का रंग न दिया। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "بس کہ (چونکہ) تھی فصلِ خزانِ چمنستانِ سخن (سخن کے چمن کا خزاں کا موسم)؛ رنگِ شہرت نہ دیا تازہ خیالی (تازگیِ خیال) نے مجھے۔ چونکہ سخن کے چمن میں خزاں کا موسم تھا، اس لیے میری تازہ خیالی نے مجھے شہرت کا رنگ نہ دیا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "bas-ki thi",
+      "inasmuch as it was"
+     ],
+     [
+      "fasl-e-khizaN-e-chamanistan-e-sukhan",
+      "the autumn-season of the garden of poetry"
+     ],
+     [
+      "rang-e-shohrat na diya",
+      "did not give the colour of fame"
+     ],
+     [
+      "taza-khayali ne",
+      "(my) freshness of imagination"
+     ]
+    ],
+    "hi": [
+     [
+      "बस-कि थी",
+      "चूँकि थी"
+     ],
+     [
+      "फ़स्ल-ए-ख़िज़ान-ए-चमानिस्तान-ए-सुख़न",
+      "सुख़न के चमन का ख़िज़ाँ"
+     ],
+     [
+      "रंग-ए-शोहरत न दिया",
+      "शोहरत का रंग न दिया"
+     ],
+     [
+      "ताज़ा-ख़याली ने",
+      "ताज़गी-ए-ख़याल ने"
+     ]
+    ],
+    "ur": [
+     [
+      "بس کہ تھی",
+      "چونکہ تھی"
+     ],
+     [
+      "فصلِ خزانِ چمنستانِ سخن",
+      "سخن کے چمن کا خزاں"
+     ],
+     [
+      "رنگِ شہرت نہ دیا",
+      "شہرت کا رنگ نہ دیا"
+     ],
+     [
+      "تازہ خیالی نے",
+      "تازگیِ خیال نے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "As the dew is annihilated by the sun's splendour, Ghalib, so the overpowering majesty of the Names of Divine Awe has undone me. Consumed not by Beauty but by the terrible force of Majesty. The closing verse; tentative reading.",
+   "hi": "जल्वा-ए-ख़ुर (सूरज के जल्वे) से फ़ना होती है शबनम, ग़ालिब; खो दिया सतवत-ए-अस्मा-ए-जलाली (असमा-ए-जलाली की हैबत) ने मुझे। जैसे सूरज के जल्वे से शबनम फ़ना हो जाती है, ग़ालिब — वैसे ही अस्मा-ए-जलाली (जलाल के नामों) की हैबत ने मुझे मिटा दिया। ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "جلوۂ خور (سورج کے جلوے) سے فنا ہوتی ہے شبنم، غالب؛ کھو دیا سطوتِ اسمائے جلالی (اسمائے جلالی کی ہیبت) نے مجھے۔ جیسے سورج کے جلوے سے شبنم فنا ہو جاتی ہے، غالب — ویسے ہی اسمائے جلالی (جلال کے ناموں) کی ہیبت نے مجھے مٹا دیا۔ خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jalwa-e-khur se",
+      "by the splendour of the sun"
+     ],
+     [
+      "fana hoti hai shabnam",
+      "the dew is annihilated"
+     ],
+     [
+      "kho diya",
+      "destroyed/undid me"
+     ],
+     [
+      "satwat-e-asma-e-jalali ne",
+      "the awe-majesty of the Names of (Divine) Majesty"
+     ]
+    ],
+    "hi": [
+     [
+      "जल्वा-ए-ख़ुर से",
+      "सूरज के जल्वे से"
+     ],
+     [
+      "फ़ना होती है शबनम",
+      "शबनम फ़ना होती है"
+     ],
+     [
+      "खो दिया",
+      "मिटा दिया"
+     ],
+     [
+      "सतवत-ए-अस्मा-ए-जलाली ने",
+      "अस्मा-ए-जलाली की हैबत ने"
+     ]
+    ],
+    "ur": [
+     [
+      "جلوۂ خور سے",
+      "سورج کے جلوے سے"
+     ],
+     [
+      "فنا ہوتی ہے شبنم",
+      "شبنم فنا ہوتی ہے"
+     ],
+     [
+      "کھو دیا",
+      "مٹا دیا"
+     ],
+     [
+      "سطوتِ اسمائے جلالی نے",
+      "اسمائے جلالی کی ہیبت نے"
      ]
     ]
    }
