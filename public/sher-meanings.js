@@ -86094,6 +86094,461 @@ export const MEANINGS = {
    }
   }
  ],
+ "152": [
+  {
+   "en": "The lament has no fixed melody; the wail is not bound to the reed-flute. True grief is wild, obeying no musical measure. The opening verse.",
+   "hi": "फ़रियाद की कोई लय (सुर/ताल) नहीं है; नाला पाबंद-ए-नय (बाँसुरी का पाबंद) नहीं है। फ़रियाद की कोई मुक़र्रर लय (धुन) नहीं होती; नाला किसी नय (बाँसुरी) के उसूलों का पाबंद नहीं। मतला।",
+   "ur": "فریاد کی کوئی لے (سر/تال) نہیں ہے؛ نالہ پابندِ نے (بانسری کا پابند) نہیں ہے۔ فریاد کی کوئی مقرر لے (دھن) نہیں ہوتی؛ نالہ کسی نے (بانسری) کے اصولوں کا پابند نہیں۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "fariyad ki koi lay nahin hai",
+      "the lament has no (fixed) melody/measure"
+     ],
+     [
+      "nala",
+      "the wail"
+     ],
+     [
+      "paband-e-nay nahin hai",
+      "is not bound to the reed-flute"
+     ]
+    ],
+    "hi": [
+     [
+      "फ़रियाद की कोई लय नहीं है",
+      "फ़रियाद की कोई लय नहीं"
+     ],
+     [
+      "नाला",
+      "नाला"
+     ],
+     [
+      "पाबंद-ए-नय नहीं है",
+      "बाँसुरी का पाबंद नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "فریاد کی کوئی لے نہیں ہے",
+      "فریاد کی کوئی لے نہیں"
+     ],
+     [
+      "نالہ",
+      "نالہ"
+     ],
+     [
+      "پابندِ نے نہیں ہے",
+      "بانسری کا پابند نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why would gardeners plant gourds, if the garden were not a beggar for wine? The gourd becomes a wine-flask, so the garden that grows it 'begs' for wine. A fine, whimsical verse; tentative reading.",
+   "hi": "क्यूँ बोते हैं बाग़बान तोंबे (तुम्बियाँ/लौकी), गर बाग़ गदा-ए-मय (मय का गदा/भिकारी) नहीं है? बाग़बान तुम्बियाँ क्यूँ बोते — अगर बाग़ ख़ुद मय का गदा (भिकारी) न होता? (तुम्बी तो मय का पियाला बनती है) ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "کیوں بوتے ہیں باغبان تونبے (تمبیاں/لوکی)، گر باغ گدائے مے (مے کا گدا/بھکاری) نہیں ہے؟ باغبان تمبیاں کیوں بوتے — اگر باغ خود مے کا گدا (بھکاری) نہ ہوتا؟ (تمبی تو مے کا پیالہ بنتی ہے) خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kyuN bote hain baghban tombe",
+      "why do gardeners plant gourds"
+     ],
+     [
+      "gar bagh",
+      "if the garden"
+     ],
+     [
+      "gada-e-mai nahin hai",
+      "is not a beggar for wine"
+     ]
+    ],
+    "hi": [
+     [
+      "क्यूँ बोते हैं बाग़बान तोंबे",
+      "बाग़बान तुम्बियाँ क्यूँ बोते"
+     ],
+     [
+      "गर बाग़",
+      "अगर बाग़"
+     ],
+     [
+      "गदा-ए-मय नहीं है",
+      "मय का गदा नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "کیوں بوتے ہیں باغبان تونبے",
+      "باغبان تمبیاں کیوں بوتے"
+     ],
+     [
+      "گر باغ",
+      "اگر باغ"
+     ],
+     [
+      "گدائے مے نہیں ہے",
+      "مے کا گدا نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Although You are in every single thing, yet there is no thing that is like You. The Divine pervades all yet resembles none. A famous, profound verse.",
+   "hi": "हर-चंद (अगरचे) हर एक शय (चीज़) में तू है; पर तुझ सी कोई शय नहीं है। अगरचे तू हर एक चीज़ में मौजूद है — पर तेरे जैसी कोई चीज़ नहीं है। मशहूर शेर।",
+   "ur": "ہر چند (اگرچہ) ہر ایک شے (چیز) میں تو ہے؛ پر تجھ سی کوئی شے نہیں ہے۔ اگرچہ تو ہر ایک چیز میں موجود ہے — پر تیرے جیسی کوئی چیز نہیں ہے۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "har-chand har ek shay mein tu hai",
+      "although You are in every single thing"
+     ],
+     [
+      "par",
+      "yet"
+     ],
+     [
+      "tujh si koi shay nahin hai",
+      "there is no thing like You"
+     ]
+    ],
+    "hi": [
+     [
+      "हर-चंद हर एक शय में तू है",
+      "अगरचे हर चीज़ में तू है"
+     ],
+     [
+      "पर",
+      "पर"
+     ],
+     [
+      "तुझ सी कोई शय नहीं है",
+      "तुझ सी कोई चीज़ नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "ہر چند ہر ایک شے میں تو ہے",
+      "اگرچہ ہر چیز میں تو ہے"
+     ],
+     [
+      "پر",
+      "پر"
+     ],
+     [
+      "تجھ سی کوئی شے نہیں ہے",
+      "تجھ سی کوئی چیز نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Yes — do not be taken in by the deception of existence; however much they say 'it is,' it is not. The world's 'being' is an illusion. A fine, mystical verse; tentative reading.",
+   "hi": "हाँ, खाइयो मत फ़रेब-ए-हस्ती (हस्ती का धोका); हर-चंद (लोग) कहें कि ‘है’ — नहीं है। हाँ, हस्ती के फ़रेब में मत आना — चाहे लोग कितना ही कहें कि ‘है’ — (असल में) नहीं है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ہاں، کھائیو مت فریبِ ہستی (ہستی کا دھوکا)؛ ہر چند (لوگ) کہیں کہ ‘ہے’ — نہیں ہے۔ ہاں، ہستی کے فریب میں مت آنا — چاہے لوگ کتنا ہی کہیں کہ ‘ہے’ — (اصل میں) نہیں ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "haN khaiyo mat fareb-e-hasti",
+      "yes, do not be deceived by the illusion of existence"
+     ],
+     [
+      "har-chand kahen ki hai",
+      "however much they say 'it is'"
+     ],
+     [
+      "nahin hai",
+      "it is not"
+     ]
+    ],
+    "hi": [
+     [
+      "हाँ खाइयो मत फ़रेब-ए-हस्ती",
+      "हस्ती के फ़रेब में मत आना"
+     ],
+     [
+      "हर-चंद कहें कि है",
+      "चाहे कहें कि ‘है’"
+     ],
+     [
+      "नहीं है",
+      "नहीं है"
+     ]
+    ],
+    "ur": [
+     [
+      "ہاں کھائیو مت فریبِ ہستی",
+      "ہستی کے فریب میں مت آنا"
+     ],
+     [
+      "ہر چند کہیں کہ ہے",
+      "چاہے کہیں کہ ‘ہے’"
+     ],
+     [
+      "نہیں ہے",
+      "نہیں ہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Give up joy, so that there be no grief; if there is no spring-month, then there is no winter-month either. Joy and sorrow are an inseparable pair — abolish one, abolish both. A fine verse; tentative reading.",
+   "hi": "शादी (ख़ुशी) से गुज़र, कि ग़म न होवे; उरदी (उर्दीबिहिश्त = बहार का महीना) जो न हो, तो दय (दय = सर्दी का महीना) नहीं है। ख़ुशी को छोड़ दे ताकि ग़म न हो — जैसे उर्दी (बहार) न हो तो दय (सर्दी) भी नहीं (दोनों साथ-साथ हैं)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شادی (خوشی) سے گزر، کہ غم نہ ہووے؛ اردی (اردی بہشت = بہار کا مہینہ) جو نہ ہو، تو دے (دے = سردی کا مہینہ) نہیں ہے۔ خوشی کو چھوڑ دے تاکہ غم نہ ہو — جیسے اردی (بہار) نہ ہو تو دے (سردی) بھی نہیں (دونوں ساتھ ساتھ ہیں)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shadi se guzar",
+      "give up / pass beyond joy"
+     ],
+     [
+      "ki gham na hove",
+      "so that there be no grief"
+     ],
+     [
+      "urdi jo na ho",
+      "if there is no Urdi (the spring month)"
+     ],
+     [
+      "to dai nahin hai",
+      "then there is no Dai (the winter month)"
+     ]
+    ],
+    "hi": [
+     [
+      "शादी से गुज़र",
+      "ख़ुशी से गुज़र जा"
+     ],
+     [
+      "कि ग़म न होवे",
+      "ताकि ग़म न हो"
+     ],
+     [
+      "उरदी जो न हो",
+      "बहार का महीना न हो तो"
+     ],
+     [
+      "तो दय नहीं है",
+      "सर्दी का महीना भी नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "شادی سے گزر",
+      "خوشی سے گزر جا"
+     ],
+     [
+      "کہ غم نہ ہووے",
+      "تاکہ غم نہ ہو"
+     ],
+     [
+      "اردی جو نہ ہو",
+      "بہار کا مہینہ نہ ہو تو"
+     ],
+     [
+      "تو دے نہیں ہے",
+      "سردی کا مہینہ بھی نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why does the ascetic keep refusing the wine-cup? — this is wine, it is not the vomit of a fly! A witty defence of wine against the puritan's disgust. A fine verse.",
+   "hi": "क्यूँ रद्द-ए-क़दह (पियाले का रद्द/इनकार) करे है ज़ाहिद?; मय है ये, मगस की क़य (मक्खी की उल्टी) नहीं है। ज़ाहिद पियाले को बार-बार क्यूँ ठुकराता है? — ये तो मय है, कोई मक्खी की उल्टी नहीं! ख़ूबसूरत शेर।",
+   "ur": "کیوں ردِ قدح (پیالے کا رد/انکار) کرے ہے زاہد؟؛ مے ہے یہ، مگس کی قے (مکھی کی الٹی) نہیں ہے۔ زاہد پیالے کو بار بار کیوں ٹھکراتا ہے؟ — یہ تو مے ہے، کوئی مکھی کی الٹی نہیں! خوبصورت شعر۔",
+   "words": {
+    "en": [
+     [
+      "kyuN radd-e-qadah kare hai zahid",
+      "why does the ascetic (keep) refusing the wine-cup"
+     ],
+     [
+      "mai hai ye",
+      "this is wine"
+     ],
+     [
+      "magas ki qai nahin hai",
+      "it is not the vomit of a fly"
+     ]
+    ],
+    "hi": [
+     [
+      "क्यूँ रद्द-ए-क़दह करे है ज़ाहिद",
+      "ज़ाहिद पियाले को क्यूँ ठुकराए"
+     ],
+     [
+      "मय है ये",
+      "ये तो मय है"
+     ],
+     [
+      "मगस की क़य नहीं है",
+      "मक्खी की उल्टी नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "کیوں ردِ قدح کرے ہے زاہد",
+      "زاہد پیالے کو کیوں ٹھکرائے"
+     ],
+     [
+      "مے ہے یہ",
+      "یہ تو مے ہے"
+     ],
+     [
+      "مگس کی قے نہیں ہے",
+      "مکھی کی الٹی نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "You are neither (quite) being nor nothingness, Ghalib; what, after all, are you — O you 'is-not'? The self suspended between existence and non-being. A famous, profound verse; tentative reading.",
+   "hi": "हस्ती है न कुछ 'अदम (नीस्ती) है, ग़ालिब; आख़िर तू क्या है, ऐ ‘नहीं है’? न तू हस्ती है, न बिलकुल 'अदम, ग़ालिब — आख़िर तू है क्या, ऐ ‘नहीं है’ (ऐ नीस्ती)? मशहूर शेर; तशरीह ज़न्नी।",
+   "ur": "ہستی ہے نہ کچھ عدم (نیستی) ہے، غالب؛ آخر تو کیا ہے، اے ‘نہیں ہے’؟ نہ تو ہستی ہے، نہ بالکل عدم، غالب — آخر تو ہے کیا، اے ‘نہیں ہے’ (اے نیستی)؟ مشہور شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "hasti hai na kuchh adam hai",
+      "you are neither being nor (sheer) nothingness"
+     ],
+     [
+      "Ghalib",
+      "Ghalib"
+     ],
+     [
+      "aakhir tu kya hai",
+      "what, after all, are you"
+     ],
+     [
+      "ai nahin hai",
+      "O you (who are) 'is-not'"
+     ]
+    ],
+    "hi": [
+     [
+      "हस्ती है न कुछ 'अदम है",
+      "न हस्ती, न 'अदम"
+     ],
+     [
+      "ग़ालिब",
+      "ग़ालिब"
+     ],
+     [
+      "आख़िर तू क्या है",
+      "आख़िर तू है क्या"
+     ],
+     [
+      "ऐ नहीं है",
+      "ऐ ‘नहीं है’"
+     ]
+    ],
+    "ur": [
+     [
+      "ہستی ہے نہ کچھ عدم ہے",
+      "نہ ہستی، نہ عدم"
+     ],
+     [
+      "غالب",
+      "غالب"
+     ],
+     [
+      "آخر تو کیا ہے",
+      "آخر تو ہے کیا"
+     ],
+     [
+      "اے نہیں ہے",
+      "اے ‘نہیں ہے’"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not ask the final sum of the reckoning of griefs; this is not an outlay to be measured by 'how long?' The counting of sorrows is boundless. A fine verse; tentative reading.",
+   "hi": "अंजाम-ए-शुमार-ए-ग़म (ग़मों की गिनती का अंजाम) न पूछो; ये मसरफ़-ए-ता-ब-कय (‘कब तक?’ वाला ख़र्च) नहीं है। ग़मों की गिनती का अंजाम मत पूछो — ये कोई ऐसा ख़र्च (काम) नहीं जिसे ‘कब तक?’ से नापा जाए (ये बे-हद है)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "انجامِ شمارِ غم (غموں کی گنتی کا انجام) نہ پوچھو؛ یہ مصرفِ تا بہ کے (‘کب تک؟’ والا خرچ) نہیں ہے۔ غموں کی گنتی کا انجام مت پوچھو — یہ کوئی ایسا خرچ (کام) نہیں جسے ‘کب تک؟’ سے ناپا جائے (یہ بے حد ہے)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "anjam-e-shumar-e-gham na puchho",
+      "do not ask the end of the reckoning of griefs"
+     ],
+     [
+      "ye masraf-e-ta-ba-kai nahin hai",
+      "this is not an outlay (measured) by 'how long?'"
+     ]
+    ],
+    "hi": [
+     [
+      "अंजाम-ए-शुमार-ए-ग़म न पूछो",
+      "ग़मों की गिनती का अंजाम न पूछो"
+     ],
+     [
+      "ये मसरफ़-ए-ता-ब-कय नहीं है",
+      "ये ‘कब तक?’ वाला ख़र्च नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "انجامِ شمارِ غم نہ پوچھو",
+      "غموں کی گنتی کا انجام نہ پوچھو"
+     ],
+     [
+      "یہ مصرفِ تا بہ کے نہیں ہے",
+      "یہ ‘کب تک؟’ والا خرچ نہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the heart that can still hold the question 'how long?', there is no regard even for the imperial throne of Kai. The heart free of 'when?' prizes no royal throne. The closing verse (on the pun kai = 'how long?' / King Kai); tentative reading.",
+   "hi": "जिस दिल में कि ता-ब-कय (‘कब तक?’) समा जाए; वाँ 'इज़्ज़त-ए-तख़्त-ए-कय (शाह कय के तख़्त की 'इज़्ज़त) नहीं है। जिस दिल में अभी ‘कब तक?’ (का सवाल) समा सकता हो — वहाँ (शाह) कय के तख़्त की भी कोई 'इज़्ज़त (क़द्र) नहीं। ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "جس دل میں کہ تا بہ کے (‘کب تک؟’) سما جائے؛ واں عزتِ تختِ کے (شاہ کے کے تخت کی عزت) نہیں ہے۔ جس دل میں ابھی ‘کب تک؟’ (کا سوال) سما سکتا ہو — وہاں (شاہ) کے کے تخت کی بھی کوئی عزت (قدر) نہیں۔ خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jis dil mein ki ta-ba-kai sama jae",
+      "in the heart that can hold (the question) 'how long?'"
+     ],
+     [
+      "vaN",
+      "there"
+     ],
+     [
+      "izzat-e-takht-e-kai nahin hai",
+      "there is no esteem for the throne of (King) Kai"
+     ]
+    ],
+    "hi": [
+     [
+      "जिस दिल में कि ता-ब-कय समा जाए",
+      "जिस दिल में ‘कब तक?’ समा जाए"
+     ],
+     [
+      "वाँ",
+      "वहाँ"
+     ],
+     [
+      "'इज़्ज़त-ए-तख़्त-ए-कय नहीं है",
+      "शाह कय के तख़्त की 'इज़्ज़त नहीं"
+     ]
+    ],
+    "ur": [
+     [
+      "جس دل میں کہ تا بہ کے سما جائے",
+      "جس دل میں ‘کب تک؟’ سما جائے"
+     ],
+     [
+      "واں",
+      "وہاں"
+     ],
+     [
+      "عزتِ تختِ کے نہیں ہے",
+      "شاہ کے کے تخت کی عزت نہیں"
+     ]
+    ]
+   }
+  }
+ ],
  "153": [
   {
    "en": "Out of sheer madness there isn't even an infidel's thread left on my shoulder — meaning, in the collar of my shirt there isn't a single thread at all. His frenzy has torn his garment to shreds; not a thread remains, let alone the sacred cord.",
