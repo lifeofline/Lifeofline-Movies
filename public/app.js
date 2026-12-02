@@ -745,6 +745,7 @@ function vSearch(q = "") {
     ${words.length ? "" : `<p class="qhint">Remember a sher but not the ghazal? Type or say any part of it, in Hindi, Urdu or English letters: <button class="linkish" data-qtry="dil e nadan" data-nav>dil e nadan</button> · <button class="linkish" data-qtry="नींद क्यूँ रात भर नहीं आती" data-nav>नींद क्यूँ रात भर</button> · <button class="linkish" data-qtry="qarz ki peete the" data-nav>qarz ki peete the</button></p>`}
     <div id="pplhits">${peopleHits(q)}</div>
     <div id="shers" class="sherhits" aria-live="polite"></div>
+    <div id="linehits" aria-live="polite"></div>
     <div id="workhits" aria-live="polite"></div>
     <div class="grid" id="hits">${(words.length ? hits : visible().slice(0, 12)).map((t) => tile(t)).join("")}</div>
     ${words.length && !hits.length ? `<div id="qnone">${empty(`No titles or shers match “${esc(q)}”.`)}</div>` : ""}`;
@@ -1250,6 +1251,7 @@ async function route() {
   S.keepScroll = false;
   if (r === "life" && arg) { const c = document.getElementById("life-" + arg); if (c) setTimeout(() => c.scrollIntoView({ block: "start" }), 60); }
   if (r === "t") fillChapterRead();
+  if (r === "w" && S.wfocus) { const el = document.getElementById("s" + S.wfocus); S.wfocus = 0; if (el) setTimeout(() => { el.scrollIntoView({ block: "center" }); el.classList.add("wfocus"); }, 80); }
   if (r === "people" && arg) { const c = document.getElementById("p-" + arg); if (c) setTimeout(() => { c.scrollIntoView({ block: "center" }); if (S.tv) c.querySelector("[data-nav]")?.focus({ preventScroll: true }); }, 60); }
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
@@ -1636,8 +1638,45 @@ async function fillWorks(q) {
     const W = worldBySlug(r[0]); const t = W && byId(W.id); if (!W || !t) return "";
     return `<a class="whit" href="${wh(W, `w/${r[1]}`)}" data-nav><b>${esc(r[3])}</b><span lang="hi">${esc(r[5] || "")}</span><small>${esc(t.title.split(" — ")[0])} · ${r[1]}${r[4] ? ` · ${esc(r[4])}` : ""}</small></a>`; }).join("")}</div>`;
 }
+// Any line of any sher, across every poet: each poet's sher list (as sound keys) loads the first time someone searches.
+const LINE_SLUGS = ["mir", "dagh", "zauq", "momin", "zafar", "dard", "hasrat", "jigar", "majaz", "nazeer", "akbar", "anees", "sauda", "aatish", "ameer", "hali", "wali", "mushafi", "nasikh", "shefta"];
+let LKEYS = null;
+const lsk = (k) => k.replace(/[aeiouyh]/g, ""); // consonant skeleton: "chupke" and "chupake" meet
+const LSTOP = new Set(["ki", "ke", "ka", "ko", "se", "me", "men", "hun", "he", "hen", "to", "bhi", "na", "n", "ne", "jo", "o", "ye", "vo", "ik", "ek", "hai", "hain", "main"]);
+async function fillLines(q) {
+  const box = $("#linehits"); if (!box) return;
+  const qq = String(q || "").trim(), toks = soundKey(qq).split(" ").filter(Boolean);
+  const need = toks.filter((t) => !LSTOP.has(t) && lsk(t).length >= 2);
+  if (toks.length < 2 || !need.length) { box.innerHTML = ""; return; }
+  const my = (S.lineQ = qq);
+  if (!LKEYS) box.innerHTML = `<div class="shload" role="status"><span class="spin" aria-hidden="true"></span>${tr("Searching every sher of 20 poets…", "20 शायरों के हर शेर में खोज रहे हैं…")}</div>`;
+  LKEYS ||= Promise.all(LINE_SLUGS.map((sl) => fetch(`series/${sl}/keys.json`).then((r) => r.json()).then((rows) => rows.map((x) => { const k = " " + x[2].replace(/\|/g, " | ") + " "; return [sl, x[0], x[1], k, lsk(k)]; })).catch(() => []))).then((a) => a.flat());
+  const all = await LKEYS; if (S.lineQ !== my) return;
+  const hits = [];
+  for (const r of all) {
+    const k = r[3]; let at = -1, inOrder = 0, ok = true;
+    let exact = 0;
+    for (const t of need) { let p = k.indexOf(" " + t); if (p >= 0) exact++; else { p = r[4].indexOf(" " + lsk(t)); if (p >= 0) p = p * k.length / r[4].length; }
+      if (p < 0) { ok = false; break; } if (p > at) inOrder++; at = p; }
+    if (!ok) continue;
+    const extra = toks.filter((t) => !need.includes(t) && k.includes(" " + t + " ")).length;
+    const phrase = k.includes(" " + toks.join(" ")) ? 12 : r[4].includes(" " + lsk(toks.join(" "))) ? 8 : 0;
+    hits.push([phrase + exact * 3 + inOrder * 2 + extra, r]); if (hits.length > 2000) break;
+  }
+  hits.sort((a, b) => b[0] - a[0]);
+  const top = hits.slice(0, 10).map((h) => h[1]);
+  if (!top.length) { box.innerHTML = ""; return; }
+  const none = $("#qnone"); if (none) none.hidden = true;
+  const rows = await Promise.all(top.map(async ([sl, n, k]) => { const W = worldBySlug(sl); if (!W) return ""; const t = byId(W.id); const tx = await workText(W, n);
+    await loadLineup(W); const x = (W.LINEUP || []).find((y) => y[0] === n) || [];
+    const lines = tx?.s?.[k - 1] || []; if (!lines.length) return "";
+    return `<a class="whit lhit" href="${wh(W, `w/${n}`)}" data-wfocus="${k}" data-nav><span lang="hi">${lines.map(esc).join("<br>")}</span><small>${esc((t?.title || "").split(" — ")[0])} · ${esc(x[2] || "")} · ${tr(`sher ${k}`, `शेर ${k}`)}</small></a>`; }));
+  if (S.lineQ !== my) return;
+  box.innerHTML = `<h2 class="rowh">${tr("Shers of all poets", "सभी शायरों के शेर")} <span class="small">${hits.length > 10 ? (hits.length > 2000 ? "2000+" : hits.length) : top.length}</span></h2><div class="whits">${rows.join("")}</div>`;
+}
+document.addEventListener("click", (e) => { const a = e.target.closest("[data-wfocus]"); if (a) S.wfocus = Number(a.dataset.wfocus); });
 async function fillShers(q) {
-  fillWorks(q);
+  fillWorks(q); fillLines(q);
   const box = $("#shers"); if (!box) return;
   const qq = String(q || "").trim();
   { const ph = $("#pplhits"); if (ph) { ph.innerHTML = peopleHits(qq); if (ph.innerHTML) { const nn = $("#qnone"); if (nn) nn.hidden = true; } } }
