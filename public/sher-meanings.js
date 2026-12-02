@@ -78055,6 +78055,606 @@ export const MEANINGS = {
    }
   }
  ],
+ "136": [
+  {
+   "en": "Even if someone stayed safe and alive right up till Doomsday, still one day he must die — good day to you, sir! Mortality is inescapable however long one is 'salamat'. The opening verse (which plays throughout on 'salamat').",
+   "hi": "रहा गर कोई ता-क़यामत सलामत (क़यामत तक सही-सलामत); फिर इक रोज़ मरना है, हज़रत-सलामत (हुज़ूर, ख़ुदा-हाफ़िज़)। कोई अगर क़यामत तक भी सलामत रहा, तब भी एक दिन उसे मरना तो है — सो, हज़रत, सलामत रहिए (ख़ुदा-हाफ़िज़)! मतला (जो सरासर ‘सलामत’ पर खेलता है)।",
+   "ur": "رہا گر کوئی تا قیامت سلامت (قیامت تک سہی سلامت)؛ پھر اک روز مرنا ہے، حضرت سلامت (حضور، خدا حافظ)۔ کوئی اگر قیامت تک بھی سلامت رہا، تب بھی ایک دن اسے مرنا تو ہے — سو، حضرت، سلامت رہیے (خدا حافظ)! مطلع (جو سراسر ‘سلامت’ پر کھیلتا ہے)۔",
+   "words": {
+    "en": [
+     [
+      "raha gar koi ta-qayamat salamat",
+      "even if one stayed safe/alive till Doomsday"
+     ],
+     [
+      "phir ik roz marna hai",
+      "still, one day one must die"
+     ],
+     [
+      "hazrat-salamat",
+      "(my) worthy sir — be well / good day to you"
+     ]
+    ],
+    "hi": [
+     [
+      "रहा गर कोई ता-क़यामत सलामत",
+      "क़यामत तक भी सलामत रहा"
+     ],
+     [
+      "फिर इक रोज़ मरना है",
+      "फिर भी एक दिन मरना है"
+     ],
+     [
+      "हज़रत-सलामत",
+      "हुज़ूर, सलामत रहिए"
+     ]
+    ],
+    "ur": [
+     [
+      "رہا گر کوئی تا قیامت سلامت",
+      "قیامت تک بھی سلامت رہا"
+     ],
+     [
+      "پھر اک روز مرنا ہے",
+      "پھر بھی ایک دن مرنا ہے"
+     ],
+     [
+      "حضرت سلامت",
+      "حضور، سلامت رہیے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My blood-shedding love inscribes my heart as its 'lord and benefactor — long may he be safe!' Love flatters the heart it bleeds, blessing it to keep the supply flowing. A fine verse; tentative reading.",
+   "hi": "जिगर को मिरे इश्क़-ए-ख़ूँ-नाबा-मशरब (ख़ून बहाने के मशरब वाला इश्क़) लिखे है ‘ख़ुदावंद-ए-नेमत (नेमत बख़्शने वाला) सलामत’। मेरा ख़ून-ख़्वार इश्क़ मेरे जिगर को ‘ख़ुदावंद-ए-नेमत, सलामत रहे’ (के ख़िताब से) लिखता है (ताकि ख़ून मिलता रहे)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "جگر کو مرے عشقِ خوں نابہ مشرب (خون بہانے کے مشرب والا عشق) لکھے ہے ‘خداوندِ نعمت (نعمت بخشنے والا) سلامت’۔ میرا خون خوار عشق میرے جگر کو ‘خداوندِ نعمت، سلامت رہے’ (کے خطاب سے) لکھتا ہے (تاکہ خون ملتا رہے)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jigar ko mere",
+      "to my liver/heart"
+     ],
+     [
+      "ishq-e-khuN-naba-mashrab",
+      "love whose creed is blood-shedding"
+     ],
+     [
+      "likhe hai",
+      "writes/addresses (as)"
+     ],
+     [
+      "khudavand-e-nemat salamat",
+      "'lord and benefactor — be well'"
+     ]
+    ],
+    "hi": [
+     [
+      "जिगर को मिरे",
+      "मेरे जिगर को"
+     ],
+     [
+      "इश्क़-ए-ख़ूँ-नाबा-मशरब",
+      "ख़ून बहाने के मशरब वाला इश्क़"
+     ],
+     [
+      "लिखे है",
+      "लिखता है"
+     ],
+     [
+      "ख़ुदावंद-ए-नेमत सलामत",
+      "‘नेमत बख़्शने वाला, सलामत’"
+     ]
+    ],
+    "ur": [
+     [
+      "جگر کو مرے",
+      "میرے جگر کو"
+     ],
+     [
+      "عشقِ خوں نابہ مشرب",
+      "خون بہانے کے مشرب والا عشق"
+     ],
+     [
+      "لکھے ہے",
+      "لکھتا ہے"
+     ],
+     [
+      "خداوندِ نعمت سلامت",
+      "‘نعمت بخشنے والا، سلامت’"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the teeth of the enemy, I am a martyr of fidelity; congratulations, congratulations! bravo, bravo! I kept faith to the death, defeating my foe. The lover's triumphant self-felicitation. A fine, exultant verse.",
+   "hi": "अलर्रग़्म-ए-दुश्मन (दुश्मन के बावजूद/उसे चिढ़ाते हुए) शहीद-ए-वफ़ा हूँ; मुबारक मुबारक, सलामत सलामत! दुश्मन के बावजूद मैं वफ़ा का शहीद हुआ — मुबारक हो, मुबारक हो; शाबाश, शाबाश! ख़ूबसूरत शेर।",
+   "ur": "علی الرغمِ دشمن (دشمن کے باوجود/اسے چڑاتے ہوئے) شہیدِ وفا ہوں؛ مبارک مبارک، سلامت سلامت! دشمن کے باوجود میں وفا کا شہید ہوا — مبارک ہو، مبارک ہو؛ شاباش، شاباش! خوبصورت شعر۔",
+   "words": {
+    "en": [
+     [
+      "alar-raghm-e-dushman",
+      "in defiance of / to spite the enemy"
+     ],
+     [
+      "shahid-e-wafa hun",
+      "I am a martyr of fidelity"
+     ],
+     [
+      "mubarak mubarak",
+      "congratulations, congratulations"
+     ],
+     [
+      "salamat salamat",
+      "bravo, bravo / all hail"
+     ]
+    ],
+    "hi": [
+     [
+      "अलर्रग़्म-ए-दुश्मन",
+      "दुश्मन के बावजूद"
+     ],
+     [
+      "शहीद-ए-वफ़ा हूँ",
+      "वफ़ा का शहीद हूँ"
+     ],
+     [
+      "मुबारक मुबारक",
+      "मुबारक, मुबारक"
+     ],
+     [
+      "सलामत सलामत",
+      "शाबाश, शाबाश"
+     ]
+    ],
+    "ur": [
+     [
+      "علی الرغمِ دشمن",
+      "دشمن کے باوجود"
+     ],
+     [
+      "شہیدِ وفا ہوں",
+      "وفا کا شہید ہوں"
+     ],
+     [
+      "مبارک مبارک",
+      "مبارک، مبارک"
+     ],
+     [
+      "سلامت سلامت",
+      "شاباش، شاباش"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If one lacks the means to grasp (inner) meaning, then — long live at least the spectacle of the magic-show of (outer) form! Those who cannot reach meaning may at least keep the dazzle of appearances. A fine verse; tentative reading.",
+   "hi": "नहीं गर सर-ओ-बर्ग-ए-इदराक-ए-मानी (मा'नी की इदराक का सर-ओ-सामान); तमाशा-ए-नैरंग-ए-सूरत (सूरत के नैरंग का तमाशा) सलामत। अगर मा'नी को समझने का सामान नहीं, तो (कम-अज़-कम) सूरत के नैरंग का तमाशा ही सलामत रहे! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نہیں گر سر و برگِ ادراکِ معنی (معنی کی ادراک کا سر و سامان)؛ تماشائے نیرنگِ صورت (صورت کے نیرنگ کا تماشا) سلامت۔ اگر معنی کو سمجھنے کا سامان نہیں، تو (کم از کم) صورت کے نیرنگ کا تماشا ہی سلامت رہے! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "nahin gar",
+      "if there is not"
+     ],
+     [
+      "sar-o-barg-e-idrak-e-mani",
+      "the wherewithal for comprehending (inner) meaning"
+     ],
+     [
+      "tamasha-e-nairang-e-surat",
+      "the spectacle of the magic-show of (outer) form"
+     ],
+     [
+      "salamat",
+      "(then) long live it / be it preserved"
+     ]
+    ],
+    "hi": [
+     [
+      "नहीं गर",
+      "अगर नहीं"
+     ],
+     [
+      "सर-ओ-बर्ग-ए-इदराक-ए-मानी",
+      "मा'नी समझने का सामान"
+     ],
+     [
+      "तमाशा-ए-नैरंग-ए-सूरत",
+      "सूरत के नैरंग का तमाशा"
+     ],
+     [
+      "सलामत",
+      "सलामत रहे"
+     ]
+    ],
+    "ur": [
+     [
+      "نہیں گر",
+      "اگر نہیں"
+     ],
+     [
+      "سر و برگِ ادراکِ معنی",
+      "معنی سمجھنے کا سامان"
+     ],
+     [
+      "تماشائے نیرنگِ صورت",
+      "صورت کے نیرنگ کا تماشا"
+     ],
+     [
+      "سلامت",
+      "سلامت رہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Strike the line of annihilation through the existence of both worlds; all hail the heart and hand of the men of lofty courage! The truly high-spirited write off both worlds as worthless. A fine, bold verse; tentative reading.",
+   "hi": "दो-आलम (दोनों जहाँ) की हस्ती पे ख़त्त-ए-फ़ना खींच (फ़ना की लकीर फेर दे); दिल-ओ-दस्त-ए-अरबाब-ए-हिम्मत (हिम्मत वालों का दिल-ओ-हाथ) सलामत। दोनों जहानों की हस्ती पर फ़ना की लकीर फेर दे — सलामत रहें अरबाब-ए-हिम्मत के दिल और हाथ! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دو عالم (دونوں جہاں) کی ہستی پہ خطِ فنا کھینچ (فنا کی لکیر پھیر دے)؛ دل و دستِ اربابِ ہمت (ہمت والوں کا دل و ہاتھ) سلامت۔ دونوں جہانوں کی ہستی پر فنا کی لکیر پھیر دے — سلامت رہیں اربابِ ہمت کے دل اور ہاتھ! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "do-alam ki hasti pe",
+      "upon the existence of both worlds"
+     ],
+     [
+      "khatt-e-fana khinch",
+      "draw the line of annihilation (cancel it)"
+     ],
+     [
+      "dil-o-dast-e-arbab-e-himmat",
+      "the heart and hand of the men of courage"
+     ],
+     [
+      "salamat",
+      "(long) live / all hail"
+     ]
+    ],
+    "hi": [
+     [
+      "दो-आलम की हस्ती पे",
+      "दोनों जहाँ की हस्ती पर"
+     ],
+     [
+      "ख़त्त-ए-फ़ना खींच",
+      "फ़ना की लकीर फेर दे"
+     ],
+     [
+      "दिल-ओ-दस्त-ए-अरबाब-ए-हिम्मत",
+      "हिम्मत वालों का दिल-ओ-हाथ"
+     ],
+     [
+      "सलामत",
+      "सलामत रहें"
+     ]
+    ],
+    "ur": [
+     [
+      "دو عالم کی ہستی پہ",
+      "دونوں جہاں کی ہستی پر"
+     ],
+     [
+      "خطِ فنا کھینچ",
+      "فنا کی لکیر پھیر دے"
+     ],
+     [
+      "دل و دستِ اربابِ ہمت",
+      "ہمت والوں کا دل و ہاتھ"
+     ],
+     [
+      "سلامت",
+      "سلامت رہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If the heavens do not move to the wish of my broken heart, then — long live the self-devouring wrought by the surge of my longing! If fate denies fulfilment, let my grief-born self-torment at least remain. A fine verse; tentative reading.",
+   "hi": "नहीं गर ब-काम-ए-दिल-ए-ख़स्ता (ख़स्ता दिल की मुराद के मुताबिक़) गर्दूं (आसमान/फ़लक); जिगर-ख़ाई-ए-जोश-ए-हसरत (हसरत के जोश की जिगर-ख़ोरी) सलामत। अगर फ़लक मेरे ख़स्ता दिल की मुराद के मुताबिक़ नहीं चलता, तो (कम-अज़-कम) हसरत के जोश की ये जिगर-ख़ोरी ही सलामत रहे! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نہیں گر بہ کامِ دلِ خستہ (خستہ دل کی مراد کے مطابق) گردوں (آسمان/فلک)؛ جگر خائیِ جوشِ حسرت (حسرت کے جوش کی جگر خوری) سلامت۔ اگر فلک میرے خستہ دل کی مراد کے مطابق نہیں چلتا، تو (کم از کم) حسرت کے جوش کی یہ جگر خوری ہی سلامت رہے! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "nahin gar ba-kam-e-dil-e-khasta",
+      "if not according to the broken heart's wish"
+     ],
+     [
+      "gardun",
+      "the sky/heaven (fate)"
+     ],
+     [
+      "jigar-khai-e-josh-e-hasrat",
+      "the liver-gnawing of the surge of longing"
+     ],
+     [
+      "salamat",
+      "(then) long may it remain"
+     ]
+    ],
+    "hi": [
+     [
+      "नहीं गर ब-काम-ए-दिल-ए-ख़स्ता",
+      "ख़स्ता दिल की मुराद के मुताबिक़ नहीं"
+     ],
+     [
+      "गर्दूं",
+      "फ़लक, आसमान"
+     ],
+     [
+      "जिगर-ख़ाई-ए-जोश-ए-हसरत",
+      "हसरत के जोश की जिगर-ख़ोरी"
+     ],
+     [
+      "सलामत",
+      "सलामत रहे"
+     ]
+    ],
+    "ur": [
+     [
+      "نہیں گر بہ کامِ دلِ خستہ",
+      "خستہ دل کی مراد کے مطابق نہیں"
+     ],
+     [
+      "گردوں",
+      "فلک، آسمان"
+     ],
+     [
+      "جگر خائیِ جوشِ حسرت",
+      "حسرت کے جوش کی جگر خوری"
+     ],
+     [
+      "سلامت",
+      "سلامت رہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I neither listen to others' talk nor speak my own; long live my battered head, hard-beset by its frenzy! Lost in madness, cut off from all speech, I can only bless my afflicted head. A fine verse; tentative reading.",
+   "hi": "न औरों की सुनता, न कहता हूँ अपनी; सर-ए-ख़स्ता दुश्वार-ए-वहशत (वहशत से दुश्वार-हाल ख़स्ता सर) सलामत। न मैं औरों की सुनता हूँ, न अपनी कहता हूँ — वहशत का मारा मेरा ये ख़स्ता सर सलामत रहे! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نہ اوروں کی سنتا، نہ کہتا ہوں اپنی؛ سرِ خستہ دشوارِ وحشت (وحشت سے دشوار حال خستہ سر) سلامت۔ نہ میں اوروں کی سنتا ہوں، نہ اپنی کہتا ہوں — وحشت کا مارا میرا یہ خستہ سر سلامت رہے! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "na auroN ki sunta",
+      "I neither listen to others' (talk)"
+     ],
+     [
+      "na kahta hun apni",
+      "nor speak my own"
+     ],
+     [
+      "sar-e-khasta dushwar-e-vahshat",
+      "(my) battered head, hard-beset by frenzy"
+     ],
+     [
+      "salamat",
+      "long may it be well"
+     ]
+    ],
+    "hi": [
+     [
+      "न औरों की सुनता",
+      "न औरों की सुनता"
+     ],
+     [
+      "न कहता हूँ अपनी",
+      "न अपनी कहता हूँ"
+     ],
+     [
+      "सर-ए-ख़स्ता दुश्वार-ए-वहशत",
+      "वहशत का मारा ख़स्ता सर"
+     ],
+     [
+      "सलामत",
+      "सलामत रहे"
+     ]
+    ],
+    "ur": [
+     [
+      "نہ اوروں کی سنتا",
+      "نہ اوروں کی سنتا"
+     ],
+     [
+      "نہ کہتا ہوں اپنی",
+      "نہ اپنی کہتا ہوں"
+     ],
+     [
+      "سرِ خستہ دشوارِ وحشت",
+      "وحشت کا مارا خستہ سر"
+     ],
+     [
+      "سلامت",
+      "سلامت رہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "There is a flood of affliction, a thronging of fidelity; safety and blame, blame and safety! The faithful lover is at once blessed and reproached. A fine, sound-play verse; tentative reading.",
+   "hi": "वफ़ूर-ए-बला (बला की कसरत) है, हुजूम-ए-वफ़ा (वफ़ा का हुजूम) है; सलामत मलामत, मलामत सलामत! बला का हुजूम है, वफ़ा का अंबोह है — सलामती और मलामत, मलामत और सलामती (साथ-साथ)! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "وفورِ بلا (بلا کی کثرت) ہے، ہجومِ وفا (وفا کا ہجوم) ہے؛ سلامت ملامت، ملامت سلامت! بلا کا ہجوم ہے، وفا کا انبوہ ہے — سلامتی اور ملامت، ملامت اور سلامتی (ساتھ ساتھ)! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "vufur-e-bala hai",
+      "there is an abundance of affliction"
+     ],
+     [
+      "hujum-e-wafa hai",
+      "there is a thronging of fidelity"
+     ],
+     [
+      "salamat malamat",
+      "safety (and) blame"
+     ],
+     [
+      "malamat salamat",
+      "blame (and) safety"
+     ]
+    ],
+    "hi": [
+     [
+      "वफ़ूर-ए-बला है",
+      "बला की कसरत है"
+     ],
+     [
+      "हुजूम-ए-वफ़ा है",
+      "वफ़ा का हुजूम है"
+     ],
+     [
+      "सलामत मलामत",
+      "सलामती, मलामत"
+     ],
+     [
+      "मलामत सलामत",
+      "मलामत, सलामती"
+     ]
+    ],
+    "ur": [
+     [
+      "وفورِ بلا ہے",
+      "بلا کی کثرت ہے"
+     ],
+     [
+      "ہجومِ وفا ہے",
+      "وفا کا ہجوم ہے"
+     ],
+     [
+      "سلامت ملامت",
+      "سلامتی، ملامت"
+     ],
+     [
+      "ملامت سلامت",
+      "ملامت، سلامتی"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Neither care for safety nor fear of blame; long live the ecstasies of self-loss born of wonder! Freed from both, I bless the raptures in which astonishment carries me out of myself. A fine verse; tentative reading.",
+   "hi": "न फ़िक्र-ए-सलामत (सलामती की फ़िक्र), न बीम-ए-मलामत (मलामत का ख़ौफ़); ज़े-ख़ुद-रफ़्तगी-हा-ए-हैरत (हैरत की ख़ुद-रफ़्तगियाँ/बे-ख़ुदियाँ) सलामत। न सलामती की फ़िक्र, न मलामत का डर — हैरत की वो ख़ुद-रफ़्तगियाँ (बे-ख़ुदियाँ) सलामत रहें! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نہ فکرِ سلامت (سلامتی کی فکر)، نہ بیمِ ملامت (ملامت کا خوف)؛ زے خود رفتگی ہائے حیرت (حیرت کی خود رفتگیاں/بے خودیاں) سلامت۔ نہ سلامتی کی فکر، نہ ملامت کا ڈر — حیرت کی وہ خود رفتگیاں (بے خودیاں) سلامت رہیں! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "na fikr-e-salamat",
+      "neither care for safety"
+     ],
+     [
+      "na bim-e-malamat",
+      "nor fear of blame"
+     ],
+     [
+      "ze-khud-raftagi-ha-e-hairat",
+      "the self-transcendences (ecstasies) of astonishment"
+     ],
+     [
+      "salamat",
+      "long may they live"
+     ]
+    ],
+    "hi": [
+     [
+      "न फ़िक्र-ए-सलामत",
+      "न सलामती की फ़िक्र"
+     ],
+     [
+      "न बीम-ए-मलामत",
+      "न मलामत का ख़ौफ़"
+     ],
+     [
+      "ज़े-ख़ुद-रफ़्तगी-हा-ए-हैरत",
+      "हैरत की बे-ख़ुदियाँ"
+     ],
+     [
+      "सलामत",
+      "सलामत रहें"
+     ]
+    ],
+    "ur": [
+     [
+      "نہ فکرِ سلامت",
+      "نہ سلامتی کی فکر"
+     ],
+     [
+      "نہ بیمِ ملامت",
+      "نہ ملامت کا خوف"
+     ],
+     [
+      "زے خود رفتگی ہائے حیرت",
+      "حیرت کی بے خودیاں"
+     ],
+     [
+      "سلامت",
+      "سلامت رہیں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Let the battered Ghalib go on being vanquished by the heavens — but what manner of lofty indifference is this?! Good day to you, sir! Half-rebuke, half-resignation: a mock-salute to the fate that crushes him. The closing verse; tentative reading.",
+   "hi": "रहे ‘ग़ालिब’-ए-ख़स्ता मग़्लूब-ए-गर्दूं (फ़लक से मग़्लूब); ये क्या बे-नियाज़ी (बे-परवाही) है, हज़रत-सलामत! ख़स्ता ग़ालिब फ़लक से मग़्लूब ही रहे — पर ये कैसी बे-नियाज़ी है, हज़रत? सलामत रहिए! ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "رہے ‘غالب’ِ خستہ مغلوبِ گردوں (فلک سے مغلوب)؛ یہ کیا بے نیازی (بے پروائی) ہے، حضرت سلامت! خستہ غالب فلک سے مغلوب ہی رہے — پر یہ کیسی بے نیازی ہے، حضرت؟ سلامت رہیے! خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "rahe Ghalib-e-khasta",
+      "let the battered Ghalib remain"
+     ],
+     [
+      "maghlub-e-gardun",
+      "vanquished by the sky (fate)"
+     ],
+     [
+      "ye kya be-niyazi hai",
+      "what (sort of) lofty indifference is this"
+     ],
+     [
+      "hazrat-salamat",
+      "(my) worthy sir — good day to you"
+     ]
+    ],
+    "hi": [
+     [
+      "रहे ग़ालिब-ए-ख़स्ता",
+      "ख़स्ता ग़ालिब रहे"
+     ],
+     [
+      "मग़्लूब-ए-गर्दूं",
+      "फ़लक से मग़्लूब"
+     ],
+     [
+      "ये क्या बे-नियाज़ी है",
+      "ये कैसी बे-परवाही है"
+     ],
+     [
+      "हज़रत-सलामत",
+      "हज़रत, सलामत रहिए"
+     ]
+    ],
+    "ur": [
+     [
+      "رہے غالبِ خستہ",
+      "خستہ غالب رہے"
+     ],
+     [
+      "مغلوبِ گردوں",
+      "فلک سے مغلوب"
+     ],
+     [
+      "یہ کیا بے نیازی ہے",
+      "یہ کیسی بے پروائی ہے"
+     ],
+     [
+      "حضرت سلامت",
+      "حضرت، سلامت رہیے"
+     ]
+    ]
+   }
+  }
+ ],
  "137": [
   {
    "en": "Glad tidings, O love of captivity! — an empty snare is seen lying beside the cage of the captured bird. More bondage is in prospect, for one who delights in being ensnared. The opening verse; tentative reading.",
