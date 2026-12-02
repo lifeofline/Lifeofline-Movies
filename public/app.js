@@ -208,6 +208,7 @@ const WORLDS = [
     } },
   { id: "mir-khuda-e-sukhan-mrxh", slug: "mir", label: "Mir — Khuda-e-Sukhan", picDir: "series/mir/pics",
     life: () => import("./mir-life.js"), pics: () => import("./mir-pictures.js"), people: () => import("./mir-people.js"),
+    lineup: "series/mir/lineup.json", works: { total: 2156, kinds: ["ghazal", "ghazals"], ch7: ["poem", "poems"] },
     txt: {
       world: ["Mir's world", "मीर की दुनिया"], words: ["In Mir's words", "मीर की ज़बानी"],
       peopleLead: ["The people in Mir's life and in his verse: his father the dervish, the uncle who was harsh to him, the patrons who kept him and the invaders who ruined his Delhi, the Nawabs of Lucknow, the poets of his time, and the lovers and legends in his shers. Open anyone to read more and play the episodes where they come up.", "मीर की ज़िंदगी और शायरी के लोग: दरवेश वालिद, सख़्त मामूँ, सरपरस्त और वो हमलावर जिन्होंने उनकी देहली उजाड़ी, लखनऊ के नवाब, उनके दौर के शायर, और उनके शेरों के आशिक़ और किरदार। किसी पर भी टैप करें, उनके बारे में पढ़ें और वो एपिसोड चलाएँ जिनमें उनका ज़िक्र है।"],
@@ -223,6 +224,39 @@ const worldOf = (id) => WORLDS.find((w) => w.id === id);
 const wh = (W, path) => "#" + (W.slug ? W.slug + "/" : "") + path;
 // People are loaded with the world (Ghalib's are bundled already).
 async function loadWorld(W) { if (!W.PEOPLE) { const m = await W.people(); W.PEOPLE = m.PEOPLE; W.GROUPS = m.PEOPLE_GROUPS; } return W; }
+// The poet's complete works in order ([n, chapter, roman title, English line, shers, first line]); episode numbers follow it.
+async function loadLineup(W) { if (W.lineup && !W.LINEUP) { try { W.LINEUP = await (await fetch(W.lineup)).json(); } catch { W.LINEUP = null; } } return W.LINEUP; }
+const isOpening = (e) => /^CH\d/.test(String(e?.key || ""));
+// A chapter's episode list with the works not made yet shown in their places as "coming soon", so the numbers add up.
+function withGaps(W, cn, mine, epRow) {
+  const L = W?.LINEUP; if (!L) return mine.map(epRow).join("");
+  const made = new Set(mine.filter((e) => !isOpening(e)).map((e) => Number(e.n)));
+  const todo = L.filter((x) => String(x[1]) === String(cn) && !made.has(x[0]));
+  const all = [...mine.map((e) => [Number(e.n), isOpening(e) ? -1 : 0, e]), ...todo.map((x) => [x[0], 1, x])].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const kind = (k) => (String(cn) === "7" ? W.works.ch7 : W.works.kinds)[k === 1 ? 0 : 1];
+  const gap = (run) => { const a = run[0][0], b = run[run.length - 1][0];
+    return `<details class="epgap"><summary data-nav><span class="en">${a}${b !== a ? `<small>–${b}</small>` : ""}</span><span class="gapt"><b>${run.length} ${kind(run.length)} ${tr("coming soon", "जल्द आ रही हैं")}</b><small>${esc(run[0][2][2])}${run.length > 1 ? tr(` and ${run.length - 1} more · tap to see them all`, ` और ${run.length - 1} · सब देखने के लिए टैप करें`) : ""}</small></span></summary>
+      <ol>${run.map(([, , x]) => `<li><span class="gn">${x[0]}</span><span class="gapt"><b>${esc(x[2])}</b><small>${esc(x[5] || "")}</small><small>${esc(x[3] || "")}${x[4] ? ` · ${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</small></span><button class="btn sm ghost" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request", "माँगें")}</button></li>`).join("")}</ol></details>`; };
+  let out = "", run = [];
+  for (const it of all) { if (it[1] === 1) { run.push(it); continue; } if (run.length) { out += gap(run); run = []; } out += epRow(it[2]); }
+  if (run.length) out += gap(run);
+  return out;
+}
+// "Request" on a coming-soon work: a note to the team through the help chat, once per work on this device.
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest("[data-askwork]"); if (!b) return;
+  ev.preventDefault();
+  const [tid, n, name] = b.dataset.askwork.split("|"); const t = byId(tid);
+  if (!S.user) { toast(tr("Sign in to request an episode.", "एपिसोड माँगने के लिए साइन इन करें।")); location.hash = "#signin"; return; }
+  let asked = []; try { asked = JSON.parse(localStorage.getItem("askedWorks") || "[]"); } catch { /* storage off */ }
+  if (asked.includes(`${tid}|${n}`)) { toast(tr("You've already asked for this one. Thank you!", "आप ये पहले ही माँग चुके हैं। शुक्रिया!")); return; }
+  b.disabled = true;
+  try {
+    await api.supportSend(`Episode request: ${t?.title || tid} · Episode ${n} · ${name}`, "", { name: S.user?.name || "", premium: !!S.premium });
+    asked.push(`${tid}|${n}`); try { localStorage.setItem("askedWorks", JSON.stringify(asked.slice(-200))); } catch { /* storage off */ }
+    b.textContent = tr("Requested ✓", "माँग लिया ✓"); toast(tr("Thanks! Your request has reached the team.", "शुक्रिया! आपकी माँग टीम तक पहुँच गई।"));
+  } catch { b.disabled = false; toast(tr("Couldn't send the request. Try again.", "माँग नहीं भेजी जा सकी। फिर कोशिश करें।")); }
+});
 // Ghalib's world: one section nav shared by the series page, life story, people and pictures.
 const worldNav = (on, W = WG) => `<nav class="stabs" aria-label="${esc(W.label)}">${[["chapters", `#t/${W.id}`, tr("Chapters", "अध्याय")], ["life", wh(W, "life"), tr("Life story", "जीवन कथा")], ["people", wh(W, "people"), tr("People", "लोग")], ["pictures", wh(W, "pictures"), tr("Pictures", "तस्वीरें")]].map(([k, h, l]) => `<a href="${h}" class="${on === k ? "on" : ""}" data-nav${on === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}${langSwitch()}</nav>`;
 // Reading language for the Ghalib pages (English or Hindi), remembered on this device.
@@ -693,7 +727,7 @@ async function vTitle(id, sub = "") {
   if (!t) return empty("This title isn't available.", `<a class="btn ghost" href="#home">Go home</a>`);
   if (S.kids?.on && !KIDS_OK.has(t.rating)) return empty(`This title is rated ${esc(t.rating)}. Leave Kids mode to watch it.`, `<a class="btn ghost" href="#account">Account</a>`);
   const eps = await episodesOf(id);
-  const TW = worldOf(t.id); if (TW) await loadWorld(TW).catch(() => null);
+  const TW = worldOf(t.id); if (TW) await Promise.all([loadWorld(TW).catch(() => null), sub ? loadLineup(TW) : null]);
   S.eps = { id, eps };
   const p = S.progress[id];
   const demo = isDemo(t);
@@ -750,7 +784,7 @@ async function vTitle(id, sub = "") {
     const art = e.thumb ? `background-image:${url(e.thumb)}` : t.poster ? `background-image:${url(t.poster)}` : posterStyle(t);
     return `<button class="ep" data-play="${esc(t.id)}" data-ep="${esc(e.id)}" data-epid="${esc(e.id)}"${e.chapter ? ` data-ch="${esc(e.chapter)}"` : ""} data-nav aria-label="Episode ${e.n}: ${esc(e.name || "")}">
       <span class="ethumb${e.thumb ? " real" : ""}" style="${art}"><span class="eplay" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>${e.duration ? `<span class="edur">${esc(dur(e.duration))}</span>` : ""}${pct ? `<span class="eprog"><i style="width:${pct}%"></i></span>` : ""}</span>
-      <span class="einfo"><span class="etop"><span class="en">${e.n}</span>${badge}</span>
+      <span class="einfo"><span class="etop"><span class="en">${isOpening(e) ? `<small>${tr("Intro", "शुरुआत")}</small>` : e.n}</span>${badge}</span>
         <b class="et">${esc(e.name || "Episode " + e.n)}</b>${worldOf(t.id) ? faces(e.n, 4, worldOf(t.id)) : ""}
         ${meta ? `<span class="emeta">${esc(meta)}</span>` : ""}</span>
       ${e.desc ? `<span class="ed">${esc(e.desc)}</span>` : ""}</button>`;
@@ -786,6 +820,7 @@ async function vTitle(id, sub = "") {
   </section>
   ${big ? `${worldOf(t.id) ? worldNav("chapters", worldOf(t.id)) : ""}<section class="chaps" id="episodes">
     <div class="deps-h"><h2>Chapters</h2><span class="small">${eps.length} episodes in ${chs.length} chapters · pick one to see its episodes</span></div>
+    ${worldOf(t.id)?.works ? `<p class="small gapnote">${tr(`Season 1 brings ${eps.filter((e) => !isOpening(e)).length} of his most loved ghazals and an intro to each chapter of his life. Mir's complete works run to ${worldOf(t.id).works.total.toLocaleString("en-IN")} ghazals and poems in six diwans and other forms, and episode numbers follow that order — open a chapter to see every one in its place, and request the ones you want next.`, `पहले सीज़न में उनकी ${eps.filter((e) => !isOpening(e)).length} सबसे मशहूर ग़ज़लें हैं और उनकी ज़िंदगी के हर अध्याय की शुरुआत। मीर का पूरा कलाम छह दीवानों और दूसरी सिन्फ़ों में ${worldOf(t.id).works.total.toLocaleString("en-IN")} ग़ज़लों और नज़्मों का है, और एपिसोड नंबर उसी क्रम से हैं — कोई अध्याय खोलें, हर एक अपनी जगह दिखेगा; जो अगली चाहिए, माँग लें।`)}</p>` : ""}
     <div class="chgrid">${chs.map((c) => chapterCard(t, eps, c, chs.length)).join("")}</div>
   </section>` : t.kind !== "movie" && eps.length ? `<section class="deps" id="episodes">
     <div class="deps-h"><h2>Episodes</h2><span class="small">${eps.length} episode${eps.length === 1 ? "" : "s"}</span></div>
@@ -845,8 +880,11 @@ function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
   ${worldOf(t.id) ? `<div class="chsw" role="tablist"><button role="tab" class="${S.chtab !== "read" ? "on" : ""}" data-chtab="eps" data-nav>${tr("Episodes", "एपिसोड")} · ${mine.length}</button><button role="tab" class="${S.chtab === "read" ? "on" : ""}" data-chtab="read" data-nav>${tr("Read this chapter", "यह अध्याय पढ़ें")}</button>${langSwitch()}</div>
   <section class="chread" id="chread" data-ch="${esc(cn)}" data-title="${esc(t.id)}"${S.chtab === "read" ? "" : " hidden"}></section>` : ""}
   <section class="deps" id="episodes"${worldOf(t.id) && S.chtab === "read" ? " hidden" : ""}>
-    <div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
-    <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>
+    ${worldOf(t.id)?.LINEUP ? (() => { const W = worldOf(t.id), tot = W.LINEUP.filter((x) => String(x[1]) === cn).length, made = mine.filter((e) => !isOpening(e)).length, k = cn === "7" ? W.works.ch7 : W.works.kinds;
+      return `<div class="deps-h"><h2>Episodes</h2><span class="small">${tr(`${made} of ${tot} ${k[1]} now${mine.some(isOpening) ? " · plus the chapter intro" : ""}`, `${tot} में से ${made} अभी${mine.some(isOpening) ? " · और अध्याय की शुरुआत" : ""}`)}</span></div>
+      <p class="small gapnote">${tr(`Episode numbers follow Mir's complete works in order. The ${tot - made} ${k[1]} not made yet are shown in their places as “coming soon”. Tap Request on any you'd like to see sooner.`, `एपिसोड नंबर मीर के पूरे कलाम के क्रम से हैं। जो ${tot - made} अभी नहीं बने, वो अपनी जगह “जल्द आ रही हैं” दिखते हैं। जो जल्दी देखना चाहें, उस पर माँगें दबाएँ।`)}</p>
+      <div class="eps${vert ? " v" : ""}">${withGaps(W, cn, mine, epRow)}</div>`; })() : `<div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
+    <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>`}
   </section>
   <nav class="chnav" aria-label="Other chapters">${prev ? mini(prev, "prev") : "<span></span>"}${next ? mini(next, "next") : "<span></span>"}</nav>`;
 }

@@ -1085,3 +1085,17 @@ body.playing .backpill { display: none; }
 .pfoot i { position: absolute; left: 30%; right: 30%; height: 1px; background: rgba(255,184,64,.47); }
 .pfoot span { white-space: pre; color: rgb(200,190,175); font-family: "Tiro Devanagari Hindi", "Noto Serif Devanagari", Georgia, serif; line-height: 1; position: absolute; left: 50%; transform: translateX(-50%); }
 .pov.listen .pfoot, .pstage.v .pfoot { display: none; }
+/* Coming-soon works in their places between episodes (poet series with a complete-works lineup). */
+.gapnote { margin: -4px 0 12px; max-width: 70ch; opacity: .85; }
+.epgap { border: 1px dashed rgba(255,255,255,.14); border-radius: 14px; margin: 2px 0; }
+.epgap > summary { list-style: none; display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px; align-items: center; padding: 10px 12px; cursor: pointer; }
+.epgap > summary::-webkit-details-marker { display: none; }
+.epgap .en { font-size: 20px; opacity: .6; }
+.epgap .en small, .ep .en small { font-size: .6em; }
+.gapt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gapt b { font-weight: 600; }
+.gapt small { opacity: .7; overflow: hidden; text-overflow: ellipsis; }
+.epgap ol { list-style: none; margin: 0; padding: 0 12px 12px; display: flex; flex-direction: column; gap: 8px; max-height: 60vh; overflow: auto; }
+.epgap li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid rgba(255,255,255,.06); }
+.epgap .gn { font-family: var(--f-display); font-weight: 700; color: var(--gold); opacity: .7; }
+@media (max-width: 640px) { .epgap > summary { grid-template-columns: 64px minmax(0, 1fr); } .epgap li { grid-template-columns: 44px minmax(0, 1fr) auto; } }
