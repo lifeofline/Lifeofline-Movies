@@ -257,6 +257,11 @@ function withGaps(W, cn, mine, epRow) {
   const gap = (run) => { const a = run[0][0], b = run[run.length - 1][0];
     return `<details class="epgap"><summary data-nav><span class="en">${a}${b !== a ? `<small>–${b}</small>` : ""}</span><span class="gapt"><b>${run.length} ${kind(run.length)} ${tr("coming soon", "जल्द आ रही हैं")}</b><small>${esc(run[0][2][2])}${run.length > 1 ? tr(` and ${run.length - 1} more · tap to see them all`, ` और ${run.length - 1} · सब देखने के लिए टैप करें`) : ""}</small></span></summary>
       <ol>${run.map(([, , x]) => `<li><span class="gn">${x[0]}</span><span class="gapt"><b>${esc(x[2])}</b><small>${esc(x[5] || "")}</small><small>${esc(x[3] || "")}${x[4] ? ` · ${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</small></span><button class="btn sm ghost" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request", "माँगें")}</button></li>`).join("")}</ol></details>`; };
+  // A chapter with nothing made yet: every work as its own card across the page.
+  if (!made.size) {
+    const card = (x) => `<div class="ep soonw"><span class="swn">${x[0]}</span><span class="gapt"><b>${esc(x[2])}</b><small class="swdev">${esc(x[5] || "")}</small><small>${esc(x[3] || "")}${x[4] ? ` · ${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</small><span class="swtag">${tr("Coming soon", "जल्द आ रहा है")}</span></span><button class="btn sm ghost" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request", "माँगें")}</button></div>`;
+    return mine.map(epRow).join("") + todo.map(card).join("");
+  }
   let out = "", run = [];
   for (const it of all) { if (it[1] === 1) { run.push(it); continue; } if (run.length) { out += gap(run); run = []; } out += epRow(it[2]); }
   if (run.length) out += gap(run);
