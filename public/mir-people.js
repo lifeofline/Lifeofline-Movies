@@ -21,10 +21,7 @@ export const PEOPLE = [
 "brother"
 ],
 "eps": [
-[
-4,
-"Z"
-]
+[1,"Z"]
 ],
 "src": [
 [
@@ -51,10 +48,7 @@ export const PEOPLE = [
 "father"
 ],
 "eps": [
-[
-4,
-"Z"
-]
+[1,"Z"]
 ],
 "src": []
 },
@@ -77,10 +71,7 @@ export const PEOPLE = [
 "father"
 ],
 "eps": [
-[
-4,
-"Z"
-]
+[1,"Z"]
 ],
 "src": [
 [
@@ -107,10 +98,7 @@ export const PEOPLE = [
 "brother"
 ],
 "eps": [
-[
-4,
-"Z"
-]
+[1,"Z"]
 ],
 "src": [
 [
@@ -141,10 +129,7 @@ export const PEOPLE = [
 "father"
 ],
 "eps": [
-[
-1519,
-"Z"
-]
+[1520,"Z"]
 ],
 "src": [
 [
@@ -218,10 +203,7 @@ export const PEOPLE = [
 "muhammadshah"
 ],
 "eps": [
-[
-674,
-"Z"
-]
+[654,"Z"]
 ],
 "src": [
 [
@@ -249,10 +231,7 @@ export const PEOPLE = [
 "nagarmal"
 ],
 "eps": [
-[
-674,
-"Z"
-]
+[654,"Z"]
 ],
 "src": [
 [
@@ -279,10 +258,7 @@ export const PEOPLE = [
 "abdali"
 ],
 "eps": [
-[
-674,
-"Z"
-]
+[654,"Z"]
 ],
 "src": [
 [
@@ -309,14 +285,8 @@ export const PEOPLE = [
 "saadat"
 ],
 "eps": [
-[
-1043,
-"Z"
-],
-[
-1299,
-"Z"
-]
+[1044,"Z"],
+[1300,"Z"]
 ],
 "src": [
 [
