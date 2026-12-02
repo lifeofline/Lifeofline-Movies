@@ -1108,3 +1108,30 @@ body.playing .backpill { display: none; }
 .ep.soon .en { opacity: .7; }
 .ep.soon .edev { display: block; font-family: "Tiro Devanagari Hindi", serif; font-size: 15px; opacity: .85; margin: 2px 0; }
 .ep.soon .ereq { margin-top: 8px; align-self: flex-start; }
+
+/* Reading a work */
+a.ep.soon { color: inherit; text-decoration: none; cursor: pointer; }
+.ep.soon .ereqs { gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.wfind { display: flex; align-items: center; gap: 12px; margin: 4px 0 14px; }
+.wfind input { flex: 1; max-width: 640px; padding: 11px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); color: inherit; font: inherit; }
+.wpage { max-width: 980px; margin: 0 auto; padding: 0 16px 40px; }
+.whero { position: relative; padding: 28px 24px; border-radius: 18px; margin: 12px 0 16px; overflow: hidden; background: linear-gradient(180deg, rgba(10,8,6,.55), rgba(10,8,6,.92)), var(--wart, none) center/cover; }
+.whero h1 { margin: 6px 0; }
+.wfirst { font-family: "Tiro Devanagari Hindi", serif; font-size: 22px; margin: 4px 0; }
+.wen { opacity: .85; font-style: italic; margin: 4px 0 10px; }
+.wgist { opacity: .9; max-width: 760px; }
+.wsoon { opacity: .75; align-self: center; }
+.wbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 14px; }
+.wbar .rlang { margin-left: auto; }
+.wtext { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+@media (min-width: 1000px) { .wtext { grid-template-columns: 1fr 1fr; column-gap: 22px; } }
+.wsher { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,.035); }
+.wsn { font-family: var(--f-display); font-weight: 700; color: var(--gold); opacity: .75; }
+.wdev { font-family: "Tiro Devanagari Hindi", serif; font-size: 21px; line-height: 1.6; margin: 0; }
+.wro { opacity: .75; margin: 6px 0 0; font-size: 15px; }
+.wexp { margin-top: 8px; } .wexp summary { cursor: pointer; color: var(--gold); font-size: 14px; } .wexp p { margin: 6px 0 0; opacity: .9; line-height: 1.6; }
+.wshare { font-size: 12px; opacity: .6; margin-top: 6px; }
+.wnote { margin-top: 12px; opacity: .7; }
+.whits { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: 18px; }
+.whit { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.04); color: inherit; text-decoration: none; }
+.whit span { font-family: "Tiro Devanagari Hindi", serif; opacity: .85; } .whit small { opacity: .65; }
