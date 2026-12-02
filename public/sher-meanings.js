@@ -77406,6 +77406,1145 @@ export const MEANINGS = {
    }
   }
  ],
+ "135": [
+  {
+   "en": "How utterly the (nightingale) is slain by trust in the rose's deceitful fidelity; and all the while the rose's laughters mock the bulbul's lovelorn toil. The rose only blooms (smiles) at the devoted bird's futile labour. The opening verse; tentative reading.",
+   "hi": "है किस क़दर हलाक-ए-फ़रेब-ए-वफ़ा-ए-गुल (गुल की झूठी वफ़ा के फ़रेब का मारा); बुलबुल के कारोबार (लगन/जद्द-ओ-जहद) पे हैं ख़ंदा-हा-ए-गुल (गुल की हँसियाँ)। बुलबुल किस क़दर गुल की झूठी वफ़ा के धोके में हलाक है — और गुल की सारी हँसियाँ (खिलना) बुलबुल की (बे-सूद) लगन पर मज़ाक़ हैं। मतला; तशरीह ज़न्नी।",
+   "ur": "ہے کس قدر ہلاکِ فریبِ وفائے گل (گل کی جھوٹی وفا کے فریب کا مارا)؛ بلبل کے کاروبار (لگن/جد و جہد) پہ ہیں خندہ ہائے گل (گل کی ہنسیاں)۔ بلبل کس قدر گل کی جھوٹی وفا کے دھوکے میں ہلاک ہے — اور گل کی ساری ہنسیاں (کھلنا) بلبل کی (بے سود) لگن پر مذاق ہیں۔ مطلع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "halak-e-fareb-e-wafa-e-gul",
+      "slain by the deceit of the rose's fidelity"
+     ],
+     [
+      "kis qadar",
+      "how greatly"
+     ],
+     [
+      "bulbul ke karobar pe",
+      "at the bulbul's (lovelorn) doings"
+     ],
+     [
+      "khanda-ha-e-gul",
+      "the laughters (blossomings) of the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "हलाक-ए-फ़रेब-ए-वफ़ा-ए-गुल",
+      "गुल की झूठी वफ़ा के फ़रेब का मारा"
+     ],
+     [
+      "किस क़दर",
+      "कितना"
+     ],
+     [
+      "बुलबुल के कारोबार पे",
+      "बुलबुल की लगन पर"
+     ],
+     [
+      "ख़ंदा-हा-ए-गुल",
+      "गुल की हँसियाँ"
+     ]
+    ],
+    "ur": [
+     [
+      "ہلاکِ فریبِ وفائے گل",
+      "گل کی جھوٹی وفا کے فریب کا مارا"
+     ],
+     [
+      "کس قدر",
+      "کتنا"
+     ],
+     [
+      "بلبل کے کاروبار پہ",
+      "بلبل کی لگن پر"
+     ],
+     [
+      "خندہ ہائے گل",
+      "گل کی ہنسیاں"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "All hail the freedom of the morning breeze! — for on every side the snare-loops of longing for the rose lie broken and cast down. Freedom comes with the rose's passing. A fine verse; tentative reading.",
+   "hi": "आज़ादी-ए-नसीम (सबा की आज़ादी) मुबारक, कि हर तरफ़ टूटे पड़े हैं हल्क़ा-ए-दाम-ए-हवा-ए-गुल (गुल की हवा/चाहत के दाम के हल्क़े)। सबा की आज़ादी मुबारक हो — कि हर तरफ़ गुल की चाहत के जाल के हल्क़े टूटे पड़े हैं। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "آزادیِ نسیم (صبا کی آزادی) مبارک، کہ ہر طرف ٹوٹے پڑے ہیں حلقۂ دامِ ہوائے گل (گل کی ہوا/چاہت کے دام کے حلقے)۔ صبا کی آزادی مبارک ہو — کہ ہر طرف گل کی چاہت کے جال کے حلقے ٹوٹے پڑے ہیں۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "azadi-e-nasim mubarak",
+      "congratulations on the freedom of the breeze"
+     ],
+     [
+      "ki har taraf",
+      "that on every side"
+     ],
+     [
+      "tute pade hain",
+      "lie broken/cast down"
+     ],
+     [
+      "halqa-e-dam-e-hava-e-gul",
+      "the snare-loops of longing for the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "आज़ादी-ए-नसीम मुबारक",
+      "सबा की आज़ादी मुबारक"
+     ],
+     [
+      "कि हर तरफ़",
+      "कि हर तरफ़"
+     ],
+     [
+      "टूटे पड़े हैं",
+      "टूटे पड़े हैं"
+     ],
+     [
+      "हल्क़ा-ए-दाम-ए-हवा-ए-गुल",
+      "गुल की चाहत के दाम के हल्क़े"
+     ]
+    ],
+    "ur": [
+     [
+      "آزادیِ نسیم مبارک",
+      "صبا کی آزادی مبارک"
+     ],
+     [
+      "کہ ہر طرف",
+      "کہ ہر طرف"
+     ],
+     [
+      "ٹوٹے پڑے ہیں",
+      "ٹوٹے پڑے ہیں"
+     ],
+     [
+      "حلقۂ دامِ ہوائے گل",
+      "گل کی چاہت کے دام کے حلقے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whoever existed perished, deceived by a mere wave of colour; alas for the lament of the blood-voiced lip of the rose! Both deceiver and deceived are caught in the mournful transience of bloom. A fine, sombre verse; tentative reading.",
+   "hi": "जो था सो मौज-ए-रंग (रंग की लहर) के धोके में मर गया; ऐ वाए नाला-ए-लब-ए-ख़ूनीं-नवा-ए-गुल (गुल के ख़ूनीं-नवा लब का नाला)। जो भी था, वो रंग की (फ़ानी) लहर के धोके में मर मिटा; हाय, गुल के उस सुर्ख़ लब का ख़ूनीं नाला! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "جو تھا سو موجِ رنگ (رنگ کی لہر) کے دھوکے میں مر گیا؛ اے وائے نالۂ لبِ خونیں نوائے گل (گل کے خونیں نوا لب کا نالہ)۔ جو بھی تھا، وہ رنگ کی (فانی) لہر کے دھوکے میں مر مٹا؛ ہائے، گل کے اس سرخ لب کا خونیں نالہ! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jo tha so",
+      "whoever existed"
+     ],
+     [
+      "mauj-e-rang ke dhoke mein mar gaya",
+      "died in the deception of a wave of colour"
+     ],
+     [
+      "ai vae",
+      "alas"
+     ],
+     [
+      "nala-e-lab-e-khunin-nava-e-gul",
+      "the lament of the blood-voiced lip of the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "जो था सो",
+      "जो भी था"
+     ],
+     [
+      "मौज-ए-रंग के धोके में मर गया",
+      "रंग की लहर के धोके में मरा"
+     ],
+     [
+      "ऐ वाए",
+      "हाय"
+     ],
+     [
+      "नाला-ए-लब-ए-ख़ूनीं-नवा-ए-गुल",
+      "गुल के ख़ूनीं लब का नाला"
+     ]
+    ],
+    "ur": [
+     [
+      "جو تھا سو",
+      "جو بھی تھا"
+     ],
+     [
+      "موجِ رنگ کے دھوکے میں مر گیا",
+      "رنگ کی لہر کے دھوکے میں مرا"
+     ],
+     [
+      "اے وائے",
+      "ہائے"
+     ],
+     [
+      "نالۂ لبِ خونیں نوائے گل",
+      "گل کے خونیں لب کا نالہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Happy the dead-drunk companion who keeps his head laid at the foot of the rose, like the rose's own shadow. A blessing on such abandoned, prostrate intoxication. A fine verse; tentative reading.",
+   "hi": "ख़ुश-हाल उस हरीफ़-ए-सियह-मस्त (सियाह-मस्त साथी) का, कि जो मिस्ल-ए-साया-ए-गुल (गुल के साये की तरह) सर-ब-पा-ए-गुल (सर गुल के पाँव पर) रखता हो। मुबारक वो सियाह-मस्त साथी, जो गुल के साये की तरह अपना सर गुल के क़दमों में रखे रहता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "خوش حال اس حریفِ سیہ مست (سیاہ مست ساتھی) کا، کہ جو مثلِ سایۂ گل (گل کے سائے کی طرح) سر بہ پائے گل (سر گل کے پاؤں پر) رکھتا ہو۔ مبارک وہ سیاہ مست ساتھی، جو گل کے سائے کی طرح اپنا سر گل کے قدموں میں رکھے رہتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "khush-hal us harif-e-siyah-mast ka",
+      "happy that dead-drunk companion"
+     ],
+     [
+      "ki jo rakhta ho",
+      "who keeps"
+     ],
+     [
+      "misl-e-saya-e-gul",
+      "like the shadow of the rose"
+     ],
+     [
+      "sar-ba-pa-e-gul",
+      "(his) head at the foot of the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "ख़ुश-हाल उस हरीफ़-ए-सियह-मस्त का",
+      "मुबारक वो सियाह-मस्त साथी"
+     ],
+     [
+      "कि जो रखता हो",
+      "जो रखता हो"
+     ],
+     [
+      "मिस्ल-ए-साया-ए-गुल",
+      "गुल के साये की तरह"
+     ],
+     [
+      "सर-ब-पा-ए-गुल",
+      "सर गुल के पाँव पर"
+     ]
+    ],
+    "ur": [
+     [
+      "خوش حال اس حریفِ سیہ مست کا",
+      "مبارک وہ سیاہ مست ساتھی"
+     ],
+     [
+      "کہ جو رکھتا ہو",
+      "جو رکھتا ہو"
+     ],
+     [
+      "مثلِ سایۂ گل",
+      "گل کے سائے کی طرح"
+     ],
+     [
+      "سر بہ پائے گل",
+      "سر گل کے پاؤں پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Spring fashions it expressly for you — the perfume-breathing breath of the rose is my rival! Even the rose's fragrant breath competes with me for your attention. A fine, jealous verse; tentative reading.",
+   "hi": "ईजाद करती है उसे तेरे लिए बहार; मेरा रक़ीब है नफ़स-ए-इत्र-सा-ए-गुल (गुल की इत्र-बिखेरती साँस)। बहार उसे ख़ास तेरे लिए बनाती है — गुल की वो इत्र-बिखेरती साँस (ख़ुशबू) मेरी रक़ीब है! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ایجاد کرتی ہے اسے تیرے لیے بہار؛ میرا رقیب ہے نفسِ عطر سائے گل (گل کی عطر بکھیرتی سانس)۔ بہار اسے خاص تیرے لیے بناتی ہے — گل کی وہ عطر بکھیرتی سانس (خوشبو) میری رقیب ہے! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "ijad karti hai use tere liye bahar",
+      "spring creates it expressly for you"
+     ],
+     [
+      "mera raqib hai",
+      "is my rival"
+     ],
+     [
+      "nafas-e-itr-sa-e-gul",
+      "the perfume-scattering breath of the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "ईजाद करती है उसे तेरे लिए बहार",
+      "बहार उसे तेरे लिए बनाती है"
+     ],
+     [
+      "मेरा रक़ीब है",
+      "मेरा रक़ीब है"
+     ],
+     [
+      "नफ़स-ए-इत्र-सा-ए-गुल",
+      "गुल की इत्र-बिखेरती साँस"
+     ]
+    ],
+    "ur": [
+     [
+      "ایجاد کرتی ہے اسے تیرے لیے بہار",
+      "بہار اسے تیرے لیے بناتی ہے"
+     ],
+     [
+      "میرا رقیب ہے",
+      "میرا رقیب ہے"
+     ],
+     [
+      "نفسِ عطر سائے گل",
+      "گل کی عطر بکھیرتی سانس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "They keep me abashed before the spring breeze — the wine-flask without wine, and the heart without longing for the rose. Spring finds me in a double poverty of wine and of desire. A fine, melancholy verse; tentative reading.",
+   "hi": "शर्मिंदा रखते हैं मुझे बाद-ए-बहार (बहार की हवा) से; मीना-ए-बे-शराब (ख़ाली सुराही) ओ दिल-ए-बे-हवा-ए-गुल (गुल की चाह से ख़ाली दिल)। बहार की हवा के सामने ये दोनों मुझे शर्मिंदा रखते हैं — बे-शराब मीना और गुल की चाहत से ख़ाली दिल। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شرمندہ رکھتے ہیں مجھے بادِ بہار (بہار کی ہوا) سے؛ مینائے بے شراب (خالی صراحی) و دلِ بے ہوائے گل (گل کی چاہ سے خالی دل)۔ بہار کی ہوا کے سامنے یہ دونوں مجھے شرمندہ رکھتے ہیں — بے شراب مینا اور گل کی چاہت سے خالی دل۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "sharminda rakhte hain mujhe",
+      "they keep me abashed"
+     ],
+     [
+      "bad-e-bahar se",
+      "before the spring breeze"
+     ],
+     [
+      "mina-e-be-sharab",
+      "the wine-flask without wine"
+     ],
+     [
+      "dil-e-be-hava-e-gul",
+      "the heart without longing for the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "शर्मिंदा रखते हैं मुझे",
+      "मुझे शर्मिंदा रखते हैं"
+     ],
+     [
+      "बाद-ए-बहार से",
+      "बहार की हवा से"
+     ],
+     [
+      "मीना-ए-बे-शराब",
+      "ख़ाली सुराही"
+     ],
+     [
+      "दिल-ए-बे-हवा-ए-गुल",
+      "गुल की चाह से ख़ाली दिल"
+     ]
+    ],
+    "ur": [
+     [
+      "شرمندہ رکھتے ہیں مجھے",
+      "مجھے شرمندہ رکھتے ہیں"
+     ],
+     [
+      "بادِ بہار سے",
+      "بہار کی ہوا سے"
+     ],
+     [
+      "مینائے بے شراب",
+      "خالی صراحی"
+     ],
+     [
+      "دلِ بے ہوائے گل",
+      "گل کی چاہ سے خالی دل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Before the overpowering majesty of your jealous beauty's splendour, the very colour of the rose's grace is turned to blood in my eyes. Your proud radiance drains all rival beauty to blood. A fine, ornate verse; tentative reading.",
+   "hi": "सतवत (हैबत/ज़ोर) से तेरे जल्वा-ए-हुस्न-ए-ग़ुयूर (ग़ैरत-मंद हुस्न) की, ख़ूँ है मिरी निगाह में रंग-ए-अदा-ए-गुल (गुल की अदा का रंग)। तेरे ग़ैरत-मंद हुस्न के जल्वे की हैबत से, मेरी निगाह में गुल की अदा का रंग (मानो) ख़ून बन गया है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "سطوت (ہیبت/زور) سے تیرے جلوۂ حسنِ غیور (غیرت مند حسن) کی، خوں ہے مری نگاہ میں رنگِ ادائے گل (گل کی ادا کا رنگ)۔ تیرے غیرت مند حسن کے جلوے کی ہیبت سے، میری نگاہ میں گل کی ادا کا رنگ (مانو) خون بن گیا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "satwat se tere",
+      "by the overpowering majesty of your"
+     ],
+     [
+      "jalwa-e-husn-e-ghuyur ki",
+      "jealous beauty's manifestation"
+     ],
+     [
+      "khuN hai meri nigah mein",
+      "is (turned to) blood in my sight"
+     ],
+     [
+      "rang-e-ada-e-gul",
+      "the colour of the rose's grace"
+     ]
+    ],
+    "hi": [
+     [
+      "सतवत से तेरे",
+      "तेरी हैबत से"
+     ],
+     [
+      "जल्वा-ए-हुस्न-ए-ग़ुयूर की",
+      "ग़ैरत-मंद हुस्न के जल्वे की"
+     ],
+     [
+      "ख़ूँ है मिरी निगाह में",
+      "मेरी निगाह में ख़ून है"
+     ],
+     [
+      "रंग-ए-अदा-ए-गुल",
+      "गुल की अदा का रंग"
+     ]
+    ],
+    "ur": [
+     [
+      "سطوت سے تیرے",
+      "تیری ہیبت سے"
+     ],
+     [
+      "جلوۂ حسنِ غیور کی",
+      "غیرت مند حسن کے جلوے کی"
+     ],
+     [
+      "خوں ہے مری نگاہ میں",
+      "میری نگاہ میں خون ہے"
+     ],
+     [
+      "رنگِ ادائے گل",
+      "گل کی ادا کا رنگ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "It is the illusion of your own splendour that, to this day, makes rose run helplessly after rose. Each bloom chases your beauty glimpsed in the next; spring's endless succession is a love-chase. A fine, charming verse; tentative reading.",
+   "hi": "तेरे ही जल्वे का है ये धोका, कि आज तक बे-इख़्तियार (बेबस) दौड़े है गुल दर-क़फ़ा-ए-गुल (गुल के पीछे गुल)। ये तेरे ही जल्वे का धोका है, कि आज तक गुल बे-इख़्तियार गुल के पीछे दौड़ता चला आ रहा है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "تیرے ہی جلوے کا ہے یہ دھوکا، کہ آج تک بے اختیار (بے بس) دوڑے ہے گل در قفائے گل (گل کے پیچھے گل)۔ یہ تیرے ہی جلوے کا دھوکا ہے، کہ آج تک گل بے اختیار گل کے پیچھے دوڑتا چلا آ رہا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "tere hi jalwe ka hai ye dhoka",
+      "it is the illusion of your (own) splendour"
+     ],
+     [
+      "ki aaj tak",
+      "that to this day"
+     ],
+     [
+      "be-ikhtiyar daude hai",
+      "runs helplessly/involuntarily"
+     ],
+     [
+      "gul dar-qafa-e-gul",
+      "rose behind rose"
+     ]
+    ],
+    "hi": [
+     [
+      "तेरे ही जल्वे का है ये धोका",
+      "ये तेरे जल्वे का धोका है"
+     ],
+     [
+      "कि आज तक",
+      "कि आज तक"
+     ],
+     [
+      "बे-इख़्तियार दौड़े है",
+      "बेबस दौड़ता है"
+     ],
+     [
+      "गुल दर-क़फ़ा-ए-गुल",
+      "गुल के पीछे गुल"
+     ]
+    ],
+    "ur": [
+     [
+      "تیرے ہی جلوے کا ہے یہ دھوکا",
+      "یہ تیرے جلوے کا دھوکا ہے"
+     ],
+     [
+      "کہ آج تک",
+      "کہ آج تک"
+     ],
+     [
+      "بے اختیار دوڑے ہے",
+      "بے بس دوڑتا ہے"
+     ],
+     [
+      "گل در قفائے گل",
+      "گل کے پیچھے گل"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ghalib, I long to embrace that one the very thought of whom is the flower adorning the bosom of the rose's own robe. A beauty whose mere image out-flowers the flower. A fine verse; tentative reading.",
+   "hi": "ग़ालिब, मुझे है उस से हम-आग़ोशी (गले मिलने) की आरज़ू, जिस का ख़याल है गुल-ए-जेब-ए-क़बा-ए-गुल (गुल के क़बा के गरेबान का फूल)। ग़ालिब, मुझे उससे हम-आग़ोश होने की आरज़ू है — जिसका (महज़) ख़याल ही गुल के क़बा के गरेबान का फूल है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "غالب، مجھے ہے اس سے ہم آغوشی (گلے ملنے) کی آرزو، جس کا خیال ہے گلِ جیبِ قبائے گل (گل کے قبا کے گریبان کا پھول)۔ غالب، مجھے اس سے ہم آغوش ہونے کی آرزو ہے — جس کا (محض) خیال ہی گل کے قبا کے گریبان کا پھول ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "mujhe hai us se ham-aghoshi aarzu",
+      "I long to embrace that one"
+     ],
+     [
+      "jis ka khayal hai",
+      "the thought of whom is"
+     ],
+     [
+      "gul-e-jeb-e-qaba-e-gul",
+      "the flower in the bosom of the rose's own robe"
+     ]
+    ],
+    "hi": [
+     [
+      "मुझे है उस से हम-आग़ोशी आरज़ू",
+      "उससे गले मिलने की आरज़ू है"
+     ],
+     [
+      "जिस का ख़याल है",
+      "जिसका ख़याल है"
+     ],
+     [
+      "गुल-ए-जेब-ए-क़बा-ए-गुल",
+      "गुल के क़बा के गरेबान का फूल"
+     ]
+    ],
+    "ur": [
+     [
+      "مجھے ہے اس سے ہم آغوشی آرزو",
+      "اس سے گلے ملنے کی آرزو ہے"
+     ],
+     [
+      "جس کا خیال ہے",
+      "جس کا خیال ہے"
+     ],
+     [
+      "گلِ جیبِ قبائے گل",
+      "گل کے قبا کے گریبان کا پھول"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The cure for the mad is the flourishing splendour of spring; for on the rose-branch there appears the hand of beauties in place of the rose. Spring heals the frenzied by peopling the garden with the beloved's likeness. A fine verse; tentative reading.",
+   "hi": "दीवानगाँ (दीवानों) का चारा (इलाज) फ़रोग़-ए-बहार (बहार की रौनक़) है; है शाख़-ए-गुल में पंजा-ए-ख़ूबाँ (हसीनों का हाथ) बजाए गुल (गुल की जगह)। दीवानों का इलाज बहार की रौनक़ है — (क्यूँकि उनकी नज़र में) शाख़-ए-गुल पर गुल की जगह हसीनों के हाथ नज़र आते हैं। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دیوانگاں (دیوانوں) کا چارہ (علاج) فروغِ بہار (بہار کی رونق) ہے؛ ہے شاخِ گل میں پنجۂ خوباں (حسینوں کا ہاتھ) بجائے گل (گل کی جگہ)۔ دیوانوں کا علاج بہار کی رونق ہے — (کیونکہ ان کی نظر میں) شاخِ گل پر گل کی جگہ حسینوں کے ہاتھ نظر آتے ہیں۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "divanagaN ka chara",
+      "the cure of the mad ones"
+     ],
+     [
+      "farogh-e-bahar hai",
+      "is the flourishing splendour of spring"
+     ],
+     [
+      "hai shakh-e-gul mein panja-e-khubaN",
+      "there is, on the rose-branch, the hand of beauties"
+     ],
+     [
+      "bajae gul",
+      "in place of the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "दीवानगाँ का चारा",
+      "दीवानों का इलाज"
+     ],
+     [
+      "फ़रोग़-ए-बहार है",
+      "बहार की रौनक़ है"
+     ],
+     [
+      "है शाख़-ए-गुल में पंजा-ए-ख़ूबाँ",
+      "शाख़-ए-गुल पर हसीनों का हाथ"
+     ],
+     [
+      "बजाए गुल",
+      "गुल की जगह"
+     ]
+    ],
+    "ur": [
+     [
+      "دیوانگاں کا چارہ",
+      "دیوانوں کا علاج"
+     ],
+     [
+      "فروغِ بہار ہے",
+      "بہار کی رونق ہے"
+     ],
+     [
+      "ہے شاخِ گل میں پنجۂ خوباں",
+      "شاخِ گل پر حسینوں کا ہاتھ"
+     ],
+     [
+      "بجائے گل",
+      "گل کی جگہ"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "How is the torn fragment of the heart to reach up to the eyelashes — alas — if the gaze has not first become acquainted with the rose? One must have loved beauty before the heart's bloody fragments can flower at the lashes. The closing verse; tentative reading.",
+   "hi": "मिज़्गाँ तलक (पलकों तक) रसाई-ए-लख़्त-ए-जिगर (जिगर के टुकड़े की रसाई) कहाँ; ऐ वाए, गर निगाह न हो आश्ना-ए-गुल (गुल से आश्ना)। जिगर के टुकड़े की पलकों तक रसाई कहाँ — हाय! — अगर निगाह गुल से आश्ना न हो। (यानी हुस्न से आश्नाई के बग़ैर दिल का ख़ून आँसू बनकर न छलके) ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "مژگاں تلک (پلکوں تک) رسائیِ لختِ جگر (جگر کے ٹکڑے کی رسائی) کہاں؛ اے وائے، گر نگاہ نہ ہو آشنائے گل (گل سے آشنا)۔ جگر کے ٹکڑے کی پلکوں تک رسائی کہاں — ہائے! — اگر نگاہ گل سے آشنا نہ ہو۔ (یعنی حسن سے آشنائی کے بغیر دل کا خون آنسو بن کر نہ چھلکے) خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "mizhgaN talak",
+      "up to the eyelashes"
+     ],
+     [
+      "rasai-e-lakht-e-jigar kahaN",
+      "where is the reach of the liver-fragment"
+     ],
+     [
+      "ai vae",
+      "alas"
+     ],
+     [
+      "gar nigah na ho aashna-e-gul",
+      "if the gaze be not acquainted with the rose"
+     ]
+    ],
+    "hi": [
+     [
+      "मिज़्गाँ तलक",
+      "पलकों तक"
+     ],
+     [
+      "रसाई-ए-लख़्त-ए-जिगर कहाँ",
+      "जिगर के टुकड़े की रसाई कहाँ"
+     ],
+     [
+      "ऐ वाए",
+      "हाय"
+     ],
+     [
+      "गर निगाह न हो आश्ना-ए-गुल",
+      "अगर निगाह गुल से आश्ना न हो"
+     ]
+    ],
+    "ur": [
+     [
+      "مژگاں تلک",
+      "پلکوں تک"
+     ],
+     [
+      "رسائیِ لختِ جگر کہاں",
+      "جگر کے ٹکڑے کی رسائی کہاں"
+     ],
+     [
+      "اے وائے",
+      "ہائے"
+     ],
+     [
+      "گر نگاہ نہ ہو آشنائے گل",
+      "اگر نگاہ گل سے آشنا نہ ہو"
+     ]
+    ]
+   }
+  }
+ ],
+ "137": [
+  {
+   "en": "Glad tidings, O love of captivity! — an empty snare is seen lying beside the cage of the captured bird. More bondage is in prospect, for one who delights in being ensnared. The opening verse; tentative reading.",
+   "hi": "मुज़्दा (ख़ुशख़बरी) ऐ ज़ौक़-ए-असीरी (क़ैद के शौक़) कि नज़र आता है दाम-ए-ख़ाली (ख़ाली जाल) क़फ़स-ए-मुर्ग़-ए-गिरफ़्तार (गिरफ़्तार परिंदे के पिंजरे) के पास। ऐ क़ैद के शौक़, ख़ुशख़बरी! — गिरफ़्तार परिंदे के पिंजरे के पास एक ख़ाली जाल (नया दाम) नज़र आ रहा है। मतला; तशरीह ज़न्नी।",
+   "ur": "مژدہ (خوشخبری) اے ذوقِ اسیری (قید کے شوق) کہ نظر آتا ہے دامِ خالی (خالی جال) قفسِ مرغِ گرفتار (گرفتار پرندے کے پنجرے) کے پاس۔ اے قید کے شوق، خوشخبری! — گرفتار پرندے کے پنجرے کے پاس ایک خالی جال (نیا دام) نظر آ رہا ہے۔ مطلع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "muzda ai zauq-e-asiri",
+      "glad tidings, O love of captivity"
+     ],
+     [
+      "ki nazar aata hai",
+      "that there appears"
+     ],
+     [
+      "dam-e-khali",
+      "an empty snare"
+     ],
+     [
+      "qafas-e-murgh-e-giraftar ke paas",
+      "beside the cage of the captured bird"
+     ]
+    ],
+    "hi": [
+     [
+      "मुज़्दा ऐ ज़ौक़-ए-असीरी",
+      "ऐ क़ैद के शौक़, ख़ुशख़बरी"
+     ],
+     [
+      "कि नज़र आता है",
+      "कि नज़र आता है"
+     ],
+     [
+      "दाम-ए-ख़ाली",
+      "ख़ाली जाल"
+     ],
+     [
+      "क़फ़स-ए-मुर्ग़-ए-गिरफ़्तार के पास",
+      "गिरफ़्तार परिंदे के पिंजरे के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "مژدہ اے ذوقِ اسیری",
+      "اے قید کے شوق، خوشخبری"
+     ],
+     [
+      "کہ نظر آتا ہے",
+      "کہ نظر آتا ہے"
+     ],
+     [
+      "دامِ خالی",
+      "خالی جال"
+     ],
+     [
+      "قفسِ مرغِ گرفتار کے پاس",
+      "گرفتار پرندے کے پنجرے کے پاس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The heart athirst for torment was still not satisfied, though we poured out a stream of blood at the root of every thorn. No amount of self-wounding slakes its craving for pain. A fine, intense verse; tentative reading.",
+   "hi": "जिगर-ए-तिश्ना-ए-आज़ार (आज़ार का प्यासा दिल) तसल्ली न हुआ; जू-ए-ख़ूँ (ख़ून की नदी) हम ने बहाई बुन-ए-हर ख़ार (हर काँटे की जड़) के पास। आज़ार का प्यासा दिल तसल्ली न पा सका — चाहे हमने हर काँटे की जड़ पर ख़ून की नदी ही क्यूँ न बहाई। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "جگرِ تشنۂ آزار (آزار کا پیاسا دل) تسلی نہ ہوا؛ جوئے خوں (خون کی ندی) ہم نے بہائی بنِ ہر خار (ہر کانٹے کی جڑ) کے پاس۔ آزار کا پیاسا دل تسلی نہ پا سکا — چاہے ہم نے ہر کانٹے کی جڑ پر خون کی ندی ہی کیوں نہ بہائی۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jigar-e-tishna-e-azar",
+      "the heart athirst for torment"
+     ],
+     [
+      "tasalli na hua",
+      "was not consoled/satisfied"
+     ],
+     [
+      "ju-e-khuN hum ne bahai",
+      "we poured out a stream of blood"
+     ],
+     [
+      "bun-e-har khar ke paas",
+      "beside the root of every thorn"
+     ]
+    ],
+    "hi": [
+     [
+      "जिगर-ए-तिश्ना-ए-आज़ार",
+      "आज़ार का प्यासा दिल"
+     ],
+     [
+      "तसल्ली न हुआ",
+      "तसल्ली न हुई"
+     ],
+     [
+      "जू-ए-ख़ूँ हम ने बहाई",
+      "ख़ून की नदी बहाई"
+     ],
+     [
+      "बुन-ए-हर ख़ार के पास",
+      "हर काँटे की जड़ पर"
+     ]
+    ],
+    "ur": [
+     [
+      "جگرِ تشنۂ آزار",
+      "آزار کا پیاسا دل"
+     ],
+     [
+      "تسلی نہ ہوا",
+      "تسلی نہ ہوئی"
+     ],
+     [
+      "جوئے خوں ہم نے بہائی",
+      "خون کی ندی بہائی"
+     ],
+     [
+      "بنِ ہر خار کے پاس",
+      "ہر کانٹے کی جڑ پر"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My eyes fell shut even as I struggled on to keep them open — alas, alas!; a fine time you chose to come to this sick lover's side! The beloved arrives only at the instant of death, too late to be seen. A famous, poignant verse.",
+   "hi": "मुँद गईं खोलते ही खोलते आँखें — है है!; ख़ूब वक़्त आए तुम इस 'आशिक़-ए-बीमार (बीमार आशिक़) के पास। (देखने की कोशिश में) खोलते-खोलते आँखें मुँद गईं — हाय हाय!; ख़ूब वक़्त पर आए तुम इस बीमार आशिक़ के पास! मशहूर शेर।",
+   "ur": "مند گئیں کھولتے ہی کھولتے آنکھیں — ہے ہے!؛ خوب وقت آئے تم اس عاشقِ بیمار (بیمار عاشق) کے پاس۔ (دیکھنے کی کوشش میں) کھولتے کھولتے آنکھیں مند گئیں — ہائے ہائے!؛ خوب وقت پر آئے تم اس بیمار عاشق کے پاس! مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "mund gaiN kholte hi kholte aaNkhen",
+      "the eyes closed even as I kept struggling to open them"
+     ],
+     [
+      "hai hai",
+      "alas, alas"
+     ],
+     [
+      "khub vaqt aae tum",
+      "a fine time you came! (ironic)"
+     ],
+     [
+      "is aashiq-e-bimar ke paas",
+      "beside this sick/lovelorn lover"
+     ]
+    ],
+    "hi": [
+     [
+      "मुँद गईं खोलते ही खोलते आँखें",
+      "खोलते-खोलते आँखें मुँद गईं"
+     ],
+     [
+      "है है",
+      "हाय हाय"
+     ],
+     [
+      "ख़ूब वक़्त आए तुम",
+      "ख़ूब वक़्त पर आए"
+     ],
+     [
+      "इस 'आशिक़-ए-बीमार के पास",
+      "इस बीमार आशिक़ के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "مند گئیں کھولتے ہی کھولتے آنکھیں",
+      "کھولتے کھولتے آنکھیں مند گئیں"
+     ],
+     [
+      "ہے ہے",
+      "ہائے ہائے"
+     ],
+     [
+      "خوب وقت آئے تم",
+      "خوب وقت پر آئے"
+     ],
+     [
+      "اس عاشقِ بیمار کے پاس",
+      "اس بیمار عاشق کے پاس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I too would not have died by such slow degrees, had my sympathizer carried a sharp dagger instead of a (consoling) tongue. Kind words only protract the agony; a quick blade would be mercy. A fine, bitterly witty verse; tentative reading.",
+   "hi": "मैं भी रुक-रुक के न मरता, जो ज़बाँ के बदले दशना (ख़ंजर) इक तेज़-सा होता मिरे ग़म-ख़्वार (हमदर्दी करने वाले) के पास। मैं भी इस तरह रुक-रुक के न मरता — अगर मेरे ग़म-ख़्वार के पास ज़बान (तसल्ली) के बजाय एक तेज़ ख़ंजर होता। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "میں بھی رک رک کے نہ مرتا، جو زباں کے بدلے دشنہ (خنجر) اک تیز سا ہوتا مرے غم خوار (ہمدردی کرنے والے) کے پاس۔ میں بھی اس طرح رک رک کے نہ مرتا — اگر میرے غم خوار کے پاس زبان (تسلی) کے بجائے ایک تیز خنجر ہوتا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "main bhi ruk ruk ke na marta",
+      "I too would not have died by (slow) fits and starts"
+     ],
+     [
+      "jo zabaN ke badle",
+      "if, in place of a tongue"
+     ],
+     [
+      "dashna ik tez sa hota",
+      "there had been a sharp dagger"
+     ],
+     [
+      "mere gham-khwar ke paas",
+      "with my sympathizer/comforter"
+     ]
+    ],
+    "hi": [
+     [
+      "मैं भी रुक-रुक के न मरता",
+      "मैं भी रुक-रुक के न मरता"
+     ],
+     [
+      "जो ज़बाँ के बदले",
+      "ज़बान के बजाय"
+     ],
+     [
+      "दशना इक तेज़-सा होता",
+      "एक तेज़ ख़ंजर होता"
+     ],
+     [
+      "मिरे ग़म-ख़्वार के पास",
+      "मेरे ग़म-ख़्वार के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "میں بھی رک رک کے نہ مرتا",
+      "میں بھی رک رک کے نہ مرتا"
+     ],
+     [
+      "جو زباں کے بدلے",
+      "زبان کے بجائے"
+     ],
+     [
+      "دشنہ اک تیز سا ہوتا",
+      "ایک تیز خنجر ہوتا"
+     ],
+     [
+      "مرے غم خوار کے پاس",
+      "میرے غم خوار کے پاس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Go and sit even in a lion's mouth, O heart — but do not go and stand beside the heart-wounding beauties! A lion's jaws are safer than the company of the cruel beloveds. A fine, witty verse; tentative reading.",
+   "hi": "दहन-ए-शेर (शेर के मुँह) में जा बैठे, लेकिन ऐ दिल, न खड़े हो जिए ख़ूबान-ए-दिल-आज़ार (दिल दुखाने वाले हसीनों) के पास। ऐ दिल, चाहे शेर के मुँह में जा बैठ — पर इन दिल-आज़ार हसीनों के पास कभी खड़ा न होना। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دہنِ شیر (شیر کے منہ) میں جا بیٹھے، لیکن اے دل، نہ کھڑے ہو جیے خوبانِ دل آزار (دل دکھانے والے حسینوں) کے پاس۔ اے دل، چاہے شیر کے منہ میں جا بیٹھ — پر ان دل آزار حسینوں کے پاس کبھی کھڑا نہ ہونا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "dahan-e-sher mein ja baithe",
+      "go and sit (even) in a lion's mouth"
+     ],
+     [
+      "lekin ai dil",
+      "but, O heart"
+     ],
+     [
+      "na khade ho jiye",
+      "do not go and stand"
+     ],
+     [
+      "khuban-e-dil-azar ke paas",
+      "beside the heart-afflicting beauties"
+     ]
+    ],
+    "hi": [
+     [
+      "दहन-ए-शेर में जा बैठे",
+      "शेर के मुँह में जा बैठ"
+     ],
+     [
+      "लेकिन ऐ दिल",
+      "लेकिन ऐ दिल"
+     ],
+     [
+      "न खड़े हो जिए",
+      "खड़े न होना"
+     ],
+     [
+      "ख़ूबान-ए-दिल-आज़ार के पास",
+      "दिल-आज़ार हसीनों के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "دہنِ شیر میں جا بیٹھے",
+      "شیر کے منہ میں جا بیٹھ"
+     ],
+     [
+      "لیکن اے دل",
+      "لیکن اے دل"
+     ],
+     [
+      "نہ کھڑے ہو جیے",
+      "کھڑے نہ ہونا"
+     ],
+     [
+      "خوبانِ دل آزار کے پاس",
+      "دل آزار حسینوں کے پاس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "So greatly does the garden burgeon at the sight of you that of its own accord the rose rises to the corner of your turban. Your beauty makes the very garden strain up to adorn you. A fine, pretty verse; tentative reading.",
+   "hi": "देख कर तुझ को चमन बस-कि नुमू (उगना/बढ़ना) करता है, ख़ुद-ब-ख़ुद पहुँचे है गुल गोशा-ए-दस्तार (दस्तार के कोने) के पास। तुझे देख कर चमन इस क़दर उगता (फैलता) है कि गुल ख़ुद-ब-ख़ुद तेरी दस्तार के कोने तक पहुँच जाता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دیکھ کر تجھ کو چمن بس کہ نمو (اگنا/بڑھنا) کرتا ہے، خود بہ خود پہنچے ہے گل گوشۂ دستار (دستار کے کونے) کے پاس۔ تجھے دیکھ کر چمن اس قدر اگتا (پھیلتا) ہے کہ گل خود بہ خود تیری دستار کے کونے تک پہنچ جاتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "dekh kar tujh ko",
+      "(on) seeing you"
+     ],
+     [
+      "chaman bas-ki numu karta hai",
+      "the garden burgeons so greatly"
+     ],
+     [
+      "khud-ba-khud pahunche hai gul",
+      "of its own accord the rose reaches"
+     ],
+     [
+      "gosha-e-dastar ke paas",
+      "to the corner of the turban"
+     ]
+    ],
+    "hi": [
+     [
+      "देख कर तुझ को",
+      "तुझे देख कर"
+     ],
+     [
+      "चमन बस-कि नुमू करता है",
+      "चमन इतना उगता है"
+     ],
+     [
+      "ख़ुद-ब-ख़ुद पहुँचे है गुल",
+      "गुल ख़ुद-ब-ख़ुद पहुँचता है"
+     ],
+     [
+      "गोशा-ए-दस्तार के पास",
+      "दस्तार के कोने तक"
+     ]
+    ],
+    "ur": [
+     [
+      "دیکھ کر تجھ کو",
+      "تجھے دیکھ کر"
+     ],
+     [
+      "چمن بس کہ نمو کرتا ہے",
+      "چمن اتنا اگتا ہے"
+     ],
+     [
+      "خود بہ خود پہنچے ہے گل",
+      "گل خود بہ خود پہنچتا ہے"
+     ],
+     [
+      "گوشۂ دستار کے پاس",
+      "دستار کے کونے تک"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The wild Ghalib died, having smashed open his own head — alas, alas!; (recall) how he used to come and sit beside your wall. The memory of the mad devotee who haunted her wall, now dead of self-inflicted wounds. A fine, elegiac verse; tentative reading.",
+   "hi": "मर गया फोड़ के सर ग़ालिब-ए-वहशी (वहशी ग़ालिब) — है है!; (याद है) उस का वो आ कर तिरी दीवार के पास बैठना। वहशी ग़ालिब अपना सर फोड़ कर मर गया — हाय हाय!; (याद है) उसका वो आकर तेरी दीवार के पास आ बैठना। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "مر گیا پھوڑ کے سر غالبِ وحشی (وحشی غالب) — ہے ہے!؛ (یاد ہے) اس کا وہ آ کر تیری دیوار کے پاس بیٹھنا۔ وحشی غالب اپنا سر پھوڑ کر مر گیا — ہائے ہائے!؛ (یاد ہے) اس کا وہ آ کر تیری دیوار کے پاس آ بیٹھنا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "mar gaya phod ke sar",
+      "died, having smashed (his) head"
+     ],
+     [
+      "Ghalib-e-vahshi hai hai",
+      "the wild Ghalib — alas, alas"
+     ],
+     [
+      "baithna us ka vo aa kar",
+      "his coming and sitting"
+     ],
+     [
+      "teri divar ke paas",
+      "beside your wall"
+     ]
+    ],
+    "hi": [
+     [
+      "मर गया फोड़ के सर",
+      "सर फोड़ कर मर गया"
+     ],
+     [
+      "ग़ालिब-ए-वहशी है है",
+      "वहशी ग़ालिब — हाय हाय"
+     ],
+     [
+      "बैठना उस का वो आ कर",
+      "उसका आकर बैठना"
+     ],
+     [
+      "तिरी दीवार के पास",
+      "तेरी दीवार के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "مر گیا پھوڑ کے سر",
+      "سر پھوڑ کر مر گیا"
+     ],
+     [
+      "غالبِ وحشی ہے ہے",
+      "وحشی غالب — ہائے ہائے"
+     ],
+     [
+      "بیٹھنا اس کا وہ آ کر",
+      "اس کا آ کر بیٹھنا"
+     ],
+     [
+      "تیری دیوار کے پاس",
+      "تیری دیوار کے پاس"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "When do poor dervishes ever gain access to that wine-bibbing idol? — so, if it can be arranged, let me be laid beside the wall of the tavern. The humble lover's reduced petition — to rest at least near her haunt. The closing verse; second line textually uncertain, tentative reading.",
+   "hi": "कब फ़क़ीरों को रसाई (रसाई/पहुँच) बुत-ए-मय-ख़्वार (मय-नोश महबूब) के पास; तो बने, बू (रहने दीजिए/जगह दीजिए) — मयख़ाने की दीवार के पास। फ़क़ीरों को उस मय-नोश महबूब तक रसाई कहाँ — सो, अगर हो सके, तो (मुझे) मयख़ाने की दीवार के पास ही (रहने) दीजिए। (दूसरा मिसरा मतन में मुश्तबह है।) मुश्किल/मतनी तौर पर ग़ैर-मुस्तहकम मक़ता; तशरीह ज़न्नी।",
+   "ur": "کب فقیروں کو رسائی (رسائی/پہنچ) بتِ مے خوار (مے نوش محبوب) کے پاس؛ تو بنے، بو (رہنے دیجیے/جگہ دیجیے) — مے خانے کی دیوار کے پاس۔ فقیروں کو اس مے نوش محبوب تک رسائی کہاں — سو، اگر ہو سکے، تو (مجھے) مے خانے کی دیوار کے پاس ہی (رہنے) دیجیے۔ (دوسرا مصرع متن میں مشتبہ ہے۔) مشکل/متنی طور پر غیر مستحکم مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kab faqiroN ko rasai",
+      "when (do) dervishes (get) access"
+     ],
+     [
+      "but-e-mai-khwar ke paas",
+      "to the wine-drinking idol (beloved)"
+     ],
+     [
+      "to bane",
+      "(then) if it can be managed"
+     ],
+     [
+      "maikhane ki divar ke paas",
+      "beside the wall of the tavern"
+     ]
+    ],
+    "hi": [
+     [
+      "कब फ़क़ीरों को रसाई",
+      "फ़क़ीरों को रसाई कहाँ"
+     ],
+     [
+      "बुत-ए-मय-ख़्वार के पास",
+      "मय-नोश महबूब तक"
+     ],
+     [
+      "तो बने",
+      "अगर हो सके"
+     ],
+     [
+      "मयख़ाने की दीवार के पास",
+      "मयख़ाने की दीवार के पास"
+     ]
+    ],
+    "ur": [
+     [
+      "کب فقیروں کو رسائی",
+      "فقیروں کو رسائی کہاں"
+     ],
+     [
+      "بتِ مے خوار کے پاس",
+      "مے نوش محبوب تک"
+     ],
+     [
+      "تو بنے",
+      "اگر ہو سکے"
+     ],
+     [
+      "مے خانے کی دیوار کے پاس",
+      "مے خانے کی دیوار کے پاس"
+     ]
+    ]
+   }
+  }
+ ],
  "147": [
   {
    "en": "The raindrop's one joy is to be annihilated in the sea; and pain, once it passes beyond all bounds, becomes its own cure. The drop finds its fulfilment by merging into the ocean — self-loss as union — just as grief, pushed past every limit, turns into the remedy for itself. A famous opening.",
