@@ -5,7 +5,7 @@ pics/gh_P179.jpg  Nawab Kalb Ali Khan of Rampur, early 1870s · Bourne and Sheph
 pics/pl_hyd_1.jpg  Principal Street, Hyderabad, India ·  1880 · Public domain · https://commons.wikimedia.org/wiki/File:Principal_Street,_Hyderabad,_India.jpg
 pics/gh_P154.jpg  Diwan-e-Ghalib, printed edition of 1886 · Mirza Ghalib  · Public domain · https://commons.wikimedia.org/wiki/File%3ADiwan-e-Ghalib_1886.djvu
 pics/ghp_fakhru.jpg  Prince Mirza Fakhru, by William Carpenter, 1856 ·   · Public domain · https://commons.wikimedia.org/w/index.php?search=fakhru
-pics/por_zauq.jpg  Shaikh Ibrahim Zauq, by a Mughal painter ·  c.1850 · Public domain · https://commons.wikimedia.org/w/index.php?search=Zauq
+pics/pk_zauq_1.jpg  Shaikh Ibrahim Zauq, engraved portrait ·   · Public domain · https://commons.wikimedia.org/wiki/File:Muhammad_Ibrahim_Zauq.jpg
 pics/por_zafar.jpg  Bahadur Shah Zafar ·   · Public domain · https://commons.wikimedia.org/w/index.php?search=Bahadur+Shah+Zafar
 pics/ghp_rampur.jpg  Delhi street with the North Western Dak Company office, 186264 ·   · Public domain · https://commons.wikimedia.org/w/index.php?search=rampur
 pics/pl_hyd2_1.jpg  Nizam's Chowmahela Palace, Hyderabad, India ·   · Public domain · https://commons.wikimedia.org/wiki/File:Nizam%27s_Chowmahela_Palace,_Hyderabad,_India.JPG
@@ -19,3 +19,6 @@ pics/gh_P046.jpg  Procession of Emperor Bahadur Shah to celebrate Eid, panorama,
 pics/pl_hyd_0.jpg  Entrance bridge to Hyderabad, India ·  1880 · Public domain · https://commons.wikimedia.org/wiki/File:Entrance_bridge_to_Hyderabad,_India.JPG
 pics/pl_hyd2_0.jpg  Drawing Room of Chowmahela Palace, Hyderabad, India ·  1880 · Public domain · https://commons.wikimedia.org/wiki/File:Drawing_Room_of_Chowmahela_Palace,_Hyderabad,_India.JPG
 pics/gh_P102.jpg  Kashmir Gate, Delhi, front view, Felice Beato, 1858 · Felice Beato 1858 · Public domain · https://commons.wikimedia.org/wiki/File%3AFelice_Beato_%28British%2C_born_Italy_-_%28Cashmere_Gate._Front_view%29_-_Google_Art_Project.jpg
+pics/pk_rampur_1.jpg  The Raza Library, Rampur ·   · Public domain · https://commons.wikimedia.org/wiki/File:Raza_Library.jpg
+pics/pk_dagh_t_0.jpg  Dargah Yousufain, Hyderabad, where Dagh is buried ·   · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Dargha_Yousufain_Mosque,Nampally.jpg
+pics/pk_dagh_1.jpg  A ghazal of Dagh in calligraphy ·   · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Daagh.jpg
