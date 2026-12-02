@@ -66577,6 +66577,862 @@ export const MEANINGS = {
    }
   }
  ],
+ "116": [
+  {
+   "en": "Ardour, in every guise, proved the enemy of one's means and belongings; Qais (Majnun) came out naked even within the veil of a picture. Passion strips a man bare — even his painted image appears unclothed. The opening verse.",
+   "hi": "शौक़ हर रंग (हर सूरत में) रक़ीब-ए-सर-ओ-सामाँ (साज़-ओ-सामान का दुश्मन) निकला; क़ैस (मजनूँ) तस्वीर के पर्दे में भी उर्यां (नंगा) निकला। शौक़ किसी भी रूप में साज़-ओ-सामान (माल-ओ-असबाब) का दुश्मन ही निकला; यहाँ तक कि मजनूँ तस्वीर के परदे में (बना हुआ) भी नंगा ही निकला। मतला।",
+   "ur": "شوق ہر رنگ (ہر صورت میں) رقیبِ سر و ساماں (ساز و سامان کا دشمن) نکلا؛ قیس (مجنوں) تصویر کے پردے میں بھی عریاں (ننگا) نکلا۔ شوق کسی بھی روپ میں ساز و سامان (مال و اسباب) کا دشمن ہی نکلا؛ یہاں تک کہ مجنوں تصویر کے پردے میں (بنا ہوا) بھی ننگا ہی نکلا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "shauq har rang",
+      "ardour, in every guise/colour"
+     ],
+     [
+      "raqib-e-sar-o-saman",
+      "the enemy of (one's) means and belongings"
+     ],
+     [
+      "qais",
+      "Qais (Majnun)"
+     ],
+     [
+      "tasvir ke parde mein bhi uryaN",
+      "naked even within the veil of a picture"
+     ]
+    ],
+    "hi": [
+     [
+      "शौक़ हर रंग",
+      "शौक़ हर सूरत में"
+     ],
+     [
+      "रक़ीब-ए-सर-ओ-सामाँ",
+      "साज़-ओ-सामान का दुश्मन"
+     ],
+     [
+      "क़ैस",
+      "मजनूँ"
+     ],
+     [
+      "तस्वीर के पर्दे में भी उर्यां",
+      "तस्वीर में भी नंगा"
+     ]
+    ],
+    "ur": [
+     [
+      "شوق ہر رنگ",
+      "شوق ہر صورت میں"
+     ],
+     [
+      "رقیبِ سر و ساماں",
+      "ساز و سامان کا دشمن"
+     ],
+     [
+      "قیس",
+      "مجنوں"
+     ],
+     [
+      "تصویر کے پردے میں بھی عریاں",
+      "تصویر میں بھی ننگا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The wound did not do justice to the narrowness of my heart, O Lord; even the arrow came out of the slain breast beating its wings. The heart is so cramped that even a weapon found no room. A fine, intricate verse; tentative reading.",
+   "hi": "ज़ख़्म ने दाद न दी तंगी-ए-दिल (दिल की तंगी) की, या-रब; तीर भी सीना-ए-बिस्मिल (ज़ख़्मी/क़त्ल-शुदा के सीने) से पर-अफ़्शाँ (पर झाड़ता) निकला। या-रब, ज़ख़्म ने भी मेरे दिल की तंगी की दाद न दी — (दिल इतना तंग कि) तीर तक ज़ख़्मी सीने से पर झाड़ता (तड़पता) हुआ निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "زخم نے داد نہ دی تنگیِ دل (دل کی تنگی) کی، یا رب؛ تیر بھی سینۂ بسمل (زخمی/قتل شدہ کے سینے) سے پر افشاں (پر جھاڑتا) نکلا۔ یا رب، زخم نے بھی میرے دل کی تنگی کی داد نہ دی — (دل اتنا تنگ کہ) تیر تک زخمی سینے سے پر جھاڑتا (تڑپتا) ہوا نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "zakhm ne dad na di",
+      "the wound did not do justice to / acknowledge"
+     ],
+     [
+      "tangi-e-dil",
+      "the narrowness of the heart"
+     ],
+     [
+      "tir bhi sina-e-bismil se",
+      "even the arrow, from the slain breast"
+     ],
+     [
+      "par-afshaN nikla",
+      "came out shaking/scattering its feathers"
+     ]
+    ],
+    "hi": [
+     [
+      "ज़ख़्म ने दाद न दी",
+      "ज़ख़्म ने क़द्र न की"
+     ],
+     [
+      "तंगी-ए-दिल",
+      "दिल की तंगी"
+     ],
+     [
+      "तीर भी सीना-ए-बिस्मिल से",
+      "तीर भी ज़ख़्मी सीने से"
+     ],
+     [
+      "पर-अफ़्शाँ निकला",
+      "पर झाड़ता निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "زخم نے داد نہ دی",
+      "زخم نے قدر نہ کی"
+     ],
+     [
+      "تنگیِ دل",
+      "دل کی تنگی"
+     ],
+     [
+      "تیر بھی سینۂ بسمل سے",
+      "تیر بھی زخمی سینے سے"
+     ],
+     [
+      "پر افشاں نکلا",
+      "پر جھاڑتا نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The scent of the rose, the heart's lament, the smoke of the assembly's lamp — whatever issued from your gathering came out distraught (scattered). None can leave your presence except in disarray. A famous, exquisite verse.",
+   "hi": "बू-ए-गुल (गुल की ख़ुशबू), नाला-ए-दिल (दिल की फ़रियाद), दूद-ए-चराग़-ए-महफ़िल (महफ़िल के चराग़ का धुआँ); जो तिरी बज़्म से निकला, सो परेशाँ (बिखरा/मुज़्तरिब) निकला। गुल की ख़ुशबू हो, दिल का नाला हो, या महफ़िल के चराग़ का धुआँ — तेरी बज़्म से जो भी निकला, वो परेशाँ-ओ-बिखरा ही निकला। मशहूर शेर।",
+   "ur": "بوئے گل (گل کی خوشبو)، نالۂ دل (دل کی فریاد)، دودِ چراغِ محفل (محفل کے چراغ کا دھواں)؛ جو تیری بزم سے نکلا، سو پریشاں (بکھرا/مضطرب) نکلا۔ گل کی خوشبو ہو، دل کا نالہ ہو، یا محفل کے چراغ کا دھواں — تیری بزم سے جو بھی نکلا، وہ پریشاں و بکھرا ہی نکلا۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "bu-e-gul",
+      "the scent of the rose"
+     ],
+     [
+      "nala-e-dil",
+      "the lament of the heart"
+     ],
+     [
+      "dud-e-charagh-e-mahfil",
+      "the smoke of the assembly's lamp"
+     ],
+     [
+      "jo teri bazm se nikla so pareshaN nikla",
+      "whatever left your gathering came out distraught/scattered"
+     ]
+    ],
+    "hi": [
+     [
+      "बू-ए-गुल",
+      "गुल की ख़ुशबू"
+     ],
+     [
+      "नाला-ए-दिल",
+      "दिल की फ़रियाद"
+     ],
+     [
+      "दूद-ए-चराग़-ए-महफ़िल",
+      "महफ़िल के चराग़ का धुआँ"
+     ],
+     [
+      "जो तिरी बज़्म से निकला सो परेशाँ निकला",
+      "जो बज़्म से निकला बिखरा निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "بوئے گل",
+      "گل کی خوشبو"
+     ],
+     [
+      "نالۂ دل",
+      "دل کی فریاد"
+     ],
+     [
+      "دودِ چراغِ محفل",
+      "محفل کے چراغ کا دھواں"
+     ],
+     [
+      "جو تیری بزم سے نکلا سو پریشاں نکلا",
+      "جو بزم سے نکلا بکھرا نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The longing-stricken heart was a banquet-table of the relish of pain; the friends partook of it only to the measure of their own appetite. My suffering is a shared delicacy, savoured to each one's taste. A fine, rich verse; tentative reading.",
+   "hi": "दिल-ए-हसरत-ज़दा (हसरत-ज़दा दिल) था माइदा-ए-लज़्ज़त-ए-दर्द (दर्द की लज़्ज़त का ख़्वान); यारों का काम ब-क़दर-ए-लब-ओ-दंदाँ (होंठ-दाँत के मुताबिक़/हैसियत-भर) निकला। मेरा हसरत-ज़दा दिल तो दर्द की लज़्ज़त का दस्तरख़्वान था; और यारों ने अपनी-अपनी हैसियत (होंठ-दाँत) भर ही उससे काम लिया। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دلِ حسرت زدہ (حسرت زدہ دل) تھا مائدۂ لذتِ درد (درد کی لذت کا خوان)؛ یاروں کا کام بہ قدرِ لب و دنداں (ہونٹ دانت کے مطابق/حیثیت بھر) نکلا۔ میرا حسرت زدہ دل تو درد کی لذت کا دسترخوان تھا؛ اور یاروں نے اپنی اپنی حیثیت (ہونٹ دانت) بھر ہی اس سے کام لیا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "dil-e-hasrat-zada",
+      "the longing-stricken heart"
+     ],
+     [
+      "maida-e-lazzat-e-dard",
+      "a banquet-table of the relish of pain"
+     ],
+     [
+      "kam yaroN ka",
+      "the friends' portion/business"
+     ],
+     [
+      "ba-qadr-e-lab-o-dandaN nikla",
+      "turned out (only) to the measure of their lips and teeth (appetite)"
+     ]
+    ],
+    "hi": [
+     [
+      "दिल-ए-हसरत-ज़दा",
+      "हसरत-ज़दा दिल"
+     ],
+     [
+      "माइदा-ए-लज़्ज़त-ए-दर्द",
+      "दर्द की लज़्ज़त का ख़्वान"
+     ],
+     [
+      "काम यारों का",
+      "यारों का हिस्सा"
+     ],
+     [
+      "ब-क़दर-ए-लब-ओ-दंदाँ निकला",
+      "हैसियत-भर ही निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "دلِ حسرت زدہ",
+      "حسرت زدہ دل"
+     ],
+     [
+      "مائدۂ لذتِ درد",
+      "درد کی لذت کا خوان"
+     ],
+     [
+      "کام یاروں کا",
+      "یاروں کا حصہ"
+     ],
+     [
+      "بہ قدرِ لب و دنداں نکلا",
+      "حیثیت بھر ہی نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My difficulty-loving courage was but a novice at annihilation; it is a hard blow that even this task turned out easy! For a spirit that craves hard things, the very ease of dying is the real difficulty. A fine, paradoxical verse; tentative reading.",
+   "hi": "नौ-आमूज़-ए-फ़ना (फ़ना की नौ-सीखिया) थी हिम्मत-ए-दुश्वार-पसंद (मुश्किल-पसंद हिम्मत); सख़्त मुश्किल है कि ये काम भी आसाँ निकला। मुश्किल-पसंद हिम्मत तो अभी फ़ना की नौ-सीखिया थी; और बड़ी मुश्किल (का सदमा) ये कि ये काम (मरना) भी आसान निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نو آموزِ فنا (فنا کی نو سکھیا) تھی ہمتِ دشوار پسند (مشکل پسند ہمت)؛ سخت مشکل ہے کہ یہ کام بھی آساں نکلا۔ مشکل پسند ہمت تو ابھی فنا کی نو سکھیا تھی؛ اور بڑی مشکل (کا صدمہ) یہ کہ یہ کام (مرنا) بھی آسان نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "nau-amuz-e-fana",
+      "a novice/beginner at annihilation"
+     ],
+     [
+      "himmat-e-dushwar-pasand",
+      "(my) difficulty-loving courage"
+     ],
+     [
+      "sakht mushkil hai",
+      "it is a severe difficulty / a hard blow"
+     ],
+     [
+      "ki ye kam bhi asaN nikla",
+      "that even this task turned out easy"
+     ]
+    ],
+    "hi": [
+     [
+      "नौ-आमूज़-ए-फ़ना",
+      "फ़ना की नौ-सीखिया"
+     ],
+     [
+      "हिम्मत-ए-दुश्वार-पसंद",
+      "मुश्किल-पसंद हिम्मत"
+     ],
+     [
+      "सख़्त मुश्किल है",
+      "बड़ी मुश्किल (का सदमा)"
+     ],
+     [
+      "कि ये काम भी आसाँ निकला",
+      "कि ये काम भी आसान निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "نو آموزِ فنا",
+      "فنا کی نو سکھیا"
+     ],
+     [
+      "ہمتِ دشوار پسند",
+      "مشکل پسند ہمت"
+     ],
+     [
+      "سخت مشکل ہے",
+      "بڑی مشکل (کا صدمہ)"
+     ],
+     [
+      "کہ یہ کام بھی آساں نکلا",
+      "کہ یہ کام بھی آسان نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "In the heart, weeping has again raised an uproar, Ghalib; alas — what had not even come out as a drop burst forth as a storm. Long-dammed grief breaks loose all at once as a deluge. A famous, powerful verse.",
+   "hi": "दिल में फिर गिर्ये (रोने) ने इक शोर उठाया, ग़ालिब; आह! जो क़तरा न निकला था, सो तूफ़ाँ (सैलाब) निकला। ग़ालिब, दिल में फिर रोने ने एक शोर मचा दिया; आह — जो (पहले) एक क़तरा बनकर भी न निकला था, वही अब तूफ़ान बनकर उमड़ आया। मशहूर शेर।",
+   "ur": "دل میں پھر گریے (رونے) نے اک شور اٹھایا، غالب؛ آہ! جو قطرہ نہ نکلا تھا، سو طوفاں (سیلاب) نکلا۔ غالب، دل میں پھر رونے نے ایک شور مچا دیا؛ آہ — جو (پہلے) ایک قطرہ بن کر بھی نہ نکلا تھا، وہی اب طوفان بن کر امڈ آیا۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "dil mein phir girye ne ik shor uthaya",
+      "in the heart, weeping has again raised an uproar"
+     ],
+     [
+      "aah",
+      "alas"
+     ],
+     [
+      "jo qatra na nikla tha",
+      "what had not (even) come out as a drop"
+     ],
+     [
+      "so tufaN nikla",
+      "came out a storm/deluge"
+     ]
+    ],
+    "hi": [
+     [
+      "दिल में फिर गिर्ये ने इक शोर उठाया",
+      "दिल में फिर रोने ने शोर मचाया"
+     ],
+     [
+      "आह",
+      "आह, अफ़सोस"
+     ],
+     [
+      "जो क़तरा न निकला था",
+      "जो क़तरा बनकर न निकला"
+     ],
+     [
+      "सो तूफ़ाँ निकला",
+      "वो तूफ़ान निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "دل میں پھر گریے نے اک شور اٹھایا",
+      "دل میں پھر رونے نے شور مچایا"
+     ],
+     [
+      "آہ",
+      "آہ، افسوس"
+     ],
+     [
+      "جو قطرہ نہ نکلا تھا",
+      "جو قطرہ بن کر نہ نکلا"
+     ],
+     [
+      "سو طوفاں نکلا",
+      "وہ طوفان نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Even out of the workshop of madness I came away naked; not even a stray collar fell to my lot. Madness should at least furnish torn collars — I got not even that. A famous, wry verse.",
+   "hi": "कार-ख़ाने से जुनूँ के भी मैं उर्यां (नंगा) निकला; मेरी क़िस्मत का न एक-आध गरेबाँ (गिरेबान) निकला। जुनूँ के कारख़ाने से भी मैं नंगा ही निकला — मेरी क़िस्मत में एक-आध गिरेबान (चाक करने को) भी न निकला। मशहूर शेर।",
+   "ur": "کارخانے سے جنوں کے بھی میں عریاں (ننگا) نکلا؛ میری قسمت کا نہ ایک آدھ گریباں (گریبان) نکلا۔ جنوں کے کارخانے سے بھی میں ننگا ہی نکلا — میری قسمت میں ایک آدھ گریبان (چاک کرنے کو) بھی نہ نکلا۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "kar-khane se junuN ke bhi",
+      "even from the workshop of madness"
+     ],
+     [
+      "main uryaN nikla",
+      "I came out naked"
+     ],
+     [
+      "meri qismat ka",
+      "of/for my fate"
+     ],
+     [
+      "na ek-adh garebaN nikla",
+      "not even a stray collar came out"
+     ]
+    ],
+    "hi": [
+     [
+      "कार-ख़ाने से जुनूँ के भी",
+      "जुनूँ के कारख़ाने से भी"
+     ],
+     [
+      "मैं उर्यां निकला",
+      "मैं नंगा निकला"
+     ],
+     [
+      "मेरी क़िस्मत का",
+      "मेरी क़िस्मत में"
+     ],
+     [
+      "न एक-आध गरेबाँ निकला",
+      "एक-आध गिरेबान भी न निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "کارخانے سے جنوں کے بھی",
+      "جنوں کے کارخانے سے بھی"
+     ],
+     [
+      "میں عریاں نکلا",
+      "میں ننگا نکلا"
+     ],
+     [
+      "میری قسمت کا",
+      "میری قسمت میں"
+     ],
+     [
+      "نہ ایک آدھ گریباں نکلا",
+      "ایک آدھ گریبان بھی نہ نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Every mote of dust is a brimful goblet of (divine) splendour; the ardour to behold turned out wondrously mirror-making. The longing for the Vision turns every atom into a mirror brimming with His radiance. A fine, mystical verse; tentative reading.",
+   "hi": "साग़र-ए-जल्वा-ए-सरशार (जल्वे से छलकता जाम) है हर ज़र्रा-ए-ख़ाक (ख़ाक का हर ज़र्रा); शौक़-ए-दीदार (दीदार की तड़प) बला (ग़ज़ब) आइना-सामाँ (आईना बनाने वाला) निकला। ख़ाक का हर ज़र्रा जल्वे से छलकता हुआ जाम है — दीदार की ये तड़प तो ग़ज़ब की आईना-साज़ निकली (हर ज़र्रे को आईना बना डाला)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ساغرِ جلوۂ سرشار (جلوے سے چھلکتا جام) ہے ہر ذرۂ خاک (خاک کا ہر ذرہ)؛ شوقِ دیدار (دیدار کی تڑپ) بلا (غضب) آئینہ ساماں (آئینہ بنانے والا) نکلا۔ خاک کا ہر ذرہ جلوے سے چھلکتا ہوا جام ہے — دیدار کی یہ تڑپ تو غضب کی آئینہ ساز نکلی (ہر ذرے کو آئینہ بنا ڈالا)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "saghar-e-jalwa-e-sarshar",
+      "a goblet brimming with the splendour (of manifestation)"
+     ],
+     [
+      "har zarra-e-khak",
+      "every mote of dust"
+     ],
+     [
+      "shauq-e-didar",
+      "the ardour to behold"
+     ],
+     [
+      "bala aaina-samaN nikla",
+      "turned out wondrously mirror-making"
+     ]
+    ],
+    "hi": [
+     [
+      "साग़र-ए-जल्वा-ए-सरशार",
+      "जल्वे से छलकता जाम"
+     ],
+     [
+      "हर ज़र्रा-ए-ख़ाक",
+      "ख़ाक का हर ज़र्रा"
+     ],
+     [
+      "शौक़-ए-दीदार",
+      "दीदार की तड़प"
+     ],
+     [
+      "बला आइना-सामाँ निकला",
+      "ग़ज़ब का आईना-साज़ निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "ساغرِ جلوۂ سرشار",
+      "جلوے سے چھلکتا جام"
+     ],
+     [
+      "ہر ذرۂ خاک",
+      "خاک کا ہر ذرہ"
+     ],
+     [
+      "شوقِ دیدار",
+      "دیدار کی تڑپ"
+     ],
+     [
+      "بلا آئینہ ساماں نکلا",
+      "غضب کا آئینہ ساز نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Something had long been pricking in my breast; but in the end — what I used to call the heart turned out to be the barb of an arrow. The lover's wound and his heart are discovered to be one. A famous, striking verse.",
+   "hi": "कुछ खटकता था मिरे सीने में, लेकिन आख़िर: जिस को दिल कहते थे, सो तीर का पैकाँ (नोक/फल) निकला। मेरे सीने में कुछ चुभता रहता था — पर आख़िरकार (मालूम हुआ) जिसे हम दिल कहते थे, वो तो तीर की नोक निकला। मशहूर शेर।",
+   "ur": "کچھ کھٹکتا تھا مرے سینے میں، لیکن آخر: جس کو دل کہتے تھے، سو تیر کا پیکاں (نوک/پھل) نکلا۔ میرے سینے میں کچھ چبھتا رہتا تھا — پر آخرکار (معلوم ہوا) جسے ہم دل کہتے تھے، وہ تو تیر کی نوک نکلا۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "kuchh khatakta tha mere sine mein",
+      "something had been pricking in my breast"
+     ],
+     [
+      "lekin aakhir",
+      "but in the end"
+     ],
+     [
+      "jis ko dil kahte the",
+      "what I used to call the heart"
+     ],
+     [
+      "so tir ka paikaN nikla",
+      "turned out the barb of an arrow"
+     ]
+    ],
+    "hi": [
+     [
+      "कुछ खटकता था मिरे सीने में",
+      "सीने में कुछ चुभता था"
+     ],
+     [
+      "लेकिन आख़िर",
+      "पर आख़िरकार"
+     ],
+     [
+      "जिस को दिल कहते थे",
+      "जिसे दिल कहते थे"
+     ],
+     [
+      "सो तीर का पैकाँ निकला",
+      "वो तीर की नोक निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "کچھ کھٹکتا تھا مرے سینے میں",
+      "سینے میں کچھ چبھتا تھا"
+     ],
+     [
+      "لیکن آخر",
+      "پر آخرکار"
+     ],
+     [
+      "جس کو دل کہتے تھے",
+      "جسے دل کہتے تھے"
+     ],
+     [
+      "سو تیر کا پیکاں نکلا",
+      "وہ تیر کی نوک نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "To what a degree Majnun's heart has turned to dust, O Lord! — the imprint of every mote came out as the black heart-speck of the desert. His pulverized heart has sown the whole wilderness with its dark cores. A fine verse; tentative reading.",
+   "hi": "किस क़दर ख़ाक हुआ है दिल-ए-मजनूँ, या-रब; नक़्श-ए-हर-ज़र्रा (हर ज़र्रे का निशान) सुवैदा-ए-बयाबाँ (बयाबान का सुवैदा) निकला। या-रब, मजनूँ का दिल किस क़दर ख़ाक हो गया — कि (रेगिस्तान के) हर ज़र्रे का नक़्श बयाबान का सुवैदा (दिल का सियाह नुक़्ता) ही निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "کس قدر خاک ہوا ہے دلِ مجنوں، یا رب؛ نقشِ ہر ذرہ (ہر ذرے کا نشان) سویدائے بیاباں (بیابان کا سویدا) نکلا۔ یا رب، مجنوں کا دل کس قدر خاک ہو گیا — کہ (ریگستان کے) ہر ذرے کا نقش بیابان کا سویدا (دل کا سیاہ نقطہ) ہی نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kis qadar khak hua hai",
+      "to what extent it has turned to dust"
+     ],
+     [
+      "dil-e-majnuN",
+      "the heart of Majnun"
+     ],
+     [
+      "naqsh-e-har-zarra",
+      "the imprint of every mote"
+     ],
+     [
+      "suwaida-e-bayabaN nikla",
+      "turned out the black heart-speck of the desert"
+     ]
+    ],
+    "hi": [
+     [
+      "किस क़दर ख़ाक हुआ है",
+      "कितना ख़ाक हो गया"
+     ],
+     [
+      "दिल-ए-मजनूँ",
+      "मजनूँ का दिल"
+     ],
+     [
+      "नक़्श-ए-हर-ज़र्रा",
+      "हर ज़र्रे का निशान"
+     ],
+     [
+      "सुवैदा-ए-बयाबाँ निकला",
+      "बयाबान का सुवैदा निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "کس قدر خاک ہوا ہے",
+      "کتنا خاک ہو گیا"
+     ],
+     [
+      "دلِ مجنوں",
+      "مجنوں کا دل"
+     ],
+     [
+      "نقشِ ہر ذرہ",
+      "ہر ذرے کا نشان"
+     ],
+     [
+      "سویدائے بیاباں نکلا",
+      "بیابان کا سویدا نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Behold the uproar of the heart's disgrace: a single lament of ardour, though hidden in a lakh of veils, came out naked all the same. The heart cannot keep its passion secret. A fine verse; tentative reading.",
+   "hi": "शोर-ए-रुसवाई-ए-दिल (दिल की रुसवाई का शोर) देख, कि यक-नाला-ए-शौक़ (शौक़ का एक नाला) लाख पर्दे में छुपा, पर वही उर्यां (नंगा/ज़ाहिर) निकला। दिल की रुसवाई का शोर तो देख — शौक़ का एक ही नाला लाख परदों में छुपाया, पर वही आख़िर नंगा (बे-पर्दा) होकर निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شورِ رسواییِ دل (دل کی رسوائی کا شور) دیکھ، کہ یک نالۂ شوق (شوق کا ایک نالہ) لاکھ پردے میں چھپا، پر وہی عریاں (ننگا/ظاہر) نکلا۔ دل کی رسوائی کا شور تو دیکھ — شوق کا ایک ہی نالہ لاکھ پردوں میں چھپایا، پر وہی آخر ننگا (بے پردہ) ہو کر نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shor-e-rusvai-e-dil dekh",
+      "behold the uproar of the heart's disgrace"
+     ],
+     [
+      "yak-nala-e-shauq",
+      "a single lament of ardour"
+     ],
+     [
+      "lakh parde mein chhupa",
+      "though hidden in a lakh of veils"
+     ],
+     [
+      "par vahi uryaN nikla",
+      "yet that same (lament) came out naked/exposed"
+     ]
+    ],
+    "hi": [
+     [
+      "शोर-ए-रुसवाई-ए-दिल देख",
+      "दिल की रुसवाई का शोर देख"
+     ],
+     [
+      "यक-नाला-ए-शौक़",
+      "शौक़ का एक नाला"
+     ],
+     [
+      "लाख पर्दे में छुपा",
+      "लाख परदों में छुपा"
+     ],
+     [
+      "पर वही उर्यां निकला",
+      "पर वही नंगा निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "شورِ رسواییِ دل دیکھ",
+      "دل کی رسوائی کا شور دیکھ"
+     ],
+     [
+      "یک نالۂ شوق",
+      "شوق کا ایک نالہ"
+     ],
+     [
+      "لاکھ پردے میں چھپا",
+      "لاکھ پردوں میں چھپا"
+     ],
+     [
+      "پر وہی عریاں نکلا",
+      "پر وہی ننگا نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "How long could the sprightliness of the henna's colour be kept up with the blood of fidelity? — in the end, O vow-breaker, even you turned out remorseful. The faithless beauty is at last touched by regret. A fine, intricate verse; tentative reading.",
+   "hi": "शोख़ी-ए-रंग-ए-हिना (हिना के रंग की शोख़ी) ख़ून-ए-वफ़ा (वफ़ा के ख़ून) से कब तक? आख़िर, ऐ अहद-शिकन (वादा-तोड़), तू भी पशेमाँ (शर्मिंदा) निकला। वफ़ा के ख़ून से हिना के रंग की शोख़ी कब तक बरक़रार रहती — आख़िर, ऐ अहद-शिकन, तू भी (आख़िरकार) शर्मिंदा निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شوخیِ رنگِ حنا (حنا کے رنگ کی شوخی) خونِ وفا (وفا کے خون) سے کب تک؟ آخر، اے عہد شکن (وعدہ توڑ)، تو بھی پشیماں (شرمندہ) نکلا۔ وفا کے خون سے حنا کے رنگ کی شوخی کب تک برقرار رہتی — آخر، اے عہد شکن، تو بھی (آخرکار) شرمندہ نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shokhi-e-rang-e-hina",
+      "the sprightliness of the henna's colour"
+     ],
+     [
+      "khun-e-wafa se kab tak",
+      "(sustained) by the blood of fidelity — how long"
+     ],
+     [
+      "ai ahd-shikan",
+      "O breaker-of-vows"
+     ],
+     [
+      "tu bhi pasheman nikla",
+      "you too turned out remorseful"
+     ]
+    ],
+    "hi": [
+     [
+      "शोख़ी-ए-रंग-ए-हिना",
+      "हिना के रंग की शोख़ी"
+     ],
+     [
+      "ख़ून-ए-वफ़ा से कब तक",
+      "वफ़ा के ख़ून से कब तक"
+     ],
+     [
+      "ऐ अहद-शिकन",
+      "ऐ वादा-तोड़"
+     ],
+     [
+      "तू भी पशेमाँ निकला",
+      "तू भी शर्मिंदा निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "شوخیِ رنگِ حنا",
+      "حنا کے رنگ کی شوخی"
+     ],
+     [
+      "خونِ وفا سے کب تک",
+      "وفا کے خون سے کب تک"
+     ],
+     [
+      "اے عہد شکن",
+      "اے وعدہ توڑ"
+     ],
+     [
+      "تو بھی پشیماں نکلا",
+      "تو بھی شرمندہ نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Beauty's self-regard is what brings the green down into being; what had not been seen turned out to lie hidden within the mirror. Self-contemplation draws forth beauty's own latent next ornament. A recondite verse; tentative reading.",
+   "hi": "जौहर-ईजाद-ए-ख़त-ए-सब्ज़ (सब्ज़ ख़त के जौहर को पैदा करने वाली) है ख़ुद-बीनी-ए-हुस्न (हुस्न का ख़ुद को देखना); जो न देखा था, सो आईने में पिन्हाँ (छुपा) निकला। हुस्न का अपने आप को देखना ही सब्ज़ ख़त (रुख़सार की रोईं) के जौहर को पैदा करता है — जो (पहले) नज़र न आया था, वो आईने ही में छुपा निकला। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "جوہر ایجادِ خطِ سبز (سبز خط کے جوہر کو پیدا کرنے والی) ہے خود بینیِ حسن (حسن کا خود کو دیکھنا)؛ جو نہ دیکھا تھا، سو آئینے میں پنہاں (چھپا) نکلا۔ حسن کا اپنے آپ کو دیکھنا ہی سبز خط (رخسار کی روئیں) کے جوہر کو پیدا کرتا ہے — جو (پہلے) نظر نہ آیا تھا، وہ آئینے ہی میں چھپا نکلا۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jauhar-ijad-e-khat-e-sabz",
+      "the bringer-into-being of the essence of the green down"
+     ],
+     [
+      "khud-bini-e-husn",
+      "beauty's self-beholding/self-regard"
+     ],
+     [
+      "jo na dekha tha",
+      "what had not (before) been seen"
+     ],
+     [
+      "so aaine mein pinhaN nikla",
+      "turned out hidden within the mirror"
+     ]
+    ],
+    "hi": [
+     [
+      "जौहर-ईजाद-ए-ख़त-ए-सब्ज़",
+      "सब्ज़ ख़त के जौहर को पैदा करने वाली"
+     ],
+     [
+      "ख़ुद-बीनी-ए-हुस्न",
+      "हुस्न का ख़ुद को देखना"
+     ],
+     [
+      "जो न देखा था",
+      "जो पहले न देखा था"
+     ],
+     [
+      "सो आईने में पिन्हाँ निकला",
+      "वो आईने में छुपा निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "جوہر ایجادِ خطِ سبز",
+      "سبز خط کے جوہر کو پیدا کرنے والی"
+     ],
+     [
+      "خود بینیِ حسن",
+      "حسن کا خود کو دیکھنا"
+     ],
+     [
+      "جو نہ دیکھا تھا",
+      "جو پہلے نہ دیکھا تھا"
+     ],
+     [
+      "سو آئینے میں پنہاں نکلا",
+      "وہ آئینے میں چھپا نکلا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "I too am helpless before madness, Asad — O ruined-of-house!; the wilderness itself came out from home to welcome me. The desert, home of mad lovers, steps forth to receive me — my madness is destined. The closing verse; tentative reading.",
+   "hi": "मैं भी माज़ूर-ए-जुनूँ (जुनूँ का मजबूर/बे-क़ुसूर) हूँ, असद — ऐ ख़ाना-ख़राब (घर-उजड़े/ख़ाक़सार)! पेशवा (इस्तिक़बाल करने वाला) बनकर मुझे लेने घर से बयाबाँ निकला। असद, मैं भी जुनूँ का बे-बस हूँ (मेरा क़ुसूर नहीं) — ऐ ख़ाना-ख़राब! देख, मेरा इस्तिक़बाल करने ख़ुद बयाबान अपने घर से निकल आया। ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "میں بھی معذورِ جنوں (جنوں کا مجبور/بے قصور) ہوں، اسد — اے خانہ خراب (گھر اجڑے/خاکسار)! پیشوا (استقبال کرنے والا) بن کر مجھے لینے گھر سے بیاباں نکلا۔ اسد، میں بھی جنوں کا بے بس ہوں (میرا قصور نہیں) — اے خانہ خراب! دیکھ، میرا استقبال کرنے خود بیابان اپنے گھر سے نکل آیا۔ خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "main bhi mazur-e-junuN huN",
+      "I too am helpless before / excused by madness"
+     ],
+     [
+      "ai khana-kharab",
+      "O house-ruined one (rueful address)"
+     ],
+     [
+      "peshwa lene mujhe",
+      "to receive me / as a welcomer"
+     ],
+     [
+      "ghar se bayabaN nikla",
+      "the wilderness came out from (its) home"
+     ]
+    ],
+    "hi": [
+     [
+      "मैं भी माज़ूर-ए-जुनूँ हूँ",
+      "मैं भी जुनूँ का मजबूर हूँ"
+     ],
+     [
+      "ऐ ख़ाना-ख़राब",
+      "ऐ घर-उजड़े"
+     ],
+     [
+      "पेशवा लेने मुझे",
+      "इस्तिक़बाल करने मुझे"
+     ],
+     [
+      "घर से बयाबाँ निकला",
+      "बयाबान घर से निकला"
+     ]
+    ],
+    "ur": [
+     [
+      "میں بھی معذورِ جنوں ہوں",
+      "میں بھی جنوں کا مجبور ہوں"
+     ],
+     [
+      "اے خانہ خراب",
+      "اے گھر اجڑے"
+     ],
+     [
+      "پیشوا لینے مجھے",
+      "استقبال کرنے مجھے"
+     ],
+     [
+      "گھر سے بیاباں نکلا",
+      "بیابان گھر سے نکلا"
+     ]
+    ]
+   }
+  }
+ ],
  "117": [
   {
    "en": "Beauty was freed from the tussle of amorous glancing after I was gone; at last the cruel ones are at ease, now that I am no more. With the lover gone, beauty need no longer exert its coquettish glances, and the cruel beloveds can finally rest. A wry opening.",
