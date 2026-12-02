@@ -93128,6 +93128,806 @@ export const MEANINGS = {
    }
   }
  ],
+ "166": [
+  {
+   "en": "When she passes through my lane in her palanquin, they will not even let the bearers change shoulder. The beloved's cold haste, denying the lover even a moment's pause before his door. A standalone verse; tentative reading.",
+   "hi": "पीनस (पालकी) में गुज़रते हैं जो कूचे से वो मेरे; कंधा भी कहारों को बदलने नहीं देते। जब वो मेरे कूचे से पालकी में गुज़रते हैं — तो कहारों को (वहाँ) कंधा बदलने (ज़रा रुकने) तक नहीं देते। फ़र्द; तशरीह ज़न्नी।",
+   "ur": "پینس (پالکی) میں گزرتے ہیں جو کوچے سے وہ میرے؛ کندھا بھی کہاروں کو بدلنے نہیں دیتے۔ جب وہ میرے کوچے سے پالکی میں گزرتے ہیں — تو کہاروں کو (وہاں) کندھا بدلنے (ذرا رکنے) تک نہیں دیتے۔ فرد؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "pinas mein guzarte hain",
+      "(when) they pass in a palanquin"
+     ],
+     [
+      "jo kuche se vo mere",
+      "through my lane"
+     ],
+     [
+      "kandha bhi kaharoN ko",
+      "even (a shift of) shoulder, to the bearers"
+     ],
+     [
+      "badalne nahin dete",
+      "they do not let (them) change"
+     ]
+    ],
+    "hi": [
+     [
+      "पीनस में गुज़रते हैं",
+      "पालकी में गुज़रते हैं"
+     ],
+     [
+      "जो कूचे से वो मेरे",
+      "जो मेरे कूचे से"
+     ],
+     [
+      "कंधा भी कहारों को",
+      "कहारों को कंधा भी"
+     ],
+     [
+      "बदलने नहीं देते",
+      "बदलने नहीं देते"
+     ]
+    ],
+    "ur": [
+     [
+      "پینس میں گزرتے ہیں",
+      "پالکی میں گزرتے ہیں"
+     ],
+     [
+      "جو کوچے سے وہ میرے",
+      "جو میرے کوچے سے"
+     ],
+     [
+      "کندھا بھی کہاروں کو",
+      "کہاروں کو کندھا بھی"
+     ],
+     [
+      "بدلنے نہیں دیتے",
+      "بدلنے نہیں دیتے"
+     ]
+    ]
+   }
+  }
+ ],
+ "167": [
+  {
+   "en": "He had me die in a strangers' land, far from my homeland; thus my God preserved the honour of my friendlessness. Dying unmourned among strangers spared the shame of a kinless death. A famous verse.",
+   "hi": "मुझ को दयार-ए-ग़ैर (परदेस) में मारा वतन से दूर; रख ली मिरे ख़ुदा ने मिरी बेकसी (बे-यारी) की शर्म। मुझे वतन से दूर, परदेस में मारा — यूँ मेरे ख़ुदा ने मेरी बेकसी की शर्म (आबरू) रख ली (परदेस में बेकसी छुप गई)। मशहूर शेर।",
+   "ur": "مجھ کو دیارِ غیر (پردیس) میں مارا وطن سے دور؛ رکھ لی مرے خدا نے مری بے کسی (بے یاری) کی شرم۔ مجھے وطن سے دور، پردیس میں مارا — یوں میرے خدا نے میری بے کسی کی شرم (آبرو) رکھ لی (پردیس میں بے کسی چھپ گئی)۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "mujh ko dayar-e-ghair mein mara",
+      "He had me slain in a strangers' land"
+     ],
+     [
+      "vatan se dur",
+      "far from (my) homeland"
+     ],
+     [
+      "rakh li mere khuda ne",
+      "my God preserved"
+     ],
+     [
+      "meri bekasi ki sharm",
+      "the honour of my friendlessness"
+     ]
+    ],
+    "hi": [
+     [
+      "मुझ को दयार-ए-ग़ैर में मारा",
+      "परदेस में मारा"
+     ],
+     [
+      "वतन से दूर",
+      "वतन से दूर"
+     ],
+     [
+      "रख ली मिरे ख़ुदा ने",
+      "मेरे ख़ुदा ने रख ली"
+     ],
+     [
+      "मिरी बेकसी की शर्म",
+      "मेरी बेकसी की शर्म"
+     ]
+    ],
+    "ur": [
+     [
+      "مجھ کو دیارِ غیر میں مارا",
+      "پردیس میں مارا"
+     ],
+     [
+      "وطن سے دور",
+      "وطن سے دور"
+     ],
+     [
+      "رکھ لی مرے خدا نے",
+      "میرے خدا نے رکھ لی"
+     ],
+     [
+      "مری بے کسی کی شرم",
+      "میری بے کسی کی شرم"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Those coils of her tresses lie in ambush, O God; preserve the honour of my claim to detachment! The lover prays not to be ensnared and so made a liar of his vaunted aloofness. A fine verse; tentative reading.",
+   "hi": "वो हल्क़ा-हा-ए-ज़ुल्फ़ (ज़ुल्फ़ के हल्क़े) कमीं (घात) में हैं, या ख़ुदा; रख लीजो मेरे दावा-ए-वारस्तगी (बे-तअल्लुक़ी के दावे) की शर्म। या ख़ुदा, उसकी ज़ुल्फ़ के वो हल्क़े घात में बैठे हैं — मेरे वारस्तगी (बे-तअल्लुक़ी) के दावे की शर्म रख लेना (कहीं फँस न जाऊँ)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "وہ حلقہ ہائے زلف (زلف کے حلقے) کمیں (گھات) میں ہیں، یا خدا؛ رکھ لیجو میرے دعوائے وارستگی (بے تعلقی کے دعوے) کی شرم۔ یا خدا، اس کی زلف کے وہ حلقے گھات میں بیٹھے ہیں — میرے وارستگی (بے تعلقی) کے دعوے کی شرم رکھ لینا (کہیں پھنس نہ جاؤں)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "vo halqa-ha-e-zulf",
+      "those rings of (her) tresses"
+     ],
+     [
+      "kamiN mein hain ya khuda",
+      "lie in ambush, O God"
+     ],
+     [
+      "rakh lijo",
+      "(please) preserve"
+     ],
+     [
+      "mere dava-e-varastagi ki sharm",
+      "the honour of my claim to detachment"
+     ]
+    ],
+    "hi": [
+     [
+      "वो हल्क़ा-हा-ए-ज़ुल्फ़",
+      "ज़ुल्फ़ के वो हल्क़े"
+     ],
+     [
+      "कमीं में हैं या ख़ुदा",
+      "घात में हैं, या ख़ुदा"
+     ],
+     [
+      "रख लीजो",
+      "रख लेना"
+     ],
+     [
+      "मेरे दावा-ए-वारस्तगी की शर्म",
+      "वारस्तगी के दावे की शर्म"
+     ]
+    ],
+    "ur": [
+     [
+      "وہ حلقہ ہائے زلف",
+      "زلف کے وہ حلقے"
+     ],
+     [
+      "کمیں میں ہیں یا خدا",
+      "گھات میں ہیں، یا خدا"
+     ],
+     [
+      "رکھ لیجو",
+      "رکھ لینا"
+     ],
+     [
+      "میرے دعوائے وارستگی کی شرم",
+      "وارستگی کے دعوے کی شرم"
+     ]
+    ]
+   }
+  }
+ ],
+ "168": [
+  {
+   "en": "In whatever assembly you begin to speak with coquetry, life comes into the bodies of the figures painted on the wall. Your enlivening charm animates even the lifeless wall-paintings. The opening verse; tentative reading.",
+   "hi": "जिस बज़्म में तू नाज़ से गुफ़्तार (गुफ़्तगू) में आवे; जाँ कालबद-ए-सूरत-ए-दीवार (दीवार की तस्वीरों के बदन) में आवे। जिस महफ़िल में तू नाज़ से बोलने लगे — वहाँ दीवार पर बनी तस्वीरों के बदन में भी जान आ जाए। मतला; तशरीह ज़न्नी।",
+   "ur": "جس بزم میں تو ناز سے گفتار (گفتگو) میں آوے؛ جاں کالبدِ صورتِ دیوار (دیوار کی تصویروں کے بدن) میں آوے۔ جس محفل میں تو ناز سے بولنے لگے — وہاں دیوار پر بنی تصویروں کے بدن میں بھی جان آ جائے۔ مطلع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jis bazm mein tu naz se guftar mein aave",
+      "in whatever assembly you begin to speak with coquetry"
+     ],
+     [
+      "jaN",
+      "life/soul"
+     ],
+     [
+      "kalbad-e-surat-e-divar mein aave",
+      "comes into the bodies of the figures on the wall"
+     ]
+    ],
+    "hi": [
+     [
+      "जिस बज़्म में तू नाज़ से गुफ़्तार में आवे",
+      "जिस महफ़िल में तू नाज़ से बोले"
+     ],
+     [
+      "जाँ",
+      "जान"
+     ],
+     [
+      "कालबद-ए-सूरत-ए-दीवार में आवे",
+      "दीवार की तस्वीरों के बदन में आ जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "جس بزم میں تو ناز سے گفتار میں آوے",
+      "جس محفل میں تو ناز سے بولے"
+     ],
+     [
+      "جاں",
+      "جان"
+     ],
+     [
+      "کالبدِ صورتِ دیوار میں آوے",
+      "دیوار کی تصویروں کے بدن میں آ جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The cypress and the pine would follow you about like a shadow, were you to come into the garden with this heart-ravishing stature. Your form surpasses and bewitches even the stately trees. A famous verse.",
+   "hi": "साए की तरह साथ फिरें सर्व ओ सनोबर; तू इस क़द-ए-दिलकश (दिल-कश क़द) से जो गुलज़ार में आवे। अगर तू इस दिल-कश क़द के साथ गुलज़ार में आए — तो सर्व-ओ-सनोबर (भी) साए की तरह तेरे साथ फिरने लगें। मशहूर शेर।",
+   "ur": "سائے کی طرح ساتھ پھریں سرو و صنوبر؛ تو اس قدِ دلکش (دل کش قد) سے جو گلزار میں آوے۔ اگر تو اس دل کش قد کے ساتھ گلزار میں آئے — تو سرو و صنوبر (بھی) سائے کی طرح تیرے ساتھ پھرنے لگیں۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "saye ki tarah sath phiren",
+      "would follow (you) about like a shadow"
+     ],
+     [
+      "sarv o sanobar",
+      "the cypress and the pine"
+     ],
+     [
+      "tu is qad-e-dilkash se",
+      "you, with this heart-ravishing stature"
+     ],
+     [
+      "jo gulzar mein aave",
+      "if you were to come into the garden"
+     ]
+    ],
+    "hi": [
+     [
+      "साए की तरह साथ फिरें",
+      "साए की तरह साथ फिरें"
+     ],
+     [
+      "सर्व ओ सनोबर",
+      "सर्व-ओ-सनोबर"
+     ],
+     [
+      "तू इस क़द-ए-दिलकश से",
+      "इस दिल-कश क़द से"
+     ],
+     [
+      "जो गुलज़ार में आवे",
+      "जो गुलज़ार में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "سائے کی طرح ساتھ پھریں",
+      "سائے کی طرح ساتھ پھریں"
+     ],
+     [
+      "سرو و صنوبر",
+      "سرو و صنوبر"
+     ],
+     [
+      "تو اس قدِ دلکش سے",
+      "اس دل کش قد سے"
+     ],
+     [
+      "جو گلزار میں آوے",
+      "جو گلزار میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The pride in the costliness of one's tears is justified only when a fragment of the liver comes into the blood-raining eye. Tears are truly precious only when they are blood-tears carrying pieces of the torn heart. A fine verse; tentative reading.",
+   "hi": "तब नाज़-ए-गिराँ-माइगी-ए-अश्क (आँसू की गिराँ-क़द्री का नाज़) बजा है; जब लख़्त-ए-जिगर (जिगर का टुकड़ा) दीदा-ए-ख़ूँ-बार (ख़ून बरसाती आँख) में आवे। आँसुओं की गिराँ-क़द्री (क़ीमती होने) का नाज़ तभी बजा है — जब जिगर का टुकड़ा ही ख़ून बरसाती आँख में आ जाए (आँसू ख़ून हों)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "تب نازِ گراں مائیگیِ اشک (آنسو کی گراں قدری کا ناز) بجا ہے؛ جب لختِ جگر (جگر کا ٹکڑا) دیدۂ خوں بار (خون برساتی آنکھ) میں آوے۔ آنسوؤں کی گراں قدری (قیمتی ہونے) کا ناز تبھی بجا ہے — جب جگر کا ٹکڑا ہی خون برساتی آنکھ میں آ جائے (آنسو خون ہوں)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "tab naz-e-giraN-mayagi-e-ashk baja hai",
+      "the pride in the costliness of tears is justified only then"
+     ],
+     [
+      "jab lakht-e-jigar",
+      "when a fragment of the liver"
+     ],
+     [
+      "dida-e-khuN-bar mein aave",
+      "comes into the blood-raining eye"
+     ]
+    ],
+    "hi": [
+     [
+      "तब नाज़-ए-गिराँ-माइगी-ए-अश्क बजा है",
+      "आँसू की गिराँ-क़द्री का नाज़ तभी बजा"
+     ],
+     [
+      "जब लख़्त-ए-जिगर",
+      "जब जिगर का टुकड़ा"
+     ],
+     [
+      "दीदा-ए-ख़ूँ-बार में आवे",
+      "ख़ून बरसाती आँख में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "تب نازِ گراں مائیگیِ اشک بجا ہے",
+      "آنسو کی گراں قدری کا ناز تبھی بجا"
+     ],
+     [
+      "جب لختِ جگر",
+      "جب جگر کا ٹکڑا"
+     ],
+     [
+      "دیدۂ خوں بار میں آوے",
+      "خون برساتی آنکھ میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Grant me leave to complain — so that, O tyrant, you too may get some pleasure out of my torment. The lover offers his very complaint as a gift to her cruel delight. A famous verse.",
+   "hi": "दे मुझ को शिकायत की इजाज़त, कि सितमगर; कुछ तुझ को मज़ा भी मिरे आज़ार (तकलीफ़) में आवे। मुझे शिकायत की इजाज़त दे दे, ऐ सितमगर — ताकि मेरी तकलीफ़ में तुझे भी कुछ मज़ा आ जाए। मशहूर शेर।",
+   "ur": "دے مجھ کو شکایت کی اجازت، کہ ستمگر؛ کچھ تجھ کو مزا بھی مرے آزار (تکلیف) میں آوے۔ مجھے شکایت کی اجازت دے دے، اے ستمگر — تاکہ میری تکلیف میں تجھے بھی کچھ مزا آ جائے۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "de mujh ko shikayat ki ijazat",
+      "grant me leave to complain"
+     ],
+     [
+      "ki sitamgar",
+      "so that, O tyrant"
+     ],
+     [
+      "kuchh tujh ko maza bhi",
+      "some pleasure, to you too"
+     ],
+     [
+      "mere azar mein aave",
+      "may come out of my torment"
+     ]
+    ],
+    "hi": [
+     [
+      "दे मुझ को शिकायत की इजाज़त",
+      "मुझे शिकायत की इजाज़त दे"
+     ],
+     [
+      "कि सितमगर",
+      "ऐ सितमगर"
+     ],
+     [
+      "कुछ तुझ को मज़ा भी",
+      "तुझे भी कुछ मज़ा"
+     ],
+     [
+      "मिरे आज़ार में आवे",
+      "मेरी तकलीफ़ में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "دے مجھ کو شکایت کی اجازت",
+      "مجھے شکایت کی اجازت دے"
+     ],
+     [
+      "کہ ستمگر",
+      "اے ستمگر"
+     ],
+     [
+      "کچھ تجھ کو مزا بھی",
+      "تجھے بھی کچھ مزا"
+     ],
+     [
+      "مرے آزار میں آوے",
+      "میری تکلیف میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "If it should catch a single sign from that sorceress eye, the mirror itself would break into speech, like a parrot. Her glance can bring even mute, inanimate things to eloquence. A fine verse; tentative reading.",
+   "hi": "उस चश्म-ए-फ़ुसूँ-गर (जादूगर आँख) का अगर पाए इशारा; तूती (तोते) की तरह आइना गुफ़्तार (गुफ़्तगू) में आवे। उस जादूगर आँख का अगर एक इशारा भी मिल जाए — तो आईना तोते की तरह बोलने लग जाए। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "اس چشمِ فسوں گر (جادوگر آنکھ) کا اگر پائے اشارہ؛ طوطی (طوطے) کی طرح آئینہ گفتار (گفتگو) میں آوے۔ اس جادوگر آنکھ کا اگر ایک اشارہ بھی مل جائے — تو آئینہ طوطے کی طرح بولنے لگ جائے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "us chashm-e-fusuN-gar ka agar pae ishara",
+      "if it should receive a sign from that sorceress eye"
+     ],
+     [
+      "tuti ki tarah",
+      "like a parrot"
+     ],
+     [
+      "aaina guftar mein aave",
+      "the mirror would come into speech"
+     ]
+    ],
+    "hi": [
+     [
+      "उस चश्म-ए-फ़ुसूँ-गर का अगर पाए इशारा",
+      "उस जादूगर आँख का इशारा मिले तो"
+     ],
+     [
+      "तूती की तरह",
+      "तोते की तरह"
+     ],
+     [
+      "आइना गुफ़्तार में आवे",
+      "आईना बोलने लगे"
+     ]
+    ],
+    "ur": [
+     [
+      "اس چشمِ فسوں گر کا اگر پائے اشارہ",
+      "اس جادوگر آنکھ کا اشارہ ملے تو"
+     ],
+     [
+      "طوطی کی طرح",
+      "طوطے کی طرح"
+     ],
+     [
+      "آئینہ گفتار میں آوے",
+      "آئینہ بولنے لگے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The tongues of the thorns have dried up with thirst, O Lord — may some blister-footed one come into the thorn-filled valley! The thirsty thorns long for a barefoot victim's blood. A fine verse; tentative reading.",
+   "hi": "काँटों की ज़बाँ सूख गई प्यास से, या रब; इक आबला-पा (छालों वाले पाँव वाला) वादी-ए-पुर-ख़ार (काँटों भरी वादी) में आवे। या रब, काँटों की ज़बानें प्यास से सूख गई हैं — (कोई) एक आबला-पा (दीवाना) इस काँटों भरी वादी में आ जाए (तो उनकी प्यास बुझे)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "کانٹوں کی زباں سوکھ گئی پیاس سے، یا رب؛ اک آبلہ پا (چھالوں والے پاؤں والا) وادیِ پر خار (کانٹوں بھری وادی) میں آوے۔ یا رب، کانٹوں کی زبانیں پیاس سے سوکھ گئی ہیں — (کوئی) ایک آبلہ پا (دیوانہ) اس کانٹوں بھری وادی میں آ جائے (تو ان کی پیاس بجھے)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "kaNToN ki zabaN sukh gai pyas se",
+      "the tongues of the thorns have dried with thirst"
+     ],
+     [
+      "ya rab",
+      "O Lord"
+     ],
+     [
+      "ik abla-pa",
+      "(may) some blister-footed one"
+     ],
+     [
+      "vadi-e-pur-khar mein aave",
+      "come into the thorn-filled valley"
+     ]
+    ],
+    "hi": [
+     [
+      "काँटों की ज़बाँ सूख गई प्यास से",
+      "काँटों की ज़बानें प्यास से सूखीं"
+     ],
+     [
+      "या रब",
+      "या रब"
+     ],
+     [
+      "इक आबला-पा",
+      "कोई आबला-पा"
+     ],
+     [
+      "वादी-ए-पुर-ख़ार में आवे",
+      "काँटों भरी वादी में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "کانٹوں کی زباں سوکھ گئی پیاس سے",
+      "کانٹوں کی زبانیں پیاس سے سوکھیں"
+     ],
+     [
+      "یا رب",
+      "یا رب"
+     ],
+     [
+      "اک آبلہ پا",
+      "کوئی آبلہ پا"
+     ],
+     [
+      "وادیِ پر خار میں آوے",
+      "کانٹوں بھری وادی میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Why should I not die of jealousy, when that delicate body comes into the embrace of the curving coil of the sacred thread? Even the thread winding round her is the lover's rival. A fine verse; tentative reading.",
+   "hi": "मर जाऊँ न क्यूँ रश्क से, जब वो तन-ए-नाज़ुक (नाज़ुक बदन); आग़ोश-ए-ख़म-ए-हल्क़ा-ए-ज़ुन्नार (ज़ुन्नार के हल्क़े के ख़म की आग़ोश) में आवे। मैं रश्क से क्यूँ न मर जाऊँ — जब वो नाज़ुक बदन ज़ुन्नार के ख़मदार हल्क़े की आग़ोश में आ जाए (ज़ुन्नार उसे लिपट जाए)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "مر جاؤں نہ کیوں رشک سے، جب وہ تنِ نازک (نازک بدن)؛ آغوشِ خمِ حلقۂ زنار (زنار کے حلقے کے خم کی آغوش) میں آوے۔ میں رشک سے کیوں نہ مر جاؤں — جب وہ نازک بدن زنار کے خمدار حلقے کی آغوش میں آ جائے (زنار اسے لپٹ جائے)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "mar jauN na kyuN rashk se",
+      "why should I not die of jealousy"
+     ],
+     [
+      "jab vo tan-e-nazuk",
+      "when that delicate body"
+     ],
+     [
+      "aghosh-e-kham-e-halqa-e-zunnar mein aave",
+      "comes into the embrace of the curving coil of the sacred thread"
+     ]
+    ],
+    "hi": [
+     [
+      "मर जाऊँ न क्यूँ रश्क से",
+      "रश्क से क्यूँ न मर जाऊँ"
+     ],
+     [
+      "जब वो तन-ए-नाज़ुक",
+      "जब वो नाज़ुक बदन"
+     ],
+     [
+      "आग़ोश-ए-ख़म-ए-हल्क़ा-ए-ज़ुन्नार में आवे",
+      "ज़ुन्नार के ख़म की आग़ोश में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "مر جاؤں نہ کیوں رشک سے",
+      "رشک سے کیوں نہ مر جاؤں"
+     ],
+     [
+      "جب وہ تنِ نازک",
+      "جب وہ نازک بدن"
+     ],
+     [
+      "آغوشِ خمِ حلقۂ زنار میں آوے",
+      "زنار کے خم کی آغوش میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Were the greed for gold not the destroyer of honour, why would the lovely rose come from the garden into the market? Only money-lust drags beauty from its honourable home to be bought and sold. A fine verse; tentative reading.",
+   "hi": "ग़ारत-गर-ए-नामूस (नामूस/आबरू को लूटने वाला) न हो गर हवस-ए-ज़र (सोने की हवस); क्यूँ शाहिद-ए-गुल (गुल का हसीन) बाग़ से बाज़ार में आवे? अगर सोने की हवस आबरू को लूटने वाली न होती — तो गुल का वो हसीन बाग़ से निकलकर बाज़ार में क्यूँ आता (बिकने)? ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "غارت گرِ ناموس (ناموس/آبرو کو لوٹنے والا) نہ ہو گر ہوسِ زر (سونے کی ہوس)؛ کیوں شاہدِ گل (گل کا حسین) باغ سے بازار میں آوے؟ اگر سونے کی ہوس آبرو کو لوٹنے والی نہ ہوتی — تو گل کا وہ حسین باغ سے نکل کر بازار میں کیوں آتا (بکنے)؟ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "gharat-gar-e-namus na ho",
+      "were it not the destroyer of honour"
+     ],
+     [
+      "gar hawas-e-zar",
+      "if the greed for gold"
+     ],
+     [
+      "kyuN shahid-e-gul",
+      "why would the lovely rose"
+     ],
+     [
+      "bagh se bazar mein aave",
+      "come from the garden into the market"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ारत-गर-ए-नामूस न हो",
+      "आबरू को लूटने वाली न हो"
+     ],
+     [
+      "गर हवस-ए-ज़र",
+      "अगर सोने की हवस"
+     ],
+     [
+      "क्यूँ शाहिद-ए-गुल",
+      "गुल का हसीन क्यूँ"
+     ],
+     [
+      "बाग़ से बाज़ार में आवे",
+      "बाग़ से बाज़ार में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "غارت گرِ ناموس نہ ہو",
+      "آبرو کو لوٹنے والی نہ ہو"
+     ],
+     [
+      "گر ہوسِ زر",
+      "اگر سونے کی ہوس"
+     ],
+     [
+      "کیوں شاہدِ گل",
+      "گل کا حسین کیوں"
+     ],
+     [
+      "باغ سے بازار میں آوے",
+      "باغ سے بازار میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O wailing heart, there is relish in rending the collar only when a breath comes entangled in every thread. Grief's tearing must be total — breath woven into each thread — to yield its pleasure. A fine verse; tentative reading.",
+   "hi": "तब चाक-ए-गरेबाँ (गरेबान के चाक) का मज़ा है, दिल-ए-नालाँ (ऐ नाला-कुनाँ दिल); जब इक नफ़स (एक साँस/आह) उलझा हुआ हर तार (हर धागे) में आवे। ऐ नाला-कुनाँ दिल, गरेबान चाक करने का मज़ा तभी है — जब (फटे कपड़े के) हर धागे में एक साँस (आह) उलझी हुई आए। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "تب چاکِ گریباں (گریبان کے چاک) کا مزا ہے، دلِ نالاں (اے نالہ کناں دل)؛ جب اک نفس (ایک سانس/آہ) الجھا ہوا ہر تار (ہر دھاگے) میں آوے۔ اے نالہ کناں دل، گریبان چاک کرنے کا مزا تبھی ہے — جب (پھٹے کپڑے کے) ہر دھاگے میں ایک سانس (آہ) الجھی ہوئی آئے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "tab chak-e-garebaN ka maza hai",
+      "there is relish in rending the collar only then"
+     ],
+     [
+      "dil-e-nalaN",
+      "O wailing heart"
+     ],
+     [
+      "jab ik nafas uljha hua",
+      "when a breath, entangled"
+     ],
+     [
+      "har tar mein aave",
+      "comes into every thread"
+     ]
+    ],
+    "hi": [
+     [
+      "तब चाक-ए-गरेबाँ का मज़ा है",
+      "गरेबान चाक का मज़ा तभी है"
+     ],
+     [
+      "दिल-ए-नालाँ",
+      "ऐ नाला-कुनाँ दिल"
+     ],
+     [
+      "जब इक नफ़स उलझा हुआ",
+      "जब एक साँस उलझी हुई"
+     ],
+     [
+      "हर तार में आवे",
+      "हर धागे में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "تب چاکِ گریباں کا مزا ہے",
+      "گریبان چاک کا مزا تبھی ہے"
+     ],
+     [
+      "دلِ نالاں",
+      "اے نالہ کناں دل"
+     ],
+     [
+      "جب اک نفس الجھا ہوا",
+      "جب ایک سانس الجھی ہوئی"
+     ],
+     [
+      "ہر تار میں آوے",
+      "ہر دھاگے میں آئے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My breast is a fire-temple from the hidden secret; alas, if it should ever come to disclosure! The burning secret, already a blaze, would be catastrophe if revealed. A fine verse; tentative reading.",
+   "hi": "आतिश-कदा (आग का मंदिर) है सीना मिरा राज़-ए-निहाँ (छुपे राज़) से; ऐ वाए, अगर मा'रिज़-ए-इज़हार (इज़हार/ज़ाहिर होने की जगह) में आवे। मेरे छुपे राज़ से मेरा सीना एक आतिश-कदा बन चुका है — हाय, अगर ये (राज़) कभी इज़हार में आ गया (तो क्या हो)! ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "آتش کدہ (آگ کا مندر) ہے سینہ مرا رازِ نہاں (چھپے راز) سے؛ اے وائے، اگر معرضِ اظہار (اظہار/ظاہر ہونے کی جگہ) میں آوے۔ میرے چھپے راز سے میرا سینہ ایک آتش کدہ بن چکا ہے — ہائے، اگر یہ (راز) کبھی اظہار میں آ گیا (تو کیا ہو)! خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "atish-kada hai sina mera",
+      "my breast is a fire-temple"
+     ],
+     [
+      "raz-e-nihaN se",
+      "from (my) hidden secret"
+     ],
+     [
+      "ai vae agar",
+      "alas, if"
+     ],
+     [
+      "ma'riz-e-izhar mein aave",
+      "it should come into disclosure"
+     ]
+    ],
+    "hi": [
+     [
+      "आतिश-कदा है सीना मिरा",
+      "मेरा सीना आतिश-कदा है"
+     ],
+     [
+      "राज़-ए-निहाँ से",
+      "छुपे राज़ से"
+     ],
+     [
+      "ऐ वाए अगर",
+      "हाय, अगर"
+     ],
+     [
+      "मा'रिज़-ए-इज़हार में आवे",
+      "इज़हार में आ जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "آتش کدہ ہے سینہ مرا",
+      "میرا سینہ آتش کدہ ہے"
+     ],
+     [
+      "رازِ نہاں سے",
+      "چھپے راز سے"
+     ],
+     [
+      "اے وائے اگر",
+      "ہائے، اگر"
+     ],
+     [
+      "معرضِ اظہار میں آوے",
+      "اظہار میں آ جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Reckon it the enchanted treasure-vault of meaning — whatever word, Ghalib, comes into my verses. Every word of his poetry is a spell-locked casket holding a hoard of meaning. The closing verse.",
+   "hi": "गंजीना-ए-मअ'नी (मा'नी का ख़ज़ाना) का तिलिस्म उस को समझिए; जो लफ़्ज़ कि 'ग़ालिब' मिरे अशआ'र (शेरों) में आवे। ग़ालिब, जो भी लफ़्ज़ मेरे शेरों में आ जाए — उसे मा'नी के ख़ज़ाने का तिलिस्म समझिए (हर लफ़्ज़ मा'नी से भरा)। मशहूर मक़ता।",
+   "ur": "گنجینۂ معنی (معنی کا خزانہ) کا طلسم اس کو سمجھیے؛ جو لفظ کہ 'غالب' مرے اشعار (شعروں) میں آوے۔ غالب، جو بھی لفظ میرے شعروں میں آ جائے — اسے معنی کے خزانے کا طلسم سمجھیے (ہر لفظ معنی سے بھرا)۔ مشہور مقطع۔",
+   "words": {
+    "en": [
+     [
+      "ganjina-e-mani ka tilism us ko samjhiye",
+      "reckon it the enchanted treasure-vault of meaning"
+     ],
+     [
+      "jo lafz ki Ghalib",
+      "whatever word, Ghalib"
+     ],
+     [
+      "mere ashaar mein aave",
+      "comes into my verses"
+     ]
+    ],
+    "hi": [
+     [
+      "गंजीना-ए-मअ'नी का तिलिस्म उस को समझिए",
+      "उसे मा'नी के ख़ज़ाने का तिलिस्म समझिए"
+     ],
+     [
+      "जो लफ़्ज़ कि ग़ालिब",
+      "जो लफ़्ज़, ग़ालिब"
+     ],
+     [
+      "मिरे अशआ'र में आवे",
+      "मेरे शेरों में आए"
+     ]
+    ],
+    "ur": [
+     [
+      "گنجینۂ معنی کا طلسم اس کو سمجھیے",
+      "اسے معنی کے خزانے کا طلسم سمجھیے"
+     ],
+     [
+      "جو لفظ کہ غالب",
+      "جو لفظ، غالب"
+     ],
+     [
+      "مرے اشعار میں آوے",
+      "میرے شعروں میں آئے"
+     ]
+    ]
+   }
+  }
+ ],
  "173": [
   {
    "en": "Be kind and call me whenever you please — I am not a moment, once passed, that can never come again. Unlike a lost opportunity, he is always within reach; she need only call. A famous, oft-sung verse.",
