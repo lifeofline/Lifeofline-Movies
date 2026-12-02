@@ -80872,6 +80872,618 @@ export const MEANINGS = {
    }
   }
  ],
+ "141": [
+  {
+   "en": "Look at my fate — I end up envying my very self!; and yet how am I ever to gaze at her, when I cannot even bear the sight? Self-jealousy and the unbearable dazzle of the beloved in one breath. The opening verse.",
+   "hi": "देखना क़िस्मत, कि आप अपने पे रश्क आ जाए है (अपने आप पर रश्क आ जाता है); मैं उसे देखूँ भला कब, मुझ से देखा जाए है (मुझ से देखा ही नहीं जाता)। मेरी क़िस्मत तो देखो — मुझे अपने आप पर ही रश्क आने लगता है!; और मैं उसे देखूँ भी तो कैसे, जब मुझ से (उसका हुस्न) देखा ही नहीं जाता। मतला।",
+   "ur": "دیکھنا قسمت، کہ آپ اپنے پہ رشک آ جائے ہے (اپنے آپ پر رشک آ جاتا ہے)؛ میں اسے دیکھوں بھلا کب، مجھ سے دیکھا جائے ہے (مجھ سے دیکھا ہی نہیں جاتا)۔ میری قسمت تو دیکھو — مجھے اپنے آپ پر ہی رشک آنے لگتا ہے!؛ اور میں اسے دیکھوں بھی تو کیسے، جب مجھ سے (اس کا حسن) دیکھا ہی نہیں جاتا۔ مطلع۔",
+   "words": {
+    "en": [
+     [
+      "dekhna qismat",
+      "behold (my) fate"
+     ],
+     [
+      "aap apne pe rashk aa jae hai",
+      "I come to feel jealous of my own self"
+     ],
+     [
+      "main use dekhuN bhala kab",
+      "how am I even to look at her"
+     ],
+     [
+      "mujh se dekha jae hai",
+      "(when) it can(not) be borne/looked at by me"
+     ]
+    ],
+    "hi": [
+     [
+      "देखना क़िस्मत",
+      "मेरी क़िस्मत तो देखो"
+     ],
+     [
+      "आप अपने पे रश्क आ जाए है",
+      "अपने आप पर रश्क आ जाता है"
+     ],
+     [
+      "मैं उसे देखूँ भला कब",
+      "उसे देखूँ भी तो कैसे"
+     ],
+     [
+      "मुझ से देखा जाए है",
+      "मुझ से देखा नहीं जाता"
+     ]
+    ],
+    "ur": [
+     [
+      "دیکھنا قسمت",
+      "میری قسمت تو دیکھو"
+     ],
+     [
+      "آپ اپنے پہ رشک آ جائے ہے",
+      "اپنے آپ پر رشک آ جاتا ہے"
+     ],
+     [
+      "میں اسے دیکھوں بھلا کب",
+      "اسے دیکھوں بھی تو کیسے"
+     ],
+     [
+      "مجھ سے دیکھا جائے ہے",
+      "مجھ سے دیکھا نہیں جاتا"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Wash your hands of the heart, if this much heat is in the mere thought; the glass flask is melting from the sheer fierceness of the wine. If the heart burns this hot in anticipation, it cannot survive the real fire. A fine verse; tentative reading.",
+   "hi": "हाथ धो दिल से (दिल से दस्त-बरदार हो जा), यही गर्मी गर अंदेशे (सोच/तसव्वुर) में है; आबगीना (शीशा/सुराही) तुन्दि-ए-सहबा (शराब की तेज़ी) से पिघला जाए है। दिल से हाथ धो ले, अगर महज़ सोच में ही इतनी गर्मी है — (देख) शीशा तो शराब की तेज़ी से पिघला जा रहा है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ہاتھ دھو دل سے (دل سے دست بردار ہو جا)، یہی گرمی گر اندیشے (سوچ/تصور) میں ہے؛ آبگینہ (شیشہ/صراحی) تندیِ صہبا (شراب کی تیزی) سے پگھلا جائے ہے۔ دل سے ہاتھ دھو لے، اگر محض سوچ میں ہی اتنی گرمی ہے — (دیکھ) شیشہ تو شراب کی تیزی سے پگھلا جا رہا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "hath dho dil se",
+      "wash your hands of (give up) the heart"
+     ],
+     [
+      "yahi garmi gar andeshe mein hai",
+      "if this much heat is (already) in the mere thought"
+     ],
+     [
+      "aabgina",
+      "the glass (flask)"
+     ],
+     [
+      "tundi-e-sahba se pighla jae hai",
+      "is melting from the fierceness of the wine"
+     ]
+    ],
+    "hi": [
+     [
+      "हाथ धो दिल से",
+      "दिल से दस्त-बरदार हो जा"
+     ],
+     [
+      "यही गर्मी गर अंदेशे में है",
+      "महज़ सोच में इतनी गर्मी है"
+     ],
+     [
+      "आबगीना",
+      "शीशा, सुराही"
+     ],
+     [
+      "तुन्दि-ए-सहबा से पिघला जाए है",
+      "शराब की तेज़ी से पिघला जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "ہاتھ دھو دل سے",
+      "دل سے دست بردار ہو جا"
+     ],
+     [
+      "یہی گرمی گر اندیشے میں ہے",
+      "محض سوچ میں اتنی گرمی ہے"
+     ],
+     [
+      "آبگینہ",
+      "شیشہ، صراحی"
+     ],
+     [
+      "تندیِ صہبا سے پگھلا جائے ہے",
+      "شراب کی تیزی سے پگھلا جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "O Lord, how is she ever to forbid the rival's insolence? — when, if even modesty stirs in her, she merely blushes. She is too soft to rebuff him; her shame only encourages him. A fine verse.",
+   "hi": "ग़ैर को, या-रब, वो क्यूँकर मन-ए-गुस्ताख़ी (गुस्ताख़ी से रोकना) करे; गर हया (शर्म) भी उस को आती है, तो शरमा जाए है। या-रब, वो ग़ैर की गुस्ताख़ी को कैसे रोके — जब उसे शर्म भी आती है तो (बस) शरमा कर रह जाती है (रोक नहीं पाती)। ख़ूबसूरत शेर।",
+   "ur": "غیر کو، یا رب، وہ کیونکر منعِ گستاخی (گستاخی سے روکنا) کرے؛ گر حیا (شرم) بھی اس کو آتی ہے، تو شرما جائے ہے۔ یا رب، وہ غیر کی گستاخی کو کیسے روکے — جب اسے شرم بھی آتی ہے تو (بس) شرما کر رہ جاتی ہے (روک نہیں پاتی)۔ خوبصورت شعر۔",
+   "words": {
+    "en": [
+     [
+      "ghair ko ya rab",
+      "O Lord, the rival"
+     ],
+     [
+      "vo kyuNkar man-e-gustakhi kare",
+      "how is she to forbid (his) insolence"
+     ],
+     [
+      "gar haya bhi us ko aati hai",
+      "if even modesty comes over her"
+     ],
+     [
+      "to sharma jae hai",
+      "she (merely) blushes"
+     ]
+    ],
+    "hi": [
+     [
+      "ग़ैर को या-रब",
+      "या-रब, ग़ैर को"
+     ],
+     [
+      "वो क्यूँकर मन-ए-गुस्ताख़ी करे",
+      "वो गुस्ताख़ी कैसे रोके"
+     ],
+     [
+      "गर हया भी उस को आती है",
+      "अगर उसे शर्म भी आती है"
+     ],
+     [
+      "तो शरमा जाए है",
+      "तो बस शरमा जाती है"
+     ]
+    ],
+    "ur": [
+     [
+      "غیر کو یا رب",
+      "یا رب، غیر کو"
+     ],
+     [
+      "وہ کیونکر منعِ گستاخی کرے",
+      "وہ گستاخی کیسے روکے"
+     ],
+     [
+      "گر حیا بھی اس کو آتی ہے",
+      "اگر اسے شرم بھی آتی ہے"
+     ],
+     [
+      "تو شرما جائے ہے",
+      "تو بس شرما جاتی ہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Ardour has this addiction — to keep drawing out a lament every moment; while the heart is in such a state that it dreads even to draw a breath. Caught between compelled wailing and terror of the pause. A fine verse; tentative reading.",
+   "hi": "शौक़ को ये लत (आदत), कि हर दम नाला खींचे जाइए; दिल की वो हालत, कि दम लेने से घबरा जाए है। शौक़ को ये लत है कि हर दम नाला खींचता रहे; और दिल का ये हाल है कि (एक) दम लेने से भी घबराता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شوق کو یہ لت (عادت)، کہ ہر دم نالہ کھینچے جائیے؛ دل کی وہ حالت، کہ دم لینے سے گھبرا جائے ہے۔ شوق کو یہ لت ہے کہ ہر دم نالہ کھینچتا رہے؛ اور دل کا یہ حال ہے کہ (ایک) دم لینے سے بھی گھبراتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "shauq ko ye lat",
+      "ardour has this addiction"
+     ],
+     [
+      "ki har dam nala khinche jaiye",
+      "that one keeps drawing out a lament every moment"
+     ],
+     [
+      "dil ki vo halat",
+      "the heart is in such a state"
+     ],
+     [
+      "ki dam lene se ghabra jae hai",
+      "that it panics even at taking a breath"
+     ]
+    ],
+    "hi": [
+     [
+      "शौक़ को ये लत",
+      "शौक़ को ये आदत"
+     ],
+     [
+      "कि हर दम नाला खींचे जाइए",
+      "हर दम नाला खींचता रहे"
+     ],
+     [
+      "दिल की वो हालत",
+      "दिल का ये हाल"
+     ],
+     [
+      "कि दम लेने से घबरा जाए है",
+      "कि दम लेने से घबराए"
+     ]
+    ],
+    "ur": [
+     [
+      "شوق کو یہ لت",
+      "شوق کو یہ عادت"
+     ],
+     [
+      "کہ ہر دم نالہ کھینچے جائیے",
+      "ہر دم نالہ کھینچتا رہے"
+     ],
+     [
+      "دل کی وہ حالت",
+      "دل کا یہ حال"
+     ],
+     [
+      "کہ دم لینے سے گھبرا جائے ہے",
+      "کہ دم لینے سے گھبرائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "May the evil eye stay far from your assembly of joy — bravo!; it is so joyous that if a lament of mine reaches there, it turns into a song. Your gathering is so wholly given to delight that even grief becomes music. A fine verse; tentative reading.",
+   "hi": "दूर चश्म-ए-बद (बुरी नज़र दूर रहे) तिरी बज़्म-ए-तरब (ख़ुशी की महफ़िल) से — वाह वाह!; नग़्मा हो जाता है वाँ, गर नाला मेरा जाए है। तेरी बज़्म-ए-तरब से बुरी नज़र दूर रहे — वाह वाह!; वहाँ तो हाल ये है कि मेरा नाला भी पहुँचे तो नग़्मा बन जाता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "دور چشمِ بد (بری نظر دور رہے) تری بزمِ طرب (خوشی کی محفل) سے — واہ واہ!؛ نغمہ ہو جاتا ہے واں، گر نالہ میرا جائے ہے۔ تیری بزمِ طرب سے بری نظر دور رہے — واہ واہ!؛ وہاں تو حال یہ ہے کہ میرا نالہ بھی پہنچے تو نغمہ بن جاتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "dur chashm-e-bad",
+      "far be the evil eye"
+     ],
+     [
+      "teri bazm-e-tarab se vah vah",
+      "from your assembly of joy — bravo"
+     ],
+     [
+      "naghma ho jata hai vaN",
+      "it turns into a song there"
+     ],
+     [
+      "gar nala mera jae hai",
+      "if a lament of mine reaches (there)"
+     ]
+    ],
+    "hi": [
+     [
+      "दूर चश्म-ए-बद",
+      "बुरी नज़र दूर रहे"
+     ],
+     [
+      "तिरी बज़्म-ए-तरब से वाह वाह",
+      "तेरी ख़ुशी की महफ़िल से, वाह वाह"
+     ],
+     [
+      "नग़्मा हो जाता है वाँ",
+      "वहाँ नग़्मा बन जाता है"
+     ],
+     [
+      "गर नाला मेरा जाए है",
+      "अगर मेरा नाला पहुँचे"
+     ]
+    ],
+    "ur": [
+     [
+      "دور چشمِ بد",
+      "بری نظر دور رہے"
+     ],
+     [
+      "تری بزمِ طرب سے واہ واہ",
+      "تیری خوشی کی محفل سے، واہ واہ"
+     ],
+     [
+      "نغمہ ہو جاتا ہے واں",
+      "وہاں نغمہ بن جاتا ہے"
+     ],
+     [
+      "گر نالہ میرا جائے ہے",
+      "اگر میرا نالہ پہنچے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Though the air of studied indifference veils the secret of love, I become so utterly lost that she finds it out anyway. The very intensity of my distraction betrays me. A fine, subtle verse; tentative reading.",
+   "hi": "गरचे है तर्ज़-ए-तग़ाफ़ुल (बे-इल्तिफ़ाती का अंदाज़) पर्दा-दार-ए-राज़-ए-इश्क़ (इश्क़ के राज़ को छुपाने वाला); पर हम ऐसे खोए जाते हैं कि वो पा जाए है (भाँप लेती है)। बे-इल्तिफ़ाती का अंदाज़ अगरचे इश्क़ के राज़ का पर्दा है — पर हम कुछ इस तरह खो जाते हैं कि वो (राज़) भाँप ही लेती है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "گرچہ ہے طرزِ تغافل (بے التفاتی کا انداز) پردہ دارِ رازِ عشق (عشق کے راز کو چھپانے والا)؛ پر ہم ایسے کھوئے جاتے ہیں کہ وہ پا جائے ہے (بھانپ لیتی ہے)۔ بے التفاتی کا انداز اگرچہ عشق کے راز کا پردہ ہے — پر ہم کچھ اس طرح کھو جاتے ہیں کہ وہ (راز) بھانپ ہی لیتی ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "garche hai tarz-e-taghaful",
+      "although the manner of (studied) indifference is"
+     ],
+     [
+      "parda-dar-e-raz-e-ishq",
+      "the veiler of the secret of love"
+     ],
+     [
+      "par hum aise khoe jate hain",
+      "but I become so lost (absorbed)"
+     ],
+     [
+      "ki vo pa jae hai",
+      "that she finds it out"
+     ]
+    ],
+    "hi": [
+     [
+      "गरचे है तर्ज़-ए-तग़ाफ़ुल",
+      "अगरचे बे-इल्तिफ़ाती का अंदाज़"
+     ],
+     [
+      "पर्दा-दार-ए-राज़-ए-इश्क़",
+      "इश्क़ के राज़ को छुपाने वाला"
+     ],
+     [
+      "पर हम ऐसे खोए जाते हैं",
+      "पर हम इस तरह खो जाते हैं"
+     ],
+     [
+      "कि वो पा जाए है",
+      "कि वो भाँप लेती है"
+     ]
+    ],
+    "ur": [
+     [
+      "گرچہ ہے طرزِ تغافل",
+      "اگرچہ بے التفاتی کا انداز"
+     ],
+     [
+      "پردہ دارِ رازِ عشق",
+      "عشق کے راز کو چھپانے والا"
+     ],
+     [
+      "پر ہم ایسے کھوئے جاتے ہیں",
+      "پر ہم اس طرح کھو جاتے ہیں"
+     ],
+     [
+      "کہ وہ پا جائے ہے",
+      "کہ وہ بھانپ لیتی ہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "On hearing of her splendid gatherings, my grief-sick heart here sinks down, like the effaced imprint of the rival's rejected suit. Jealousy flattens the heart like a dejected petitioner's mark. A fine verse; tentative reading.",
+   "hi": "उस की बज़्म-आराइयाँ (महफ़िल सजाना) सुन कर, दिल-ए-रंजूर (ग़म-ज़दा दिल) याँ; मिस्ल-ए-नक़्श-ए-मुद्दआ-ए-ग़ैर (ग़ैर की मुद्दआ के नक़्श की तरह) बैठा जाए है। उसकी महफ़िल-आराइयाँ सुनकर, यहाँ मेरा ग़म-ज़दा दिल — ग़ैर की (रद्द हुई) मुद्दआ के नक़्श की तरह — बैठ (धँस) जाता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "اس کی بزم آرائیاں (محفل سجانا) سن کر، دلِ رنجور (غم زدہ دل) یاں؛ مثلِ نقشِ مدعائے غیر (غیر کی مدعا کے نقش کی طرح) بیٹھا جائے ہے۔ اس کی محفل آرائیاں سن کر، یہاں میرا غم زدہ دل — غیر کی (رد ہوئی) مدعا کے نقش کی طرح — بیٹھ (دھنس) جاتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "us ki bazm-araiyaN sun kar",
+      "on hearing of her festive gatherings"
+     ],
+     [
+      "dil-e-ranjur yaN",
+      "(my) grief-sick heart, here"
+     ],
+     [
+      "misl-e-naqsh-e-mudda-e-ghair",
+      "like the imprint of the rival's suit/plaint"
+     ],
+     [
+      "baitha jae hai",
+      "sinks down / collapses"
+     ]
+    ],
+    "hi": [
+     [
+      "उस की बज़्म-आराइयाँ सुन कर",
+      "उसकी महफ़िल सजाना सुनकर"
+     ],
+     [
+      "दिल-ए-रंजूर याँ",
+      "यहाँ ग़म-ज़दा दिल"
+     ],
+     [
+      "मिस्ल-ए-नक़्श-ए-मुद्दआ-ए-ग़ैर",
+      "ग़ैर की मुद्दआ के नक़्श की तरह"
+     ],
+     [
+      "बैठा जाए है",
+      "बैठ/धँस जाता है"
+     ]
+    ],
+    "ur": [
+     [
+      "اس کی بزم آرائیاں سن کر",
+      "اس کی محفل سجانا سن کر"
+     ],
+     [
+      "دلِ رنجور یاں",
+      "یہاں غم زدہ دل"
+     ],
+     [
+      "مثلِ نقشِ مدعائے غیر",
+      "غیر کی مدعا کے نقش کی طرح"
+     ],
+     [
+      "بیٹھا جائے ہے",
+      "بیٹھ/دھنس جاتا ہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Having fallen in love, that fairy-faced one has grown even more delicate; the complexion grows the more radiant the more it drains away. Love's pallor refines beauty to a finer glow. A fine, delicate verse; tentative reading.",
+   "hi": "हो के आशिक़, वो परी-रुख़ (परी-जैसे चेहरे वाली/वाला) और नाज़ुक बन गया; रंग खुलता जाए है जितना कि उड़ता जाए है। इश्क़ में पड़कर वो परी-रुख़ और भी नाज़ुक हो गया — जितना रंग उड़ता (फीका होता) जाता है, उतना ही (और) खुलता (निखरता) जाता है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ہو کے عاشق، وہ پری رخ (پری جیسے چہرے والی/والا) اور نازک بن گیا؛ رنگ کھلتا جائے ہے جتنا کہ اڑتا جائے ہے۔ عشق میں پڑ کر وہ پری رخ اور بھی نازک ہو گیا — جتنا رنگ اڑتا (پھیکا ہوتا) جاتا ہے، اتنا ہی (اور) کھلتا (نکھرتا) جاتا ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "ho ke aashiq",
+      "having become a lover"
+     ],
+     [
+      "vo pari-rukh aur nazuk ban gaya",
+      "that fairy-faced one grew even more delicate"
+     ],
+     [
+      "rang khulta jae hai",
+      "the complexion grows the more radiant"
+     ],
+     [
+      "jitna ki udta jae hai",
+      "the more it drains/fades away"
+     ]
+    ],
+    "hi": [
+     [
+      "हो के आशिक़",
+      "इश्क़ में पड़कर"
+     ],
+     [
+      "वो परी-रुख़ और नाज़ुक बन गया",
+      "वो परी-रुख़ और नाज़ुक हो गया"
+     ],
+     [
+      "रंग खुलता जाए है",
+      "रंग (और) निखरता जाए"
+     ],
+     [
+      "जितना कि उड़ता जाए है",
+      "जितना फीका होता जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "ہو کے عاشق",
+      "عشق میں پڑ کر"
+     ],
+     [
+      "وہ پری رخ اور نازک بن گیا",
+      "وہ پری رخ اور نازک ہو گیا"
+     ],
+     [
+      "رنگ کھلتا جائے ہے",
+      "رنگ (اور) نکھرتا جائے"
+     ],
+     [
+      "جتنا کہ اڑتا جائے ہے",
+      "جتنا پھیکا ہوتا جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "What airs the portrait puts on, even toward its own painter! — the more he draws it, the more it (coyly) draws away. The created beauty disdains even its creator. A fine, witty verse (on the pun 'khinchna' = to paint / to hold aloof); tentative reading.",
+   "hi": "नक़्श को उस के मुसव्विर (तस्वीर बनाने वाले) पर भी क्या-क्या नाज़ हैं!; खींचता है जिस क़दर, उतना ही खिंचता जाए है। तस्वीर को अपने मुसव्विर पर भी कैसे-कैसे नाज़ हैं — वो जितना (तस्वीर) खींचता (बनाता) है, उतना ही वो (तस्वीर नाज़ से) खिंचती (दूर होती) जाती है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نقش کو اس کے مصور (تصویر بنانے والے) پر بھی کیا کیا ناز ہیں!؛ کھینچتا ہے جس قدر، اتنا ہی کھنچتا جائے ہے۔ تصویر کو اپنے مصور پر بھی کیسے کیسے ناز ہیں — وہ جتنا (تصویر) کھینچتا (بناتا) ہے، اتنا ہی وہ (تصویر ناز سے) کھنچتی (دور ہوتی) جاتی ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "naqsh ko us ke musavvir par bhi",
+      "the portrait, even toward its painter"
+     ],
+     [
+      "kya kya naz hain",
+      "what airs it has!"
+     ],
+     [
+      "khinchta hai jis qadar",
+      "the more he draws/paints it"
+     ],
+     [
+      "utna hi khinchta jae hai",
+      "the more it (coyly) draws away"
+     ]
+    ],
+    "hi": [
+     [
+      "नक़्श को उस के मुसव्विर पर भी",
+      "तस्वीर को अपने मुसव्विर पर भी"
+     ],
+     [
+      "क्या-क्या नाज़ हैं",
+      "कैसे-कैसे नाज़ हैं"
+     ],
+     [
+      "खींचता है जिस क़दर",
+      "जितना वो खींचे (बनाए)"
+     ],
+     [
+      "उतना ही खिंचता जाए है",
+      "उतना ही खिंचती (दूर होती) जाए"
+     ]
+    ],
+    "ur": [
+     [
+      "نقش کو اس کے مصور پر بھی",
+      "تصویر کو اپنے مصور پر بھی"
+     ],
+     [
+      "کیا کیا ناز ہیں",
+      "کیسے کیسے ناز ہیں"
+     ],
+     [
+      "کھینچتا ہے جس قدر",
+      "جتنا وہ کھینچے (بنائے)"
+     ],
+     [
+      "اتنا ہی کھنچتا جائے ہے",
+      "اتنا ہی کھنچتی (دور ہوتی) جائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My own shadow flees from me like smoke, Asad; who could bear to stay near me, who am all afire in the soul? I burn so that even my shadow streams away like smoke off a flame. The closing verse; tentative reading.",
+   "hi": "साया मेरा मुझ से मिस्ल-ए-दूद (धुएँ की तरह) भागे है, असद; पास मुझ आतिश-ब-जाँ (जिसकी जान में आग हो) के, किस से ठहरा जाए है (कौन ठहर सके)? मेरा साया भी धुएँ की तरह मुझ से भागता है, असद — मुझ आतिश-ब-जाँ के पास भला कौन ठहर सकता है? ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "سایہ میرا مجھ سے مثلِ دود (دھوئیں کی طرح) بھاگے ہے، اسد؛ پاس مجھ آتش بہ جاں (جس کی جان میں آگ ہو) کے، کس سے ٹھہرا جائے ہے (کون ٹھہر سکے)؟ میرا سایہ بھی دھوئیں کی طرح مجھ سے بھاگتا ہے، اسد — مجھ آتش بہ جاں کے پاس بھلا کون ٹھہر سکتا ہے؟ خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "saya mera mujh se",
+      "my (own) shadow, from me"
+     ],
+     [
+      "misl-e-dud bhage hai",
+      "flees like smoke"
+     ],
+     [
+      "pas mujh atish-ba-jaN ke",
+      "near me, (who am) fire-in-the-soul"
+     ],
+     [
+      "kis se thahra jae hai",
+      "who can bear to stay?"
+     ]
+    ],
+    "hi": [
+     [
+      "साया मेरा मुझ से",
+      "मेरा साया मुझ से"
+     ],
+     [
+      "मिस्ल-ए-दूद भागे है",
+      "धुएँ की तरह भागे"
+     ],
+     [
+      "पास मुझ आतिश-ब-जाँ के",
+      "मुझ आतिश-ब-जाँ के पास"
+     ],
+     [
+      "किस से ठहरा जाए है",
+      "कौन ठहर सके"
+     ]
+    ],
+    "ur": [
+     [
+      "سایہ میرا مجھ سے",
+      "میرا سایہ مجھ سے"
+     ],
+     [
+      "مثلِ دود بھاگے ہے",
+      "دھوئیں کی طرح بھاگے"
+     ],
+     [
+      "پاس مجھ آتش بہ جاں کے",
+      "مجھ آتش بہ جاں کے پاس"
+     ],
+     [
+      "کس سے ٹھہرا جائے ہے",
+      "کون ٹھہر سکے"
+     ]
+    ]
+   }
+  }
+ ],
  "147": [
   {
    "en": "The raindrop's one joy is to be annihilated in the sea; and pain, once it passes beyond all bounds, becomes its own cure. The drop finds its fulfilment by merging into the ocean — self-loss as union — just as grief, pushed past every limit, turns into the remedy for itself. A famous opening.",
