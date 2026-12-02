@@ -208,8 +208,9 @@ const WORLDS = [
     } },
   { id: "mir-khuda-e-sukhan-mrxh", slug: "mir", label: "Mir — Khuda-e-Sukhan", picDir: "series/mir/pics",
     life: () => import("./mir-life.js"), pics: () => import("./mir-pictures.js"), people: () => import("./mir-people.js"),
-    lineup: "series/mir/lineup.json", works: { total: 2156, kinds: ["ghazal", "ghazals"], ch7: ["poem", "poems"] },
+    lineup: "series/mir/lineup.json", works: { total: 2156, kinds: ["ghazal", "ghazals"], ch7: ["poem", "poems"] }, poet: ["Mir", "मीर"],
     txt: {
+      seriesNote: (made, total) => [`Season 1 brings ${made} of his most loved ghazals and an intro to each chapter of his life. Mir's complete works run to ${total.toLocaleString("en-IN")} ghazals and poems in six diwans and other forms, and episode numbers follow that order — open a chapter to see every one in its place, and request the ones you want next.`, `पहले सीज़न में उनकी ${made} सबसे मशहूर ग़ज़लें हैं और उनकी ज़िंदगी के हर अध्याय की शुरुआत। मीर का पूरा कलाम छह दीवानों और दूसरी सिन्फ़ों में ${total.toLocaleString("en-IN")} ग़ज़लों और नज़्मों का है, और एपिसोड नंबर उसी क्रम से हैं — कोई अध्याय खोलें, हर एक अपनी जगह दिखेगा; जो अगली चाहिए, माँग लें।`],
       world: ["Mir's world", "मीर की दुनिया"], words: ["In Mir's words", "मीर की ज़बानी"],
       peopleLead: ["The people in Mir's life and in his verse: his father the dervish, the uncle who was harsh to him, the patrons who kept him and the invaders who ruined his Delhi, the Nawabs of Lucknow, the poets of his time, and the lovers and legends in his shers. Open anyone to read more and play the episodes where they come up.", "मीर की ज़िंदगी और शायरी के लोग: दरवेश वालिद, सख़्त मामूँ, सरपरस्त और वो हमलावर जिन्होंने उनकी देहली उजाड़ी, लखनऊ के नवाब, उनके दौर के शायर, और उनके शेरों के आशिक़ और किरदार। किसी पर भी टैप करें, उनके बारे में पढ़ें और वो एपिसोड चलाएँ जिनमें उनका ज़िक्र है।"],
       peopleNote: ["Pictures are period paintings of the 17th–19th centuries from public-domain collections. Apart from Mir's own likeness and a few named portraits, they are not portraits of the people named.", "तस्वीरें सत्रहवीं से उन्नीसवीं सदी की पेंटिंग हैं, सार्वजनिक संग्रहों से। मीर की अपनी तस्वीर और कुछ नामज़द चित्रों के अलावा, ये उन लोगों के चित्र नहीं हैं।"],
@@ -220,7 +221,26 @@ const WORLDS = [
     } },
 ];
 const WG = WORLDS[0];
-const worldOf = (id) => WORLDS.find((w) => w.id === id);
+// Other poets are worlds made from data: a title with `world: "<slug>"` reads everything from series/<slug>/world.json
+// (life events, chapter readings, people, pictures, page texts) and its complete works from series/<slug>/lineup.json.
+const DYN = new Map();
+function dynWorld(t) {
+  if (!t?.world) return null;
+  if (DYN.has(t.id)) return DYN.get(t.id);
+  const base = `series/${t.world}/`, name = String(t.title || "").split(" — ")[0];
+  let got = null;
+  const W = { id: t.id, slug: t.world, label: t.title, picDir: base + "pics", lineup: base + "lineup.json", dyn: true,
+    poet: [name, name], works: { total: 0, kinds: ["ghazal", "ghazals"] },
+    txt: { world: [`${name}'s world`], words: [`In ${name}'s words`], peopleLead: [""], peopleNote: [""], lifeTitle: [`${name}'s life`], lifeLead: [""], picHow: [""], picLead: () => "" } };
+  W.life = W.pics = W.people = () => (got ||= fetch(base + "world.json").then((r) => { if (!r.ok) throw new Error("world"); return r.json(); }).then((d) => {
+    if (d.poet) W.poet = d.poet; if (d.works) W.works = d.works;
+    Object.assign(W.txt, d.txt || {}, { picLead: (n) => String(d.txt?.picLead || "").replace("{n}", n) });
+    return d; }).catch((e) => { got = null; throw e; }));
+  DYN.set(t.id, W); return W;
+}
+const worldOf = (id) => WORLDS.find((w) => w.id === id) || dynWorld(byId(id));
+const worldBySlug = (slug) => { if (!slug) return null; const w = WORLDS.find((x) => x.slug === slug); if (w) return w; const t = S.titles.find((x) => x.world === slug); return t ? worldOf(t.id) : null; };
+const kindsFor = (W, cn) => (String(cn) === "7" && W.works.ch7) || W.works.kinds;
 const wh = (W, path) => "#" + (W.slug ? W.slug + "/" : "") + path;
 // People are loaded with the world (Ghalib's are bundled already).
 async function loadWorld(W) { if (!W.PEOPLE) { const m = await W.people(); W.PEOPLE = m.PEOPLE; W.GROUPS = m.PEOPLE_GROUPS; } return W; }
@@ -233,7 +253,7 @@ function withGaps(W, cn, mine, epRow) {
   const made = new Set(mine.filter((e) => !isOpening(e)).map((e) => Number(e.n)));
   const todo = L.filter((x) => String(x[1]) === String(cn) && !made.has(x[0]));
   const all = [...mine.map((e) => [Number(e.n), isOpening(e) ? -1 : 0, e]), ...todo.map((x) => [x[0], 1, x])].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  const kind = (k) => (String(cn) === "7" ? W.works.ch7 : W.works.kinds)[k === 1 ? 0 : 1];
+  const kind = (k) => kindsFor(W, cn)[k === 1 ? 0 : 1];
   const gap = (run) => { const a = run[0][0], b = run[run.length - 1][0];
     return `<details class="epgap"><summary data-nav><span class="en">${a}${b !== a ? `<small>–${b}</small>` : ""}</span><span class="gapt"><b>${run.length} ${kind(run.length)} ${tr("coming soon", "जल्द आ रही हैं")}</b><small>${esc(run[0][2][2])}${run.length > 1 ? tr(` and ${run.length - 1} more · tap to see them all`, ` और ${run.length - 1} · सब देखने के लिए टैप करें`) : ""}</small></span></summary>
       <ol>${run.map(([, , x]) => `<li><span class="gn">${x[0]}</span><span class="gapt"><b>${esc(x[2])}</b><small>${esc(x[5] || "")}</small><small>${esc(x[3] || "")}${x[4] ? ` · ${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</small></span><button class="btn sm ghost" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request", "माँगें")}</button></li>`).join("")}</ol></details>`; };
@@ -409,7 +429,7 @@ async function fillChapterRead() {
 }
 // Ghalib's life year by year: the events, and under each chapter every episode in order with its year and contents.
 async function vLife(only, W = WG) {
-  await loadWorld(W); const PEOPLE = W.PEOPLE;
+  await Promise.all([loadWorld(W), loadLineup(W)]); const PEOPLE = W.PEOPLE;
   const [L, eps] = await Promise.all([W.life(), episodesOf(W.id).catch(() => [])]);
   const t = byId(W.id); const byN = new Map(eps.map((e) => [Number(e.n), e]));
   const chs = SERIES_CHAPTERS[W.id] ? Object.keys(SERIES_CHAPTERS[W.id]) : (t?.chapters || []).map((c) => String(c.n));
@@ -421,8 +441,9 @@ async function vLife(only, W = WG) {
     const mine = L.EPISODE_TIMES.filter((x) => String(x.ch) === cn); const isHere = hereCh === cn;
     return `<section class="lfch" id="life-${esc(cn)}"><div class="lfhead" style="${m.img ? `background-image:url('${esc(m.img)}')` : ""}"><span class="eyebrow">Chapter ${esc(cn)}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</span><h2>${esc(m.dev || "")}</h2><p>${esc(m.en || "")}</p></div>
       <ol class="crtime">${L.MILESTONES.filter((x) => String(x.ch) === cn).map((x) => `<li><b>${x.y}</b><span>${esc(pf(x, "t"))}${x.p.length ? `<small class="lfp">${x.p.map(pname).join("")}</small>` : ""}</span></li>`).join("")}</ol>
-      <details class="lfeps"${only === cn || (!only && isHere) ? " open" : ""}><summary data-nav>${tr(`All ${mine.length} episodes of this chapter, in order`, `इस अध्याय के सारे ${mine.length} एपिसोड, क्रम से`)}${isHere ? ` · <span class="lfhere">${tr("you are here", "आप यहाँ हैं")}</span>` : ""}</summary><ol>${mine.map(epLine).join("")}</ol></details>
-      <a class="small" href="#t/${esc(W.id)}/c${esc(cn)}" data-nav>${tr(`Open chapter ${cn}`, `अध्याय ${cn} खोलें`)} ›</a></section>`; };
+      ${mine.length ? `<details class="lfeps"${only === cn || (!only && isHere) ? " open" : ""}><summary data-nav>${tr(`All ${mine.length} episodes of this chapter, in order`, `इस अध्याय के सारे ${mine.length} एपिसोड, क्रम से`)}${isHere ? ` · <span class="lfhere">${tr("you are here", "आप यहाँ हैं")}</span>` : ""}</summary><ol>${mine.map(epLine).join("")}</ol></details>` : ""}
+      ${L.CHAPTER_READ?.[cn] && W.dyn ? `<article class="crtell"><span class="eyebrow">${tr(...W.txt.words)}</span>${L.CHAPTER_READ[cn].split("\n").map((l) => `<p>${esc(l)}</p>`).join("")}</article>` : ""}
+      <a class="small" href="#t/${esc(W.id)}/c${esc(cn)}" data-nav>${(() => { const n = W.LINEUP ? W.LINEUP.filter((x) => String(x[1]) === cn).length : 0; return !mine.length && n ? tr(`See the ${n} ${kindsFor(W, cn)[n === 1 ? 0 : 1]} of this chapter`, `इस अध्याय के ${n} कलाम देखें`) : tr(`Open chapter ${cn}`, `अध्याय ${cn} खोलें`); })()} ›</a></section>`; };
   const here = S.progress[W.id]; const hereN = here ? Number(here.n || byN.get(Number(here.n))?.n) : 0;
   const hereCh = hereN ? String(L.EPISODE_TIMES.find((x) => x.n === hereN)?.ch || "") : "";
   return `<section class="ppage lfpage">${worldNav("life", W)}
@@ -727,7 +748,7 @@ async function vTitle(id, sub = "") {
   if (!t) return empty("This title isn't available.", `<a class="btn ghost" href="#home">Go home</a>`);
   if (S.kids?.on && !KIDS_OK.has(t.rating)) return empty(`This title is rated ${esc(t.rating)}. Leave Kids mode to watch it.`, `<a class="btn ghost" href="#account">Account</a>`);
   const eps = await episodesOf(id);
-  const TW = worldOf(t.id); if (TW) await Promise.all([loadWorld(TW).catch(() => null), sub ? loadLineup(TW) : null]);
+  const TW = worldOf(t.id); if (TW) await Promise.all([loadWorld(TW).catch(() => null), loadLineup(TW)]);
   S.eps = { id, eps };
   const p = S.progress[id];
   const demo = isDemo(t);
@@ -773,7 +794,9 @@ async function vTitle(id, sub = "") {
   const url = (u) => `url('${String(u).replace(/'/g, "%27")}')`;
   const wide = t.banner && !demo ? t.banner : "";
   const vert = t.format === "v";
-  const chs = chapterList(eps);
+  let chs = chapterList(eps);
+  // A poet world lists every chapter of the poet's works, even ones with no episodes yet.
+  if (TW?.LINEUP && t.chapters?.length) chs = t.chapters.map((c) => ({ n: c.n, name: c.en || `Chapter ${c.n}`, count: eps.filter((e) => String(e.chapter) === String(c.n)).length }));
   const epRow = (e) => {
     const ep = S.progress[id]?.epId === e.id ? S.progress[id] : null;
     const pct = ep && ep.dur ? Math.min(100, Math.round((ep.pos / ep.dur) * 100)) : 0;
@@ -790,7 +813,7 @@ async function vTitle(id, sub = "") {
       ${e.desc ? `<span class="ed">${esc(e.desc)}</span>` : ""}</button>`;
   };
   const synopsis = t.synopsis || t.desc || "";
-  const big = chs.length > 1 && t.kind !== "movie";
+  const big = (chs.length > 1 || (TW?.LINEUP && chs.length > 0)) && t.kind !== "movie";
   const cn = /^c(\d+)$/.exec(sub || "")?.[1];
   const playBtn = (e, label) => soon ? "" : e && playLabel ? `<button class="btn gold big" data-play="${esc(t.id)}" data-ep="${esc(e.id)}" data-nav>▶ ${esc(label)}</button>` : !e ? "" : STORE_APP ? `<a class="btn gold big" href="#plans" data-nav>Premium title</a>` : `<a class="btn gold big" href="#plans" data-nav>Subscribe to watch · ₹${PRICE}</a>`;
   if (big && cn && chs.some((c) => String(c.n) === cn)) return vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url });
@@ -819,8 +842,8 @@ async function vTitle(id, sub = "") {
     </div>
   </section>
   ${big ? `${worldOf(t.id) ? worldNav("chapters", worldOf(t.id)) : ""}<section class="chaps" id="episodes">
-    <div class="deps-h"><h2>Chapters</h2><span class="small">${eps.length} episodes in ${chs.length} chapters · pick one to see its episodes</span></div>
-    ${worldOf(t.id)?.works ? `<p class="small gapnote">${tr(`Season 1 brings ${eps.filter((e) => !isOpening(e)).length} of his most loved ghazals and an intro to each chapter of his life. Mir's complete works run to ${worldOf(t.id).works.total.toLocaleString("en-IN")} ghazals and poems in six diwans and other forms, and episode numbers follow that order — open a chapter to see every one in its place, and request the ones you want next.`, `पहले सीज़न में उनकी ${eps.filter((e) => !isOpening(e)).length} सबसे मशहूर ग़ज़लें हैं और उनकी ज़िंदगी के हर अध्याय की शुरुआत। मीर का पूरा कलाम छह दीवानों और दूसरी सिन्फ़ों में ${worldOf(t.id).works.total.toLocaleString("en-IN")} ग़ज़लों और नज़्मों का है, और एपिसोड नंबर उसी क्रम से हैं — कोई अध्याय खोलें, हर एक अपनी जगह दिखेगा; जो अगली चाहिए, माँग लें।`)}</p>` : ""}
+    <div class="deps-h"><h2>${chs.length === 1 ? tr("The works", "कलाम") : tr("Chapters", "अध्याय")}</h2><span class="small">${eps.length ? `${eps.length} episodes in ${chs.length} chapters · pick one to see its episodes` : TW?.LINEUP ? tr(`${TW.LINEUP.length} ${TW.works.kinds[TW.LINEUP.length === 1 ? 0 : 1]}${chs.length > 1 ? ` in ${chs.length} chapters of his life` : ""} · episodes coming soon`, `${TW.LINEUP.length} कलाम · एपिसोड जल्द`) : ""}</span></div>
+    ${TW?.works ? `<p class="small gapnote">${seriesNote(TW, eps, chs.length)}</p>` : ""}
     <div class="chgrid">${chs.map((c) => chapterCard(t, eps, c, chs.length)).join("")}</div>
   </section>` : t.kind !== "movie" && eps.length ? `<section class="deps" id="episodes">
     <div class="deps-h"><h2>Episodes</h2><span class="small">${eps.length} episode${eps.length === 1 ? "" : "s"}</span></div>
@@ -830,6 +853,14 @@ async function vTitle(id, sub = "") {
     ${like.length ? `<section class="rail"><div class="rail-h"><h2>More like this</h2></div><div class="grid">${like.map((x) => tile(x, "tall")).join("")}</div></section>` : ""}`;
 }
 
+// The note under a poet's chapters: how many works there are and what the episode numbers mean.
+function seriesNote(W, eps, nch) {
+  const made = eps.filter((e) => !isOpening(e)).length, total = W.LINEUP?.length || W.works.total || 0;
+  if (W.txt.seriesNote) return tr(...W.txt.seriesNote(made, total));
+  const [en, hi] = W.poet || ["the poet", "शायर"], k = W.works.kinds[total === 1 ? 0 : 1];
+  return tr(`${made ? `${made} episodes are ready. ` : ""}${en}'s works in our collection run to ${total} ${k}${nch > 1 ? `, in ${nch} chapters of his life` : ""}. Episode numbers follow that order and are being made one by one — open ${nch > 1 ? "a chapter" : "the list"} to see every work in its place, read his story, and tap Request on the ones you want first.`,
+    `${made ? `${made} एपिसोड तैयार हैं। ` : ""}हमारे संग्रह में ${hi} का कलाम ${total} ${k === "ghazals" ? "ग़ज़लों" : "रचनाओं"} का है${nch > 1 ? `, उनकी ज़िंदगी के ${nch} अध्यायों में` : ""}। एपिसोड नंबर उसी क्रम से हैं और एक-एक कर बन रहे हैं — हर रचना अपनी जगह देखें, उनकी कहानी पढ़ें, और जो पहले चाहिए उस पर माँगें दबाएँ।`);
+}
 // Chapters (folders) inside a series: episodes carry `chapter` (number) and `chapterName`.
 // The title page shows one chip per chapter and lists that chapter's episodes; series without chapters look as before.
 function chapterList(eps) {
@@ -850,12 +881,15 @@ function chapterCard(t, eps, c, total) {
   const mine = eps.filter((e) => String(e.chapter) === String(c.n));
   const p = S.progress[t.id]; const here = p && mine.find((e) => e.id === p.epId);
   const art = chapterArt(t, eps, c.n);
-  const range = mine.length ? `Episodes ${mine[0].n}–${mine[mine.length - 1].n}` : "";
-  return `<a class="chcard${here ? " here" : ""}" href="#t/${esc(t.id)}/c${esc(c.n)}" data-nav aria-label="Chapter ${esc(c.n)}: ${esc(m.en || c.name)}, ${c.count} episodes">
+  const W = worldOf(t.id), all = W?.LINEUP ? W.LINEUP.filter((x) => String(x[1]) === String(c.n)) : null;
+  const made = mine.filter((e) => !isOpening(e)).length, k = W?.LINEUP ? kindsFor(W, c.n) : null;
+  const range = all?.length ? `Episodes ${all[0][0]}–${all[all.length - 1][0]}` : mine.length ? `Episodes ${mine[0].n}–${mine[mine.length - 1].n}` : "";
+  const count = all ? (made ? `${made} of ${all.length} ${k[1]}` : `${all.length} ${k[all.length === 1 ? 0 : 1]} · coming soon`) : `${c.count} episodes`;
+  return `<a class="chcard${here ? " here" : ""}" href="#t/${esc(t.id)}/c${esc(c.n)}" data-nav aria-label="Chapter ${esc(c.n)}: ${esc(m.en || c.name)}, ${esc(count)}">
     <span class="chimg"${art ? ` style="background-image:url('${String(art).replace(/'/g, "%27")}')"` : ""}><span class="chnum" aria-hidden="true">${esc(c.n)}</span>
       <span class="chover"><span class="chno">Chapter ${esc(c.n)} of ${total}${m.yrs ? ` · ${esc(m.yrs)}` : ""}</span>${m.dev ? `<b class="chdev">${esc(m.dev)}</b>` : ""}<span class="chen">${esc(m.en || c.name)}</span></span></span>
     <span class="chtxt">${m.text ? `<span class="chp">${esc(m.text)}</span>` : ""}
-      <span class="chfoot"><span>${c.count} episodes${range ? ` · ${range}` : ""}</span><span class="chgo">${here ? `▶ Continue ep ${here.n}` : "Open ›"}</span></span></span>
+      <span class="chfoot"><span>${esc(count)}${range ? ` · ${range}` : ""}</span><span class="chgo">${here ? `▶ Continue ep ${here.n}` : "Open ›"}</span></span></span>
   </a>`;
 }
 function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
@@ -877,12 +911,12 @@ function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
       <div class="row dact">${playBtn(here || mine[0], here ? `Continue ep ${here.n}` : `Play episode ${mine[0]?.n}`)}</div>
     </div>
   </section>
-  ${worldOf(t.id) ? `<div class="chsw" role="tablist"><button role="tab" class="${S.chtab !== "read" ? "on" : ""}" data-chtab="eps" data-nav>${tr("Episodes", "एपिसोड")} · ${mine.length}</button><button role="tab" class="${S.chtab === "read" ? "on" : ""}" data-chtab="read" data-nav>${tr("Read this chapter", "यह अध्याय पढ़ें")}</button>${langSwitch()}</div>
+  ${worldOf(t.id) ? `<div class="chsw" role="tablist"><button role="tab" class="${S.chtab !== "read" ? "on" : ""}" data-chtab="eps" data-nav>${!mine.length && worldOf(t.id)?.LINEUP ? `${tr("Works", "कलाम")} · ${worldOf(t.id).LINEUP.filter((x) => String(x[1]) === cn).length}` : `${tr("Episodes", "एपिसोड")} · ${mine.length}`}</button><button role="tab" class="${S.chtab === "read" ? "on" : ""}" data-chtab="read" data-nav>${tr("Read this chapter", "यह अध्याय पढ़ें")}</button>${langSwitch()}</div>
   <section class="chread" id="chread" data-ch="${esc(cn)}" data-title="${esc(t.id)}"${S.chtab === "read" ? "" : " hidden"}></section>` : ""}
   <section class="deps" id="episodes"${worldOf(t.id) && S.chtab === "read" ? " hidden" : ""}>
-    ${worldOf(t.id)?.LINEUP ? (() => { const W = worldOf(t.id), tot = W.LINEUP.filter((x) => String(x[1]) === cn).length, made = mine.filter((e) => !isOpening(e)).length, k = cn === "7" ? W.works.ch7 : W.works.kinds;
+    ${worldOf(t.id)?.LINEUP ? (() => { const W = worldOf(t.id), tot = W.LINEUP.filter((x) => String(x[1]) === cn).length, made = mine.filter((e) => !isOpening(e)).length, k = kindsFor(W, cn);
       return `<div class="deps-h"><h2>Episodes</h2><span class="small">${tr(`${made} of ${tot} ${k[1]} now${mine.some(isOpening) ? " · plus the chapter intro" : ""}`, `${tot} में से ${made} अभी${mine.some(isOpening) ? " · और अध्याय की शुरुआत" : ""}`)}</span></div>
-      <p class="small gapnote">${tr(`Episode numbers follow Mir's complete works in order. The ${tot - made} ${k[1]} not made yet are shown in their places as “coming soon”. Tap Request on any you'd like to see sooner.`, `एपिसोड नंबर मीर के पूरे कलाम के क्रम से हैं। जो ${tot - made} अभी नहीं बने, वो अपनी जगह “जल्द आ रही हैं” दिखते हैं। जो जल्दी देखना चाहें, उस पर माँगें दबाएँ।`)}</p>
+      <p class="small gapnote">${tr(`Episode numbers follow ${W.poet[0]}'s ${W.dyn ? "works" : "complete works"} in order. The ${tot - made} ${k[tot - made === 1 ? 0 : 1]} not made yet ${tot - made === 1 ? "is" : "are"} shown in ${tot - made === 1 ? "its place" : "their places"} as “coming soon”. Tap Request on any you'd like to see sooner.`, `एपिसोड नंबर ${W.poet[1]} के कलाम के क्रम से हैं। जो ${tot - made} अभी नहीं बने, वो अपनी जगह “जल्द आ रही हैं” दिखते हैं। जो जल्दी देखना चाहें, उस पर माँगें दबाएँ।`)}</p>
       <div class="eps${vert ? " v" : ""}">${withGaps(W, cn, mine, epRow)}</div>`; })() : `<div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
     <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>`}
   </section>
@@ -1114,7 +1148,7 @@ async function route() {
   const h = decodeURIComponent((location.hash || "#home").slice(1));
   let [r, arg, sub] = h.split("/");
   // Another poet's world: #mir/life/2 → the life page of Mir's world.
-  const RW = WORLDS.find((w) => w.slug && w.slug === r); if (RW) [r, arg, sub] = h.split("/").slice(1);
+  const RW = worldBySlug(r); if (RW) [r, arg, sub] = h.split("/").slice(1);
   // Deep link to a moment: #play/<titleId>/<episodeId>/<seconds> opens the title and plays that episode from that second.
   if (r === "play" && arg && sub) { const at = Math.max(0, Number(h.split("/")[3]) || 0); location.replace("#t/" + encodeURIComponent(arg)); setTimeout(() => play(arg, sub, false, false, at), 400); return; }
   if (r === "help" || r === "help-live") { location.replace("#home"); setTimeout(() => (r === "help-live" && S.user ? help.goLive() : help.open()), 300); return; }
