@@ -260,19 +260,19 @@ function withGaps(W, cn, mine, epRow) {
 // A work not made yet, shown like an episode: a picture, its number and title, and a Request button.
 function soonCard(W, x) {
   const P = W.THUMBS || [], art = P.length ? P[(x[0] * 7919) % P.length] : "";
-  return `<div class="ep soon" data-n="${x[0]}">
+  return `<a class="ep soon" data-n="${x[0]}" href="${wh(W, `w/${x[0]}`)}" data-nav data-q="${esc(`${x[0]} ${x[2]} ${x[3] || ""} ${x[5] || ""}`.toLowerCase())}">
       <span class="ethumb real" style="${art ? `background-image:url('${String(art).replace(/'/g, "%27")}')` : ""}"><span class="esoon">${tr("Coming soon", "जल्द आ रहा है")}</span></span>
       <span class="einfo"><span class="etop"><span class="en">${x[0]}</span></span>
         <b class="et">${esc(x[2])}</b>
         ${x[5] ? `<span class="edev">${esc(x[5])}</span>` : ""}
         <span class="emeta">${x[4] ? `${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</span>
-        <button class="btn sm ghost ereq" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request this one", "ये माँगें")}</button></span>
-      ${x[3] ? `<span class="ed">${esc(x[3])}</span>` : ""}</div>`;
+        <span class="row ereqs"><span class="btn sm gold">${tr("Read it now", "अभी पढ़ें")}</span><button class="btn sm ghost ereq" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request the episode", "एपिसोड माँगें")}</button></span></span>
+      ${x[3] ? `<span class="ed">${esc(x[3])}</span>` : ""}</a>`;
 }
 // "Request" on a coming-soon work: a note to the team through the help chat, once per work on this device.
 document.addEventListener("click", async (ev) => {
   const b = ev.target.closest("[data-askwork]"); if (!b) return;
-  ev.preventDefault();
+  ev.preventDefault(); ev.stopPropagation();
   const [tid, n, name] = b.dataset.askwork.split("|"); const t = byId(tid);
   if (!S.user) { toast(tr("Sign in to request an episode.", "एपिसोड माँगने के लिए साइन इन करें।")); location.hash = "#signin"; return; }
   let asked = []; try { asked = JSON.parse(localStorage.getItem("askedWorks") || "[]"); } catch { /* storage off */ }
@@ -745,6 +745,7 @@ function vSearch(q = "") {
     ${words.length ? "" : `<p class="qhint">Remember a sher but not the ghazal? Type or say any part of it, in Hindi, Urdu or English letters: <button class="linkish" data-qtry="dil e nadan" data-nav>dil e nadan</button> · <button class="linkish" data-qtry="नींद क्यूँ रात भर नहीं आती" data-nav>नींद क्यूँ रात भर</button> · <button class="linkish" data-qtry="qarz ki peete the" data-nav>qarz ki peete the</button></p>`}
     <div id="pplhits">${peopleHits(q)}</div>
     <div id="shers" class="sherhits" aria-live="polite"></div>
+    <div id="workhits" aria-live="polite"></div>
     <div class="grid" id="hits">${(words.length ? hits : visible().slice(0, 12)).map((t) => tile(t)).join("")}</div>
     ${words.length && !hits.length ? `<div id="qnone">${empty(`No titles or shers match “${esc(q)}”.`)}</div>` : ""}`;
 }
@@ -868,6 +869,61 @@ function seriesNote(W, eps, nch) {
   return tr(`${made ? `${made} episodes are ready. ` : ""}${en}'s works in our collection run to ${total} ${k}${nch > 1 ? `, in ${nch} chapters of his life` : ""}. Episode numbers follow that order and are being made one by one — open ${nch > 1 ? "a chapter" : "the list"} to see every work in its place, read his story, and tap Request on the ones you want first.`,
     `${made ? `${made} एपिसोड तैयार हैं। ` : ""}हमारे संग्रह में ${hi} का कलाम ${total} ${k === "ghazals" ? "ग़ज़लों" : "रचनाओं"} का है${nch > 1 ? `, उनकी ज़िंदगी के ${nch} अध्यायों में` : ""}। एपिसोड नंबर उसी क्रम से हैं और एक-एक कर बन रहे हैं — हर रचना अपनी जगह देखें, उनकी कहानी पढ़ें, और जो पहले चाहिए उस पर माँगें दबाएँ।`);
 }
+// Reading a work before its episode exists: the full text in Devanagari and Roman, with meanings where we have them.
+const TEXTS = new Map();
+async function workText(W, n) {
+  const b = Math.floor((n - 1) / 50), key = `${W.slug || "ghalib"}/${b}`;
+  if (!TEXTS.has(key)) TEXTS.set(key, fetch(`series/${W.slug}/texts/${b}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+  return (await TEXTS.get(key))[n] || null;
+}
+async function vWork(W, n) {
+  const t = byId(W.id); if (!t) return empty("We couldn't find that poet.", `<a class="btn ghost" href="#home">Go home</a>`);
+  await Promise.all([loadWorld(W).catch(() => null), loadLineup(W), loadThumbs(W)]);
+  const L = W.LINEUP || [], i = L.findIndex((x) => x[0] === n), x = L[i];
+  if (!x) return empty("We couldn't find that work.", `<a class="btn ghost" href="#t/${esc(W.id)}">${esc(t.title)}</a>`);
+  const [txt, eps] = await Promise.all([workText(W, n), episodesOf(W.id).catch(() => [])]);
+  const ep = eps.find((e) => Number(e.n) === n && !isOpening(e));
+  const m = chapterMeta(t, x[1]) || {}, art = (W.THUMBS || [])[(n * 7919) % Math.max(1, (W.THUMBS || []).length)] || m.img || "";
+  const mode = S.wscript || "both", prev = L[i - 1], next = L[i + 1];
+  const sh = txt?.s || [];
+  const sher = (lines, k) => `<li class="wsher" id="s${k + 1}"><span class="wsn">${k + 1}</span><div>
+      ${mode !== "ro" ? `<p class="wdev" lang="hi">${lines.map(esc).join("<br>")}</p>` : ""}
+      ${mode !== "dev" && txt.r?.[k] ? `<p class="wro">${txt.r[k].map(esc).join("<br>")}</p>` : ""}
+      ${txt.x?.[k] ? `<details class="wexp"${S.wopen ? " open" : ""}><summary data-nav>${tr("Meaning", "मतलब")}</summary><p lang="hi">${esc(txt.x[k])}</p></details>` : ""}
+      <button class="linkish wshare" data-wshare="${k}" data-nav>${tr("Share this sher", "ये शेर भेजें")}</button></div></li>`;
+  const nav = (y, d) => y ? `<a class="wnav ${d}" href="${wh(W, `w/${y[0]}`)}" data-nav><span class="small">${d === "prev" ? "‹ " + tr("Previous", "पिछला") : tr("Next", "अगला") + " ›"} · ${y[0]}</span><b>${esc(y[2])}</b></a>` : "<span></span>";
+  S.wcur = { W, n, x, txt };
+  return `<section class="wpage">${worldNav("chapters", W)}
+    <header class="whero"${art ? ` style="--wart:url('${String(art).replace(/'/g, "%27")}')"` : ""}>
+      <a class="chback" href="#t/${esc(W.id)}/c${esc(x[1])}" data-nav>‹ ${esc(t.title)} · ${tr("Chapter", "अध्याय")} ${esc(x[1])}${m.en ? ` · ${esc(m.en)}` : ""}</a>
+      <span class="eyebrow">${n} · ${esc(txt?.f || kindsFor(W, x[1])[0])}${sh.length ? ` · ${sh.length} ${sh.length === 1 ? "sher" : "shers"}` : ""}</span>
+      <h1>${esc(x[2])}</h1>
+      ${x[5] ? `<p class="wfirst" lang="hi">${esc(x[5])}</p>` : ""}
+      ${x[3] ? `<p class="wen">“${esc(x[3])}”</p>` : ""}
+      ${txt?.g ? `<p class="wgist" lang="hi">${esc(txt.g)}</p>` : ""}
+      <div class="row">${ep ? `<button class="btn gold" data-play="${esc(W.id)}" data-ep="${esc(ep.id)}" data-nav>▶ ${tr("Watch the episode", "एपिसोड देखें")}</button>` : `<button class="btn gold" data-askwork="${esc(W.id)}|${n}|${esc(x[2])}" data-nav>${tr("Request the episode", "एपिसोड माँगें")}</button><span class="small wsoon">${tr("The episode, recited and explained, is coming soon. Read it here meanwhile.", "एपिसोड, पढ़ कर और समझा कर, जल्द आ रहा है। तब तक यहाँ पढ़ें।")}</span>`}</div>
+    </header>
+    <div class="wbar" role="group" aria-label="Script">${[["both", tr("Both", "दोनों")], ["dev", "देवनागरी"], ["ro", "Roman"]].map(([k, l]) => `<button class="chip ${mode === k ? "on" : ""}" data-wscript="${k}" data-nav>${l}</button>`).join("")}${txt?.x ? `<button class="chip ${S.wopen ? "on" : ""}" data-wopen data-nav>${tr("All meanings", "सारे मतलब")}</button>` : ""}${langSwitch()}</div>
+    ${sh.length ? `<ol class="wtext">${sh.map(sher).join("")}</ol>` : `<p class="small">${tr("The text of this work isn't in our collection yet.", "इस कलाम का मतन अभी हमारे संग्रह में नहीं है।")}</p>`}
+    ${sh.length && !txt?.x ? `<p class="small wnote">${tr("Line-by-line meanings arrive with the episode.", "हर शेर का मतलब एपिसोड के साथ आएगा।")}</p>` : ""}
+    <nav class="chnav">${nav(prev, "prev")}${nav(next, "next")}</nav>
+  </section>`;
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("[data-wscript]"); if (a) { S.wscript = a.dataset.wscript; S.keepScroll = true; route(); return; }
+  if (e.target.closest("[data-wopen]")) { S.wopen = !S.wopen; S.keepScroll = true; route(); return; }
+  const sb = e.target.closest("[data-wshare]"); if (sb && S.wcur) { const { W, x, txt } = S.wcur, k = Number(sb.dataset.wshare);
+    import("./sher-card.js").then((m) => m.shareSherCard({ text: (txt.s[k] || []).join("\n") }, { series: byId(W.id)?.title || "", title: x[2] })).catch(() => {}); }
+});
+// Filter a chapter's works as you type (title, first line, English line).
+document.addEventListener("input", (e) => {
+  const q = e.target.closest?.("[data-wfind]"); if (!q) return;
+  const v = q.value.trim().toLowerCase(), key = v ? soundKey(v) : "";
+  let shown = 0, all = 0;
+  for (const el of document.querySelectorAll(".eps .ep")) { all++; const hay = (el.dataset.q || el.textContent).toLowerCase();
+    const ok = !v || hay.includes(v) || (key && soundKey(hay).includes(key)); el.hidden = !ok; if (ok) shown++; }
+  const n = $("#wfindn"); if (n) n.textContent = v ? tr(`${shown} of ${all}`, `${all} में से ${shown}`) : "";
+});
 // Chapters (folders) inside a series: episodes carry `chapter` (number) and `chapterName`.
 // The title page shows one chip per chapter and lists that chapter's episodes; series without chapters look as before.
 function chapterList(eps) {
@@ -922,8 +978,9 @@ function vChapter({ t, eps, chs, cn, epRow, playBtn, vert, url }) {
   <section class="chread" id="chread" data-ch="${esc(cn)}" data-title="${esc(t.id)}"${S.chtab === "read" ? "" : " hidden"}></section>` : ""}
   <section class="deps" id="episodes"${worldOf(t.id) && S.chtab === "read" ? " hidden" : ""}>
     ${worldOf(t.id)?.LINEUP ? (() => { const W = worldOf(t.id), tot = W.LINEUP.filter((x) => String(x[1]) === cn).length, made = mine.filter((e) => !isOpening(e)).length, k = kindsFor(W, cn);
-      return `<div class="deps-h"><h2>Episodes</h2><span class="small">${tr(`${made} of ${tot} ${k[1]} now${mine.some(isOpening) ? " · plus the chapter intro" : ""}`, `${tot} में से ${made} अभी${mine.some(isOpening) ? " · और अध्याय की शुरुआत" : ""}`)}</span></div>
-      <p class="small gapnote">${tr(`Episode numbers follow ${W.poet[0]}'s ${W.dyn ? "works" : "complete works"} in order. The ${tot - made} ${k[tot - made === 1 ? 0 : 1]} not made yet ${tot - made === 1 ? "is" : "are"} shown in ${tot - made === 1 ? "its place" : "their places"} as “coming soon”. Tap Request on any you'd like to see sooner.`, `एपिसोड नंबर ${W.poet[1]} के कलाम के क्रम से हैं। जो ${tot - made} अभी नहीं बने, वो अपनी जगह “जल्द आ रही हैं” दिखते हैं। जो जल्दी देखना चाहें, उस पर माँगें दबाएँ।`)}</p>
+      return `<div class="wfind"><input type="search" data-wfind placeholder="${tr(`Search the ${tot} ${k[1]} of this chapter: a word, a line, a title…`, `इस अध्याय के ${tot} कलाम में खोजें: कोई लफ़्ज़, मिसरा, उनवान…`)}" aria-label="Search this chapter" data-nav><span class="small" id="wfindn"></span></div>
+      <div class="deps-h"><h2>Episodes</h2><span class="small">${tr(`${made} of ${tot} ${k[1]} now${mine.some(isOpening) ? " · plus the chapter intro" : ""}`, `${tot} में से ${made} अभी${mine.some(isOpening) ? " · और अध्याय की शुरुआत" : ""}`)}</span></div>
+      <p class="small gapnote">${tr(`Episode numbers follow ${W.poet[0]}'s ${W.dyn ? "works" : "complete works"} in order. The ${tot - made} ${k[tot - made === 1 ? 0 : 1]} not made yet ${tot - made === 1 ? "is" : "are"} shown in ${tot - made === 1 ? "its place" : "their places"} as “coming soon”. Tap any one to read it now, with its full text, and Request the ones you'd like as episodes sooner.`, `एपिसोड नंबर ${W.poet[1]} के कलाम के क्रम से हैं। जो ${tot - made} अभी नहीं बने, वो अपनी जगह “जल्द आ रही हैं” दिखते हैं। जो जल्दी देखना चाहें, उस पर माँगें दबाएँ।`)}</p>
       <div class="eps${vert ? " v" : ""}">${withGaps(W, cn, mine, epRow)}</div>`; })() : `<div class="deps-h"><h2>Episodes</h2><span class="small">${mine.length} episodes · ${mine[0]?.n}–${mine[mine.length - 1]?.n} of ${eps.length}</span></div>
     <div class="eps${vert ? " v" : ""}">${mine.map(epRow).join("")}</div>`}
   </section>
@@ -1167,6 +1224,7 @@ async function route() {
   else if (r === "people") { html = await vPeople(arg, RW || WG); tab = ""; }
   else if (r === "life") { html = await vLife(arg, RW || WG); tab = ""; }
   else if (r === "pictures") { html = await vPictures(arg, RW || WG); tab = ""; }
+  else if (r === "w" && RW) { html = await vWork(RW, Number(arg)); tab = ""; }
   else if (r === "plans") html = vPlans();
   else if (r === "pitch") { html = vPitch(); tab = "pitch"; }
   else if (r === "account") html = vAccount();
@@ -1564,7 +1622,22 @@ async function fillSherOfDay() {
   host.hidden = false;
 }
 // [/SHER_OF_DAY]
+let WIDX = null;
+async function fillWorks(q) {
+  const box = $("#workhits"); if (!box) return;
+  const qq = String(q || "").trim(); if (qq.length < 3) { box.innerHTML = ""; return; }
+  WIDX ||= fetch("series/works-index.json").then((r) => r.json()).then((rows) => rows.map((r) => ({ r, k: soundKey(`${r[3]} ${r[5]}`), e: String(r[4] || "").toLowerCase() }))).catch(() => { WIDX = null; return []; });
+  const rows = await WIDX; if ($("#q")?.value.trim() !== qq && S.q !== qq) return;
+  const key = soundKey(qq), low = qq.toLowerCase();
+  const hits = rows.filter((x) => (key.length >= 3 && x.k.includes(key)) || x.e.includes(low)).slice(0, 24);
+  if (!hits.length) { box.innerHTML = ""; return; }
+  const none = $("#qnone"); if (none) none.hidden = true;
+  box.innerHTML = `<h2 class="rowh">${tr("Ghazals and poems", "ग़ज़लें और नज़्में")} <span class="small">${hits.length === 24 ? "24+" : hits.length}</span></h2><div class="whits">${hits.map(({ r }) => {
+    const W = worldBySlug(r[0]); const t = W && byId(W.id); if (!W || !t) return "";
+    return `<a class="whit" href="${wh(W, `w/${r[1]}`)}" data-nav><b>${esc(r[3])}</b><span lang="hi">${esc(r[5] || "")}</span><small>${esc(t.title.split(" — ")[0])} · ${r[1]}${r[4] ? ` · ${esc(r[4])}` : ""}</small></a>`; }).join("")}</div>`;
+}
 async function fillShers(q) {
+  fillWorks(q);
   const box = $("#shers"); if (!box) return;
   const qq = String(q || "").trim();
   { const ph = $("#pplhits"); if (ph) { ph.innerHTML = peopleHits(qq); if (ph.innerHTML) { const nn = $("#qnone"); if (nn) nn.hidden = true; } } }
