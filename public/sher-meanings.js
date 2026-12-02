@@ -79145,6 +79145,740 @@ export const MEANINGS = {
    }
   }
  ],
+ "138": [
+  {
+   "en": "So greatly does it course, turning to blood, through the vine's veins, that the wave of wine has spread its wings on the great pinion of colour. Wine imagined as a bird taking flight on colour-plumed wings. The opening verse; tentative reading.",
+   "hi": "बस-कि दौड़े है रग-ए-ताक (बेल की रग) में ख़ूँ हो-हो कर; शहपर-ए-रंग (रंग के शाह-पर) से है बाल-कुशा (पर-कुशा/उड़ान भरती) मौज-ए-शराब। बेल की रग में (शीरा) ख़ून बन-बन कर इतना दौड़ता है कि मौज-ए-शराब रंग के शाह-पर पर अपने पंख फैलाए (उड़ान भरती) है। मतला; तशरीह ज़न्नी।",
+   "ur": "بس کہ دوڑے ہے رگِ تاک (بیل کی رگ) میں خوں ہو ہو کر؛ شہ پرِ رنگ (رنگ کے شاہ پر) سے ہے بال کشا (پر کشا/اڑان بھرتی) موجِ شراب۔ بیل کی رگ میں (شیرہ) خون بن بن کر اتنا دوڑتا ہے کہ موجِ شراب رنگ کے شاہ پر پر اپنے پنکھ پھیلائے (اڑان بھرتی) ہے۔ مطلع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "bas-ki daude hai rag-e-tak mein",
+      "so much does it course in the vine's vein"
+     ],
+     [
+      "khuN ho ho kar",
+      "turning, again and again, to blood"
+     ],
+     [
+      "shahpar-e-rang se",
+      "on the great pinion of colour"
+     ],
+     [
+      "bal-kusha hai mauj-e-sharab",
+      "the wave of wine has spread its wings"
+     ]
+    ],
+    "hi": [
+     [
+      "बस-कि दौड़े है रग-ए-ताक में",
+      "बेल की रग में दौड़े"
+     ],
+     [
+      "ख़ूँ हो-हो कर",
+      "ख़ून बन-बन कर"
+     ],
+     [
+      "शहपर-ए-रंग से",
+      "रंग के शाह-पर पर"
+     ],
+     [
+      "बाल-कुशा है मौज-ए-शराब",
+      "मौज-ए-शराब पर फैलाए"
+     ]
+    ],
+    "ur": [
+     [
+      "بس کہ دوڑے ہے رگِ تاک میں",
+      "بیل کی رگ میں دوڑے"
+     ],
+     [
+      "خوں ہو ہو کر",
+      "خون بن بن کر"
+     ],
+     [
+      "شہ پرِ رنگ سے",
+      "رنگ کے شاہ پر پر"
+     ],
+     [
+      "بال کشا ہے موجِ شراب",
+      "موجِ شراب پر پھیلائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "The thoroughfare of imagination is lit as with festive lamps by a wave of roses; so greatly does the wave of wine display its splendour within the fancy. The inner vision ablaze with wine-and-rose radiance. A fine verse; tentative reading.",
+   "hi": "मौजा-ए-गुल (फूलों की मौज) से चराग़ाँ है गुज़र-गाह-ए-ख़याल (ख़याल की गुज़रगाह); है तसव्वुर में ज़ि-बस (इस क़दर) जल्वा-नुमा मौज-ए-शराब। ख़याल की गुज़रगाह फूलों की मौज से चराग़ाँ है — क्यूँकि तसव्वुर में मौज-ए-शराब इस क़दर जल्वा दिखा रही है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "موجۂ گل (پھولوں کی موج) سے چراغاں ہے گزر گاہِ خیال (خیال کی گزرگاہ)؛ ہے تصور میں ز بس (اس قدر) جلوہ نما موجِ شراب۔ خیال کی گزرگاہ پھولوں کی موج سے چراغاں ہے — کیونکہ تصور میں موجِ شراب اس قدر جلوہ دکھا رہی ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "mauja-e-gul se charaghaN hai",
+      "is lit (as with festive lamps) by a wave of roses"
+     ],
+     [
+      "guzar-gah-e-khayal",
+      "the thoroughfare of imagination"
+     ],
+     [
+      "hai tasavvur mein zi-bas",
+      "so greatly, in the fancy"
+     ],
+     [
+      "jalwa-numa mauj-e-sharab",
+      "the wave of wine displays its splendour"
+     ]
+    ],
+    "hi": [
+     [
+      "मौजा-ए-गुल से चराग़ाँ है",
+      "फूलों की मौज से चराग़ाँ है"
+     ],
+     [
+      "गुज़र-गाह-ए-ख़याल",
+      "ख़याल की गुज़रगाह"
+     ],
+     [
+      "है तसव्वुर में ज़ि-बस",
+      "तसव्वुर में इस क़दर"
+     ],
+     [
+      "जल्वा-नुमा मौज-ए-शराब",
+      "मौज-ए-शराब जल्वा दिखाए"
+     ]
+    ],
+    "ur": [
+     [
+      "موجۂ گل سے چراغاں ہے",
+      "پھولوں کی موج سے چراغاں ہے"
+     ],
+     [
+      "گزر گاہِ خیال",
+      "خیال کی گزرگاہ"
+     ],
+     [
+      "ہے تصور میں ز بس",
+      "تصور میں اس قدر"
+     ],
+     [
+      "جلوہ نما موجِ شراب",
+      "موجِ شراب جلوہ دکھائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Behind the veil of intoxication, the wave of wine is absorbed in the spectacle of the mind; for it is ever bent on its own growth and flourishing. Wine and the drunken imagination feed each other. A fine verse; tentative reading.",
+   "hi": "नश्शे के पर्दे में है महव-ए-तमाशा-ए-दिमाग़ (दिमाग़ के तमाशे में ग़र्क़); बस-कि रखती है सर-ए-नश-ओ-नुमा (बढ़ने-फैलने की धुन) मौज-ए-शराब। मौज-ए-शराब नश्शे के पर्दे में दिमाग़ के तमाशे में महव है — क्यूँकि उसे तो हमेशा नश-ओ-नुमा (बढ़ने) की धुन रहती है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "نشے کے پردے میں ہے محوِ تماشائے دماغ (دماغ کے تماشے میں غرق)؛ بس کہ رکھتی ہے سرِ نشو و نما (بڑھنے پھیلنے کی دھن) موجِ شراب۔ موجِ شراب نشے کے پردے میں دماغ کے تماشے میں محو ہے — کیونکہ اسے تو ہمیشہ نشو و نما (بڑھنے) کی دھن رہتی ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "nashshe ke parde mein",
+      "within the veil of intoxication"
+     ],
+     [
+      "mahv-e-tamasha-e-dimagh",
+      "absorbed in the spectacle of the mind"
+     ],
+     [
+      "bas-ki rakhti hai",
+      "inasmuch as it keeps"
+     ],
+     [
+      "sar-e-nash-o-numa mauj-e-sharab",
+      "the wave of wine (its) bent on growth and flourishing"
+     ]
+    ],
+    "hi": [
+     [
+      "नश्शे के पर्दे में",
+      "नश्शे के पर्दे में"
+     ],
+     [
+      "महव-ए-तमाशा-ए-दिमाग़",
+      "दिमाग़ के तमाशे में महव"
+     ],
+     [
+      "बस-कि रखती है",
+      "क्यूँकि रखती है"
+     ],
+     [
+      "सर-ए-नश-ओ-नुमा मौज-ए-शराब",
+      "बढ़ने की धुन मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "نشے کے پردے میں",
+      "نشے کے پردے میں"
+     ],
+     [
+      "محوِ تماشائے دماغ",
+      "دماغ کے تماشے میں محو"
+     ],
+     [
+      "بس کہ رکھتی ہے",
+      "کیونکہ رکھتی ہے"
+     ],
+     [
+      "سرِ نشو و نما موجِ شراب",
+      "بڑھنے کی دھن موجِ شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "From the wave of newly-sprung verdure to the wave of wine, all are in one and the same state — set surging by the mood of the season. Spring's ecstasy puts everything into one continuous swell. A fine verse; tentative reading.",
+   "hi": "एक 'आलम पे हैं तूफ़ानी-ए-कैफ़ियत-ए-फ़स्ल (मौसम की कैफ़ियत के तूफ़ानी); मौजा-ए-सब्ज़ा-ए-नौ-ख़ेज़ (ताज़ा उगती घास की मौज) से ता मौज-ए-शराब। ताज़ा सब्ज़े की मौज से लेकर मौज-ए-शराब तक — सब एक ही 'आलम में, मौसम की कैफ़ियत से तूफ़ानी (मौजज़न) हैं। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ایک عالم پہ ہیں طوفانیِ کیفیتِ فصل (موسم کی کیفیت کے طوفانی)؛ موجۂ سبزۂ نو خیز (تازہ اگتی گھاس کی موج) سے تا موجِ شراب۔ تازہ سبزے کی موج سے لے کر موجِ شراب تک — سب ایک ہی عالم میں، موسم کی کیفیت سے طوفانی (موجزن) ہیں۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "ek alam pe hain",
+      "are (all) in one and the same state"
+     ],
+     [
+      "tufani-e-kaifiyat-e-fasl",
+      "made stormy by the mood of the season"
+     ],
+     [
+      "mauja-e-sabza-e-nau-khez se",
+      "from the wave of newly-sprung verdure"
+     ],
+     [
+      "ta mauj-e-sharab",
+      "to the wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "एक 'आलम पे हैं",
+      "सब एक ही 'आलम में"
+     ],
+     [
+      "तूफ़ानी-ए-कैफ़ियत-ए-फ़स्ल",
+      "मौसम की कैफ़ियत से तूफ़ानी"
+     ],
+     [
+      "मौजा-ए-सब्ज़ा-ए-नौ-ख़ेज़ से",
+      "ताज़ा घास की मौज से"
+     ],
+     [
+      "ता मौज-ए-शराब",
+      "मौज-ए-शराब तक"
+     ]
+    ],
+    "ur": [
+     [
+      "ایک عالم پہ ہیں",
+      "سب ایک ہی عالم میں"
+     ],
+     [
+      "طوفانیِ کیفیتِ فصل",
+      "موسم کی کیفیت سے طوفانی"
+     ],
+     [
+      "موجۂ سبزۂ نو خیز سے",
+      "تازہ گھاس کی موج سے"
+     ],
+     [
+      "تا موجِ شراب",
+      "موجِ شراب تک"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Bravo the rose-season — it is a commentary on the whole tumult of existence; and blessed is the wave of wine — the guide that leads the drop to the sea. Intoxication as the path of self-loss in the Whole. A fine, mystical-exuberant verse; tentative reading.",
+   "hi": "शरह-ए-हंगामा-ए-हस्ती (हस्ती के हंगामे की तशरीह) है ज़हे मौसम-ए-गुल (वाह मौसम-ए-गुल!); रह-बर-ए-क़तरा-बा-दरिया (क़तरे को दरिया तक ले जाने वाला) है ख़ुशा मौज-ए-शराब (ख़ुश रहे मौज-ए-शराब!)। वाह मौसम-ए-गुल! — ये तो हस्ती के सारे हंगामे की तशरीह है; और ख़ुश रहे मौज-ए-शराब — ये तो क़तरे को दरिया तक पहुँचाने वाली रहनुमा है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "شرحِ ہنگامۂ ہستی (ہستی کے ہنگامے کی تشریح) ہے زہے موسمِ گل (واہ موسمِ گل!)؛ رہ برِ قطرہ بہ دریا (قطرے کو دریا تک لے جانے والا) ہے خوشا موجِ شراب (خوش رہے موجِ شراب!)۔ واہ موسمِ گل! — یہ تو ہستی کے سارے ہنگامے کی تشریح ہے؛ اور خوش رہے موجِ شراب — یہ تو قطرے کو دریا تک پہنچانے والی رہنما ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "sharh-e-hangama-e-hasti hai",
+      "is the commentary on the tumult of existence"
+     ],
+     [
+      "zahe mausam-e-gul",
+      "bravo the rose-season!"
+     ],
+     [
+      "rah-bar-e-qatra-ba-darya hai",
+      "is the guide leading the drop to the sea"
+     ],
+     [
+      "khusha mauj-e-sharab",
+      "blessed be the wave of wine!"
+     ]
+    ],
+    "hi": [
+     [
+      "शरह-ए-हंगामा-ए-हस्ती है",
+      "हस्ती के हंगामे की तशरीह है"
+     ],
+     [
+      "ज़हे मौसम-ए-गुल",
+      "वाह मौसम-ए-गुल"
+     ],
+     [
+      "रह-बर-ए-क़तरा-बा-दरिया है",
+      "क़तरे को दरिया तक ले जाने वाला"
+     ],
+     [
+      "ख़ुशा मौज-ए-शराब",
+      "ख़ुश रहे मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "شرحِ ہنگامۂ ہستی ہے",
+      "ہستی کے ہنگامے کی تشریح ہے"
+     ],
+     [
+      "زہے موسمِ گل",
+      "واہ موسمِ گل"
+     ],
+     [
+      "رہ برِ قطرہ بہ دریا ہے",
+      "قطرے کو دریا تک لے جانے والا"
+     ],
+     [
+      "خوشا موجِ شراب",
+      "خوش رہے موجِ شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "My senses fly away at the sight of the rose's splendour, Asad; again the time has come for the wave of wine to spread its wings. Spring's rose-glory calls back the season of wine. A fine verse.",
+   "hi": "होश उड़ते हैं मिरे जल्वा-ए-गुल देख, असद; फिर हुआ वक़्त कि हो बाल-कुशा (पर-कुशा) मौज-ए-शराब। गुल का जल्वा देखकर मेरे होश उड़ जाते हैं, असद — फिर वो वक़्त आ गया कि मौज-ए-शराब अपने पंख फैलाए। ख़ूबसूरत शेर।",
+   "ur": "ہوش اڑتے ہیں مرے جلوۂ گل دیکھ، اسد؛ پھر ہوا وقت کہ ہو بال کشا (پر کشا) موجِ شراب۔ گل کا جلوہ دیکھ کر میرے ہوش اڑ جاتے ہیں، اسد — پھر وہ وقت آ گیا کہ موجِ شراب اپنے پنکھ پھیلائے۔ خوبصورت شعر۔",
+   "words": {
+    "en": [
+     [
+      "hosh udte hain mere",
+      "my senses fly away"
+     ],
+     [
+      "jalwa-e-gul dekh",
+      "seeing the rose's splendour"
+     ],
+     [
+      "phir hua vaqt",
+      "again the time has come"
+     ],
+     [
+      "ki ho bal-kusha mauj-e-sharab",
+      "for the wave of wine to spread its wings"
+     ]
+    ],
+    "hi": [
+     [
+      "होश उड़ते हैं मिरे",
+      "मेरे होश उड़ते हैं"
+     ],
+     [
+      "जल्वा-ए-गुल देख",
+      "गुल का जल्वा देख"
+     ],
+     [
+      "फिर हुआ वक़्त",
+      "फिर वक़्त आ गया"
+     ],
+     [
+      "कि हो बाल-कुशा मौज-ए-शराब",
+      "कि मौज-ए-शराब पर फैलाए"
+     ]
+    ],
+    "ur": [
+     [
+      "ہوش اڑتے ہیں مرے",
+      "میرے ہوش اڑتے ہیں"
+     ],
+     [
+      "جلوۂ گل دیکھ",
+      "گل کا جلوہ دیکھ"
+     ],
+     [
+      "پھر ہوا وقت",
+      "پھر وقت آ گیا"
+     ],
+     [
+      "کہ ہو بال کشا موجِ شراب",
+      "کہ موجِ شراب پر پھیلائے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Again the time has come for the wave of wine to spread its wings; may the wave of wine give the wine-duck the heart and stroke of a swimmer! The duck-shaped flask swimming on the wine's swell. A fine, playful verse; tentative reading.",
+   "hi": "फिर हुआ वक़्त कि हो बाल-कुशा मौज-ए-शराब; दे बत-ए-मय (बत्तख़-नुमा सुराही) को दिल-ओ-दस्त-ए-शना (तैराक का दिल-ओ-हाथ) मौज-ए-शराब। फिर वो वक़्त आ गया कि मौज-ए-शराब पंख फैलाए — मौज-ए-शराब बत-ए-मय (बत्तख़ी सुराही) को तैराक का दिल और हाथ दे दे (ताकि वो मौज पर तैरे)। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "پھر ہوا وقت کہ ہو بال کشا موجِ شراب؛ دے بطِ مے (بطخ نما صراحی) کو دل و دستِ شنا (تیراک کا دل و ہاتھ) موجِ شراب۔ پھر وہ وقت آ گیا کہ موجِ شراب پنکھ پھیلائے — موجِ شراب بطِ مے (بطخی صراحی) کو تیراک کا دل اور ہاتھ دے دے (تاکہ وہ موج پر تیرے)۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "phir hua vaqt ki ho bal-kusha mauj-e-sharab",
+      "again the time has come for the wave of wine to spread its wings"
+     ],
+     [
+      "de bat-e-mai ko",
+      "(may it) give the wine-duck (flask)"
+     ],
+     [
+      "dil-o-dast-e-shina",
+      "the heart and hand (stroke) of a swimmer"
+     ],
+     [
+      "mauj-e-sharab",
+      "the wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "फिर हुआ वक़्त कि हो बाल-कुशा मौज-ए-शराब",
+      "फिर वक़्त आया कि मौज-ए-शराब पर फैलाए"
+     ],
+     [
+      "दे बत-ए-मय को",
+      "बत-ए-मय को दे"
+     ],
+     [
+      "दिल-ओ-दस्त-ए-शना",
+      "तैराक का दिल-ओ-हाथ"
+     ],
+     [
+      "मौज-ए-शराब",
+      "मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "پھر ہوا وقت کہ ہو بال کشا موجِ شراب",
+      "پھر وقت آیا کہ موجِ شراب پر پھیلائے"
+     ],
+     [
+      "دے بطِ مے کو",
+      "بطِ مے کو دے"
+     ],
+     [
+      "دل و دستِ شنا",
+      "تیراک کا دل و ہاتھ"
+     ],
+     [
+      "موجِ شراب",
+      "موجِ شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Do not ask the cause of the garden-dwellers' dead-drunkenness; in the shade of the vine, the very breeze turns into a wave of wine. The garden reels because its very air is wine. A fine verse; tentative reading.",
+   "hi": "पूछ मत वज्ह-ए-सियह-मस्ती-ए-अरबाब-ए-चमन (चमन-वालों की सियाह-मस्ती की वजह); साया-ए-ताक (बेल के साये) में होती है हवा मौज-ए-शराब। चमन-वालों की सियाह-मस्ती की वजह मत पूछ — बेल के साये में तो हवा ही मौज-ए-शराब बन जाती है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "پوچھ مت وجہِ سیہ مستیِ اربابِ چمن (چمن والوں کی سیہ مستی کی وجہ)؛ سایۂ تاک (بیل کے سائے) میں ہوتی ہے ہوا موجِ شراب۔ چمن والوں کی سیہ مستی کی وجہ مت پوچھ — بیل کے سائے میں تو ہوا ہی موجِ شراب بن جاتی ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "puchh mat vajh-e-siyah-masti-e-arbab-e-chaman",
+      "do not ask the cause of the garden-dwellers' dead-drunkenness"
+     ],
+     [
+      "saya-e-tak mein",
+      "in the shade of the vine"
+     ],
+     [
+      "hoti hai hava",
+      "the breeze becomes"
+     ],
+     [
+      "mauj-e-sharab",
+      "a wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "पूछ मत वज्ह-ए-सियह-मस्ती-ए-अरबाब-ए-चमन",
+      "चमन-वालों की सियाह-मस्ती की वजह मत पूछ"
+     ],
+     [
+      "साया-ए-ताक में",
+      "बेल के साये में"
+     ],
+     [
+      "होती है हवा",
+      "हवा हो जाती है"
+     ],
+     [
+      "मौज-ए-शराब",
+      "मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "پوچھ مت وجہِ سیہ مستیِ اربابِ چمن",
+      "چمن والوں کی سیہ مستی کی وجہ مت پوچھ"
+     ],
+     [
+      "سایۂ تاک میں",
+      "بیل کے سائے میں"
+     ],
+     [
+      "ہوتی ہے ہوا",
+      "ہوا ہو جاتی ہے"
+     ],
+     [
+      "موجِ شراب",
+      "موجِ شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Whoever drowned in wine has a far-reaching fortune; even as it breaks over his head, the wave of wine is the wing of the Huma. To be drowned in wine is not ruin but the highest luck. A fine verse; tentative reading.",
+   "hi": "जो हुआ ग़र्क़ा-ए-मय (शराब में डूबा) बख़्त-ए-रसा (रसाई वाला नसीब) रखता है; सर से गुज़रे पे भी है बाल-ए-हुमा (हुमा का पर) मौज-ए-शराब। जो शराब में ग़र्क़ हुआ, उसका नसीब बुलंद है — मौज-ए-शराब सर से गुज़र जाए (डुबो दे) तब भी वो उसके लिए हुमा का पर (साया) है। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "جو ہوا غرقۂ مے (شراب میں ڈوبا) بختِ رسا (رسائی والا نصیب) رکھتا ہے؛ سر سے گزرے پہ بھی ہے بالِ ہما (ہما کا پر) موجِ شراب۔ جو شراب میں غرق ہوا، اس کا نصیب بلند ہے — موجِ شراب سر سے گزر جائے (ڈبو دے) تب بھی وہ اس کے لیے ہما کا پر (سایہ) ہے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "jo hua gharqa-e-mai",
+      "whoever drowned in wine"
+     ],
+     [
+      "bakht-e-rasa rakhta hai",
+      "has a far-reaching fortune"
+     ],
+     [
+      "sar se guzre pe bhi",
+      "even as it passes over the head"
+     ],
+     [
+      "hai bal-e-huma mauj-e-sharab",
+      "the wave of wine is the wing of the Huma"
+     ]
+    ],
+    "hi": [
+     [
+      "जो हुआ ग़र्क़ा-ए-मय",
+      "जो शराब में डूबा"
+     ],
+     [
+      "बख़्त-ए-रसा रखता है",
+      "बुलंद नसीब रखता है"
+     ],
+     [
+      "सर से गुज़रे पे भी",
+      "सर से गुज़र जाए तब भी"
+     ],
+     [
+      "है बाल-ए-हुमा मौज-ए-शराब",
+      "मौज-ए-शराब हुमा का पर है"
+     ]
+    ],
+    "ur": [
+     [
+      "جو ہوا غرقۂ مے",
+      "جو شراب میں ڈوبا"
+     ],
+     [
+      "بختِ رسا رکھتا ہے",
+      "بلند نصیب رکھتا ہے"
+     ],
+     [
+      "سر سے گزرے پہ بھی",
+      "سر سے گزر جائے تب بھی"
+     ],
+     [
+      "ہے بالِ ہما موجِ شراب",
+      "موجِ شراب ہما کا پر ہے"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "This monsoon is such a season that it is no wonder if the bounty of the air should turn the very wave of existence into a wave of wine. All of life, this season, brimming over into intoxication. A fine verse; tentative reading.",
+   "hi": "है ये बरसात वो मौसम कि 'अजब क्या है अगर मौज-ए-हस्ती (ज़िंदगी की मौज) को करे फ़ैज़-ए-हवा (हवा का फ़ैज़) मौज-ए-शराब। ये बरसात वो मौसम है कि 'अजब नहीं अगर हवा का फ़ैज़ मौज-ए-हस्ती को ही मौज-ए-शराब बना दे। ख़ूबसूरत शेर; तशरीह ज़न्नी।",
+   "ur": "ہے یہ برسات وہ موسم کہ عجب کیا ہے اگر موجِ ہستی (زندگی کی موج) کو کرے فیضِ ہوا (ہوا کا فیض) موجِ شراب۔ یہ برسات وہ موسم ہے کہ عجب نہیں اگر ہوا کا فیض موجِ ہستی کو ہی موجِ شراب بنا دے۔ خوبصورت شعر؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "hai ye barsat vo mausam",
+      "this monsoon is such a season"
+     ],
+     [
+      "ki ajab kya hai agar",
+      "that it is no wonder if"
+     ],
+     [
+      "mauj-e-hasti ko kare faiz-e-hava",
+      "the bounty of the air should make the wave of existence"
+     ],
+     [
+      "mauj-e-sharab",
+      "(into) a wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "है ये बरसात वो मौसम",
+      "ये बरसात वो मौसम है"
+     ],
+     [
+      "कि 'अजब क्या है अगर",
+      "कि अजब नहीं अगर"
+     ],
+     [
+      "मौज-ए-हस्ती को करे फ़ैज़-ए-हवा",
+      "हवा का फ़ैज़ मौज-ए-हस्ती को बनाए"
+     ],
+     [
+      "मौज-ए-शराब",
+      "मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "ہے یہ برسات وہ موسم",
+      "یہ برسات وہ موسم ہے"
+     ],
+     [
+      "کہ عجب کیا ہے اگر",
+      "کہ عجب نہیں اگر"
+     ],
+     [
+      "موجِ ہستی کو کرے فیضِ ہوا",
+      "ہوا کا فیض موجِ ہستی کو بنائے"
+     ],
+     [
+      "موجِ شراب",
+      "موجِ شراب"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "Four waves rise on every side from the storm of joy: the wave of roses, the wave of sunset-glow, the wave of the breeze, the wave of wine. A fourfold cresting of spring's ecstasy. A famous, splendid verse.",
+   "hi": "चार मौज उठती है तूफ़ान-ए-तरब (ख़ुशी के तूफ़ान) से हर सू; मौज-ए-गुल, मौज-ए-शफ़क़ (शफ़क़ की लाली), मौज-ए-सबा (सबा/हवा), मौज-ए-शराब। ख़ुशी के तूफ़ान से हर तरफ़ चार मौजें उठती हैं — गुल की मौज, शफ़क़ की मौज, सबा की मौज, और शराब की मौज। मशहूर शेर।",
+   "ur": "چار موج اٹھتی ہے طوفانِ طرب (خوشی کے طوفان) سے ہر سو؛ موجِ گل، موجِ شفق (شفق کی لالی)، موجِ صبا (صبا/ہوا)، موجِ شراب۔ خوشی کے طوفان سے ہر طرف چار موجیں اٹھتی ہیں — گل کی موج، شفق کی موج، صبا کی موج، اور شراب کی موج۔ مشہور شعر۔",
+   "words": {
+    "en": [
+     [
+      "char mauj uthti hai",
+      "four waves rise"
+     ],
+     [
+      "tufan-e-tarab se har su",
+      "from the storm of joy, on every side"
+     ],
+     [
+      "mauj-e-gul mauj-e-shafaq",
+      "the wave of roses, the wave of (sunset) glow"
+     ],
+     [
+      "mauj-e-saba mauj-e-sharab",
+      "the wave of the breeze, the wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "चार मौज उठती है",
+      "चार मौजें उठती हैं"
+     ],
+     [
+      "तूफ़ान-ए-तरब से हर सू",
+      "ख़ुशी के तूफ़ान से हर तरफ़"
+     ],
+     [
+      "मौज-ए-गुल मौज-ए-शफ़क़",
+      "गुल की मौज, शफ़क़ की मौज"
+     ],
+     [
+      "मौज-ए-सबा मौज-ए-शराब",
+      "सबा की मौज, शराब की मौज"
+     ]
+    ],
+    "ur": [
+     [
+      "چار موج اٹھتی ہے",
+      "چار موجیں اٹھتی ہیں"
+     ],
+     [
+      "طوفانِ طرب سے ہر سو",
+      "خوشی کے طوفان سے ہر طرف"
+     ],
+     [
+      "موجِ گل موجِ شفق",
+      "گل کی موج، شفق کی موج"
+     ],
+     [
+      "موجِ صبا موجِ شراب",
+      "صبا کی موج، شراب کی موج"
+     ]
+    ]
+   }
+  },
+  {
+   "en": "However thirsty for delight the growing life-sap and the heart may be, the wave of wine gives them solace with the very breath of the Water of Immortality. Wine is the water of eternal life to life's deepest thirst. The closing verse; tentative reading.",
+   "hi": "जिस क़दर रूह-ए-नबाती (नबाती रूह/जान का शीरा) है, जिगर तिश्ना-ए-नाज़ (नाज़ का प्यासा); दे है तस्कीं ब-दम-ए-आब-ए-बक़ा (आब-ए-हयात के दम से) मौज-ए-शराब। नबाती रूह (जीवन-शीरा) और नाज़ का प्यासा जिगर जितना भी (तलबगार) हो, मौज-ए-शराब उसे आब-ए-बक़ा के दम से तस्कीन दे देती है। ख़ूबसूरत मक़ता; तशरीह ज़न्नी।",
+   "ur": "جس قدر روحِ نباتی (نباتی روح/جان کا شیرہ) ہے، جگر تشنۂ ناز (ناز کا پیاسا)؛ دے ہے تسکیں بہ دمِ آبِ بقا (آبِ حیات کے دم سے) موجِ شراب۔ نباتی روح (جیون شیرہ) اور ناز کا پیاسا جگر جتنا بھی (طلب گار) ہو، موجِ شراب اسے آبِ بقا کے دم سے تسکین دے دیتی ہے۔ خوبصورت مقطع؛ تشریح ظنی۔",
+   "words": {
+    "en": [
+     [
+      "ruh-e-nabati",
+      "the vegetative soul (the life-sap)"
+     ],
+     [
+      "jigar tishna-e-naz",
+      "the liver/heart athirst for delight"
+     ],
+     [
+      "de hai taskin",
+      "gives solace/quenching"
+     ],
+     [
+      "ba-dam-e-ab-e-baqa mauj-e-sharab",
+      "with the breath of the Water of Immortality, the wave of wine"
+     ]
+    ],
+    "hi": [
+     [
+      "रूह-ए-नबाती",
+      "नबाती रूह, जीवन-शीरा"
+     ],
+     [
+      "जिगर तिश्ना-ए-नाज़",
+      "नाज़ का प्यासा जिगर"
+     ],
+     [
+      "दे है तस्कीं",
+      "तस्कीन देती है"
+     ],
+     [
+      "ब-दम-ए-आब-ए-बक़ा मौज-ए-शराब",
+      "आब-ए-हयात के दम से मौज-ए-शराब"
+     ]
+    ],
+    "ur": [
+     [
+      "روحِ نباتی",
+      "نباتی روح، جیون شیرہ"
+     ],
+     [
+      "جگر تشنۂ ناز",
+      "ناز کا پیاسا جگر"
+     ],
+     [
+      "دے ہے تسکیں",
+      "تسکین دیتی ہے"
+     ],
+     [
+      "بہ دمِ آبِ بقا موجِ شراب",
+      "آبِ حیات کے دم سے موجِ شراب"
+     ]
+    ]
+   }
+  }
+ ],
  "147": [
   {
    "en": "The raindrop's one joy is to be annihilated in the sea; and pain, once it passes beyond all bounds, becomes its own cure. The drop finds its fulfilment by merging into the ocean — self-loss as union — just as grief, pushed past every limit, turns into the remedy for itself. A famous opening.",
