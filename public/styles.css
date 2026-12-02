@@ -1135,3 +1135,6 @@ a.ep.soon { color: inherit; text-decoration: none; cursor: pointer; }
 .whits { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: 18px; }
 .whit { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.04); color: inherit; text-decoration: none; }
 .whit span { font-family: "Tiro Devanagari Hindi", serif; opacity: .85; } .whit small { opacity: .65; }
+
+.lhit span { font-size: 17px; line-height: 1.55; }
+.wsher.wfocus { outline: 2px solid var(--gold); }
