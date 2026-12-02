@@ -246,6 +246,8 @@ const wh = (W, path) => "#" + (W.slug ? W.slug + "/" : "") + path;
 async function loadWorld(W) { if (!W.PEOPLE) { const m = await W.people(); W.PEOPLE = m.PEOPLE; W.GROUPS = m.PEOPLE_GROUPS; } return W; }
 // The poet's complete works in order ([n, chapter, roman title, English line, shers, first line]); episode numbers follow it.
 async function loadLineup(W) { if (W.lineup && !W.LINEUP) { try { W.LINEUP = await (await fetch(W.lineup)).json(); } catch { W.LINEUP = null; } } return W.LINEUP; }
+// Pictures for works not made yet: the world's own paintings and views (not portraits of people).
+async function loadThumbs(W) { if (W.THUMBS) return; try { const { PICTURES } = await W.pics(); const ok = PICTURES.filter((p) => !/^(People|The poet)$/.test(p.grp)); W.THUMBS = (ok.length ? ok : PICTURES).map((p) => `${W.picDir}/${p.id}.jpg`); } catch { W.THUMBS = []; } }
 const isOpening = (e) => /^CH\d/.test(String(e?.key || ""));
 // A chapter's episode list with the works not made yet shown in their places as "coming soon", so the numbers add up.
 function withGaps(W, cn, mine, epRow) {
@@ -253,14 +255,19 @@ function withGaps(W, cn, mine, epRow) {
   const made = new Set(mine.filter((e) => !isOpening(e)).map((e) => Number(e.n)));
   const todo = L.filter((x) => String(x[1]) === String(cn) && !made.has(x[0]));
   const all = [...mine.map((e) => [Number(e.n), isOpening(e) ? -1 : 0, e]), ...todo.map((x) => [x[0], 1, x])].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
-  const kind = (k) => kindsFor(W, cn)[k === 1 ? 0 : 1];
-  const gap = (run) => { const a = run[0][0], b = run[run.length - 1][0];
-    return `<details class="epgap"><summary data-nav><span class="en">${a}${b !== a ? `<small>–${b}</small>` : ""}</span><span class="gapt"><b>${run.length} ${kind(run.length)} ${tr("coming soon", "जल्द आ रही हैं")}</b><small>${esc(run[0][2][2])}${run.length > 1 ? tr(` and ${run.length - 1} more · tap to see them all`, ` और ${run.length - 1} · सब देखने के लिए टैप करें`) : ""}</small></span></summary>
-      <ol>${run.map(([, , x]) => `<li><span class="gn">${x[0]}</span><span class="gapt"><b>${esc(x[2])}</b><small>${esc(x[5] || "")}</small><small>${esc(x[3] || "")}${x[4] ? ` · ${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</small></span><button class="btn sm ghost" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request", "माँगें")}</button></li>`).join("")}</ol></details>`; };
-  let out = "", run = [];
-  for (const it of all) { if (it[1] === 1) { run.push(it); continue; } if (run.length) { out += gap(run); run = []; } out += epRow(it[2]); }
-  if (run.length) out += gap(run);
-  return out;
+  return all.map((it) => it[1] === 1 ? soonCard(W, it[2]) : epRow(it[2])).join("");
+}
+// A work not made yet, shown like an episode: a picture, its number and title, and a Request button.
+function soonCard(W, x) {
+  const P = W.THUMBS || [], art = P.length ? P[(x[0] * 7919) % P.length] : "";
+  return `<div class="ep soon" data-n="${x[0]}">
+      <span class="ethumb real" style="${art ? `background-image:url('${String(art).replace(/'/g, "%27")}')` : ""}"><span class="esoon">${tr("Coming soon", "जल्द आ रहा है")}</span></span>
+      <span class="einfo"><span class="etop"><span class="en">${x[0]}</span></span>
+        <b class="et">${esc(x[2])}</b>
+        ${x[5] ? `<span class="edev">${esc(x[5])}</span>` : ""}
+        <span class="emeta">${x[4] ? `${x[4]} ${x[4] === 1 ? "sher" : "shers"}` : ""}</span>
+        <button class="btn sm ghost ereq" data-askwork="${esc(W.id)}|${x[0]}|${esc(x[2])}" data-nav>${tr("Request this one", "ये माँगें")}</button></span>
+      ${x[3] ? `<span class="ed">${esc(x[3])}</span>` : ""}</div>`;
 }
 // "Request" on a coming-soon work: a note to the team through the help chat, once per work on this device.
 document.addEventListener("click", async (ev) => {
@@ -748,7 +755,7 @@ async function vTitle(id, sub = "") {
   if (!t) return empty("This title isn't available.", `<a class="btn ghost" href="#home">Go home</a>`);
   if (S.kids?.on && !KIDS_OK.has(t.rating)) return empty(`This title is rated ${esc(t.rating)}. Leave Kids mode to watch it.`, `<a class="btn ghost" href="#account">Account</a>`);
   const eps = await episodesOf(id);
-  const TW = worldOf(t.id); if (TW) await Promise.all([loadWorld(TW).catch(() => null), loadLineup(TW)]);
+  const TW = worldOf(t.id); if (TW) await Promise.all([loadWorld(TW).catch(() => null), loadLineup(TW), loadThumbs(TW)]);
   S.eps = { id, eps };
   const p = S.progress[id];
   const demo = isDemo(t);

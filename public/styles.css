@@ -1087,7 +1087,7 @@ body.playing .backpill { display: none; }
 .pov.listen .pfoot, .pstage.v .pfoot { display: none; }
 /* Coming-soon works in their places between episodes (poet series with a complete-works lineup). */
 .gapnote { margin: -4px 0 12px; max-width: 70ch; opacity: .85; }
-.epgap { border: 1px dashed rgba(255,255,255,.14); border-radius: 14px; margin: 2px 0; }
+.epgap { grid-column: 1 / -1; border: 1px dashed rgba(255,255,255,.14); border-radius: 14px; margin: 2px 0; }
 .epgap > summary { list-style: none; display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 14px; align-items: center; padding: 10px 12px; cursor: pointer; }
 .epgap > summary::-webkit-details-marker { display: none; }
 .epgap .en { font-size: 20px; opacity: .6; }
@@ -1095,7 +1095,16 @@ body.playing .backpill { display: none; }
 .gapt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .gapt b { font-weight: 600; }
 .gapt small { opacity: .7; overflow: hidden; text-overflow: ellipsis; }
-.epgap ol { list-style: none; margin: 0; padding: 0 12px 12px; display: flex; flex-direction: column; gap: 8px; max-height: 60vh; overflow: auto; }
+.epgap ol { list-style: none; margin: 0; padding: 0 12px 12px; display: grid; grid-template-columns: 1fr; column-gap: 18px; }
+@media (min-width: 1100px) { .epgap ol { grid-template-columns: 1fr 1fr; } }
 .epgap li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 8px 0; border-top: 1px solid rgba(255,255,255,.06); }
 .epgap .gn { font-family: var(--f-display); font-weight: 700; color: var(--gold); opacity: .7; }
 @media (max-width: 640px) { .epgap > summary { grid-template-columns: 64px minmax(0, 1fr); } .epgap li { grid-template-columns: 44px minmax(0, 1fr) auto; } }
+
+/* Works not made yet, laid out like episodes */
+.ep.soon { cursor: default; }
+.ep.soon .ethumb { filter: saturate(.55) brightness(.75); position: relative; }
+.ep.soon .esoon { position: absolute; left: 8px; bottom: 8px; padding: 3px 8px; border-radius: 6px; background: rgba(0,0,0,.65); color: var(--gold); font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.ep.soon .en { opacity: .7; }
+.ep.soon .edev { display: block; font-family: "Tiro Devanagari Hindi", serif; font-size: 15px; opacity: .85; margin: 2px 0; }
+.ep.soon .ereq { margin-top: 8px; align-self: flex-start; }
