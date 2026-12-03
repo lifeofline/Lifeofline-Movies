@@ -417,7 +417,7 @@ export async function mountAdmin(root, { api, reload }) {
   }
   function passRows() {
     if (!A.passes?.length) return `<p class="small">No guest passes yet.</p>`;
-    return A.passes.map((p) => `<div class="row" style="justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #ffffff14"><span><b>${esc(p.name)}</b> <span class="small">${p.active ? "Active till " + new Date(p.until).toLocaleDateString("en-IN") : "Off"} · opened ${p.opens} time${p.opens === 1 ? "" : "s"}${p.lastOpen ? ", last " + new Date(p.lastOpen).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : ""}</span></span>${p.active ? `<button class="btn sm ghost" data-passoff="${esc(p.id)}" data-nav>Switch off</button>` : ""}</div>`).join("");
+    return A.passes.map((p) => `<div class="row" style="justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)"><span><b>${esc(p.name)}</b> <span class="small">${p.active ? "Active till " + new Date(p.until).toLocaleDateString("en-IN") : "Off"} · opened ${p.opens} time${p.opens === 1 ? "" : "s"}${p.lastOpen ? ", last " + new Date(p.lastOpen).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : ""}</span></span>${p.active ? `<button class="btn sm ghost" data-passoff="${esc(p.id)}" data-nav>Switch off</button>` : ""}</div>`).join("");
   }
   const loadPasses = () => api.passList().then((x) => { A.passes = x; const el = $("#passlist"); if (el) el.innerHTML = passRows(); }).catch((e) => { const el = $("#passlist"); if (el) el.textContent = e.message; });
 
