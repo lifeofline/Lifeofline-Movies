@@ -103,6 +103,7 @@ export function createFirebaseApi(config, appConfig = {}) {
     tvCheck: (code) => call("/tv", { action: "check", code }),
     tvApprove: (code) => call("/tv", { action: "approve", code }),
     tvSignIn: wrap((token) => signInWithCustomToken(auth, token)),
+    passSignIn: async (code) => { const r = await call("/pass", { code }, { needAuth: false }); await signInWithCustomToken(auth, r.token); return r; },
     google: wrap(async () => { const p = new GoogleAuthProvider(); p.setCustomParameters({ prompt: "select_account" }); return popupOrRedirect(p); }),
     facebook: wrap(async () => { const p = new FacebookAuthProvider(); p.addScope("email"); return popupOrRedirect(p); }),
     phoneStart: wrap(async (number) => {
@@ -250,6 +251,9 @@ export function createFirebaseApi(config, appConfig = {}) {
     saveAd: wrap(async (a) => { const id = a.id || "ad" + Date.now().toString(36); const { id: _d, ...data } = a; await setDoc(doc(db, "ads", id), data, { merge: true }); return id; }),
     deleteAd: wrap(async (id) => { await deleteDoc(doc(db, "ads", id)); return true; }),
     grant: (email, days) => call("/admin", { action: "grant", email, days }),
+    passCreate: (name, days) => call("/admin", { action: "passCreate", name, days }),
+    passList: () => call("/admin", { action: "passList" }).then((r) => r.passes),
+    passRevoke: (id) => call("/admin", { action: "passRevoke", id }),
     stats: () => call("/admin", { action: "stats" }),
     listAdmins: () => call("/admin", { action: "admins" }).then((r) => r.admins),
     addAdmin: (email) => call("/admin", { action: "addAdmin", email }),

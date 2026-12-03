@@ -47,6 +47,10 @@ const users = { u1: { uid: "u1", email: "viewer@example.com", emailVerified: tru
 const fakeAuth = {
   verifyIdToken: async (t) => ({ uid: t }),
   getUser: async (uid) => { if (!users[uid]) throw Object.assign(new Error("nf"), { code: "auth/user-not-found" }); return { ...users[uid], providerData: [] }; },
+  createUser: async (u) => { users[u.uid] = { ...u }; return u; },
+  createCustomToken: async (uid, claims) => "ct:" + uid + ":" + JSON.stringify(claims || {}),
+  revokeRefreshTokens: async (uid) => { if (users[uid]) users[uid].revoked = true; },
+  updateUser: async (uid, p) => { users[uid] = { ...users[uid], ...p }; },
   getUserByEmail: async (e) => { const u = Object.values(users).find((x) => x.email === e); if (!u) throw new Error("nf"); return u; },
 };
 const stub = (name, exp) => { const id = require.resolve(name, { paths: [__dirname] }); require.cache[id] = { id, filename: id, loaded: true, exports: exp }; };
@@ -171,6 +175,23 @@ async function req(port, p, body, token) {
   assert.ok(crypto.createVerify("RSA-SHA256").update(`${h}.${b}`).verify(publicKey, Buffer.from(s.replace(/-/g, "+").replace(/_/g, "/"), "base64")));
   const pl = JSON.parse(Buffer.from(b.replace(/-/g, "+").replace(/_/g, "/"), "base64").toString());
   assert.equal(pl.sub, "abc123"); assert.equal(pl.kid, "kid1"); assert.ok(pl.exp > Date.now() / 1000);
+
+  // guest passes: admin makes a link, the code signs in a Premium guest, switching it off ends access
+  data.set("admins/boss", { email: "ibmhclms@gmail.com" });
+  await assert.rejects(S.admin("u1", { action: "passCreate", name: "x" }), /Admins only/);
+  const gp = await S.admin("boss", { action: "passCreate", name: "Marketing review", days: 7 });
+  assert.equal(gp.code.length, 12); assert.ok(!JSON.stringify(data.get("passes/" + gp.id)).includes(gp.code), "only the hash is stored");
+  const op = await S.pass({ code: gp.code.toUpperCase() }, "1.2.3.4");
+  assert.ok(op.token.startsWith("ct:guest_" + gp.id)); assert.equal(await S.billing.isPremium("guest_" + gp.id), true);
+  assert.equal(data.get("passes/" + gp.id).opens, 1);
+  await assert.rejects(S.pass({ code: "aaaaaaaaaaaa" }, "1.2.3.4"), /switched off|isn't valid/);
+  assert.equal((await S.admin("boss", { action: "passList" })).passes[0].active, true);
+  await S.admin("boss", { action: "passRevoke", id: gp.id });
+  assert.equal(await S.billing.isPremium("guest_" + gp.id), false, "revoked pass loses Premium");
+  assert.equal(users["guest_" + gp.id].disabled, true);
+  await assert.rejects(S.pass({ code: gp.code }, "1.2.3.4"), /switched off/);
+  for (let i = 0; i < 25; i++) await S.pass({ code: "x" }, "9.9.9.9").catch(() => {});
+  await assert.rejects(S.pass({ code: gp.code }, "9.9.9.9"), /Too many/);
 
   console.log("All API checks passed.");
   process.exit(0);

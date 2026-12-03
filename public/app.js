@@ -1565,6 +1565,17 @@ async function addStarterTitles({ force = false } = {}) {
 }
 window.__addStarterTitles = addStarterTitles;
 
+/* ---------- guest pass: movies.lifeofline.com/?pass=CODE signs in a Premium guest account, no password ---------- */
+{
+  const q = new URLSearchParams(location.search), code = q.get("pass");
+  if (code) {
+    q.delete("pass"); history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : "") + location.hash);
+    api.passSignIn(code)
+      .then((r) => toast(`Welcome, ${r.name}! You have full Premium access till ${new Date(r.until).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}.`, 6000))
+      .catch((e) => toast(e.message || "This guest link didn't work.", 6000));
+  }
+}
+
 api.onAuth(async (u) => {
   help.reset(); help.setUnread(0); helpStop?.(); helpStop = u ? api.watchSupportThread(u.uid, (t) => help.setUnread(t?.userUnread ? 1 : 0)) : null;
   S.user = u;
