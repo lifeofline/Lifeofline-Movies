@@ -249,6 +249,34 @@ async function admin(uid, body) {
     await db.collection("adminLog").add({ by: uid, action: "grant", uid: u.uid, days, at: FieldValue.serverTimestamp() });
     return { until, email: u.email };
   }
+  // Guest passes: a private link that opens the site signed in to its own Premium account, no password.
+  // For reviewers and marketing partners. Revoking a pass ends its Premium and signs it out everywhere.
+  if (action === "passCreate") {
+    const name = String(body.name || "").replace(/[<>]/g, "").trim().slice(0, 60) || "Guest";
+    const days = Math.min(90, Math.max(1, Math.round(Number(body.days) || 14)));
+    const code = Array.from(crypto.randomBytes(12), (b) => PASS_ABC[b % PASS_ABC.length]).join("");
+    const id = crypto.randomBytes(6).toString("hex");
+    const until = Date.now() + days * 864e5;
+    await db.doc(`passes/${id}`).set({ hash: sha(code), name, until, active: true, opens: 0, created: Date.now(), by: uid });
+    await db.collection("adminLog").add({ by: uid, action: "passCreate", pass: id, days, at: FieldValue.serverTimestamp() });
+    return { id, code, name, until };
+  }
+  if (action === "passList") {
+    const snap = await db.collection("passes").orderBy("created", "desc").limit(50).get();
+    return { passes: snap.docs.map((d) => { const p = d.data(); return { id: d.id, name: p.name, until: p.until, active: p.active && p.until > Date.now(), opens: p.opens || 0, lastOpen: p.lastOpen || 0, created: p.created }; }) };
+  }
+  if (action === "passRevoke") {
+    const id = String(body.id || "").replace(/[^a-f0-9]/g, "");
+    const ref = db.doc(`passes/${id}`);
+    if (!id || !(await ref.get()).exists) throw show("That pass doesn't exist.", 404);
+    await ref.set({ active: false, revokedAt: Date.now(), revokedBy: uid }, { merge: true });
+    const guest = "guest_" + id;
+    await billing.grant(guest, { mode: "gift", until: Date.now() }).catch(() => {});
+    await auth.revokeRefreshTokens(guest).catch(() => {});
+    await auth.updateUser(guest, { disabled: true }).catch(() => {});
+    await db.collection("adminLog").add({ by: uid, action: "passRevoke", pass: id, at: FieldValue.serverTimestamp() });
+    return { ok: true };
+  }
   // Admin → Admins: see, add and remove admins by email.
   if (action === "admins") {
     const [list, docs] = await Promise.all([adminEmails(), db.collection("admins").get()]);
@@ -310,6 +338,28 @@ const crypto = require("crypto");
 const TV_ABC = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // no 0/O, 1/I/L
 const sha = (x) => crypto.createHash("sha256").update(String(x)).digest("hex");
 const tvRef = (code) => db.doc(`tvLinks/${code}`);
+const PASS_ABC = "abcdefghjkmnpqrstuvwxyz23456789";
+
+/* ---------- guest passes (no password): the link's code signs in a Premium guest account ---------- */
+const passTries = new Map(); // ip -> [count, windowStart]
+async function pass(body, ip) {
+  const t = passTries.get(ip) || [0, Date.now()];
+  if (Date.now() - t[1] > 10 * 60e3) { t[0] = 0; t[1] = Date.now(); }
+  if (++t[0] > 20) throw show("Too many tries. Wait a few minutes.", 429);
+  passTries.set(ip, t);
+  const code = String(body.code || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (code.length !== 12) throw show("This guest link isn't valid.", 404);
+  const snap = await db.collection("passes").where("hash", "==", sha(code)).limit(1).get();
+  const d = snap.docs[0], p = d?.data();
+  if (!p || !p.active) throw show("This guest link has been switched off.", 403);
+  if (p.until < Date.now()) throw show("This guest link has expired.", 403);
+  const uid = "guest_" + d.id;
+  try { await auth.getUser(uid); } catch { await auth.createUser({ uid, displayName: p.name + " (guest)" }); }
+  await billing.grant(uid, { mode: "gift", until: p.until });
+  await db.doc(`users/${uid}`).set({ name: p.name + " (guest)", guest: true, passId: d.id }, { merge: true });
+  await d.ref.set({ opens: FieldValue.increment(1), lastOpen: Date.now() }, { merge: true });
+  return { token: await auth.createCustomToken(uid, { guest: true }), name: p.name, until: p.until };
+}
 const normCode = (c) => String(c || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
 async function tv(uid, body, ip) {
   const action = String(body.action || "");
@@ -377,7 +427,7 @@ async function supportAlert(caller, { id }) {
 const server = http.createServer(async (req, res) => {
   if (req.method === "OPTIONS") { res.writeHead(204, cors); return res.end(); }
   if (req.method === "GET" && (req.url === "/health" || req.url === "/")) { hourly(); return reply(res, 200, { ok: true, billing: billing.MODE, video: stream.LIVE ? "live" : "test", ai: ai.LIVE ? "on" : "off", price: billing.PRICE }); }
-  const routes = ["/play", "/thumbs", "/sub", "/me", "/admin", "/event", "/support", "/pay/webhook", "/tv"];
+  const routes = ["/play", "/thumbs", "/sub", "/me", "/admin", "/event", "/support", "/pay/webhook", "/tv", "/pass"];
   if (req.method !== "POST" || !routes.includes(req.url)) return reply(res, 404, { error: "not found" });
   let raw = "";
   const cap = req.url === "/pay/webhook" ? 200000 : req.url === "/admin" ? 12e6 : 5000; // admin: AI reference pictures
@@ -392,6 +442,7 @@ const server = http.createServer(async (req, res) => {
       if (req.url === "/thumbs") return reply(res, 200, { result: await thumbs(body) });
       if (req.url === "/play") return reply(res, 200, { result: await play(uid, body) });
       if (req.url === "/tv") return reply(res, 200, { result: await tv(uid, body, String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim()) });
+      if (req.url === "/pass") return reply(res, 200, { result: await pass(body, String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim()) });
       if (req.url === "/event") return reply(res, 200, { result: await recordEvent(uid, body, String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim()) });
       if (!uid) return reply(res, 401, { error: "Sign in first." });
       if (req.url === "/sub") {
@@ -417,4 +468,4 @@ if (require.main === module) {
   server.listen(PORT, () => console.log(`lifeofline-movies-api on ${PORT} · billing ${billing.MODE} · video ${stream.LIVE ? "live" : "test"}`));
   setTimeout(hourly, 30e3); setInterval(hourly, 36e5);
 }
-module.exports = { server, play, freeEpisode, me, admin, billing, stream };
+module.exports = { server, play, freeEpisode, me, admin, billing, stream, pass };

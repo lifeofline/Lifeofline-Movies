@@ -110,6 +110,7 @@ export async function mountAdmin(root, { api, reload }) {
     root.innerHTML = `<div class="ptitle"><div><span class="eyebrow">Admin</span><h1>Lifeofline Movies</h1></div><span>${api.mode === "demo" ? "Demo mode: changes stay in this browser" : ""}</span></div>
       <div class="chips">${tabs.map(([k, l]) => `<button class="chip ${A.tab === k ? "on" : ""}" data-atab="${k}" data-nav>${l}</button>`).join("")}</div>
       <div id="abody">${A.tab === "titles" ? (A.editing ? editor() : titleList()) : A.tab === "ads" ? adsView() : A.tab === "support" ? supportView() : A.tab === "ai" ? aiView() : A.tab === "gifts" ? giftView() : A.tab === "team" ? teamView() : `<div class="card" id="vstore"><span class="spin"></span></div><div class="card" id="stats"><span class="spin"></span></div>`}</div>`;
+    if (A.tab === "gifts" && api.passList) loadPasses();
     if (A.tab === "team") api.listAdmins().then((x) => { A.team = x; const el = $("#teamlist"); if (el) el.innerHTML = teamRows(); }).catch((e) => { const el = $("#teamlist"); if (el) el.textContent = e.message; });
     if (A.tab === "stats") {
       api.stats().then((x) => { const el = $("#stats"); if (el) el.innerHTML = statsHtml(x); }).catch((e) => { const el = $("#stats"); if (el) el.textContent = e.message; });
@@ -408,8 +409,17 @@ export async function mountAdmin(root, { api, reload }) {
   function giftView() {
     return `<form id="giftform" class="aform card" novalidate><h3>Give free Premium</h3><p class="small">For cast, crew, partners and testers. They must have signed up first. It doesn't renew.</p>
       <label class="f">Their email<input id="g_email" type="email" required data-nav></label><label class="f">Days<input id="g_days" inputmode="numeric" value="30" data-nav></label>
-      <p class="err" id="gerr2" hidden></p><button class="btn gold" type="submit" data-nav>Give Premium</button></form>`;
+      <p class="err" id="gerr2" hidden></p><button class="btn gold" type="submit" data-nav>Give Premium</button></form>
+      <form id="passform" class="aform card" novalidate><h3>Guest pass (no password)</h3><p class="small">A private link that opens the site already signed in, with full Premium. For reviewers, marketing partners and press. No sign-up, no password. Switch it off any time.</p>
+      <div class="two"><label class="f">Who is it for<input id="p_name" maxlength="60" placeholder="e.g. Marketing review" data-nav></label><label class="f">Days (1–90)<input id="p_days" inputmode="numeric" value="14" data-nav></label></div>
+      <p class="err" id="perr" hidden></p><button class="btn gold" type="submit" data-nav>Make guest link</button><div id="pnew"></div></form>
+      <div class="card"><h3>Guest passes</h3><div id="passlist"><span class="spin"></span></div></div>`;
   }
+  function passRows() {
+    if (!A.passes?.length) return `<p class="small">No guest passes yet.</p>`;
+    return A.passes.map((p) => `<div class="row" style="justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #ffffff14"><span><b>${esc(p.name)}</b> <span class="small">${p.active ? "Active till " + new Date(p.until).toLocaleDateString("en-IN") : "Off"} · opened ${p.opens} time${p.opens === 1 ? "" : "s"}${p.lastOpen ? ", last " + new Date(p.lastOpen).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : ""}</span></span>${p.active ? `<button class="btn sm ghost" data-passoff="${esc(p.id)}" data-nav>Switch off</button>` : ""}</div>`).join("");
+  }
+  const loadPasses = () => api.passList().then((x) => { A.passes = x; const el = $("#passlist"); if (el) el.innerHTML = passRows(); }).catch((e) => { const el = $("#passlist"); if (el) el.textContent = e.message; });
 
   function teamRows() {
     return (A.team || []).map((a) => `<div class="kv"><span>${esc(a.email)}${a.owner ? ` <span class="small">· owner</span>` : ""}${a.you ? ` <span class="small">· you</span>` : ""}</span>
@@ -452,6 +462,8 @@ export async function mountAdmin(root, { api, reload }) {
     if (e.target.closest("[data-tzclear]") && A.editing) { A.editing.teaser = ""; A.editing.teaserUid = ""; render(); toast("Teaser removed. Save to keep the change."); return; }
     const b = e.target.closest("button"); if (!b) return;
     if (b.dataset.ai) return aiClick(b);
+    if (b.dataset.passoff) { if (!confirm("Switch off this guest link? Whoever has it loses access straight away.")) return; b.disabled = true; try { await api.passRevoke(b.dataset.passoff); toast("Guest link switched off"); loadPasses(); } catch (er) { toast(er.message, 4000); b.disabled = false; } return; }
+    if (b.dataset.passcopy) { try { await navigator.clipboard.writeText(b.dataset.passcopy); toast("Link copied"); } catch { toast(b.dataset.passcopy, 8000); } return; }
     if (b.dataset.sopen != null) { SUP.sel = b.dataset.sopen; SUP.msgs = null; SUP.stop?.(); SUP.stop = api.watchSupportMsgs(SUP.sel, (l) => { SUP.msgs = l; if (A.tab === "support") { $("#abody").innerHTML = supportView(); const m = $("#supm"); if (m) m.scrollTop = m.scrollHeight; } }); api.supportMarkRead(SUP.sel); return render(); }
     if (b.dataset.sback != null) { SUP.sel = ""; SUP.stop?.(); SUP.stop = null; return render(); }
     if (b.dataset.squick != null) { const t = $("#supin"); t.value = b.dataset.squick; t.focus(); return; }
@@ -640,6 +652,16 @@ export async function mountAdmin(root, { api, reload }) {
       btn.disabled = true;
       try { const r = await api.addAdmin($("#t_email").value.trim()); toast(r.active ? `${r.email} is an admin now` : `${r.email} will become admin on first sign-in`, 5000); return render(); }
       catch (er) { fail("terr2", er.message); btn.disabled = false; }
+      return;
+    }
+    if (f.id === "passform") {
+      btn.disabled = true;
+      try {
+        const r = await api.passCreate($("#p_name").value.trim() || "Guest", Number($("#p_days").value) || 14);
+        const link = `${location.origin}/?pass=${r.code}`;
+        $("#pnew").innerHTML = `<div class="card" style="margin-top:10px"><p class="small">Send this link. Anyone who has it gets Premium till ${new Date(r.until).toLocaleDateString("en-IN")}. It is shown only now; make a new one if lost.</p><p style="word-break:break-all"><b>${esc(link)}</b></p><button class="btn sm gold" type="button" data-passcopy="${esc(link)}" data-nav>Copy link</button></div>`;
+        f.querySelector("#p_name").value = ""; loadPasses();
+      } catch (er) { fail("perr", er.message); } finally { btn.disabled = false; }
       return;
     }
     if (f.id === "giftform") {

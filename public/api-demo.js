@@ -158,6 +158,10 @@ export function createDemoApi() {
     async addAdmin(email) { (D.admins ||= ["owner@example.com"]).push(email.toLowerCase()); save(); return wait({ email, active: false }); },
     async removeAdmin(email) { D.admins = (D.admins || []).filter((e) => e !== email); save(); return wait({ email }); },
     async grant(email, days) { return wait({ email, until: Date.now() + days * 864e5 }); },
+    async passCreate(name, days) { return wait({ id: "demo1", code: "demodemodemo", name, until: Date.now() + days * 864e5 }); },
+    async passList() { return wait([]); },
+    async passRevoke() { return wait({ ok: true }); },
+    async passSignIn() { await api.signIn("demo.guest@example.com"); return { name: "Guest", until: Date.now() + 14 * 864e5 }; },
     async stats() { return wait({ premium: premium() ? 1 : 0, titles: Object.keys(D.titles).length, users: D.user ? 1 : 0, billing: "test", video: "test" }); },
     resetDemo() { D = seed(); save(); },
   };
