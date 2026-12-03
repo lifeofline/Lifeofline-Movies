@@ -174,9 +174,10 @@ export async function openPlayer(opts) {
 
 function layer(P, html) { const l = $("#plyr", P.ov); l.innerHTML = html; l.hidden = !html; P.ov.classList.toggle("has-layer", !!html); P.ov.classList.toggle("has-sheet", html.includes('class="plsheet"')); }
 
-async function start(P, epId, trailer, startAt, skipIntro = false) {
+async function start(P, epId, trailer, startAt, skipIntro = false, auto = false) {
   P.phase = "load"; P.midDone = skipIntro ? !!P.midDone : false; P.completed = false; clearTimeout(P.startT); P.ov.classList.remove("slow");
-  layer(P, `<div class="pcard"><span class="spin" aria-label="Loading"></span></div>`);
+  // On autoplay (auto): hold the last frame — no spinner card — so one episode slides straight into the next.
+  if (!auto) layer(P, `<div class="pcard"><span class="spin" aria-label="Loading"></span></div>`);
   let r;
   // A teaser stored with the site (a plain MP4) plays straight away; everything else asks the server for a signed link.
   // Demo series episodes are plain MP4s shipped with the site: no ads, no server call.
@@ -244,7 +245,7 @@ async function start(P, epId, trailer, startAt, skipIntro = false) {
 
   // 1. Age rating and content descriptor, shown before every title (IT Rules 2021). Not repeated when switching
   // between watching and listening in the middle of an episode.
-  if (!trailer && !skipIntro) {
+  if (!trailer && !skipIntro && !auto) {
     P.phase = "rating";
     layer(P, `<div class="prating"><span class="eyebrow">Rated</span><span class="big">${esc(r.rating)}</span><span>${esc(P.title.descriptor || P.title.genre || "")}</span><small>${esc(P.title.lang || "")} · Viewer discretion advised as per the age rating</small></div>`);
     await sleep(RATING_MS); if (P.destroyed) return;
@@ -421,7 +422,7 @@ function goNext(P, ep, auto = false) {
   // Moving on by itself while listening or with the screen off: skip the rating card and ad pause (already shown for
   // this series), so the sound carries straight on without waiting on a timer the locked phone won't run.
   P.autoNext = auto;
-  start(P, ep.id, false, 0, auto && (P.listen || document.hidden));
+  start(P, ep.id, false, 0, auto && (P.listen || document.hidden), auto);
 }
 
 const ICON_PLAY = `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>`;
@@ -515,13 +516,9 @@ function wire(P) {
     if (!nx) return layer(P, `<div class="pcard"><span class="eyebrow">Finished</span><h3>Thanks for ${word}</h3><button class="btn ghost" data-pclose>Close</button></div>`);
     const nxName = `Episode ${nx.n}${nx.name && !/^Episode \d+$/.test(nx.name) ? ": " + esc(nx.name) : ""}`;
     if (!pref.autoplay) return layer(P, `<div class="pcard"><span class="eyebrow">Up next</span><h3>${nxName}</h3><div class="row"><button class="btn gold" data-pgo>Play</button><button class="btn ghost" data-pclose>Close</button></div></div>`);
-    // Screen off or another app open: no countdown to look at, go straight on so the sound doesn't stop.
-    if (document.hidden) return goNext(P, nx, true);
-    // A short countdown that counts real time, so it still finishes on time if the phone slows the page down.
-    const secs = P.listen ? 3 : 5, until = Date.now() + secs * 1000;
-    layer(P, `<div class="pcard"><span class="eyebrow">Up next</span><h3>${nxName}</h3><p id="pcount">Starts in ${secs}s</p><div class="row"><button class="btn gold" data-pgo>Play now</button><button class="btn ghost" data-pstay>Cancel</button></div></div>`);
-    clearInterval(P.countT);
-    P.countT = setInterval(() => { const n = Math.ceil((until - Date.now()) / 1000); const c = $("#pcount", ov); if (c) c.textContent = `Starts in ${Math.max(0, n)}s`; if (n <= 0) { clearInterval(P.countT); goNext(P, nx, true); } }, 250);
+    // Autoplay on: slide straight into the next episode — no "Up next" card, no countdown, no rating card (already
+    // shown when the title was opened). The shared first/last portrait frame makes the cut look continuous.
+    return goNext(P, nx, true);
   });
   // Leaving the app (screen off, another app) during the countdown: start the next episode now, since the phone may
   // slow the countdown down in the background.
