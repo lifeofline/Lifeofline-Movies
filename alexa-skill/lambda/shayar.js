@@ -5,12 +5,16 @@ let cache = null, cacheAt = 0;
 
 function index(c) {
   c.byId = new Map(c.shers.map((s) => [s.id, s]));
+  c.byG = new Map(); for (const s of c.shers) { if (!c.byG.has(s.ghazalId)) c.byG.set(s.ghazalId, []); c.byG.get(s.ghazalId).push(s); }
+  for (const l of c.byG.values()) l.sort((a, b) => a.n - b.n);
   if (!c.ghazals || !c.ghazals.length) { // older catalogue: work the ghazals out from the shers
     const m = new Map();
     for (const s of c.shers) { if (!m.has(s.ghazalId)) m.set(s.ghazalId, { id: s.ghazalId, poet: s.poet, name: s.ghazal, nameHi: String(s.text).split("\n")[0], roman: "", ep: s.ep, famous: !!s.famous, shers: 0 }); m.get(s.ghazalId).shers += 1; }
     c.ghazals = [...m.values()].sort((a, b) => (b.famous - a.famous) || a.ep - b.ep);
   }
   c.gById = new Map(c.ghazals.map((g) => [g.id, g]));
+  c.gIdx = new Map(c.ghazals.map((g, i) => [g.id, i]));
+  c.chapters = c.chapters || [];
   return c;
 }
 async function catalog(fetchJson) {
@@ -135,4 +139,25 @@ function findSher(c, query) {
   return bestScore >= 0.6 ? best : null;
 }
 
-module.exports = { search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };
+// Continuous play. A position is { g: ghazal id, n: sher number, p: "r" (recitation) or "m" (meaning),
+// m: "full" (with meanings, the default) or "recite" (ghazal only), t: a mood/theme stream or null }.
+function sherAt(c, pos) { const l = c.byG.get(pos.g) || []; return l.find((x) => x.n === pos.n) || l[0]; }
+function firstOf(c, gid, pos) { const l = c.byG.get(gid) || []; return { ...pos, g: gid, n: l[0] ? l[0].n : 1, p: "r" }; }
+function nextSher(c, pos) {
+  if (pos.t) { const s = pick(c, { heard: [] }, { theme: pos.t }); return { ...pos, g: s.ghazalId, n: s.n, p: "r" }; }
+  const l = c.byG.get(pos.g) || [], i = l.findIndex((x) => x.n === pos.n);
+  if (i >= 0 && i + 1 < l.length) return { ...pos, n: l[i + 1].n, p: "r" };
+  const gi = c.gIdx.get(pos.g) ?? -1, g = c.ghazals[(gi + 1) % c.ghazals.length];
+  return firstOf(c, g.id, pos);
+}
+function nextPos(c, pos) { const s = sherAt(c, pos); if (pos.p === "r" && pos.m !== "recite" && s && s.m) return { ...pos, p: "m" }; return nextSher(c, pos); }
+function prevSher(c, pos) {
+  if (pos.p === "m") return { ...pos, p: "r" };
+  const l = c.byG.get(pos.g) || [], i = l.findIndex((x) => x.n === pos.n);
+  if (i > 0) return { ...pos, n: l[i - 1].n, p: "r" };
+  const gi = c.gIdx.get(pos.g) ?? 0, g = c.ghazals[(gi - 1 + c.ghazals.length) % c.ghazals.length], gl = c.byG.get(g.id) || [];
+  return { ...pos, g: g.id, n: gl.length ? gl[gl.length - 1].n : 1, p: "r" };
+}
+function chapterOf(c, gid) { const g = c.gById.get(gid); return c.chapters.find((x) => x.n === (g && g.ch)) || c.chapters[0]; }
+
+module.exports = { sherAt, firstOf, nextSher, nextPos, prevSher, chapterOf, search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };

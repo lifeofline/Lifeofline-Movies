@@ -18,19 +18,25 @@ EN = {
                      "bilkul", "haan bilkul", "go ahead", "please go on", "sure", "of course", "arz kijiye", "farmaiye"],
     "MeaningIntent": ["meaning", "the meaning", "what does it mean", "what does that mean", "explain", "explain it", "matlab", "matlab batao",
                       "iska matlab", "iska matlab kya hai", "samjhao", "samjhaiye", "tashreeh"],
-    "WhoIntent": ["who wrote it", "whose is it", "which ghazal", "which ghazal is it from", "kiska hai", "kiska sher hai", "kis ghazal ka hai", "kisne likha"],
+    "WhoIntent": ["who wrote it", "whose is it", "which ghazal", "which ghazal is it from", "kiska hai", "kiska sher hai", "kis ghazal ka hai", "kisne likha", "what is playing", "what's playing", "kya chal raha hai", "ye kya hai", "which episode"],
     "FullGhazalIntent": ["the whole ghazal", "the full ghazal", "full ghazal", "play the full ghazal", "play this ghazal", "play the ghazal",
                          "recite the whole ghazal", "poori ghazal", "puri ghazal", "poori ghazal sunao", "ye ghazal sunao", "ghazal sunao"],
-    "ListGhazalsIntent": ["list", "list the ghazals", "list ghazals", "which ghazals do you have", "what ghazals do you have", "what do you have",
+    "ListGhazalsIntent": ["list", "list the ghazals", "list ghazals", "which ghazals do you have", "what ghazals do you have",
                           "ghazal list", "ghazalon ki list", "kaun kaun si ghazal hai", "kaun kaun si ghazalein hain", "saari ghazalein",
-                          "sab ghazalen batao", "kya kya hai", "menu", "what can i hear"],
+                          "sab ghazalen batao", "what can i hear"],
     "MoreIntent": ["aur", "aur batao", "aur naam", "more", "tell me more", "more names", "next page", "aage ki list"],
     "PlayGhazalIntent": ["play {ghazal}", "{ghazal} sunao", "sunao {ghazal}", "{ghazal} wali ghazal", "the ghazal {ghazal}", "ghazal {ghazal}",
                          "recite {ghazal}", "{ghazal}", "woh ghazal {ghazal}"],
     "NumberIntent": ["number {num}", "{num} number", "ghazal number {num}", "nambar {num}", "play number {num}", "{num}"],
     "SherOfDayIntent": ["sher of the day", "today's sher", "aaj ka sher", "aaj ka sher sunao"],
-    "RadioIntent": ["shayar radio", "play shayar radio", "radio", "play non stop", "non stop", "lagatar sunao", "{theme} radio"],
-    "PoetIntent": ["play {poet}", "a sher by {poet}", "something by {poet}", "{poet} ka sunao", "{poet} ka sher"],
+    "ListChaptersIntent": ["chapters", "which chapters", "what chapters", "list the chapters", "show chapters", "his life", "tell me the chapters",
+                           "adhyay", "kaun se adhyay hain", "adhyay batao", "chapter list", "kya kya hai", "what do you have", "menu"],
+    "ChapterIntent": ["chapter {num}", "play chapter {num}", "go to chapter {num}", "adhyay {num}", "{num} adhyay", "chapter number {num}"],
+    "ReciteOnlyIntent": ["ghazal only", "only the ghazal", "just the ghazal", "just ghazals", "no meanings", "without meaning", "skip the meaning",
+                         "sirf ghazal", "bina matlab", "bina matlab ke", "matlab mat batao", "sirf sher"],
+    "WithMeaningIntent": ["with meanings", "with meaning", "meanings on", "matlab ke saath", "matlab bhi batao", "explain each sher"],
+    "TimesIntent": ["tell me about his times", "about his life", "about ghalib", "who was ghalib", "ghalib ka zamana", "us zamane ke baare mein",
+                    "is adhyay ke baare mein", "tell me about this chapter", "what happened in his life", "the story", "kahani batao"],
     "MoodIntent": ["i am {mood}", "i'm {mood}", "i am feeling {mood}", "i feel {mood}", "feeling {mood}", "i am in a {mood} mood", "{mood} mood",
                    "mood {mood} hai", "mera mood {mood} hai", "main {mood} hoon", "aaj main {mood} hoon", "aaj {mood} hoon", "dil {mood} hai", "mera dil {mood} hai",
                    "something {mood}", "kuch {mood} sunao", "{mood} sher", "{mood} wala sher", "a {mood} sher", "play something {mood}"],
@@ -46,16 +52,19 @@ HI = {
                      "सुभान अल्लाह", "माशा अल्लाह", "कमाल है", "कमाल", "ज़बरदस्त", "बहुत बढ़िया", "क्या कहने", "wah wah", "kya baat hai"],
     "IrshadIntent": ["इरशाद", "इरशाद इरशाद", "हाँ", "हाँ जी", "जी हाँ", "जी", "ज़रूर", "सुनाइए", "हाँ सुनाओ", "बिल्कुल", "हाँ बिल्कुल", "अर्ज़ कीजिए", "फ़रमाइए", "irshad"],
     "MeaningIntent": ["मतलब", "इसका मतलब", "मतलब बताओ", "इसका मतलब क्या है", "समझाओ", "समझाइए", "इसे समझाओ", "तशरीह", "meaning", "matlab"],
-    "WhoIntent": ["किसका है", "ये किसका है", "किसका शेर है", "किस ग़ज़ल का है", "किस ग़ज़ल से है", "किसने लिखा", "किसने लिखा है"],
+    "WhoIntent": ["किसका है", "ये किसका है", "किसका शेर है", "किस ग़ज़ल का है", "किस ग़ज़ल से है", "किसने लिखा", "किसने लिखा है", "क्या चल रहा है", "ये क्या है", "कौन सा एपिसोड है"],
     "FullGhazalIntent": ["पूरी ग़ज़ल", "पूरी गजल", "पूरी ग़ज़ल सुनाओ", "पूरी गजल सुनाओ", "ये ग़ज़ल सुनाओ", "ग़ज़ल सुनाओ", "पूरा सुनाओ", "full ghazal"],
     "ListGhazalsIntent": ["लिस्ट", "ग़ज़लों की लिस्ट", "गजलों की लिस्ट", "कौन कौन सी ग़ज़ल है", "कौन कौन सी ग़ज़लें हैं", "सारी ग़ज़लें", "सब ग़ज़लें बताओ",
-                          "क्या क्या है", "क्या क्या सुना सकते हो", "मेन्यू", "list"],
+                          "क्या क्या सुना सकते हो", "list"],
     "MoreIntent": ["और", "और बताओ", "और नाम", "आगे की लिस्ट", "more"],
     "PlayGhazalIntent": ["{ghazal} सुनाओ", "सुनाओ {ghazal}", "{ghazal} वाली ग़ज़ल", "ग़ज़ल {ghazal}", "{ghazal}", "{ghazal} चलाओ", "वो ग़ज़ल {ghazal}"],
     "NumberIntent": ["नंबर {num}", "{num} नंबर", "ग़ज़ल नंबर {num}", "{num} नंबर वाली", "{num}"],
     "SherOfDayIntent": ["आज का शेर", "आज का शेर सुनाओ", "आज का शेर क्या है"],
-    "RadioIntent": ["शायर रेडियो", "शायर रेडियो चलाओ", "रेडियो चलाओ", "लगातार सुनाओ", "नॉन स्टॉप", "{theme} रेडियो", "{theme} रेडियो चलाओ"],
-    "PoetIntent": ["{poet} का सुनाओ", "{poet} का शेर", "{poet} का शेर सुनाओ", "{poet} की ग़ज़ल"],
+    "ListChaptersIntent": ["अध्याय", "कौन से अध्याय हैं", "अध्याय बताओ", "अध्यायों की लिस्ट", "ग़ालिब की ज़िंदगी", "क्या क्या है", "मेन्यू", "chapters"],
+    "ChapterIntent": ["अध्याय {num}", "{num} अध्याय", "अध्याय नंबर {num}", "अध्याय {num} चलाओ", "chapter {num}"],
+    "ReciteOnlyIntent": ["सिर्फ़ ग़ज़ल", "सिर्फ ग़ज़ल", "बिना मतलब", "बिना मतलब के", "मतलब मत बताओ", "सिर्फ़ शेर", "ghazal only"],
+    "WithMeaningIntent": ["मतलब के साथ", "मतलब भी बताओ", "हर शेर का मतलब", "with meanings"],
+    "TimesIntent": ["ग़ालिब का ज़माना", "ग़ालिब के बारे में", "ग़ालिब कौन थे", "उस ज़माने के बारे में", "इस अध्याय के बारे में", "कहानी बताओ", "ज़िंदगी की कहानी"],
     "MoodIntent": ["मैं {mood} हूँ", "आज मैं {mood} हूँ", "आज {mood} हूँ", "मूड {mood} है", "मेरा मूड {mood} है", "दिल {mood} है", "मेरा दिल {mood} है",
                    "कुछ {mood} सुनाओ", "{mood} शेर", "{mood} वाला शेर", "कोई {mood} शेर", "{mood} मूड", "i am {mood}"],
     "SearchIntent": ["ढूँढो {q}", "खोजो {q}", "{q} ढूँढो", "{q} पर शेर", "{q} पे शेर", "{q} पर कुछ सुनाओ", "{q} पे कुछ सुनाओ", "वो शेर जिसमें {q}",
@@ -63,8 +72,8 @@ HI = {
 }
 NO_EXTRA = {"en": ["no", "nahi", "nahin", "na", "rehne do", "nahi chahiye", "no thanks", "not now", "abhi nahi"],
             "hi": ["नहीं", "ना", "रहने दो", "नहीं चाहिए", "अभी नहीं", "no"]}
-SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "RadioIntent": [("theme", "THEME")],
-         "PoetIntent": [("poet", "POET")], "MoodIntent": [("mood", "MOOD")], "SearchIntent": [("q", "AMAZON.SearchQuery")]}
+SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], 
+         "MoodIntent": [("mood", "MOOD")], "SearchIntent": [("q", "AMAZON.SearchQuery")]}
 BUILTIN = ["AMAZON.CancelIntent", "AMAZON.HelpIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.FallbackIntent",
            "AMAZON.PauseIntent", "AMAZON.ResumeIntent", "AMAZON.RepeatIntent", "AMAZON.NextIntent", "AMAZON.PreviousIntent",
            "AMAZON.YesIntent", "AMAZON.LoopOffIntent", "AMAZON.LoopOnIntent", "AMAZON.ShuffleOffIntent", "AMAZON.ShuffleOnIntent", "AMAZON.StartOverIntent"]
@@ -90,6 +99,16 @@ POET = [("ghalib", "ग़ालिब", ["गालिब", "मिर्ज़
 
 def model(lang, invocation, phrases, ghazal_values):
     intents = []
+    # a phrase belongs to one intent only (the first that lists it); a name to one ghazal only
+    used = set()
+    for name in list(phrases):
+        phrases[name] = [x for x in phrases[name] if not (x.lower() in used or used.add(x.lower()))]
+    seen = set()
+    for v in ghazal_values:
+        keep = []
+        for x in [v["name"]["value"]] + v["name"].get("synonyms", []):
+            if x.lower() not in seen: seen.add(x.lower()); keep.append(x)
+        v["name"]["value"], v["name"]["synonyms"] = (keep[0], keep[1:]) if keep else (v["id"], [])
     for name, samples in phrases.items():
         it = {"name": name, "samples": samples}
         if name in SLOTS:

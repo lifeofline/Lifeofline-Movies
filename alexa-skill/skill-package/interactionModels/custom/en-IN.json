@@ -149,7 +149,12 @@
             "kiska hai",
             "kiska sher hai",
             "kis ghazal ka hai",
-            "kisne likha"
+            "kisne likha",
+            "what is playing",
+            "what's playing",
+            "kya chal raha hai",
+            "ye kya hai",
+            "which episode"
           ]
         },
         {
@@ -177,15 +182,12 @@
             "list ghazals",
             "which ghazals do you have",
             "what ghazals do you have",
-            "what do you have",
             "ghazal list",
             "ghazalon ki list",
             "kaun kaun si ghazal hai",
             "kaun kaun si ghazalein hain",
             "saari ghazalein",
             "sab ghazalen batao",
-            "kya kya hai",
-            "menu",
             "what can i hear"
           ]
         },
@@ -249,37 +251,77 @@
           ]
         },
         {
-          "name": "RadioIntent",
+          "name": "ListChaptersIntent",
           "samples": [
-            "shayar radio",
-            "play shayar radio",
-            "radio",
-            "play non stop",
-            "non stop",
-            "lagatar sunao",
-            "{theme} radio"
-          ],
-          "slots": [
-            {
-              "name": "theme",
-              "type": "THEME"
-            }
+            "chapters",
+            "which chapters",
+            "what chapters",
+            "list the chapters",
+            "show chapters",
+            "his life",
+            "tell me the chapters",
+            "adhyay",
+            "kaun se adhyay hain",
+            "adhyay batao",
+            "chapter list",
+            "kya kya hai",
+            "what do you have",
+            "menu"
           ]
         },
         {
-          "name": "PoetIntent",
+          "name": "ChapterIntent",
           "samples": [
-            "play {poet}",
-            "a sher by {poet}",
-            "something by {poet}",
-            "{poet} ka sunao",
-            "{poet} ka sher"
-          ],
-          "slots": [
-            {
-              "name": "poet",
-              "type": "POET"
-            }
+            "chapter {num}",
+            "play chapter {num}",
+            "go to chapter {num}",
+            "adhyay {num}",
+            "{num} adhyay",
+            "chapter number {num}"
+          ]
+        },
+        {
+          "name": "ReciteOnlyIntent",
+          "samples": [
+            "ghazal only",
+            "only the ghazal",
+            "just the ghazal",
+            "just ghazals",
+            "no meanings",
+            "without meaning",
+            "skip the meaning",
+            "sirf ghazal",
+            "bina matlab",
+            "bina matlab ke",
+            "matlab mat batao",
+            "sirf sher"
+          ]
+        },
+        {
+          "name": "WithMeaningIntent",
+          "samples": [
+            "with meanings",
+            "with meaning",
+            "meanings on",
+            "matlab ke saath",
+            "matlab bhi batao",
+            "explain each sher"
+          ]
+        },
+        {
+          "name": "TimesIntent",
+          "samples": [
+            "tell me about his times",
+            "about his life",
+            "about ghalib",
+            "who was ghalib",
+            "ghalib ka zamana",
+            "us zamane ke baare mein",
+            "is adhyay ke baare mein",
+            "tell me about this chapter",
+            "what happened in his life",
+            "the story",
+            "kahani batao"
           ]
         },
         {
@@ -425,119 +467,866 @@
           "name": "GHAZAL",
           "values": [
             {
-              "id": "ghalib-E01",
+              "id": "ghalib-E003",
               "name": {
-                "value": "Dil e Nadan",
+                "value": "Ba Naala Haasil e Dil Bastagi",
                 "synonyms": [
-                  "dil e nadan tujhe hua kya hai"
+                  "b nala hasil e dil bastagi faraham kar"
                 ]
               }
             },
             {
-              "id": "ghalib-E02",
+              "id": "ghalib-E006",
               "name": {
-                "value": "Hazaron Khwahishen",
+                "value": "Jata Hoon Jidhar",
                 "synonyms": [
-                  "hazaron khvahishen aisi ki har khvahish pe dam nikale"
+                  "afsos ki dandan ka kiya rizq falak ne"
                 ]
               }
             },
             {
-              "id": "ghalib-E03",
+              "id": "ghalib-E009",
               "name": {
-                "value": "Koi Ummeed",
+                "value": "Junoon Garm e Intizar",
                 "synonyms": [
-                  "koi ummid bar nahin ati"
+                  "jarahat tohafa almas armughan dagh e jigar hadiya"
                 ]
               }
             },
             {
-              "id": "ghalib-E04",
+              "id": "ghalib-E010",
               "name": {
-                "value": "Bazicha e Atfal",
+                "value": "Rukh e Nigar Se",
                 "synonyms": [
-                  "bazicha e atafal hai duniya mire age"
+                  "rukh e nigar se hai soz e javedani e shama"
                 ]
               }
             },
             {
-              "id": "ghalib-E05",
+              "id": "ghalib-E012",
               "name": {
-                "value": "Aah Ko Chahiye",
+                "value": "Chaak Ki Khwahish",
                 "synonyms": [
-                  "ah ko chahie ik umr asar hote tak"
+                  "chak ki khvahish agar vahashat b uryani kare"
                 ]
               }
             },
             {
-              "id": "ghalib-E06",
+              "id": "ghalib-E014",
               "name": {
-                "value": "Dil Hi To Hai",
+                "value": "Aashiq Naqab e Jalwa e Janana",
                 "synonyms": [
-                  "dil hi to hai n sang o khisht dard se bhar n ae kyun"
+                  "hai vasl hijr alam e tamakin o zabt men"
                 ]
               }
             },
             {
-              "id": "ghalib-E07",
+              "id": "ghalib-E015",
               "name": {
-                "value": "Na Tha Kuchh To Khuda Tha",
+                "value": "Arz e Naz e Shokhi e Dandan",
                 "synonyms": [
-                  "n tha kuchh to khuda tha kuchh n hota to khuda hota"
+                  "arz e naz e shokhi e dandan barae khanda hai"
                 ]
               }
             },
             {
-              "id": "ghalib-E08",
+              "id": "ghalib-E016",
               "name": {
-                "value": "Ye Na Thi Hamari Qismat",
+                "value": "Yoon Baad e Zabt e Ashk",
                 "synonyms": [
-                  "ye n thi hamari qismat ki visal e yar hota"
+                  "simab pusht garmi e aina de hai ham"
                 ]
               }
             },
             {
-              "id": "ghalib-E09",
+              "id": "ghalib-E017",
               "name": {
-                "value": "Hum Ko Maloom Hai",
+                "value": "Khush Vahshate",
                 "synonyms": [
-                  "husn e mah garache b hangam e kamal achchha hai"
+                  "lun vam bakht e khufta se yak khvab e khush vale"
                 ]
               }
             },
             {
-              "id": "ghalib-E10",
+              "id": "ghalib-E019",
               "name": {
-                "value": "Har Ek Baat Pe",
+                "value": "Kare Hai Baada Tere Lab Se",
                 "synonyms": [
-                  "har ek bat pe kahate ho tum ki tu kya hai"
+                  "kare hai bada tire lab se kasb e rang e farogh"
                 ]
               }
             },
             {
-              "id": "ghalib-E11",
+              "id": "ghalib-E020",
               "name": {
-                "value": "Bas Ki Dushwar Hai",
+                "value": "Shab Ki Barq e Soz e Dil",
                 "synonyms": [
-                  "bas ki dushvar hai har kam ka asan hona"
+                  "shab ki barq e soz e dil se zahara e abr ab tha"
                 ]
               }
             },
             {
-              "id": "ghalib-E12",
+              "id": "ghalib-E021",
               "name": {
-                "value": "Ibn e Maryam Hua Kare Koi",
+                "value": "Pa e Nazr e Karam",
                 "synonyms": [
-                  "ibn e mariyam hua kare koi"
+                  "pae nazr e karam tohafa hai sharm e na rasai ka"
                 ]
               }
             },
             {
-              "id": "ghalib-E13",
+              "id": "ghalib-E022",
               "name": {
-                "value": "Nukta Cheen Hai Gham e Dil",
+                "value": "Masti Ba Zauq e Ghaflat e Saqi",
                 "synonyms": [
-                  "nukta chin hai gham e dil us ko sunae n bane"
+                  "masti b zauq e ghafalat e saqi halak hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E023",
+              "name": {
+                "value": "Bagh Pa Kar Khafqani",
+                "synonyms": [
+                  "bagh pa kar khafaqani ye darata hai mujhe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E026",
+              "name": {
+                "value": "Dagh e Atfal",
+                "synonyms": [
+                  "vusat e sai e karam dekh ki sar ta sar e khak"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E028",
+              "name": {
+                "value": "Bis Ki Hairat Se",
+                "synonyms": [
+                  "ek ja harf e vafa likkha tha so bhi mit gaya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E030",
+              "name": {
+                "value": "Tapish Se Meri",
+                "synonyms": [
+                  "tapish se meri vaqf e kashamakash har tar e bistar hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E032",
+              "name": {
+                "value": "Nama Bhi Likhte Ho",
+                "synonyms": [
+                  "bim e raqib se nahin karate vida e hosh"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E033",
+              "name": {
+                "value": "Lab e Khushk",
+                "synonyms": [
+                  "lab e khushk dar tishnagi murdagan ka"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E034",
+              "name": {
+                "value": "Mat Mardumak e Dida",
+                "synonyms": [
+                  "mat mardumak e dida men samajho ye nigahen"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E035",
+              "name": {
+                "value": "Zi bas Khoon gasht",
+                "synonyms": [
+                  "sarapa rehan e ishq o na guzir e ulfat e hasti"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E036",
+              "name": {
+                "value": "Fusoon e Yak Dili",
+                "synonyms": [
+                  "junun ki dast giri kis se ho gar ho n uryani"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E037",
+              "name": {
+                "value": "Nikohish Hai Saza",
+                "synonyms": [
+                  "nikohish hai saza fariyadi e be dad e dilabar ki"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E038",
+              "name": {
+                "value": "Hujoom e Nala",
+                "synonyms": [
+                  "hujum e nala hairat ajiz e arz yak afghan hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E039",
+              "name": {
+                "value": "Gar Na Andoh e Shab e Furqat",
+                "synonyms": [
+                  "gar n andoh e shab e furqat bayan ho jaega"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E040",
+              "name": {
+                "value": "Ham zaban Aaya Nazar",
+                "synonyms": [
+                  "pa b daman ho raha hun bas ki main sahara navard"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E041",
+              "name": {
+                "value": "Hai Aarmidagi Mein",
+                "synonyms": [
+                  "hai aramidagi men nikohish baja mujhe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E042",
+              "name": {
+                "value": "Shumar e Subha",
+                "synonyms": [
+                  "shumar e subha marghub e but e mushkil pasand aya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E043",
+              "name": {
+                "value": "Begana e Wafa",
+                "synonyms": [
+                  "farigh mujhe n jan ki manind e subh o mehar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E044",
+              "name": {
+                "value": "Bas ki Hain Bad mast",
+                "synonyms": [
+                  "gham nahin hota hai azadon ko besh az yak nafas"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E045",
+              "name": {
+                "value": "Bahar e Taziyat",
+                "synonyms": [
+                  "n puchh nuskha e maraham jarahat e dil ka"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E046",
+              "name": {
+                "value": "Shab ki Wo Majlis Faroz",
+                "synonyms": [
+                  "shab ki vo majalis faroz e khalvat e namus tha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E047",
+              "name": {
+                "value": "Miri Hasti Faza e Hairat",
+                "synonyms": [
+                  "miri hasti faza e hairat abad e tamanna hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E048",
+              "name": {
+                "value": "Jada e Rah Khur Ko",
+                "synonyms": [
+                  "jada e rah khur ko vaqt e sham hai tar e shuaa"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E049",
+              "name": {
+                "value": "Latafat Be Kasafat",
+                "synonyms": [
+                  "latafat be kasafat jalva paida kar nahin sakati"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E050",
+              "name": {
+                "value": "Ho Gai Hai Ghair Ki",
+                "synonyms": [
+                  "ho gai hai ghair ki shirin bayani karagar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E051",
+              "name": {
+                "value": "Zamana Sakht Kam Azar Hai",
+                "synonyms": [
+                  "zamana sakht kam azar hai b jan e asad"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E052",
+              "name": {
+                "value": "Hasad Se Dil Agar",
+                "synonyms": [
+                  "hasad se dil agar afsurda hai garm e tamasha ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E053",
+              "name": {
+                "value": "Qayamat Hai Ki Sun Laila",
+                "synonyms": [
+                  "qayamat hai ki sun laila ka dasht e qais men ana"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E054",
+              "name": {
+                "value": "Hujum e Gham Se",
+                "synonyms": [
+                  "hujum e gham se yan tak sar niguni mujh ko hasil hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E055",
+              "name": {
+                "value": "Gulshan Ko Teri Sohbat",
+                "synonyms": [
+                  "gulashan ko tiri sohabat az bas ki khush ai hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E056",
+              "name": {
+                "value": "Hun Main Bhi Tamashai",
+                "synonyms": [
+                  "hun main bhi tamashai e nairang e tamanna"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E057",
+              "name": {
+                "value": "Gar Tujh Ko Hai Yaqeen",
+                "synonyms": [
+                  "gar tujh ko hai yaqin e ijabat dua n mang"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E058",
+              "name": {
+                "value": "Khatar Hai Rishta e Ulfat",
+                "synonyms": [
+                  "khatar hai rishta e ulfat rag e gardan n ho jave"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E059",
+              "name": {
+                "value": "Nahin Hai Zakhm Koi",
+                "synonyms": [
+                  "nahin hai zakhm koi bakhiye ke dar khur mire tan men"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E060",
+              "name": {
+                "value": "Shabnam Ba Gul e Lala",
+                "synonyms": [
+                  "shabanam b gul e lala n khali z ada hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E061",
+              "name": {
+                "value": "Amad e Khat Se",
+                "synonyms": [
+                  "amad e khat se hua hai sard jo bazar e dost"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E062",
+              "name": {
+                "value": "Safa e Hairat e Aaina",
+                "synonyms": [
+                  "safa e hairat e aina hai saman e zang akhir"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E063",
+              "name": {
+                "value": "Gulshan Mein Bandobast",
+                "synonyms": [
+                  "gulashan men bandobast b rang e digar hai aj"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E064",
+              "name": {
+                "value": "Za Bas Ki Mashq e Tamasha",
+                "synonyms": [
+                  "z bas ki mashq e tamasha junun alamat hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E065",
+              "name": {
+                "value": "Sitam Kash Maslahat Se Hun",
+                "synonyms": [
+                  "sitam kash maslahat se hun ki khuban tujh pe ashiq hain"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E066",
+              "name": {
+                "value": "Yaad Hai Shadi Mein Bhi",
+                "synonyms": [
+                  "yad hai shadi men bhi hangama e ya rab mujhe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E067",
+              "name": {
+                "value": "Yak Zarra e Zameen",
+                "synonyms": [
+                  "yak zarra e zamin nahin be kar bagh ka"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E068",
+              "name": {
+                "value": "Dil Laga Kar Lag Gaya",
+                "synonyms": [
+                  "dil laga kar lag gaya un ko bhi tanha baithana"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E069",
+              "name": {
+                "value": "Koh Ke Hon Bar e Khatir",
+                "synonyms": [
+                  "koh ke hon bar e khatir gar sada ho jaie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E070",
+              "name": {
+                "value": "Khamoshiyon Mein Tamasha",
+                "synonyms": [
+                  "khamoshiyon men tamasha ada nikalati hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E071",
+              "name": {
+                "value": "Lab e Isa Ki Jumbish",
+                "synonyms": [
+                  "lab e isa ki jumbish karati hai gahavara jumbani"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E072",
+              "name": {
+                "value": "Nashsha ha Shadab e Rang",
+                "synonyms": [
+                  "nashsha ha shadab e rang o saz ha mast e tarab"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E074",
+              "name": {
+                "value": "Dil Mira Soz e Nihan Se",
+                "synonyms": [
+                  "dil mira soz e nihan se be muhaba jal gaya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E075",
+              "name": {
+                "value": "Husn e Be Parwa",
+                "synonyms": [
+                  "husn e be parava kharidar e mata e jalva hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E076",
+              "name": {
+                "value": "Rahm Kar Zalim",
+                "synonyms": [
+                  "raham kar zalim ki kya bud e charagh e kushta hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E078",
+              "name": {
+                "value": "Aaina Kyun Na Dun",
+                "synonyms": [
+                  "aina kyun n dun ki tamasha kahen jise"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E079",
+              "name": {
+                "value": "Jahan Tera Naqsh e Qadam",
+                "synonyms": [
+                  "jahan tera naqsh e qadam dekhate hain"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E082",
+              "name": {
+                "value": "Jo Na Naqd e Dagh e Dil Ki",
+                "synonyms": [
+                  "jo n naqd e dagh e dil ki kare shola pasabani"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E083",
+              "name": {
+                "value": "Hasil Se Haath Dho Baith",
+                "synonyms": [
+                  "hasil se hath dho baith ai arazu khirami"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E084",
+              "name": {
+                "value": "Taghaful Dost Hun",
+                "synonyms": [
+                  "taghaful dost hun mera dimagh e ijz ali hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E085",
+              "name": {
+                "value": "Shab Khumar e Shauq e Saqi",
+                "synonyms": [
+                  "shab khumar e shauq e saqi rustakhez andaza tha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E086",
+              "name": {
+                "value": "Jis Ja Naseem Shana Kash",
+                "synonyms": [
+                  "jis ja nasim shana kash e zulf e yar hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E087",
+              "name": {
+                "value": "Harif e Matlab e Mushkil",
+                "synonyms": [
+                  "harif e matalab e mushkil nahin fusun e niyaz"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E088",
+              "name": {
+                "value": "Jab Ba Taqrib e Safar",
+                "synonyms": [
+                  "jab b taqarib e safar yar ne mahamil bandha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E089",
+              "name": {
+                "value": "Raftar e Umr",
+                "synonyms": [
+                  "raftar e umr qat e rah e iztirab hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E090",
+              "name": {
+                "value": "Wo Miri Chin e Jabin Se",
+                "synonyms": [
+                  "vo miri chin e jabin se gham e pinhan samajha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E091",
+              "name": {
+                "value": "Bisat e Ijz Mein",
+                "synonyms": [
+                  "bisat e ijz men tha ek dil yak qatara khun vo bhi"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E092",
+              "name": {
+                "value": "Tere Tausan Ko Saba",
+                "synonyms": [
+                  "tere tausan ko saba bandhate hain"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E093",
+              "name": {
+                "value": "Na Hoga Yak Bayaban",
+                "synonyms": [
+                  "n hoga yak bayaban mandagi se zauq kam mera"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E094",
+              "name": {
+                "value": "Kya Tang Hum Sitam Zadagan Ka",
+                "synonyms": [
+                  "kya tang ham sitam zadagan ka jahan hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E095",
+              "name": {
+                "value": "Nafas Na Anjuman e Arzu Se",
+                "synonyms": [
+                  "nafas n anjuman e arazu se bahar khinch"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E096",
+              "name": {
+                "value": "Bala Se Hain Jo Ye Pesh e Nazar",
+                "synonyms": [
+                  "bala se hain jo ye pesh e nazar dar o divar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E098",
+              "name": {
+                "value": "Gila Hai Shauq Ko",
+                "synonyms": [
+                  "gila hai shauq ko dil men bhi tangi e ja ka"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E099",
+              "name": {
+                "value": "Har Qadam Duri e Manzil",
+                "synonyms": [
+                  "har qadam duri e manzil hai numayan mujh se"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E100",
+              "name": {
+                "value": "Jab Tak Dahan e Zakhm",
+                "synonyms": [
+                  "jab tak dahan e zakhm n paida kare koi"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E101",
+              "name": {
+                "value": "Gar Khamushi Se Faida",
+                "synonyms": [
+                  "gar khamushi se faeda ikhfa e hal hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E102",
+              "name": {
+                "value": "Larazta Hai Mira Dil",
+                "synonyms": [
+                  "larazata hai mira dil zahamat e mehar e darakhshan par"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E103",
+              "name": {
+                "value": "Sar Gashtagi Mein",
+                "synonyms": [
+                  "sar gashtagi men alam e hasti se yas hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E104",
+              "name": {
+                "value": "Tu Dost Kasu Ka Bhi",
+                "synonyms": [
+                  "tu dost kasu ka bhi sitamagar n hua tha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E105",
+              "name": {
+                "value": "Be Etidaliyon Se",
+                "synonyms": [
+                  "be etidaliyon se subuk sab men ham hue"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E106",
+              "name": {
+                "value": "Hai Bazm e Butan Mein",
+                "synonyms": [
+                  "hai bazm e butan men sukhan azurda labon se"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E107",
+              "name": {
+                "value": "Warasta Us Se Hain",
+                "synonyms": [
+                  "varasta us se hain ki mohabbat hi kyun n ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E108",
+              "name": {
+                "value": "Zakhm Par Chhirkein Kahan",
+                "synonyms": [
+                  "zakhm par chhidaken kahan tiflan e be parava namak"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E24",
+              "name": {
+                "value": "Qarz Ki Peete The Mai",
+                "synonyms": [
+                  "ham se khul jao b vaqt e may parasti ek din"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E25",
+              "name": {
+                "value": "Chahiye Achchhon Ko",
+                "synonyms": [
+                  "chahie achchhon ko jitana chahie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E116",
+              "name": {
+                "value": "Shauq Har Rang",
+                "synonyms": [
+                  "shauq har rang raqib e sar o saman nikala"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E38",
+              "name": {
+                "value": "Husn Ghamze Ki Kashakash Se",
+                "synonyms": [
+                  "husn ghamze ki kashakash se chhuta mere bad"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E39",
+              "name": {
+                "value": "Kehte Ho Na Denge Hum Dil",
+                "synonyms": [
+                  "kahate ho n denge ham dil agar pada paya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E40",
+              "name": {
+                "value": "Rone Se Aur Ishq Mein Bebak",
+                "synonyms": [
+                  "rone se aur ishq men bebak ho gae"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E18",
+              "name": {
+                "value": "Wo Firaq Aur Wo Visal Kahan",
+                "synonyms": [
+                  "vo firaq aur vo visal kahan"
                 ]
               }
             },
@@ -551,38 +1340,324 @@
               }
             },
             {
-              "id": "ghalib-E15",
+              "id": "ghalib-E35",
               "name": {
-                "value": "Kisi Ko De Ke Dil Koi",
+                "value": "Phir Kuchh Ik Dil Ko Beqarari Hai",
                 "synonyms": [
-                  "kisi ko de ke dil koi nava sanj e fughan kyun ho"
+                  "phir kuchh ik dil ko be qarari hai"
                 ]
               }
             },
             {
-              "id": "ghalib-E16",
+              "id": "ghalib-E36",
               "name": {
-                "value": "Gayi Wo Baat",
+                "value": "Aa Ki Meri Jaan Ko Qarar Nahin",
                 "synonyms": [
-                  "gai vo bat ki ho guftugu to kyunkar ho"
+                  "a ki miri jan ko qarar nahin hai"
                 ]
               }
             },
             {
-              "id": "ghalib-E17",
+              "id": "ghalib-E37",
               "name": {
-                "value": "Dard Minnat Kash e Dawa Na Hua",
+                "value": "Ishq Mujh Ko Nahin Wahshat Hi Sahi",
                 "synonyms": [
-                  "dard minnat kash e dava n hua"
+                  "ishq mujh ko nahin vahashat hi sahi"
                 ]
               }
             },
             {
-              "id": "ghalib-E18",
+              "id": "ghalib-E11",
               "name": {
-                "value": "Wo Firaq Aur Wo Visal Kahan",
+                "value": "Bas Ki Dushwar Hai",
                 "synonyms": [
-                  "vo firaq aur vo visal kahan"
+                  "bas ki dushvar hai har kam ka asan hona"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E42",
+              "name": {
+                "value": "Dard Se Mere Hai Tujh Ko Beqarari",
+                "synonyms": [
+                  "dard se mere hai tujh ko be qarari hae hae"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E41",
+              "name": {
+                "value": "Muddat Hui Hai Yaar Ko Mehman Kiye",
+                "synonyms": [
+                  "muddat hui hai yar ko mehaman kie hue"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E05",
+              "name": {
+                "value": "Aah Ko Chahiye",
+                "synonyms": [
+                  "ah ko chahie ik umr asar hote tak"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E129",
+              "name": {
+                "value": "Sad Jalwa Ru ba Ru Hai",
+                "synonyms": [
+                  "sad jalva ru b ru hai jo mizgan uthaie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E131",
+              "name": {
+                "value": "Rashk Kehta Hai",
+                "synonyms": [
+                  "rashk kahata hai ki us ka ghair se ikhlas haif"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E132",
+              "name": {
+                "value": "Juz Qais Aur Koi Na Aaya",
+                "synonyms": [
+                  "juz qais aur koi n aya b ru e kar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E34",
+              "name": {
+                "value": "Aaina Dekh Apna Sa Munh Le Ke",
+                "synonyms": [
+                  "aina dekh apana sa munh le ke rah gae"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E134",
+              "name": {
+                "value": "Garm e Fariyad Rakha",
+                "synonyms": [
+                  "garm e fariyad rakha shakl e nihali ne mujhe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E136",
+              "name": {
+                "value": "Raha Gar Koi Ta Qayamat Salamat",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "ghalib-E137",
+              "name": {
+                "value": "Muzhda Ai Zauq e Asiri",
+                "synonyms": [
+                  "muzda ai zauq e asiri ki nazar ata hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E138",
+              "name": {
+                "value": "Bas Ki Daure Hai Rag e Tak Mein",
+                "synonyms": [
+                  "bas ki daude hai rag e tak men khun ho ho kar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E143",
+              "name": {
+                "value": "Dhamki Mein Mar Gaya",
+                "synonyms": [
+                  "dhamaki men mar gaya jo n bab e nabard tha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E144",
+              "name": {
+                "value": "Kabhi Neki Bhi Us Ke Ji Mein",
+                "synonyms": [
+                  "kabhi neki bhi us ke ji men gar a jae hai mujh se"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E145",
+              "name": {
+                "value": "Wo Aa Ke Khwab Mein",
+                "synonyms": [
+                  "vo a ke khvab men taskin e iztirab to de"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E146",
+              "name": {
+                "value": "Dost Gham Khwari Mein Meri",
+                "synonyms": [
+                  "dost gham khvari men meri sai faramavenge kya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E26",
+              "name": {
+                "value": "Ishrat e Qatra Hai Dariya Mein Fana",
+                "synonyms": [
+                  "isharat e qatara hai dariya men fana ho jana"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E148",
+              "name": {
+                "value": "Ajab Nashat Se Jallad Ke",
+                "synonyms": [
+                  "ajab nashat se jallad ke chale hain ham age"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E27",
+              "name": {
+                "value": "Kehte Hain Jeete Hain Ummeed Pe Log",
+                "synonyms": [
+                  "ishq tasir se naumed nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E150",
+              "name": {
+                "value": "Dekh Kar Dar Parda",
+                "synonyms": [
+                  "dekh kar dar parda garm e daman afshani mujhe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E22",
+              "name": {
+                "value": "Is Sadgi Pe Kaun Na Mar Jaye",
+                "synonyms": [
+                  "divanagi se dosh pe zunnar bhi nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E155",
+              "name": {
+                "value": "Zikr Mera Ba Badi Bhi",
+                "synonyms": [
+                  "zikr mera b badi bhi use manzur nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E157",
+              "name": {
+                "value": "Wan Pahunch Kar Jo Ghash Aata",
+                "synonyms": [
+                  "van pahunch kar jo ghash ata pae ham hai ham ko"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E23",
+              "name": {
+                "value": "Sadgi Par Us Ki Mar Jaane Ki Hasrat",
+                "synonyms": [
+                  "sadagi par us ki mar jane ki hasarat dil men hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E162",
+              "name": {
+                "value": "Zulmat Kade Mein Mere",
+                "synonyms": [
+                  "zulmat kade men mere shab e gham ka josh hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E163",
+              "name": {
+                "value": "Lo Hum Mariz e Ishq Ke",
+                "synonyms": [
+                  "lo ham mariz e ishq ke bimar dar hain"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E164",
+              "name": {
+                "value": "Mund Gain Kholte Hi Kholte",
+                "synonyms": [
+                  "mund gain kholate hi kholate ankhen ghalib"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E165",
+              "name": {
+                "value": "Wan Us Ko Haul e Dil Hai",
+                "synonyms": [
+                  "van us ko haul e dil hai to yan main hun sharm sar"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E166",
+              "name": {
+                "value": "Pinas Mein Guzarte Hain",
+                "synonyms": [
+                  "pinas men guzarate hain jo kuche se vo mere"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E167",
+              "name": {
+                "value": "Mujh Ko Dayar e Ghair Mein",
+                "synonyms": [
+                  "mujh ko dayar e ghair men mara vatan se dur"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E168",
+              "name": {
+                "value": "Jis Bazm Mein Tu Naz Se",
+                "synonyms": [
+                  "jis bazm men tu naz se guftar men ave"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E169",
+              "name": {
+                "value": "Ghar Mein Tha Kya",
+                "synonyms": [
+                  "ghar men tha kya ki tira gham use gharat karata"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E172",
+              "name": {
+                "value": "Dil Se Teri Nigah",
+                "synonyms": [
+                  "dil se tiri nigah jigar tak utar gai"
                 ]
               }
             },
@@ -614,83 +1689,47 @@
               }
             },
             {
-              "id": "ghalib-E22",
+              "id": "ghalib-E176",
               "name": {
-                "value": "Is Sadgi Pe Kaun Na Mar Jaye",
+                "value": "Dhota Hun Jab Main",
                 "synonyms": [
-                  "divanagi se dosh pe zunnar bhi nahin"
+                  "dhota hun jab main pine ko us sim tan ke panv"
                 ]
               }
             },
             {
-              "id": "ghalib-E23",
+              "id": "ghalib-E177",
               "name": {
-                "value": "Sadgi Par Us Ki Mar Jaane Ki Hasrat",
+                "value": "Hum Rashk Ko Apne Bhi",
                 "synonyms": [
-                  "sadagi par us ki mar jane ki hasarat dil men hai"
+                  "ham rashk ko apane bhi gavara nahin karate"
                 ]
               }
             },
             {
-              "id": "ghalib-E24",
+              "id": "ghalib-E178",
               "name": {
-                "value": "Qarz Ki Peete The Mai",
+                "value": "Ta Hum Ko Shikayat Ki Bhi",
                 "synonyms": [
-                  "ham se khul jao b vaqt e may parasti ek din"
+                  "ta ham ko shikayat ki bhi baqi n rahe ja"
                 ]
               }
             },
             {
-              "id": "ghalib-E25",
+              "id": "ghalib-E179",
               "name": {
-                "value": "Chahiye Achchhon Ko",
+                "value": "Laghar Itna Hun",
                 "synonyms": [
-                  "chahie achchhon ko jitana chahie"
+                  "laghar itana hun ki gar tu bazm men ja de mujhe"
                 ]
               }
             },
             {
-              "id": "ghalib-E26",
+              "id": "ghalib-E181",
               "name": {
-                "value": "Ishrat e Qatra Hai Dariya Mein Fana",
+                "value": "Asad Hum Wo Junun Jaulan",
                 "synonyms": [
-                  "isharat e qatara hai dariya men fana ho jana"
-                ]
-              }
-            },
-            {
-              "id": "ghalib-E27",
-              "name": {
-                "value": "Kehte Hain Jeete Hain Ummeed Pe Log",
-                "synonyms": [
-                  "ishq tasir se naumed nahin"
-                ]
-              }
-            },
-            {
-              "id": "ghalib-E28",
-              "name": {
-                "value": "Hairan Hoon Dil Ko Roun",
-                "synonyms": [
-                  "hairan hun dil ko ruon ki pitun jigar ko main"
-                ]
-              }
-            },
-            {
-              "id": "ghalib-E29",
-              "name": {
-                "value": "Jaur Se Baaz Aaye",
-                "synonyms": [
-                  "jaur se baz ae par baz aen kya"
-                ]
-              }
-            },
-            {
-              "id": "ghalib-E30",
-              "name": {
-                "value": "Dar Khur e Qahr o Ghazab",
-                "synonyms": [
-                  "dar khur e qahar o ghazab jab koi ham sa n hua"
+                  "asad ham vo junun jaulan gada e be sar o pa hain"
                 ]
               }
             },
@@ -704,11 +1743,237 @@
               }
             },
             {
-              "id": "ghalib-E32",
+              "id": "ghalib-E184",
               "name": {
-                "value": "Ishq Ne Ghalib Nikamma Kar Diya",
+                "value": "Kal Ke Liye Kar Aaj Na",
                 "synonyms": [
-                  "ghair len mahafil men bose jam ke"
+                  "kal ke lie kar aj n khissat sharab men"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E51",
+              "name": {
+                "value": "Zikr Us Pari Wash Ka",
+                "synonyms": [
+                  "zikr us pari vash ka aur phir bayan apana"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E187",
+              "name": {
+                "value": "Main Aur Bazm e Mai Se",
+                "synonyms": [
+                  "main aur bazm e may se yun tishna kam aun"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E50",
+              "name": {
+                "value": "Shikwe Ke Naam Se",
+                "synonyms": [
+                  "shikave ke nam se be mehar khafa hota hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E49",
+              "name": {
+                "value": "Ghar Hamara Jo Na Rote",
+                "synonyms": [
+                  "ghar hamara jo n rote bhi to viran hota"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E48",
+              "name": {
+                "value": "Main Unhen Chhedun",
+                "synonyms": [
+                  "main unhen chhedun aur kuchh n kahen"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E47",
+              "name": {
+                "value": "Ghar Jab Bana Liya Tere Dar Par",
+                "synonyms": [
+                  "ghar jab bana liya tire dar par kahe baghair"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E192",
+              "name": {
+                "value": "Tum Jano Tum Ko Ghair Se",
+                "synonyms": [
+                  "tum jano tum ko ghair se jo rasm o rah ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E193",
+              "name": {
+                "value": "Us Bazm Mein Mujhe",
+                "synonyms": [
+                  "us bazm men mujhe nahin banati haya kie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E46",
+              "name": {
+                "value": "Hui Taakhir To Kuchh Bais e Taakhir",
+                "synonyms": [
+                  "hui takhir to kuchh bais e takhir bhi tha"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E195",
+              "name": {
+                "value": "Taskin Ko Hum Na Royen",
+                "synonyms": [
+                  "taskin ko ham n roen jo zauq e nazar mile"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E45",
+              "name": {
+                "value": "Koi Din Gar Zindagani Aur Hai",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "ghalib-E09",
+              "name": {
+                "value": "Hum Ko Maloom Hai Jannat Ki Haqiqat",
+                "synonyms": [
+                  "husn e mah garache b hangam e kamal achchha hai",
+                  "Hum Ko Maloom Hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E12",
+              "name": {
+                "value": "Ibn e Maryam Hua Kare Koi",
+                "synonyms": [
+                  "ibn e mariyam hua kare koi"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E07",
+              "name": {
+                "value": "Na Tha Kuchh To Khuda Tha",
+                "synonyms": [
+                  "n tha kuchh to khuda tha kuchh n hota to khuda hota"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E10",
+              "name": {
+                "value": "Har Ek Baat Pe Kehte Ho",
+                "synonyms": [
+                  "har ek bat pe kahate ho tum ki tu kya hai",
+                  "Har Ek Baat Pe"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E08",
+              "name": {
+                "value": "Ye Na Thi Hamari Qismat",
+                "synonyms": [
+                  "ye n thi hamari qismat ki visal e yar hota"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E01",
+              "name": {
+                "value": "Dil e Nadan",
+                "synonyms": [
+                  "dil e nadan tujhe hua kya hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E03",
+              "name": {
+                "value": "Koi Ummeed Bar Nahin Aati",
+                "synonyms": [
+                  "koi ummid bar nahin ati",
+                  "Koi Ummeed"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E28",
+              "name": {
+                "value": "Hairan Hoon Dil Ko Roun",
+                "synonyms": [
+                  "hairan hun dil ko ruon ki pitun jigar ko main"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E43",
+              "name": {
+                "value": "Daim Pada Hua Tere Dar Par",
+                "synonyms": [
+                  "daim pada hua tire dar par nahin hun main"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E44",
+              "name": {
+                "value": "Kehte To Ho Tum Sab",
+                "synonyms": [
+                  "kahate to ho tum sab ki but e ghaliya mu ae"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E209",
+              "name": {
+                "value": "Huzur e Shah Mein",
+                "synonyms": [
+                  "huzur e shah men ahal e sukhan ki azamaish hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E210",
+              "name": {
+                "value": "Bazm e Shahanshah Mein",
+                "synonyms": [
+                  "bazm e shahanshah men ashaar ka daftar khula"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E211",
+              "name": {
+                "value": "Gham Khane Mein Boda",
+                "synonyms": [
+                  "gham khane men boda dil e nakam bahut hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E54",
+              "name": {
+                "value": "Lazim Tha Ki Dekho Mera Rasta",
+                "synonyms": [
+                  "lazim tha ki dekho mira rasta koi din aur"
                 ]
               }
             },
@@ -722,20 +1987,164 @@
               }
             },
             {
-              "id": "ghalib-E34",
+              "id": "ghalib-E13",
               "name": {
-                "value": "Aaina Dekh Apna Sa Munh Le Ke",
+                "value": "Nukta Cheen Hai Gham e Dil",
                 "synonyms": [
-                  "aina dekh apana sa munh le ke rah gae"
+                  "nukta chin hai gham e dil us ko sunae n bane"
                 ]
               }
             },
             {
-              "id": "ghalib-E003",
+              "id": "ghalib-E17",
               "name": {
-                "value": "Ba Naala Haasil e Dil Bastagi",
+                "value": "Dard Minnat Kash e Dawa Na Hua",
                 "synonyms": [
-                  "b nala hasil e dil bastagi faraham kar"
+                  "dard minnat kash e dava n hua"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E217",
+              "name": {
+                "value": "Qafas Mein Hun",
+                "synonyms": [
+                  "qafas men hun gar achchha bhi n janen mere shevan ko"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E52",
+              "name": {
+                "value": "Kahoon Jo Haal",
+                "synonyms": [
+                  "kahun jo hal to kahate ho muddaa kahie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E16",
+              "name": {
+                "value": "Gayi Wo Baat",
+                "synonyms": [
+                  "gai vo bat ki ho guftugu to kyunkar ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E220",
+              "name": {
+                "value": "Diya Hai Dil Agar Us Ko",
+                "synonyms": [
+                  "diya hai dil agar us ko bashar hai kya kahie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E32",
+              "name": {
+                "value": "Ishq Ne Ghalib Nikamma Kar Diya",
+                "synonyms": [
+                  "ghair len mahafil men bose jam ke"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E06",
+              "name": {
+                "value": "Dil Hi To Hai",
+                "synonyms": [
+                  "dil hi to hai n sang o khisht dard se bhar n ae kyun"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E04",
+              "name": {
+                "value": "Bazicha e Atfal",
+                "synonyms": [
+                  "bazicha e atafal hai duniya mire age"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E02",
+              "name": {
+                "value": "Hazaron Khwahishen",
+                "synonyms": [
+                  "hazaron khvahishen aisi ki har khvahish pe dam nikale"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E30",
+              "name": {
+                "value": "Dar Khur e Qahr o Ghazab",
+                "synonyms": [
+                  "dar khur e qahar o ghazab jab koi ham sa n hua"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E29",
+              "name": {
+                "value": "Jaur Se Baaz Aaye",
+                "synonyms": [
+                  "jaur se baz ae par baz aen kya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E15",
+              "name": {
+                "value": "Kisi Ko De Ke Dil Koi",
+                "synonyms": [
+                  "kisi ko de ke dil koi nava sanj e fughan kyun ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E229",
+              "name": {
+                "value": "Kaba Mein Ja Raha",
+                "synonyms": [
+                  "kaba men ja raha to n do tana kya kahen"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E230",
+              "name": {
+                "value": "Phir Is Andaz Se Bahar Aai",
+                "synonyms": [
+                  "phir is andaz se bahar ai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E53",
+              "name": {
+                "value": "Nahin Ki Mujh Ko Qayamat Ka",
+                "synonyms": [
+                  "nahin ki mujh ko qayamat ka etiqad nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E243",
+              "name": {
+                "value": "Bahut Sahe Gham e Giti",
+                "synonyms": [
+                  "bahut sahe gham e giti sharab kam kya hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E252",
+              "name": {
+                "value": "Kyunkar Us But Se",
+                "synonyms": [
+                  "kyunkar us but se rakhun jan aziz"
                 ]
               }
             }
