@@ -41,6 +41,9 @@ def main(root, parts_dir, data_json, plan_json, out_cat, out_slots):
         cand = [(min(abs(e2 - n) for e2 in p["eps"]), p["id"]) for p in pics if p["eps"] and p["grp"] not in ("People",)]
         best = min(cand) if cand else None
         g["pic"] = SITE + f"series/ghalib/pics/{best[1]}.jpg" if best and best[0] <= 6 else SITE + f"series/ghalib/ch{g['ch']}.jpg"
+        # the episode's own opening from the series (Ghalib introduces the ghazal), when cut
+        if os.path.exists(os.path.join(root, "ghalib", key, "intro.alexa.mp3")):
+            g["intro"] = f"ghalib/{key}/intro.alexa.mp3"
     epOf = {g["id"]: g["ep"] for g in c["ghazals"]}
     for s in c["shers"]:
         s["ep"] = epOf[s["ghazalId"]]
@@ -51,6 +54,11 @@ def main(root, parts_dir, data_json, plan_json, out_cat, out_slots):
         chapters.append({"n": n, "en": v["en"], "hi": v["dev"], "yrs": v["yrs"], "textEn": v["text"], "textHi": CH_HI[n], "img": SITE + v["img"],
                          "ghazals": [g["id"] for g in c["ghazals"] if g["ch"] == n],
                          "life": [{"y": m["y"], "en": m["t"], "hi": m.get("t_hi", "")} for m in D["milestones"] if m["ch"] == n]})
+    for ch in chapters:  # Ghalib's own chapter openings from the series
+        if os.path.exists(os.path.join(root, "ghalib", "chapters", f"c{ch['n']}.alexa.mp3")):
+            ch["open"] = f"ghalib/chapters/c{ch['n']}.alexa.mp3"
+    if os.path.exists(os.path.join(root, "ghalib", "chapters", "c8.alexa.mp3")):
+        c["finale"] = "ghalib/chapters/c8.alexa.mp3"
     c["chapters"] = chapters; c["version"] = "4"
     json.dump(c, open(out_cat, "w"), ensure_ascii=False, indent=1)
     # names the voice models should know: the episode title and the ghazal's opening line

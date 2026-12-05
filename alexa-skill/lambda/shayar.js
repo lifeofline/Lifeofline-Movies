@@ -156,25 +156,48 @@ function findSher(c, query) {
   return bestScore >= 0.6 ? best : null;
 }
 
-// Continuous play. A position is { g: ghazal id, n: sher number, p: "r" (recitation) or "m" (meaning),
-// m: "full" (with meanings, the default) or "recite" (ghazal only), t: a mood/theme stream or null }.
+// Continuous play. A position is { g: ghazal id, n: sher number, p, m, t } where p is
+// "c" (Ghalib's chapter opening), "i" (the episode's own opening, which introduces the ghazal), "r" (recitation) or "m" (meaning);
+// m is "full" (with meanings, the default) or "recite" (ghazal only); t is a mood/theme stream or null.
 function sherAt(c, pos) { const l = c.byG.get(pos.g) || []; return l.find((x) => x.n === pos.n) || l[0]; }
 function firstOf(c, gid, pos) { const l = c.byG.get(gid) || []; return { ...pos, g: gid, n: l[0] ? l[0].n : 1, p: "r" }; }
+// The start of a ghazal: its episode opening first (when there is one), then sher 1.
+function openingOf(c, gid, pos) { const g = c.gById.get(gid); const f = firstOf(c, gid, pos); return g && g.intro ? { ...f, p: "i" } : f; }
+function chapterOf(c, gid) { const g = c.gById.get(gid); return c.chapters.find((x) => x.n === (g && g.ch)) || c.chapters[0]; }
+function nextGhazal(c, pos) {
+  const gi = c.gIdx.get(pos.g) ?? -1, g = c.ghazals[(gi + 1) % c.ghazals.length];
+  const from = chapterOf(c, pos.g), to = chapterOf(c, g.id);
+  // a new chapter begins with Ghalib's own chapter opening; after the very last ghazal comes the finale
+  if (gi + 1 >= c.ghazals.length && c.finale) return { ...pos, g: g.id, n: 1, p: "c", c: "finale" };
+  if (from && to && from.n !== to.n && to.open) return { ...pos, g: g.id, n: 1, p: "c", c: to.n };
+  return openingOf(c, g.id, pos);
+}
 function nextSher(c, pos) {
   if (pos.t) { const s = pick(c, { heard: [] }, { theme: pos.t }); return { ...pos, g: s.ghazalId, n: s.n, p: "r" }; }
+  if (pos.p === "c" && pos.c === "finale") {  // after the finale, the life story begins again with chapter 1
+    const ch1 = c.chapters[0]; const g1 = c.ghazals[0];
+    return ch1 && ch1.open ? { ...pos, g: g1.id, n: 1, p: "c", c: ch1.n } : openingOf(c, g1.id, { ...pos, c: undefined });
+  }
+  if (pos.p === "c") return openingOf(c, pos.g, { ...pos, c: undefined });
+  if (pos.p === "i") return firstOf(c, pos.g, pos);
   const l = c.byG.get(pos.g) || [], i = l.findIndex((x) => x.n === pos.n);
   if (i >= 0 && i + 1 < l.length) return { ...pos, n: l[i + 1].n, p: "r" };
-  const gi = c.gIdx.get(pos.g) ?? -1, g = c.ghazals[(gi + 1) % c.ghazals.length];
-  return firstOf(c, g.id, pos);
+  return nextGhazal(c, pos);
 }
-function nextPos(c, pos) { const s = sherAt(c, pos); if (pos.p === "r" && pos.m !== "recite" && s && s.m) return { ...pos, p: "m" }; return nextSher(c, pos); }
+function nextPos(c, pos) { if (pos.p === "c" || pos.p === "i") return nextSher(c, pos); const s = sherAt(c, pos); if (pos.p === "r" && pos.m !== "recite" && s && s.m) return { ...pos, p: "m" }; return nextSher(c, pos); }
 function prevSher(c, pos) {
   if (pos.p === "m") return { ...pos, p: "r" };
   const l = c.byG.get(pos.g) || [], i = l.findIndex((x) => x.n === pos.n);
-  if (i > 0) return { ...pos, n: l[i - 1].n, p: "r" };
-  const gi = c.gIdx.get(pos.g) ?? 0, g = c.ghazals[(gi - 1 + c.ghazals.length) % c.ghazals.length], gl = c.byG.get(g.id) || [];
-  return { ...pos, g: g.id, n: gl.length ? gl[gl.length - 1].n : 1, p: "r" };
+  if (pos.p === "r" && i > 0) return { ...pos, n: l[i - 1].n, p: "r" };
+  if (pos.p === "r") return openingOf(c, pos.g, pos);
+  const gi = c.gIdx.get(pos.g) ?? 0, g = c.ghazals[(gi - 1 + c.ghazals.length) % c.ghazals.length];
+  return openingOf(c, g.id, pos);
 }
-function chapterOf(c, gid) { const g = c.gById.get(gid); return c.chapters.find((x) => x.n === (g && g.ch)) || c.chapters[0]; }
+// What file a position plays.
+function pathOf(c, pos) {
+  if (pos.p === "c") { if (pos.c === "finale") return c.finale; const ch = c.chapters.find((x) => x.n === pos.c); return ch && ch.open; }
+  if (pos.p === "i") { const g = c.gById.get(pos.g); return g && g.intro; }
+  const s = sherAt(c, pos); return pos.p === "m" && s.m ? s.m : s.r;
+}
 
-module.exports = { sherAt, firstOf, nextSher, nextPos, prevSher, chapterOf, search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };
+module.exports = { sherAt, firstOf, openingOf, nextGhazal, nextSher, nextPos, prevSher, chapterOf, pathOf, search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };
