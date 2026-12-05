@@ -435,7 +435,9 @@
    "n": 1,
    "famous": false,
    "text": "ब-नाला हासिल-ए-दिल-बस्तगी फ़राहम कर\nमता-ए-ख़ाना-ए-ज़ंजीर जुज़ सदा मा'लूम",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E003/s1-r.alexa.mp3",
    "rDur": 11.7,
    "m": "ghalib/E003/s1-m.alexa.mp3",
@@ -453,7 +455,9 @@
    "n": 2,
    "famous": false,
    "text": "ब-क़द्र-ए-हौसला-ए-इश्क़ जल्वा-रेज़ी है\nवगर्ना ख़ाना-ए-आईना की फ़ज़ा मा'लूम",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E003/s2-r.alexa.mp3",
    "rDur": 8.7,
    "m": "ghalib/E003/s2-m.alexa.mp3",
@@ -471,7 +475,9 @@
    "n": 3,
    "famous": false,
    "text": "बहार दर-गिरौ-ए-ग़ुंचा शहर-ए-जौलाँ है\nतिलिस्म-ए-नाज़ ब-जुज़ तंगी-ए-क़बा मा'लूम",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E003/s3-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E003/s3-m.alexa.mp3",
@@ -489,7 +495,9 @@
    "n": 4,
    "famous": false,
    "text": "तिलिस्म-ए-ख़ाक कमीं-गाह-ए-यक-जहाँ सौदा\nब-मर्ग तकिया-ए-आसाइश-ए-फ़ना मा'लूम",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E003/s4-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E003/s4-m.alexa.mp3",
@@ -507,7 +515,9 @@
    "n": 5,
    "famous": false,
    "text": "तकल्लुफ़ आइना-ए-दो-जहाँ मदारा है\nसुराग़-ए-यक-न-गह-ए-क़हर-आश्ना मा'लूम",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E003/s5-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E003/s5-m.alexa.mp3",
@@ -525,7 +535,11 @@
    "n": 6,
    "famous": false,
    "text": "'असद' फ़रेफ्ता-ए-इंतिख़ाब-ए-तर्ज़-ए-जफ़ा\nवगर्ना दिलबरी-ए-वादा-ए-वफ़ा मा'लूम",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "bewafai",
+    "intezar"
+   ],
    "r": "ghalib/E003/s6-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E003/s6-m.alexa.mp3",
@@ -543,7 +557,9 @@
    "n": 1,
    "famous": true,
    "text": "दिल-ए-नादाँ तुझे हुआ क्या है\nआख़िर इस दर्द की दवा क्या है",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E01/s1-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E01/s1-m.alexa.mp3",
@@ -561,7 +577,10 @@
    "n": 2,
    "famous": true,
    "text": "हम हैं मुश्ताक़ और वो बे-ज़ार\nया इलाही ये माजरा क्या है",
-   "themes": [],
+   "themes": [
+    "bewafai",
+    "sufi"
+   ],
    "r": "ghalib/E01/s2-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E01/s2-m.alexa.mp3",
@@ -597,7 +616,9 @@
    "n": 4,
    "famous": true,
    "text": "जब कि तुझ बिन नहीं कोई मौजूद\nफिर ये हंगामा ऐ ख़ुदा क्या है",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E01/s4-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E01/s4-m.alexa.mp3",
@@ -615,7 +636,9 @@
    "n": 5,
    "famous": true,
    "text": "ये परी-चेहरा लोग कैसे हैं\nग़म्ज़ा ओ इश्वा ओ अदा क्या है",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E01/s5-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E01/s5-m.alexa.mp3",
@@ -633,7 +656,9 @@
    "n": 6,
    "famous": true,
    "text": "शिकन-ए-ज़ुल्फ़-ए-अंबरीं क्यूँ है\nनिगह-ए-चश्म-ए-सुरमा सा क्या है",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E01/s6-r.alexa.mp3",
    "rDur": 5.8,
    "m": "ghalib/E01/s6-m.alexa.mp3",
@@ -651,7 +676,9 @@
    "n": 7,
    "famous": true,
    "text": "सब्ज़ा ओ गुल कहाँ से आए हैं\nअब्र क्या चीज़ है हवा क्या है",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E01/s7-r.alexa.mp3",
    "rDur": 6.0,
    "m": "ghalib/E01/s7-m.alexa.mp3",
@@ -669,7 +696,10 @@
    "n": 8,
    "famous": true,
    "text": "हम को उन से वफ़ा की है उम्मीद\nजो नहीं जानते वफ़ा क्या है",
-   "themes": [],
+   "themes": [
+    "bewafai",
+    "umeed"
+   ],
    "r": "ghalib/E01/s8-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E01/s8-m.alexa.mp3",
@@ -687,7 +717,9 @@
    "n": 9,
    "famous": true,
    "text": "हाँ भला कर तिरा भला होगा\nऔर दरवेश की सदा क्या है",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E01/s9-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E01/s9-m.alexa.mp3",
@@ -705,7 +737,10 @@
    "n": 10,
    "famous": true,
    "text": "जान तुम पर निसार करता हूँ\nमैं नहीं जानता दुआ क्या है",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "umeed"
+   ],
    "r": "ghalib/E01/s10-r.alexa.mp3",
    "rDur": 6.9,
    "m": "ghalib/E01/s10-m.alexa.mp3",
@@ -723,7 +758,10 @@
    "n": 11,
    "famous": true,
    "text": "मैं ने माना कि कुछ नहीं 'ग़ालिब'\nमुफ़्त हाथ आए तो बुरा क्या है",
-   "themes": [],
+   "themes": [
+    "intezar",
+    "mazah"
+   ],
    "r": "ghalib/E01/s11-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E01/s11-m.alexa.mp3",
@@ -741,7 +779,9 @@
    "n": 1,
    "famous": true,
    "text": "हज़ारों ख़्वाहिशें ऐसी कि हर ख़्वाहिश पे दम निकले\nबहुत निकले मिरे अरमान लेकिन फिर भी कम निकले",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E02/s1-r.alexa.mp3",
    "rDur": 9.7,
    "m": "ghalib/E02/s1-m.alexa.mp3",
@@ -759,7 +799,12 @@
    "n": 2,
    "famous": true,
    "text": "डरे क्यूँ मेरा क़ातिल क्या रहेगा उस की गर्दन पर\nवो ख़ूँ जो चश्म-ए-तर से उम्र भर यूँ दम-ब-दम निकले",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard",
+    "bewafai",
+    "zindagi"
+   ],
    "r": "ghalib/E02/s2-r.alexa.mp3",
    "rDur": 9.8,
    "m": "ghalib/E02/s2-m.alexa.mp3",
@@ -777,7 +822,9 @@
    "n": 3,
    "famous": true,
    "text": "निकलना ख़ुल्द से आदम का सुनते आए हैं लेकिन\nबहुत बे-आबरू हो कर तिरे कूचे से हम निकले",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E02/s3-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E02/s3-m.alexa.mp3",
@@ -795,7 +842,9 @@
    "n": 4,
    "famous": true,
    "text": "भरम खुल जाए ज़ालिम तेरे क़ामत की दराज़ी का\nअगर इस तुर्रा-ए-पुर-पेच-ओ-ख़म का पेच-ओ-ख़म निकले",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E02/s4-r.alexa.mp3",
    "rDur": 8.3,
    "m": "ghalib/E02/s4-m.alexa.mp3",
@@ -813,7 +862,9 @@
    "n": 5,
    "famous": true,
    "text": "मगर लिखवाए कोई उस को ख़त तो हम से लिखवाए\nहुई सुब्ह और घर से कान पर रख कर क़लम निकले",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E02/s5-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E02/s5-m.alexa.mp3",
@@ -831,7 +882,10 @@
    "n": 6,
    "famous": true,
    "text": "हुई इस दौर में मंसूब मुझ से बादा-आशामी\nफिर आया वो ज़माना जो जहाँ में जाम-ए-जम निकले",
-   "themes": [],
+   "themes": [
+    "sharab",
+    "zindagi"
+   ],
    "r": "ghalib/E02/s6-r.alexa.mp3",
    "rDur": 8.5,
    "m": "ghalib/E02/s6-m.alexa.mp3",
@@ -849,7 +903,9 @@
    "n": 7,
    "famous": true,
    "text": "हुई जिन से तवक़्क़ो' ख़स्तगी की दाद पाने की\nवो हम से भी ज़ियादा ख़स्ता-ए-तेग़-ए-सितम निकले",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E02/s7-r.alexa.mp3",
    "rDur": 9.8,
    "m": "ghalib/E02/s7-m.alexa.mp3",
@@ -867,7 +923,12 @@
    "n": 8,
    "famous": true,
    "text": "मोहब्बत में नहीं है फ़र्क़ जीने और मरने का\nउसी को देख कर जीते हैं जिस काफ़िर पे दम निकले",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sufi",
+    "zindagi",
+    "maut"
+   ],
    "r": "ghalib/E02/s8-r.alexa.mp3",
    "rDur": 9.2,
    "m": "ghalib/E02/s8-m.alexa.mp3",
@@ -885,7 +946,10 @@
    "n": 9,
    "famous": true,
    "text": "कहाँ मय-ख़ाने का दरवाज़ा 'ग़ालिब' और कहाँ वाइ'ज़\nपर इतना जानते हैं कल वो जाता था कि हम निकले",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "sharab"
+   ],
    "r": "ghalib/E02/s9-r.alexa.mp3",
    "rDur": 9.4,
    "m": "ghalib/E02/s9-m.alexa.mp3",
@@ -903,7 +967,10 @@
    "n": 1,
    "famous": true,
    "text": "कोई उम्मीद बर नहीं आती\nकोई सूरत नज़र नहीं आती",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "umeed"
+   ],
    "r": "ghalib/E03/s1-r.alexa.mp3",
    "rDur": 5.6,
    "m": "ghalib/E03/s1-m.alexa.mp3",
@@ -921,7 +988,9 @@
    "n": 2,
    "famous": true,
    "text": "मौत का एक दिन मुअ'य्यन है\nनींद क्यूँ रात भर नहीं आती",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E03/s2-r.alexa.mp3",
    "rDur": 5.7,
    "m": "ghalib/E03/s2-m.alexa.mp3",
@@ -993,7 +1062,9 @@
    "n": 6,
    "famous": true,
    "text": "क्यूँ न चीख़ूँ कि याद करते हैं\nमेरी आवाज़ गर नहीं आती",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E03/s6-r.alexa.mp3",
    "rDur": 5.1,
    "m": "ghalib/E03/s6-m.alexa.mp3",
@@ -1011,7 +1082,10 @@
    "n": 7,
    "famous": true,
    "text": "दाग़-ए-दिल गर नज़र नहीं आता\nबू भी ऐ चारा-गर नहीं आती",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E03/s7-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E03/s7-m.alexa.mp3",
@@ -1029,7 +1103,9 @@
    "n": 8,
    "famous": true,
    "text": "हम वहाँ हैं जहाँ से हम को भी\nकुछ हमारी ख़बर नहीं आती",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E03/s8-r.alexa.mp3",
    "rDur": 5.0,
    "m": "ghalib/E03/s8-m.alexa.mp3",
@@ -1047,7 +1123,10 @@
    "n": 9,
    "famous": true,
    "text": "मरते हैं आरज़ू में मरने की\nमौत आती है पर नहीं आती",
-   "themes": [],
+   "themes": [
+    "maut",
+    "umeed"
+   ],
    "r": "ghalib/E03/s9-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E03/s9-m.alexa.mp3",
@@ -1065,7 +1144,9 @@
    "n": 10,
    "famous": true,
    "text": "का'बा किस मुँह से जाओगे 'ग़ालिब'\nशर्म तुम को मगर नहीं आती",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E03/s10-r.alexa.mp3",
    "rDur": 6.0,
    "m": "ghalib/E03/s10-m.alexa.mp3",
@@ -1083,7 +1164,9 @@
    "n": 1,
    "famous": true,
    "text": "बाज़ीचा-ए-अतफ़ाल है दुनिया मिरे आगे\nहोता है शब-ओ-रोज़ तमाशा मिरे आगे",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E04/s1-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E04/s1-m.alexa.mp3",
@@ -1119,7 +1202,9 @@
    "n": 3,
    "famous": true,
    "text": "जुज़ नाम नहीं सूरत-ए-आलम मुझे मंज़ूर\nजुज़ वहम नहीं हस्ती-ए-अशिया मिरे आगे",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E04/s3-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E04/s3-m.alexa.mp3",
@@ -1137,7 +1222,9 @@
    "n": 4,
    "famous": true,
    "text": "होता है निहाँ गर्द में सहरा मिरे होते\nघिसता है जबीं ख़ाक पे दरिया मिरे आगे",
-   "themes": [],
+   "themes": [
+    "tanhai"
+   ],
    "r": "ghalib/E04/s4-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E04/s4-m.alexa.mp3",
@@ -1173,7 +1260,9 @@
    "n": 6,
    "famous": true,
    "text": "सच कहते हो ख़ुद-बीन ओ ख़ुद-आरा हूँ न क्यूँ हूँ\nबैठा है बुत-ए-आइना-सीमा मिरे आगे",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E04/s6-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E04/s6-m.alexa.mp3",
@@ -1191,7 +1280,9 @@
    "n": 7,
    "famous": true,
    "text": "फिर देखिए अंदाज़-ए-गुल-अफ़्शानी-ए-गुफ़्तार\nरख दे कोई पैमाना-ए-सहबा मिरे आगे",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E04/s7-r.alexa.mp3",
    "rDur": 6.7,
    "m": "ghalib/E04/s7-m.alexa.mp3",
@@ -1209,7 +1300,9 @@
    "n": 8,
    "famous": true,
    "text": "नफ़रत का गुमाँ गुज़रे है मैं रश्क से गुज़रा\nक्यूँकर कहूँ लो नाम न उन का मिरे आगे",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E04/s8-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E04/s8-m.alexa.mp3",
@@ -1227,7 +1320,9 @@
    "n": 9,
    "famous": true,
    "text": "ईमाँ मुझे रोके है जो खींचे है मुझे कुफ़्र\nकाबा मिरे पीछे है कलीसा मिरे आगे",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E04/s9-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E04/s9-m.alexa.mp3",
@@ -1245,7 +1340,9 @@
    "n": 10,
    "famous": true,
    "text": "आशिक़ हूँ प माशूक़-फ़रेबी है मिरा काम\nमजनूँ को बुरा कहती है लैला मिरे आगे",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E04/s10-r.alexa.mp3",
    "rDur": 6.6,
    "m": "ghalib/E04/s10-m.alexa.mp3",
@@ -1263,7 +1360,11 @@
    "n": 11,
    "famous": true,
    "text": "ख़ुश होते हैं पर वस्ल में यूँ मर नहीं जाते\nआई शब-ए-हिज्राँ की तमन्ना मिरे आगे",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "maut",
+    "umeed"
+   ],
    "r": "ghalib/E04/s11-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E04/s11-m.alexa.mp3",
@@ -1281,7 +1382,9 @@
    "n": 12,
    "famous": true,
    "text": "है मौजज़न इक क़ुल्ज़ुम-ए-ख़ूँ काश यही हो\nआता है अभी देखिए क्या क्या मिरे आगे",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E04/s12-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E04/s12-m.alexa.mp3",
@@ -1299,7 +1402,10 @@
    "n": 13,
    "famous": true,
    "text": "गो हाथ को जुम्बिश नहीं आँखों में तो दम है\nरहने दो अभी साग़र-ओ-मीना मिरे आगे",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sharab"
+   ],
    "r": "ghalib/E04/s13-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E04/s13-m.alexa.mp3",
@@ -1335,7 +1441,11 @@
    "n": 1,
    "famous": true,
    "text": "आह को चाहिए इक उम्र असर होते तक\nकौन जीता है तिरी ज़ुल्फ़ के सर होते तक",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard",
+    "zindagi"
+   ],
    "r": "ghalib/E05/s1-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E05/s1-m.alexa.mp3",
@@ -1353,7 +1463,9 @@
    "n": 2,
    "famous": true,
    "text": "दाम-ए-हर-मौज में है हल्क़ा-ए-सद-काम-ए-नहंग\nदेखें क्या गुज़रे है क़तरे पे गुहर होते तक",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E05/s2-r.alexa.mp3",
    "rDur": 8.3,
    "m": "ghalib/E05/s2-m.alexa.mp3",
@@ -1371,7 +1483,11 @@
    "n": 3,
    "famous": true,
    "text": "आशिक़ी सब्र-तलब और तमन्ना बेताब\nदिल का क्या रंग करूँ ख़ून-ए-जिगर होते तक",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard",
+    "umeed"
+   ],
    "r": "ghalib/E05/s3-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E05/s3-m.alexa.mp3",
@@ -1389,7 +1505,9 @@
    "n": 4,
    "famous": true,
    "text": "हम ने माना कि तग़ाफ़ुल न करोगे लेकिन\nख़ाक हो जाएँगे हम तुम को ख़बर होते तक",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E05/s4-r.alexa.mp3",
    "rDur": 6.5,
    "m": "ghalib/E05/s4-m.alexa.mp3",
@@ -1407,7 +1525,9 @@
    "n": 5,
    "famous": true,
    "text": "परतव-ए-ख़ुर से है शबनम को फ़ना की ता'लीम\nमैं भी हूँ एक इनायत की नज़र होते तक",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E05/s5-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E05/s5-m.alexa.mp3",
@@ -1425,7 +1545,10 @@
    "n": 6,
    "famous": true,
    "text": "यक नज़र बेश नहीं फ़ुर्सत-ए-हस्ती ग़ाफ़िल\nगर्मी-ए-बज़्म है इक रक़्स-ए-शरर होते तक",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "zindagi"
+   ],
    "r": "ghalib/E05/s6-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E05/s6-m.alexa.mp3",
@@ -1443,7 +1566,10 @@
    "n": 7,
    "famous": true,
    "text": "ग़म-ए-हस्ती का 'असद' किस से हो जुज़ मर्ग इलाज\nशम्अ हर रंग में जलती है सहर होते तक",
-   "themes": [],
+   "themes": [
+    "dard",
+    "zindagi"
+   ],
    "r": "ghalib/E05/s7-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E05/s7-m.alexa.mp3",
@@ -1461,7 +1587,10 @@
    "n": 8,
    "famous": true,
    "text": "ता-क़यामत शब-ए-फ़ुर्क़त में गुज़र जाएगी उम्र\nसात दिन हम पे भी भारी हैं सहर होते तक",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "zindagi"
+   ],
    "r": "ghalib/E05/s8-r.alexa.mp3",
    "rDur": 9.6,
    "m": "ghalib/E05/s8-m.alexa.mp3",
@@ -1479,7 +1608,10 @@
    "n": 1,
    "famous": true,
    "text": "दिल ही तो है न संग-ओ-ख़िश्त दर्द से भर न आए क्यूँ\nरोएँगे हम हज़ार बार कोई हमें सताए क्यूँ",
-   "themes": [],
+   "themes": [
+    "dard",
+    "intezar"
+   ],
    "r": "ghalib/E06/s1-r.alexa.mp3",
    "rDur": 9.4,
    "m": "ghalib/E06/s1-m.alexa.mp3",
@@ -1497,7 +1629,9 @@
    "n": 2,
    "famous": true,
    "text": "दैर नहीं हरम नहीं दर नहीं आस्ताँ नहीं\nबैठे हैं रहगुज़र पे हम ग़ैर हमें उठाए क्यूँ",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E06/s2-r.alexa.mp3",
    "rDur": 9.8,
    "m": "ghalib/E06/s2-m.alexa.mp3",
@@ -1533,7 +1667,10 @@
    "n": 4,
    "famous": true,
    "text": "दश्ना-ए-ग़म्ज़ा जाँ-सिताँ नावक-ए-नाज़ बे-पनाह\nतेरा ही अक्स-ए-रुख़ सही सामने तेरे आए क्यूँ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar"
+   ],
    "r": "ghalib/E06/s4-r.alexa.mp3",
    "rDur": 8.7,
    "m": "ghalib/E06/s4-m.alexa.mp3",
@@ -1551,7 +1688,11 @@
    "n": 5,
    "famous": true,
    "text": "क़ैद-ए-हयात ओ बंद-ए-ग़म अस्ल में दोनों एक हैं\nमौत से पहले आदमी ग़म से नजात पाए क्यूँ",
-   "themes": [],
+   "themes": [
+    "dard",
+    "zindagi",
+    "maut"
+   ],
    "r": "ghalib/E06/s5-r.alexa.mp3",
    "rDur": 8.5,
    "m": "ghalib/E06/s5-m.alexa.mp3",
@@ -1569,7 +1710,10 @@
    "n": 6,
    "famous": true,
    "text": "हुस्न और उस पे हुस्न-ए-ज़न रह गई बुल-हवस की शर्म\nअपने पे ए'तिमाद है ग़ैर को आज़माए क्यूँ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "umeed"
+   ],
    "r": "ghalib/E06/s6-r.alexa.mp3",
    "rDur": 8.8,
    "m": "ghalib/E06/s6-m.alexa.mp3",
@@ -1587,7 +1731,11 @@
    "n": 7,
    "famous": true,
    "text": "वाँ वो ग़ुरूर-ए-इज्ज़-ओ-नाज़ याँ ये हिजाब-ए-पास-ए-वज़अ\nराह में हम मिलें कहाँ बज़्म में वो बुलाए क्यूँ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar",
+    "mazah"
+   ],
    "r": "ghalib/E06/s7-r.alexa.mp3",
    "rDur": 8.7,
    "m": "ghalib/E06/s7-m.alexa.mp3",
@@ -1605,7 +1753,10 @@
    "n": 8,
    "famous": true,
    "text": "हाँ वो नहीं ख़ुदा-परस्त जाओ वो बेवफ़ा सही\nजिस को हो दीन ओ दिल अज़ीज़ उस की गली में जाए क्यूँ",
-   "themes": [],
+   "themes": [
+    "bewafai",
+    "sufi"
+   ],
    "r": "ghalib/E06/s8-r.alexa.mp3",
    "rDur": 10.0,
    "m": "ghalib/E06/s8-m.alexa.mp3",
@@ -1623,7 +1774,9 @@
    "n": 9,
    "famous": true,
    "text": "'ग़ालिब'-ए-ख़स्ता के बग़ैर कौन से काम बंद हैं\nरोइए ज़ार ज़ार क्या कीजिए हाए हाए क्यूँ",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E06/s9-r.alexa.mp3",
    "rDur": 9.6,
    "m": "ghalib/E06/s9-m.alexa.mp3",
@@ -1641,7 +1794,9 @@
    "n": 1,
    "famous": true,
    "text": "न था कुछ तो ख़ुदा था कुछ न होता तो ख़ुदा होता\nडुबोया मुझ को होने ने न होता मैं तो क्या होता",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E07/s1-r.alexa.mp3",
    "rDur": 10.8,
    "m": "ghalib/E07/s1-m.alexa.mp3",
@@ -1659,7 +1814,9 @@
    "n": 2,
    "famous": true,
    "text": "हुआ जब ग़म से यूँ बे-हिस तो ग़म क्या सर के कटने का\nन होता गर जुदा तन से तो ज़ानू पर धरा होता",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E07/s2-r.alexa.mp3",
    "rDur": 9.9,
    "m": "ghalib/E07/s2-m.alexa.mp3",
@@ -1677,7 +1834,10 @@
    "n": 3,
    "famous": true,
    "text": "हुई मुद्दत कि 'ग़ालिब' मर गया पर याद आता है\nवो हर इक बात पर कहना कि यूँ होता तो क्या होता",
-   "themes": [],
+   "themes": [
+    "maut",
+    "yaad"
+   ],
    "r": "ghalib/E07/s3-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E07/s3-m.alexa.mp3",
@@ -1695,7 +1855,11 @@
    "n": 1,
    "famous": true,
    "text": "ये न थी हमारी क़िस्मत कि विसाल-ए-यार होता\nअगर और जीते रहते यही इंतिज़ार होता",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "zindagi",
+    "intezar"
+   ],
    "r": "ghalib/E08/s1-r.alexa.mp3",
    "rDur": 9.0,
    "m": "ghalib/E08/s1-m.alexa.mp3",
@@ -1713,7 +1877,9 @@
    "n": 2,
    "famous": true,
    "text": "तिरे वा'दे पर जिए हम तो ये जान झूट जाना\nकि ख़ुशी से मर न जाते अगर ए'तिबार होता",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E08/s2-r.alexa.mp3",
    "rDur": 8.2,
    "m": "ghalib/E08/s2-m.alexa.mp3",
@@ -1731,7 +1897,9 @@
    "n": 3,
    "famous": true,
    "text": "तिरी नाज़ुकी से जाना कि बँधा था अहद बोदा\nकभी तू न तोड़ सकता अगर उस्तुवार होता",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E08/s3-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E08/s3-m.alexa.mp3",
@@ -1749,7 +1917,9 @@
    "n": 4,
    "famous": true,
    "text": "कोई मेरे दिल से पूछे तिरे तीर-ए-नीम-कश को\nये ख़लिश कहाँ से होती जो जिगर के पार होता",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E08/s4-r.alexa.mp3",
    "rDur": 8.3,
    "m": "ghalib/E08/s4-m.alexa.mp3",
@@ -1767,7 +1937,9 @@
    "n": 5,
    "famous": true,
    "text": "ये कहाँ की दोस्ती है कि बने हैं दोस्त नासेह\nकोई चारासाज़ होता कोई ग़म-गुसार होता",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E08/s5-r.alexa.mp3",
    "rDur": 7.9,
    "m": "ghalib/E08/s5-m.alexa.mp3",
@@ -1785,7 +1957,9 @@
    "n": 6,
    "famous": true,
    "text": "रग-ए-संग से टपकता वो लहू कि फिर न थमता\nजिसे ग़म समझ रहे हो ये अगर शरार होता",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E08/s6-r.alexa.mp3",
    "rDur": 7.9,
    "m": "ghalib/E08/s6-m.alexa.mp3",
@@ -1803,7 +1977,10 @@
    "n": 7,
    "famous": true,
    "text": "ग़म अगरचे जाँ-गुसिल है प कहाँ बचें कि दिल है\nग़म-ए-इश्क़ गर न होता ग़म-ए-रोज़गार होता",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E08/s7-r.alexa.mp3",
    "rDur": 8.5,
    "m": "ghalib/E08/s7-m.alexa.mp3",
@@ -1821,7 +1998,10 @@
    "n": 8,
    "famous": true,
    "text": "कहूँ किस से मैं कि क्या है शब-ए-ग़म बुरी बला है\nमुझे क्या बुरा था मरना अगर एक बार होता",
-   "themes": [],
+   "themes": [
+    "dard",
+    "maut"
+   ],
    "r": "ghalib/E08/s8-r.alexa.mp3",
    "rDur": 11.3,
    "m": "ghalib/E08/s8-m.alexa.mp3",
@@ -1839,7 +2019,9 @@
    "n": 9,
    "famous": true,
    "text": "हुए मर के हम जो रुस्वा हुए क्यूँ न ग़र्क़-ए-दरिया\nन कभी जनाज़ा उठता न कहीं मज़ार होता",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E08/s9-r.alexa.mp3",
    "rDur": 9.5,
    "m": "ghalib/E08/s9-m.alexa.mp3",
@@ -1875,7 +2057,9 @@
    "n": 11,
    "famous": true,
    "text": "ये मसाईल-ए-तसव्वुफ़ ये तिरा बयान 'ग़ालिब'\nतुझे हम वली समझते जो न बादा-ख़्वार होता",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E08/s11-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E08/s11-m.alexa.mp3",
@@ -1893,7 +2077,10 @@
    "n": 1,
    "famous": true,
    "text": "हुस्न-ए-मह गरचे ब-हंगाम-ए-कमाल अच्छा है\nउस से मेरा मह-ए-ख़ुर्शीद-जमाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "mazah"
+   ],
    "r": "ghalib/E09/s1-r.alexa.mp3",
    "rDur": 8.2,
    "m": "ghalib/E09/s1-m.alexa.mp3",
@@ -1911,7 +2098,11 @@
    "n": 2,
    "famous": true,
    "text": "बोसा देते नहीं और दिल पे है हर लहज़ा निगाह\nजी में कहते हैं कि मुफ़्त आए तो माल अच्छा है",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar",
+    "mazah"
+   ],
    "r": "ghalib/E09/s2-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E09/s2-m.alexa.mp3",
@@ -1929,7 +2120,11 @@
    "n": 3,
    "famous": true,
    "text": "और बाज़ार से ले आए अगर टूट गया\nसाग़र-ए-जम से मिरा जाम-ए-सिफ़ाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "sharab",
+    "intezar",
+    "mazah"
+   ],
    "r": "ghalib/E09/s3-r.alexa.mp3",
    "rDur": 6.6,
    "m": "ghalib/E09/s3-m.alexa.mp3",
@@ -1947,7 +2142,9 @@
    "n": 4,
    "famous": true,
    "text": "बे-तलब दें तो मज़ा उस में सिवा मिलता है\nवो गदा जिस को न हो ख़ू-ए-सवाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "mazah"
+   ],
    "r": "ghalib/E09/s4-r.alexa.mp3",
    "rDur": 7.9,
    "m": "ghalib/E09/s4-m.alexa.mp3",
@@ -1965,7 +2162,9 @@
    "n": 5,
    "famous": true,
    "text": "उन के देखे से जो आ जाती है मुँह पर रौनक़\nवो समझते हैं कि बीमार का हाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "mazah"
+   ],
    "r": "ghalib/E09/s5-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E09/s5-m.alexa.mp3",
@@ -1983,7 +2182,10 @@
    "n": 6,
    "famous": true,
    "text": "देखिए पाते हैं उश्शाक़ बुतों से क्या फ़ैज़\nइक बरहमन ने कहा है कि ये साल अच्छा है",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "mazah"
+   ],
    "r": "ghalib/E09/s6-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E09/s6-m.alexa.mp3",
@@ -2001,7 +2203,9 @@
    "n": 7,
    "famous": true,
    "text": "हम-सुख़न तेशा ने फ़रहाद को शीरीं से किया\nजिस तरह का कि किसी में हो कमाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "mazah"
+   ],
    "r": "ghalib/E09/s7-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E09/s7-m.alexa.mp3",
@@ -2019,7 +2223,9 @@
    "n": 8,
    "famous": true,
    "text": "क़तरा दरिया में जो मिल जाए तो दरिया हो जाए\nकाम अच्छा है वो जिस का कि मआल अच्छा है",
-   "themes": [],
+   "themes": [
+    "mazah"
+   ],
    "r": "ghalib/E09/s8-r.alexa.mp3",
    "rDur": 8.8,
    "m": "ghalib/E09/s8-m.alexa.mp3",
@@ -2037,7 +2243,10 @@
    "n": 9,
    "famous": true,
    "text": "ख़िज़्र-सुल्ताँ को रखे ख़ालिक़-ए-अकबर सरसब्ज़\nशाह के बाग़ में ये ताज़ा निहाल अच्छा है",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "mazah"
+   ],
    "r": "ghalib/E09/s9-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E09/s9-m.alexa.mp3",
@@ -2055,7 +2264,11 @@
    "n": 10,
    "famous": true,
    "text": "हम को मालूम है जन्नत की हक़ीक़त लेकिन\nदिल के ख़ुश रखने को 'ग़ालिब' ये ख़याल अच्छा है",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "yaad",
+    "mazah"
+   ],
    "r": "ghalib/E09/s10-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E09/s10-m.alexa.mp3",
@@ -2091,7 +2304,9 @@
    "n": 2,
    "famous": true,
    "text": "न शो'ले में ये करिश्मा न बर्क़ में ये अदा\nकोई बताओ कि वो शोख़-ए-तुंद-ख़ू क्या है",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E10/s2-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E10/s2-m.alexa.mp3",
@@ -2127,7 +2342,9 @@
    "n": 4,
    "famous": true,
    "text": "चिपक रहा है बदन पर लहू से पैराहन\nहमारे जैब को अब हाजत-ए-रफ़ू क्या है",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E10/s4-r.alexa.mp3",
    "rDur": 6.9,
    "m": "ghalib/E10/s4-m.alexa.mp3",
@@ -2145,7 +2362,9 @@
    "n": 5,
    "famous": true,
    "text": "जला है जिस्म जहाँ दिल भी जल गया होगा\nकुरेदते हो जो अब राख जुस्तुजू क्या है",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E10/s5-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E10/s5-m.alexa.mp3",
@@ -2163,7 +2382,10 @@
    "n": 6,
    "famous": true,
    "text": "रगों में दौड़ते फिरने के हम नहीं क़ाइल\nजब आँख ही से न टपका तो फिर लहू क्या है",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E10/s6-r.alexa.mp3",
    "rDur": 6.9,
    "m": "ghalib/E10/s6-m.alexa.mp3",
@@ -2181,7 +2403,10 @@
    "n": 7,
    "famous": true,
    "text": "वो चीज़ जिस के लिए हम को हो बहिश्त अज़ीज़\nसिवाए बादा-ए-गुलफ़ाम-ए-मुश्क-बू क्या है",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "sharab"
+   ],
    "r": "ghalib/E10/s7-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E10/s7-m.alexa.mp3",
@@ -2199,7 +2424,9 @@
    "n": 8,
    "famous": true,
    "text": "पियूँ शराब अगर ख़ुम भी देख लूँ दो-चार\nये शीशा ओ क़दह ओ कूज़ा ओ सुबू क्या है",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E10/s8-r.alexa.mp3",
    "rDur": 8.8,
    "m": "ghalib/E10/s8-m.alexa.mp3",
@@ -2217,7 +2444,9 @@
    "n": 9,
    "famous": true,
    "text": "रही न ताक़त-ए-गुफ़्तार और अगर हो भी\nतो किस उमीद पे कहिए कि आरज़ू क्या है",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E10/s9-r.alexa.mp3",
    "rDur": 8.5,
    "m": "ghalib/E10/s9-m.alexa.mp3",
@@ -2253,7 +2482,9 @@
    "n": 1,
    "famous": true,
    "text": "बस-कि दुश्वार है हर काम का आसाँ होना\nआदमी को भी मुयस्सर नहीं इंसाँ होना",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E11/s1-r.alexa.mp3",
    "rDur": 9.1,
    "m": "ghalib/E11/s1-m.alexa.mp3",
@@ -2271,7 +2502,9 @@
    "n": 2,
    "famous": true,
    "text": "गिर्या चाहे है ख़राबी मिरे काशाने की\nदर ओ दीवार से टपके है बयाबाँ होना",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E11/s2-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E11/s2-m.alexa.mp3",
@@ -2289,7 +2522,9 @@
    "n": 3,
    "famous": true,
    "text": "वाए-दीवानगी-ए-शौक़ कि हर दम मुझ को\nआप जाना उधर और आप ही हैराँ होना",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E11/s3-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E11/s3-m.alexa.mp3",
@@ -2325,7 +2560,9 @@
    "n": 5,
    "famous": true,
    "text": "इशरत-ए-क़त्ल-गह-ए-अहल-ए-तमन्ना मत पूछ\nईद-ए-नज़्ज़ारा है शमशीर का उर्यां होना",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E11/s5-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E11/s5-m.alexa.mp3",
@@ -2343,7 +2580,10 @@
    "n": 6,
    "famous": true,
    "text": "ले गए ख़ाक में हम दाग़-ए-तमन्ना-ए-नशात\nतू हो और आप ब-सद-रंग-ए-गुलिस्ताँ होना",
-   "themes": [],
+   "themes": [
+    "dard",
+    "umeed"
+   ],
    "r": "ghalib/E11/s6-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E11/s6-m.alexa.mp3",
@@ -2361,7 +2601,10 @@
    "n": 7,
    "famous": true,
    "text": "इशरत-ए-पारा-ए-दिल ज़ख़्म-ए-तमन्ना खाना\nलज़्ज़त-ए-रीश-ए-जिगर ग़र्क़-ए-नमक-दाँ होना",
-   "themes": [],
+   "themes": [
+    "dard",
+    "umeed"
+   ],
    "r": "ghalib/E11/s7-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E11/s7-m.alexa.mp3",
@@ -2379,7 +2622,10 @@
    "n": 8,
    "famous": true,
    "text": "की मिरे क़त्ल के बा'द उस ने जफ़ा से तौबा\nहाए उस ज़ूद-पशेमाँ का पशेमाँ होना",
-   "themes": [],
+   "themes": [
+    "dard",
+    "bewafai"
+   ],
    "r": "ghalib/E11/s8-r.alexa.mp3",
    "rDur": 8.6,
    "m": "ghalib/E11/s8-m.alexa.mp3",
@@ -2397,7 +2643,9 @@
    "n": 9,
    "famous": true,
    "text": "हैफ़ उस चार गिरह कपड़े की क़िस्मत 'ग़ालिब'\nजिस की क़िस्मत में हो आशिक़ का गरेबाँ होना",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E11/s9-r.alexa.mp3",
    "rDur": 8.4,
    "m": "ghalib/E11/s9-m.alexa.mp3",
@@ -2415,7 +2663,9 @@
    "n": 1,
    "famous": true,
    "text": "इब्न-ए-मरियम हुआ करे कोई\nमेरे दुख की दवा करे कोई",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E12/s1-r.alexa.mp3",
    "rDur": 5.7,
    "m": "ghalib/E12/s1-m.alexa.mp3",
@@ -2433,7 +2683,9 @@
    "n": 2,
    "famous": true,
    "text": "शरअ' ओ आईन पर मदार सही\nऐसे क़ातिल का क्या करे कोई",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E12/s2-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E12/s2-m.alexa.mp3",
@@ -2487,7 +2739,9 @@
    "n": 5,
    "famous": true,
    "text": "बक रहा हूँ जुनूँ में क्या क्या कुछ\nकुछ न समझे ख़ुदा करे कोई",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E12/s5-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E12/s5-m.alexa.mp3",
@@ -2559,7 +2813,9 @@
    "n": 9,
    "famous": true,
    "text": "क्या किया ख़िज़्र ने सिकंदर से\nअब किसे रहनुमा करे कोई",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E12/s9-r.alexa.mp3",
    "rDur": 6.0,
    "m": "ghalib/E12/s9-m.alexa.mp3",
@@ -2577,7 +2833,9 @@
    "n": 10,
    "famous": true,
    "text": "जब तवक़्क़ो' ही उठ गई 'ग़ालिब'\nक्यूँ किसी का गिला करे कोई",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E12/s10-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E12/s10-m.alexa.mp3",
@@ -2595,7 +2853,10 @@
    "n": 1,
    "famous": true,
    "text": "नुक्ता-चीं है ग़म-ए-दिल उस को सुनाए न बने\nक्या बने बात जहाँ बात बनाए न बने",
-   "themes": [],
+   "themes": [
+    "dard",
+    "zindagi"
+   ],
    "r": "ghalib/E13/s1-r.alexa.mp3",
    "rDur": 8.2,
    "m": "ghalib/E13/s1-m.alexa.mp3",
@@ -2613,7 +2874,9 @@
    "n": 2,
    "famous": true,
    "text": "मैं बुलाता तो हूँ उस को मगर ऐ जज़्बा-ए-दिल\nउस पे बन जाए कुछ ऐसी कि बिन आए न बने",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E13/s2-r.alexa.mp3",
    "rDur": 8.6,
    "m": "ghalib/E13/s2-m.alexa.mp3",
@@ -2631,7 +2894,9 @@
    "n": 3,
    "famous": true,
    "text": "खेल समझा है कहीं छोड़ न दे भूल न जाए\nकाश यूँ भी हो कि बिन मेरे सताए न बने",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E13/s3-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E13/s3-m.alexa.mp3",
@@ -2649,7 +2914,9 @@
    "n": 4,
    "famous": true,
    "text": "ग़ैर फिरता है लिए यूँ तिरे ख़त को कि अगर\nकोई पूछे कि ये क्या है तो छुपाए न बने",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E13/s4-r.alexa.mp3",
    "rDur": 7.9,
    "m": "ghalib/E13/s4-m.alexa.mp3",
@@ -2703,7 +2970,10 @@
    "n": 7,
    "famous": true,
    "text": "मौत की राह न देखूँ कि बिन आए न रहे\nतुम को चाहूँ कि न आओ तो बुलाए न बने",
-   "themes": [],
+   "themes": [
+    "maut",
+    "intezar"
+   ],
    "r": "ghalib/E13/s7-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E13/s7-m.alexa.mp3",
@@ -2739,7 +3009,9 @@
    "n": 9,
    "famous": true,
    "text": "इश्क़ पर ज़ोर नहीं है ये वो आतिश 'ग़ालिब'\nकि लगाए न लगे और बुझाए न बने",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E13/s9-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E13/s9-m.alexa.mp3",
@@ -2757,7 +3029,10 @@
    "n": 1,
    "famous": true,
    "text": "फिर मुझे दीदा-ए-तर याद आया\nदिल जिगर तिश्ना-ए-फ़रयाद आया",
-   "themes": [],
+   "themes": [
+    "dard",
+    "yaad"
+   ],
    "r": "ghalib/E14/s1-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E14/s1-m.alexa.mp3",
@@ -2775,7 +3050,10 @@
    "n": 2,
    "famous": true,
    "text": "दम लिया था न क़यामत ने हनूज़\nफिर तिरा वक़्त-ए-सफ़र याद आया",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "yaad"
+   ],
    "r": "ghalib/E14/s2-r.alexa.mp3",
    "rDur": 6.0,
    "m": "ghalib/E14/s2-m.alexa.mp3",
@@ -2793,7 +3071,11 @@
    "n": 3,
    "famous": true,
    "text": "सादगी-हा-ए-तमन्ना या'नी\nफिर वो नैरंग-ए-नज़र याद आया",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "umeed",
+    "yaad"
+   ],
    "r": "ghalib/E14/s3-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E14/s3-m.alexa.mp3",
@@ -2811,7 +3093,11 @@
    "n": 4,
    "famous": true,
    "text": "उज़्र-ए-वामांदगी ऐ हसरत-ए-दिल\nनाला करता था जिगर याद आया",
-   "themes": [],
+   "themes": [
+    "dard",
+    "umeed",
+    "yaad"
+   ],
    "r": "ghalib/E14/s4-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E14/s4-m.alexa.mp3",
@@ -2829,7 +3115,11 @@
    "n": 5,
    "famous": true,
    "text": "ज़िंदगी यूँ भी गुज़र ही जाती\nक्यूँ तिरा राहगुज़र याद आया",
-   "themes": [],
+   "themes": [
+    "zindagi",
+    "intezar",
+    "yaad"
+   ],
    "r": "ghalib/E14/s5-r.alexa.mp3",
    "rDur": 5.3,
    "m": "ghalib/E14/s5-m.alexa.mp3",
@@ -2847,7 +3137,9 @@
    "n": 6,
    "famous": true,
    "text": "क्या ही रिज़वाँ से लड़ाई होगी\nघर तिरा ख़ुल्द में गर याद आया",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E14/s6-r.alexa.mp3",
    "rDur": 5.4,
    "m": "ghalib/E14/s6-m.alexa.mp3",
@@ -2865,7 +3157,10 @@
    "n": 7,
    "famous": true,
    "text": "आह वो जुरअत-ए-फ़रियाद कहाँ\nदिल से तंग आ के जिगर याद आया",
-   "themes": [],
+   "themes": [
+    "dard",
+    "yaad"
+   ],
    "r": "ghalib/E14/s7-r.alexa.mp3",
    "rDur": 6.2,
    "m": "ghalib/E14/s7-m.alexa.mp3",
@@ -2883,7 +3178,9 @@
    "n": 8,
    "famous": true,
    "text": "फिर तिरे कूचे को जाता है ख़याल\nदिल-ए-गुम-गश्ता मगर याद आया",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E14/s8-r.alexa.mp3",
    "rDur": 8.5,
    "m": "ghalib/E14/s8-m.alexa.mp3",
@@ -2901,7 +3198,10 @@
    "n": 9,
    "famous": true,
    "text": "कोई वीरानी सी वीरानी है\nदश्त को देख के घर याद आया",
-   "themes": [],
+   "themes": [
+    "yaad",
+    "tanhai"
+   ],
    "r": "ghalib/E14/s9-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E14/s9-m.alexa.mp3",
@@ -2919,7 +3219,9 @@
    "n": 10,
    "famous": true,
    "text": "मैं ने मजनूँ पे लड़कपन में 'असद'\nसंग उठाया था कि सर याद आया",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E14/s10-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E14/s10-m.alexa.mp3",
@@ -2937,7 +3239,11 @@
    "n": 11,
    "famous": true,
    "text": "वस्ल में हिज्र का डर याद आया\nऐन जन्नत में सक़र याद आया",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sufi",
+    "yaad"
+   ],
    "r": "ghalib/E14/s11-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E14/s11-m.alexa.mp3",
@@ -2955,7 +3261,9 @@
    "n": 1,
    "famous": true,
    "text": "किसी को दे के दिल कोई नवा-संज-ए-फ़ुग़ाँ क्यूँ हो\nन हो जब दिल ही सीने में तो फिर मुँह में ज़बाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E15/s1-r.alexa.mp3",
    "rDur": 9.4,
    "m": "ghalib/E15/s1-m.alexa.mp3",
@@ -2991,7 +3299,10 @@
    "n": 3,
    "famous": true,
    "text": "किया ग़म-ख़्वार ने रुस्वा लगे आग इस मोहब्बत को\nन लावे ताब जो ग़म की वो मेरा राज़-दाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E15/s3-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E15/s3-m.alexa.mp3",
@@ -3009,7 +3320,10 @@
    "n": 4,
    "famous": true,
    "text": "वफ़ा कैसी कहाँ का इश्क़ जब सर फोड़ना ठहरा\nतो फिर ऐ संग-दिल तेरा ही संग-ए-आस्ताँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "bewafai"
+   ],
    "r": "ghalib/E15/s4-r.alexa.mp3",
    "rDur": 9.0,
    "m": "ghalib/E15/s4-m.alexa.mp3",
@@ -3045,7 +3359,9 @@
    "n": 6,
    "famous": true,
    "text": "ये कह सकते हो हम दिल में नहीं हैं पर ये बतलाओ\nकि जब दिल में तुम्हीं तुम हो तो आँखों से निहाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E15/s6-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E15/s6-m.alexa.mp3",
@@ -3063,7 +3379,9 @@
    "n": 7,
    "famous": true,
    "text": "ग़लत है जज़्ब-ए-दिल का शिकवा देखो जुर्म किस का है\nन खींचो गर तुम अपने को कशाकश दरमियाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E15/s7-r.alexa.mp3",
    "rDur": 11.7,
    "m": "ghalib/E15/s7-m.alexa.mp3",
@@ -3081,7 +3399,9 @@
    "n": 8,
    "famous": true,
    "text": "ये फ़ित्ना आदमी की ख़ाना-वीरानी को क्या कम है\nहुए तुम दोस्त जिस के दुश्मन उस का आसमाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E15/s8-r.alexa.mp3",
    "rDur": 10.1,
    "m": "ghalib/E15/s8-m.alexa.mp3",
@@ -3135,7 +3455,9 @@
    "n": 11,
    "famous": true,
    "text": "निकाला चाहता है काम क्या ता'नों से तू 'ग़ालिब'\nतिरे बे-मेहर कहने से वो तुझ पर मेहरबाँ क्यूँ हो",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E15/s11-r.alexa.mp3",
    "rDur": 9.3,
    "m": "ghalib/E15/s11-m.alexa.mp3",
@@ -3207,7 +3529,10 @@
    "n": 4,
    "famous": true,
    "text": "तुम्हीं कहो कि गुज़ारा सनम-परस्तों का\nबुतों की हो अगर ऐसी ही ख़ू तो क्यूँकर हो",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sufi"
+   ],
    "r": "ghalib/E16/s4-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E16/s4-m.alexa.mp3",
@@ -3279,7 +3604,10 @@
    "n": 8,
    "famous": true,
    "text": "ग़लत न था हमें ख़त पर गुमाँ तसल्ली का\nन माने दीदा-ए-दीदार जो तो क्यूँकर हो",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar"
+   ],
    "r": "ghalib/E16/s8-r.alexa.mp3",
    "rDur": 9.1,
    "m": "ghalib/E16/s8-m.alexa.mp3",
@@ -3315,7 +3643,9 @@
    "n": 10,
    "famous": true,
    "text": "मुझे जुनूँ नहीं 'ग़ालिब' वले ब-क़ौल-ए-हुज़ूर\nफ़िराक़-ए-यार में तस्कीन हो तो क्यूँकर हो",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E16/s10-r.alexa.mp3",
    "rDur": 9.0,
    "m": "ghalib/E16/s10-m.alexa.mp3",
@@ -3333,7 +3663,9 @@
    "n": 1,
    "famous": true,
    "text": "दर्द मिन्नत-कश-ए-दवा न हुआ\nमैं न अच्छा हुआ बुरा न हुआ",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E17/s1-r.alexa.mp3",
    "rDur": 6.7,
    "m": "ghalib/E17/s1-m.alexa.mp3",
@@ -3351,7 +3683,10 @@
    "n": 2,
    "famous": true,
    "text": "जम्अ' करते हो क्यूँ रक़ीबों को\nइक तमाशा हुआ गिला न हुआ",
-   "themes": [],
+   "themes": [
+    "bewafai",
+    "zindagi"
+   ],
    "r": "ghalib/E17/s2-r.alexa.mp3",
    "rDur": 6.2,
    "m": "ghalib/E17/s2-m.alexa.mp3",
@@ -3387,7 +3722,10 @@
    "n": 4,
    "famous": true,
    "text": "कितने शीरीं हैं तेरे लब कि रक़ीब\nगालियाँ खा के बे-मज़ा न हुआ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "bewafai"
+   ],
    "r": "ghalib/E17/s4-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E17/s4-m.alexa.mp3",
@@ -3423,7 +3761,9 @@
    "n": 6,
    "famous": true,
    "text": "क्या वो नमरूद की ख़ुदाई थी\nबंदगी में मिरा भला न हुआ",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E17/s6-r.alexa.mp3",
    "rDur": 5.3,
    "m": "ghalib/E17/s6-m.alexa.mp3",
@@ -3441,7 +3781,9 @@
    "n": 7,
    "famous": true,
    "text": "जान दी दी हुई उसी की थी\nहक़ तो यूँ है कि हक़ अदा न हुआ",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E17/s7-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E17/s7-m.alexa.mp3",
@@ -3459,7 +3801,9 @@
    "n": 8,
    "famous": true,
    "text": "ज़ख़्म गर दब गया लहू न थमा\nकाम गर रुक गया रवा न हुआ",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E17/s8-r.alexa.mp3",
    "rDur": 6.2,
    "m": "ghalib/E17/s8-m.alexa.mp3",
@@ -3531,7 +3875,9 @@
    "n": 2,
    "famous": true,
    "text": "फ़ुर्सत-ए-कारोबार-ए-शौक़ किसे\nज़ौक़-ए-नज़्ज़ारा-ए-जमाल कहाँ",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E18/s2-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E18/s2-m.alexa.mp3",
@@ -3567,7 +3913,9 @@
    "n": 4,
    "famous": true,
    "text": "थी वो इक शख़्स के तसव्वुर से\nअब वो रानाई-ए-ख़याल कहाँ",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E18/s4-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E18/s4-m.alexa.mp3",
@@ -3585,7 +3933,9 @@
    "n": 5,
    "famous": true,
    "text": "ऐसा आसाँ नहीं लहू रोना\nदिल में ताक़त जिगर में हाल कहाँ",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E18/s5-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E18/s5-m.alexa.mp3",
@@ -3603,7 +3953,9 @@
    "n": 6,
    "famous": true,
    "text": "हम से छूटा क़िमार-ख़ाना-ए-इश्क़\nवाँ जो जावें गिरह में माल कहाँ",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E18/s6-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E18/s6-m.alexa.mp3",
@@ -3621,7 +3973,9 @@
    "n": 7,
    "famous": true,
    "text": "फ़िक्र-ए-दुनिया में सर खपाता हूँ\nमैं कहाँ और ये वबाल कहाँ",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E18/s7-r.alexa.mp3",
    "rDur": 5.6,
    "m": "ghalib/E18/s7-m.alexa.mp3",
@@ -3675,7 +4029,9 @@
    "n": 10,
    "famous": true,
    "text": "फ़लक-ए-सिफ़्ला बे-मुहाबा है\nइस सितम-गर को इंफ़िआल कहाँ",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E18/s10-r.alexa.mp3",
    "rDur": 5.7,
    "m": "ghalib/E18/s10-m.alexa.mp3",
@@ -3711,7 +4067,9 @@
    "n": 2,
    "famous": true,
    "text": "ज़ोफ़ में ताना-ए-अग़्यार का शिकवा क्या है\nबात कुछ सर तो नहीं है कि उठा भी न सकूँ",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E19/s2-r.alexa.mp3",
    "rDur": 6.5,
    "m": "ghalib/E19/s2-m.alexa.mp3",
@@ -3729,7 +4087,9 @@
    "n": 3,
    "famous": true,
    "text": "ज़हर मिलता ही नहीं मुझ को सितमगर वर्ना\nक्या क़सम है तिरे मिलने की कि खा भी न सकूँ",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E19/s3-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E19/s3-m.alexa.mp3",
@@ -3747,7 +4107,9 @@
    "n": 4,
    "famous": true,
    "text": "इस क़दर ज़ब्त कहाँ है कभी आ भी न सकूँ\nसितम इतना तो न कीजे कि उठा भी न सकूँ",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E19/s4-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E19/s4-m.alexa.mp3",
@@ -3783,7 +4145,9 @@
    "n": 6,
    "famous": true,
    "text": "तुम न आओगे तो मरने की हैं सौ तदबीरें\nमौत कुछ तुम तो नहीं हो कि बुला भी न सकूँ",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E19/s6-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E19/s6-m.alexa.mp3",
@@ -3801,7 +4165,9 @@
    "n": 7,
    "famous": true,
    "text": "हँस के बुलवाइए मिट जाएगा सब दिल का गिला\nक्या तसव्वुर है तुम्हारा कि मिटा भी न सकूँ",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E19/s7-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E19/s7-m.alexa.mp3",
@@ -3819,7 +4185,9 @@
    "n": 1,
    "famous": true,
    "text": "रहिए अब ऐसी जगह चल कर जहाँ कोई न हो\nहम-सुख़न कोई न हो और हम-ज़बाँ कोई न हो",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E20/s1-r.alexa.mp3",
    "rDur": 9.2,
    "m": "ghalib/E20/s1-m.alexa.mp3",
@@ -3837,7 +4205,9 @@
    "n": 2,
    "famous": true,
    "text": "बे-दर-ओ-दीवार सा इक घर बनाया चाहिए\nकोई हम-साया न हो और पासबाँ कोई न हो",
-   "themes": [],
+   "themes": [
+    "tanhai"
+   ],
    "r": "ghalib/E20/s2-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E20/s2-m.alexa.mp3",
@@ -3855,7 +4225,9 @@
    "n": 3,
    "famous": true,
    "text": "पड़िए गर बीमार तो कोई न हो तीमारदार\nऔर अगर मर जाइए तो नौहा-ख़्वाँ कोई न हो",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E20/s3-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E20/s3-m.alexa.mp3",
@@ -3873,7 +4245,11 @@
    "n": 1,
    "famous": true,
    "text": "ज़िंदगी अपनी जब इस शक्ल से गुज़री 'ग़ालिब'\nहम भी क्या याद करेंगे कि ख़ुदा रखते थे",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "zindagi",
+    "yaad"
+   ],
    "r": "ghalib/E21/s1-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E21/s1-m.alexa.mp3",
@@ -3909,7 +4285,9 @@
    "n": 3,
    "famous": true,
    "text": "उस का ये हाल कि कोई न अदा-संज मिला\nआप लिखते थे हम और आप उठा रखते थे",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E21/s3-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E21/s3-m.alexa.mp3",
@@ -3945,7 +4323,10 @@
    "n": 2,
    "famous": true,
    "text": "दिल को नियाज़-ए-हसरत-ए-दीदार कर चुके\nदेखा तो हम में ताक़त-ए-दीदार भी नहीं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "umeed"
+   ],
    "r": "ghalib/E22/s2-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E22/s2-m.alexa.mp3",
@@ -3981,7 +4362,10 @@
    "n": 4,
    "famous": true,
    "text": "बे-इश्क़ उम्र कट नहीं सकती है और याँ\nताक़त ब-क़दर-ए-लज़्ज़त-ए-आज़ार भी नहीं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "zindagi"
+   ],
    "r": "ghalib/E22/s4-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E22/s4-m.alexa.mp3",
@@ -3999,7 +4383,10 @@
    "n": 5,
    "famous": true,
    "text": "शोरीदगी के हाथ से है सर वबाल-ए-दोश\nसहरा में ऐ ख़ुदा कोई दीवार भी नहीं",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "tanhai"
+   ],
    "r": "ghalib/E22/s5-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E22/s5-m.alexa.mp3",
@@ -4017,7 +4404,11 @@
    "n": 6,
    "famous": true,
    "text": "गुंजाइश-ए-अदावत-ए-अग़्यार यक तरफ़\nयाँ दिल में ज़ोफ़ से हवस-ए-यार भी नहीं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "bewafai",
+    "umeed"
+   ],
    "r": "ghalib/E22/s6-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E22/s6-m.alexa.mp3",
@@ -4035,7 +4426,10 @@
    "n": 7,
    "famous": true,
    "text": "डर नाला-हा-ए-ज़ार से मेरे ख़ुदा को मान\nआख़िर नवा-ए-मुर्ग़-ए-गिरफ़्तार भी नहीं",
-   "themes": [],
+   "themes": [
+    "dard",
+    "sufi"
+   ],
    "r": "ghalib/E22/s7-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E22/s7-m.alexa.mp3",
@@ -4053,7 +4447,9 @@
    "n": 8,
    "famous": true,
    "text": "दिल में है यार की सफ़-ए-मिज़्गाँ से रू-कशी\nहालाँकि ताक़त-ए-ख़लिश-ए-ख़ार भी नहीं",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E22/s8-r.alexa.mp3",
    "rDur": 9.3,
    "m": "ghalib/E22/s8-m.alexa.mp3",
@@ -4071,7 +4467,10 @@
    "n": 9,
    "famous": true,
    "text": "इस सादगी पे कौन न मर जाए ऐ ख़ुदा\nलड़ते हैं और हाथ में तलवार भी नहीं",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "maut"
+   ],
    "r": "ghalib/E22/s9-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E22/s9-m.alexa.mp3",
@@ -4089,7 +4488,10 @@
    "n": 10,
    "famous": true,
    "text": "देखा 'असद' को ख़ल्वत-ओ-जल्वत में बार-हा\nदीवाना गर नहीं है तो हुश्यार भी नहीं",
-   "themes": [],
+   "themes": [
+    "tanhai",
+    "mazah"
+   ],
    "r": "ghalib/E22/s10-r.alexa.mp3",
    "rDur": 8.2,
    "m": "ghalib/E22/s10-m.alexa.mp3",
@@ -4107,7 +4509,11 @@
    "n": 1,
    "famous": true,
    "text": "सादगी पर उस की मर जाने की हसरत दिल में है\nबस नहीं चलता कि फिर ख़ंजर कफ़-ए-क़ातिल में है",
-   "themes": [],
+   "themes": [
+    "bewafai",
+    "maut",
+    "umeed"
+   ],
    "r": "ghalib/E23/s1-r.alexa.mp3",
    "rDur": 8.8,
    "m": "ghalib/E23/s1-m.alexa.mp3",
@@ -4179,7 +4585,9 @@
    "n": 5,
    "famous": true,
    "text": "रंज-ए-रह क्यूँ खींचिए वामांदगी को इश्क़ है\nउठ नहीं सकता हमारा जो क़दम मंज़िल में है",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E23/s5-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E23/s5-m.alexa.mp3",
@@ -4197,7 +4605,9 @@
    "n": 6,
    "famous": true,
    "text": "जल्वा ज़ार-ए-आतिश-ए-दोज़ख़ हमारा दिल सही\nफ़ित्ना-ए-शोर-ए-क़यामत किस के आब-ओ-गिल में है",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E23/s6-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E23/s6-m.alexa.mp3",
@@ -4215,7 +4625,9 @@
    "n": 7,
    "famous": true,
    "text": "है दिल-ए-शोरीदा-ए-'ग़ालिब' तिलिस्म-ए-पेच-ओ-ताब\nरहम कर अपनी तमन्ना पर कि किस मुश्किल में है",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E23/s7-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E23/s7-m.alexa.mp3",
@@ -4233,7 +4645,9 @@
    "n": 1,
    "famous": true,
    "text": "हम से खुल जाओ ब-वक़्त-ए-मय-परस्ती एक दिन\nवर्ना हम छेड़ेंगे रख कर उज़्र-ए-मस्ती एक दिन",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E24/s1-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E24/s1-m.alexa.mp3",
@@ -4269,7 +4683,10 @@
    "n": 3,
    "famous": true,
    "text": "क़र्ज़ की पीते थे मय लेकिन समझते थे कि हाँ\nरंग लावेगी हमारी फ़ाक़ा-मस्ती एक दिन",
-   "themes": [],
+   "themes": [
+    "sharab",
+    "mazah"
+   ],
    "r": "ghalib/E24/s3-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E24/s3-m.alexa.mp3",
@@ -4287,7 +4704,10 @@
    "n": 4,
    "famous": true,
    "text": "नग़्मा-हा-ए-ग़म को भी ऐ दिल ग़नीमत जानिए\nबे-सदा हो जाएगा ये साज़-ए-हस्ती एक दिन",
-   "themes": [],
+   "themes": [
+    "dard",
+    "zindagi"
+   ],
    "r": "ghalib/E24/s4-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E24/s4-m.alexa.mp3",
@@ -4305,7 +4725,9 @@
    "n": 5,
    "famous": true,
    "text": "धौल-धप्पा उस सरापा-नाज़ का शेवा नहीं\nहम ही कर बैठे थे 'ग़ालिब' पेश-दस्ती एक दिन",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E24/s5-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E24/s5-m.alexa.mp3",
@@ -4341,7 +4763,9 @@
    "n": 2,
    "famous": true,
    "text": "सोहबत-ए-रिंदाँ से वाजिब है हज़र\nजा-ए-मय अपने को खींचा चाहिए",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E25/s2-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E25/s2-m.alexa.mp3",
@@ -4431,7 +4855,9 @@
    "n": 7,
    "famous": true,
    "text": "अपनी रुस्वाई में क्या चलती है सई\nयार ही हंगामा-आरा चाहिए",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E25/s7-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E25/s7-m.alexa.mp3",
@@ -4449,7 +4875,9 @@
    "n": 8,
    "famous": true,
    "text": "मुनहसिर मरने पे हो जिस की उमीद\nना-उमीदी उस की देखा चाहिए",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E25/s8-r.alexa.mp3",
    "rDur": 8.4,
    "m": "ghalib/E25/s8-m.alexa.mp3",
@@ -4503,7 +4931,9 @@
    "n": 11,
    "famous": true,
    "text": "दिल तो हो अच्छा नहीं है गर दिमाग़\nकुछ तो अस्बाब-ए-तमन्ना चाहिए",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E25/s11-r.alexa.mp3",
    "rDur": 6.8,
    "m": "ghalib/E25/s11-m.alexa.mp3",
@@ -4521,7 +4951,9 @@
    "n": 1,
    "famous": true,
    "text": "इशरत-ए-क़तरा है दरिया में फ़ना हो जाना\nदर्द का हद से गुज़रना है दवा हो जाना",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E26/s1-r.alexa.mp3",
    "rDur": 8.4,
    "m": "ghalib/E26/s1-m.alexa.mp3",
@@ -4575,7 +5007,9 @@
    "n": 4,
    "famous": true,
    "text": "अब जफ़ा से भी हैं महरूम हम अल्लाह अल्लाह\nइस क़दर दुश्मन-ए-अरबाब-ए-वफ़ा हो जाना",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E26/s4-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E26/s4-m.alexa.mp3",
@@ -4593,7 +5027,9 @@
    "n": 5,
    "famous": true,
    "text": "ज़ोफ़ से गिर्या मुबद्दल ब-दम-ए-सर्द हुआ\nबावर आया हमें पानी का हवा हो जाना",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E26/s5-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E26/s5-m.alexa.mp3",
@@ -4611,7 +5047,9 @@
    "n": 6,
    "famous": true,
    "text": "दिल से मिटना तिरी अंगुश्त-ए-हिनाई का ख़याल\nहो गया गोश्त से नाख़ुन का जुदा हो जाना",
-   "themes": [],
+   "themes": [
+    "yaad"
+   ],
    "r": "ghalib/E26/s6-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E26/s6-m.alexa.mp3",
@@ -4629,7 +5067,9 @@
    "n": 7,
    "famous": true,
    "text": "है मुझे अब्र-ए-बहारी का बरस कर खुलना\nरोते रोते ग़म-ए-फ़ुर्क़त में फ़ना हो जाना",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E26/s7-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E26/s7-m.alexa.mp3",
@@ -4647,7 +5087,9 @@
    "n": 8,
    "famous": true,
    "text": "गर नहीं निकहत-ए-गुल को तिरे कूचे की हवस\nक्यूँ है गर्द-ए-रह-ए-जौलान-ए-सबा हो जाना",
-   "themes": [],
+   "themes": [
+    "umeed"
+   ],
    "r": "ghalib/E26/s8-r.alexa.mp3",
    "rDur": 9.1,
    "m": "ghalib/E26/s8-m.alexa.mp3",
@@ -4665,7 +5107,10 @@
    "n": 9,
    "famous": true,
    "text": "बख़्शे है जल्वा-ए-गुल ज़ौक़-ए-तमाशा 'ग़ालिब'\nचश्म को चाहिए हर रंग में वा हो जाना",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "zindagi"
+   ],
    "r": "ghalib/E26/s9-r.alexa.mp3",
    "rDur": 9.8,
    "m": "ghalib/E26/s9-m.alexa.mp3",
@@ -4701,7 +5146,9 @@
    "n": 1,
    "famous": true,
    "text": "इश्क़ तासीर से नौमेद नहीं\nजाँ-सिपारी शजर-ए-बेद नहीं",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E27/s1-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E27/s1-m.alexa.mp3",
@@ -4719,7 +5166,9 @@
    "n": 2,
    "famous": true,
    "text": "सल्तनत दस्त-ब-दस्त आई है\nजाम-ए-मय ख़ातम-ए-जमशेद नहीं",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E27/s2-r.alexa.mp3",
    "rDur": 5.6,
    "m": "ghalib/E27/s2-m.alexa.mp3",
@@ -4755,7 +5204,10 @@
    "n": 4,
    "famous": true,
    "text": "राज़-ए-माशूक़ न रुस्वा हो जाए\nवर्ना मर जाने में कुछ भेद नहीं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "maut"
+   ],
    "r": "ghalib/E27/s4-r.alexa.mp3",
    "rDur": 5.8,
    "m": "ghalib/E27/s4-m.alexa.mp3",
@@ -4773,7 +5225,9 @@
    "n": 5,
    "famous": true,
    "text": "गर्दिश-ए-रंग-ए-तरब से डर है\nग़म-ए-महरूमी-ए-जावेद नहीं",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E27/s5-r.alexa.mp3",
    "rDur": 5.4,
    "m": "ghalib/E27/s5-m.alexa.mp3",
@@ -4791,7 +5245,10 @@
    "n": 6,
    "famous": true,
    "text": "कहते हैं जीते हैं उम्मेद पे लोग\nहम को जीने की भी उम्मेद नहीं",
-   "themes": [],
+   "themes": [
+    "zindagi",
+    "umeed"
+   ],
    "r": "ghalib/E27/s6-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E27/s6-m.alexa.mp3",
@@ -4809,7 +5266,9 @@
    "n": 7,
    "famous": true,
    "text": "मय-कशी को न समझ बे-हासिल\nबादा 'ग़ालिब' अरक़-ए-बेद नहीं",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E27/s7-r.alexa.mp3",
    "rDur": 5.4,
    "m": "ghalib/E27/s7-m.alexa.mp3",
@@ -4827,7 +5286,9 @@
    "n": 1,
    "famous": true,
    "text": "हैराँ हूँ दिल को रोऊँ कि पीटूँ जिगर को मैं\nमक़्दूर हो तो साथ रखूँ नौहागर को मैं",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E28/s1-r.alexa.mp3",
    "rDur": 8.8,
    "m": "ghalib/E28/s1-m.alexa.mp3",
@@ -4863,7 +5324,9 @@
    "n": 3,
    "famous": true,
    "text": "जाना पड़ा रक़ीब के दर पर हज़ार बार\nऐ काश जानता न तिरे रह-गुज़र को मैं",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E28/s3-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E28/s3-m.alexa.mp3",
@@ -4881,7 +5344,9 @@
    "n": 4,
    "famous": true,
    "text": "है क्या जो कस के बाँधिए मेरी बला डरे\nक्या जानता नहीं हूँ तुम्हारी कमर को मैं",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E28/s4-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E28/s4-m.alexa.mp3",
@@ -4917,7 +5382,9 @@
    "n": 6,
    "famous": true,
    "text": "चलता हूँ थोड़ी दूर हर इक तेज़-रौ के साथ\nपहचानता नहीं हूँ अभी राहबर को मैं",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E28/s6-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E28/s6-m.alexa.mp3",
@@ -4935,7 +5402,10 @@
    "n": 7,
    "famous": true,
    "text": "ख़्वाहिश को अहमक़ों ने परस्तिश दिया क़रार\nक्या पूजता हूँ उस बुत-ए-बेदाद-गर को मैं",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "umeed"
+   ],
    "r": "ghalib/E28/s7-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E28/s7-m.alexa.mp3",
@@ -4953,7 +5423,11 @@
    "n": 8,
    "famous": true,
    "text": "फिर बे-ख़ुदी में भूल गया राह-ए-कू-ए-यार\nजाता वगर्ना एक दिन अपनी ख़बर को मैं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar",
+    "yaad"
+   ],
    "r": "ghalib/E28/s8-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E28/s8-m.alexa.mp3",
@@ -4989,7 +5463,10 @@
    "n": 10,
    "famous": true,
    "text": "'ग़ालिब' ख़ुदा करे कि सवार-ए-समंद-नाज़\nदेखूँ अली बहादुर-ए-आली-गुहर को मैं",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sufi"
+   ],
    "r": "ghalib/E28/s10-r.alexa.mp3",
    "rDur": 6.9,
    "m": "ghalib/E28/s10-m.alexa.mp3",
@@ -5007,7 +5484,9 @@
    "n": 1,
    "famous": true,
    "text": "जौर से बाज़ आए पर बाज़ आएँ क्या\nकहते हैं हम तुझ को मुँह दिखलाएँ क्या",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E29/s1-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E29/s1-m.alexa.mp3",
@@ -5061,7 +5540,10 @@
    "n": 4,
    "famous": true,
    "text": "हो लिए क्यूँ नामा-बर के साथ साथ\nया रब अपने ख़त को हम पहुँचाएँ क्या",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "intezar"
+   ],
    "r": "ghalib/E29/s4-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E29/s4-m.alexa.mp3",
@@ -5079,7 +5561,10 @@
    "n": 5,
    "famous": true,
    "text": "मौज-ए-ख़ूँ सर से गुज़र ही क्यूँ न जाए\nआस्तान-ए-यार से उठ जाएँ क्या",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E29/s5-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E29/s5-m.alexa.mp3",
@@ -5097,7 +5582,11 @@
    "n": 6,
    "famous": true,
    "text": "उम्र भर देखा किया मरने की राह\nमर गए पर देखिए दिखलाएँ क्या",
-   "themes": [],
+   "themes": [
+    "zindagi",
+    "maut",
+    "intezar"
+   ],
    "r": "ghalib/E29/s6-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E29/s6-m.alexa.mp3",
@@ -5151,7 +5640,10 @@
    "n": 2,
    "famous": true,
    "text": "बंदगी में भी वो आज़ादा ओ ख़ुद-बीं हैं कि हम\nउल्टे फिर आए दर-ए-का'बा अगर वा न हुआ",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "intezar"
+   ],
    "r": "ghalib/E30/s2-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E30/s2-m.alexa.mp3",
@@ -5169,7 +5661,9 @@
    "n": 3,
    "famous": true,
    "text": "सब को मक़्बूल है दा'वा तिरी यकताई का\nरू-ब-रू कोई बुत-ए-आइना-सीमा न हुआ",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E30/s3-r.alexa.mp3",
    "rDur": 6.8,
    "m": "ghalib/E30/s3-m.alexa.mp3",
@@ -5187,7 +5681,10 @@
    "n": 4,
    "famous": true,
    "text": "कम नहीं नाज़िश-ए-हमनामी-ए-चश्म-ए-ख़ूबाँ\nतेरा बीमार बुरा क्या है गर अच्छा न हुआ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "mazah"
+   ],
    "r": "ghalib/E30/s4-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E30/s4-m.alexa.mp3",
@@ -5205,7 +5702,10 @@
    "n": 5,
    "famous": true,
    "text": "सीने का दाग़ है वो नाला कि लब तक न गया\nख़ाक का रिज़्क़ है वो क़तरा कि दरिया न हुआ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E30/s5-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E30/s5-m.alexa.mp3",
@@ -5223,7 +5723,9 @@
    "n": 6,
    "famous": true,
    "text": "नाम का मेरे है जो दुख कि किसी को न मिला\nकाम में मेरे है जो फ़ित्ना कि बरपा न हुआ",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E30/s6-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E30/s6-m.alexa.mp3",
@@ -5241,7 +5743,10 @@
    "n": 7,
    "famous": true,
    "text": "हर-बुन-ए-मू से दम-ए-ज़िक्र न टपके ख़ूँ नाब\nहमज़ा का क़िस्सा हुआ इश्क़ का चर्चा न हुआ",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "dard"
+   ],
    "r": "ghalib/E30/s7-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E30/s7-m.alexa.mp3",
@@ -5277,7 +5782,9 @@
    "n": 9,
    "famous": true,
    "text": "थी ख़बर गर्म कि 'ग़ालिब' के उड़ेंगे पुर्ज़े\nदेखने हम भी गए थे प तमाशा न हुआ",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E30/s9-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E30/s9-m.alexa.mp3",
@@ -5295,7 +5802,9 @@
    "n": 1,
    "famous": true,
    "text": "की वफ़ा हम से तो ग़ैर इस को जफ़ा कहते हैं\nहोती आई है कि अच्छों को बुरा कहते हैं",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E31/s1-r.alexa.mp3",
    "rDur": 8.3,
    "m": "ghalib/E31/s1-m.alexa.mp3",
@@ -5331,7 +5840,9 @@
    "n": 3,
    "famous": true,
    "text": "अगले वक़्तों के हैं ये लोग इन्हें कुछ न कहो\nजो मय ओ नग़्मा को अंदोह-रुबा कहते हैं",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E31/s3-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E31/s3-m.alexa.mp3",
@@ -5367,7 +5878,9 @@
    "n": 5,
    "famous": true,
    "text": "है पर-ए-सरहद-ए-इदराक से अपना मसजूद\nक़िबले को अहल-ए-नज़र क़िबला-नुमा कहते हैं",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E31/s5-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E31/s5-m.alexa.mp3",
@@ -5421,7 +5934,9 @@
    "n": 8,
    "famous": true,
    "text": "देखिए लाती है उस शोख़ की नख़वत क्या रंग\nउस की हर बात पे हम नाम-ए-ख़ुदा कहते हैं",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E31/s8-r.alexa.mp3",
    "rDur": 9.3,
    "m": "ghalib/E31/s8-m.alexa.mp3",
@@ -5439,7 +5954,9 @@
    "n": 9,
    "famous": true,
    "text": "'वहशत' ओ 'शेफ़्ता' अब मर्सिया कहवें शायद\nमर गया 'ग़ालिब'-ए-आशुफ़्ता-नवा कहते हैं",
-   "themes": [],
+   "themes": [
+    "maut"
+   ],
    "r": "ghalib/E31/s9-r.alexa.mp3",
    "rDur": 10.0,
    "m": "ghalib/E31/s9-m.alexa.mp3",
@@ -5457,7 +5974,10 @@
    "n": 1,
    "famous": true,
    "text": "ग़ैर लें महफ़िल में बोसे जाम के\nहम रहें यूँ तिश्ना-लब पैग़ाम के",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sharab"
+   ],
    "r": "ghalib/E32/s1-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E32/s1-m.alexa.mp3",
@@ -5475,7 +5995,9 @@
    "n": 2,
    "famous": true,
    "text": "ख़स्तगी का तुम से क्या शिकवा कि ये\nहथकण्डे हैं चर्ख़-ए-नीली-फ़ाम के",
-   "themes": [],
+   "themes": [
+    "bewafai"
+   ],
    "r": "ghalib/E32/s2-r.alexa.mp3",
    "rDur": 6.7,
    "m": "ghalib/E32/s2-m.alexa.mp3",
@@ -5493,7 +6015,10 @@
    "n": 3,
    "famous": true,
    "text": "ख़त लिखेंगे गरचे मतलब कुछ न हो\nहम तो आशिक़ हैं तुम्हारे नाम के",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "intezar"
+   ],
    "r": "ghalib/E32/s3-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E32/s3-m.alexa.mp3",
@@ -5511,7 +6036,10 @@
    "n": 4,
    "famous": true,
    "text": "रात पी ज़मज़म पे मय और सुब्ह-दम\nधोए धब्बे जामा-ए-एहराम के",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "sharab"
+   ],
    "r": "ghalib/E32/s4-r.alexa.mp3",
    "rDur": 6.8,
    "m": "ghalib/E32/s4-m.alexa.mp3",
@@ -5529,7 +6057,9 @@
    "n": 5,
    "famous": true,
    "text": "दिल को आँखों ने फँसाया क्या मगर\nये भी हल्क़े हैं तुम्हारे दाम के",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E32/s5-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E32/s5-m.alexa.mp3",
@@ -5565,7 +6095,11 @@
    "n": 7,
    "famous": true,
    "text": "इश्क़ ने 'ग़ालिब' निकम्मा कर दिया\nवर्ना हम भी आदमी थे काम के",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "zindagi",
+    "mazah"
+   ],
    "r": "ghalib/E32/s7-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E32/s7-m.alexa.mp3",
@@ -5583,7 +6117,9 @@
    "n": 1,
    "famous": true,
    "text": "है बस-कि हर इक उन के इशारे में निशाँ और\nकरते हैं मोहब्बत तो गुज़रता है गुमाँ और",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E33/s1-r.alexa.mp3",
    "rDur": 7.6,
    "m": "ghalib/E33/s1-m.alexa.mp3",
@@ -5601,7 +6137,9 @@
    "n": 2,
    "famous": true,
    "text": "या-रब वो न समझे हैं न समझेंगे मिरी बात\nदे और दिल उन को जो न दे मुझ को ज़बाँ और",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E33/s2-r.alexa.mp3",
    "rDur": 7.7,
    "m": "ghalib/E33/s2-m.alexa.mp3",
@@ -5619,7 +6157,9 @@
    "n": 3,
    "famous": true,
    "text": "अबरू से है क्या उस निगह-ए-नाज़ को पैवंद\nहै तीर मुक़र्रर मगर इस की है कमाँ और",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E33/s3-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E33/s3-m.alexa.mp3",
@@ -5637,7 +6177,10 @@
    "n": 4,
    "famous": true,
    "text": "तुम शहर में हो तो हमें क्या ग़म जब उठेंगे\nले आएँगे बाज़ार से जा कर दिल ओ जाँ और",
-   "themes": [],
+   "themes": [
+    "dard",
+    "intezar"
+   ],
    "r": "ghalib/E33/s4-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E33/s4-m.alexa.mp3",
@@ -5655,7 +6198,10 @@
    "n": 5,
    "famous": true,
    "text": "हर चंद सुबुक-दस्त हुए बुत-शिकनी में\nहम हैं तो अभी राह में है संग-ए-गिराँ और",
-   "themes": [],
+   "themes": [
+    "sufi",
+    "intezar"
+   ],
    "r": "ghalib/E33/s5-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E33/s5-m.alexa.mp3",
@@ -5673,7 +6219,9 @@
    "n": 6,
    "famous": true,
    "text": "है ख़ून-ए-जिगर जोश में दिल खोल के रोता\nहोते जो कई दीदा-ए-ख़ूँनाबा-फ़िशाँ और",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E33/s6-r.alexa.mp3",
    "rDur": 7.2,
    "m": "ghalib/E33/s6-m.alexa.mp3",
@@ -5709,7 +6257,10 @@
    "n": 8,
    "famous": true,
    "text": "लोगों को है ख़ुर्शीद-ए-जहाँ-ताब का धोका\nहर रोज़ दिखाता हूँ मैं इक दाग़-ए-निहाँ और",
-   "themes": [],
+   "themes": [
+    "dard",
+    "zindagi"
+   ],
    "r": "ghalib/E33/s8-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E33/s8-m.alexa.mp3",
@@ -5727,7 +6278,9 @@
    "n": 9,
    "famous": true,
    "text": "लेता न अगर दिल तुम्हें देता कोई दम चैन\nकरता जो न मरता कोई दिन आह-ओ-फ़ुग़ाँ और",
-   "themes": [],
+   "themes": [
+    "dard"
+   ],
    "r": "ghalib/E33/s9-r.alexa.mp3",
    "rDur": 8.6,
    "m": "ghalib/E33/s9-m.alexa.mp3",
@@ -5745,7 +6298,9 @@
    "n": 10,
    "famous": true,
    "text": "पाते नहीं जब राह तो चढ़ जाते हैं नाले\nरुकती है मिरी तब्अ' तो होती है रवाँ और",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E33/s10-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E33/s10-m.alexa.mp3",
@@ -5763,7 +6318,9 @@
    "n": 11,
    "famous": true,
    "text": "हैं और भी दुनिया में सुख़न-वर बहुत अच्छे\nकहते हैं कि 'ग़ालिब' का है अंदाज़-ए-बयाँ और",
-   "themes": [],
+   "themes": [
+    "zindagi"
+   ],
    "r": "ghalib/E33/s11-r.alexa.mp3",
    "rDur": 6.8,
    "m": "ghalib/E33/s11-m.alexa.mp3",
@@ -5781,7 +6338,9 @@
    "n": 1,
    "famous": true,
    "text": "आईना देख अपना सा मुँह ले के रह गए\nसाहब को दिल न देने पे कितना ग़ुरूर था",
-   "themes": [],
+   "themes": [
+    "mazah"
+   ],
    "r": "ghalib/E34/s1-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E34/s1-m.alexa.mp3",
@@ -5799,7 +6358,9 @@
    "n": 2,
    "famous": true,
    "text": "क़ासिद को अपने हाथ से गर्दन न मारिए\nउस की ख़ता नहीं है ये मेरा क़ुसूर था",
-   "themes": [],
+   "themes": [
+    "intezar"
+   ],
    "r": "ghalib/E34/s2-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E34/s2-m.alexa.mp3",
@@ -5835,7 +6396,9 @@
    "n": 4,
    "famous": true,
    "text": "ऐ वाए-ग़फ़लत-ए-निगह-ए-शौक़ वर्ना याँ\nहर पारा संग लख़्त-ए-दिल-ए-कोह-ए-तूर था",
-   "themes": [],
+   "themes": [
+    "ishq"
+   ],
    "r": "ghalib/E34/s4-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E34/s4-m.alexa.mp3",
@@ -5853,7 +6416,9 @@
    "n": 5,
    "famous": true,
    "text": "दर्स-ए-तपिश है बर्क़ को अब जिस के नाम से\nवो दिल है ये कि जिस का तख़ल्लुस सुबूर था",
-   "themes": [],
+   "themes": [
+    "sharab"
+   ],
    "r": "ghalib/E34/s5-r.alexa.mp3",
    "rDur": 7.4,
    "m": "ghalib/E34/s5-m.alexa.mp3",
@@ -5889,7 +6454,11 @@
    "n": 7,
    "famous": true,
    "text": "शायद कि मर गया तिरे रुख़्सार देख कर\nपैमाना रात माह का लबरेज़-ए-नूर था",
-   "themes": [],
+   "themes": [
+    "ishq",
+    "sharab",
+    "maut"
+   ],
    "r": "ghalib/E34/s7-r.alexa.mp3",
    "rDur": 7.1,
    "m": "ghalib/E34/s7-m.alexa.mp3",
@@ -5907,7 +6476,9 @@
    "n": 8,
    "famous": true,
    "text": "जन्नत है तेरी तेग़ के कुश्तों की मुंतज़िर\nजौहर सवाद-ए-जल्वा-ए-मिज़्गान-ए-हूर था",
-   "themes": [],
+   "themes": [
+    "sufi"
+   ],
    "r": "ghalib/E34/s8-r.alexa.mp3",
    "rDur": 9.2,
    "m": "ghalib/E34/s8-m.alexa.mp3",

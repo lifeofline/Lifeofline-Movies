@@ -26,12 +26,17 @@ EN = {
                           "sab ghazalen batao", "kya kya hai", "menu", "what can i hear"],
     "MoreIntent": ["aur", "aur batao", "aur naam", "more", "tell me more", "more names", "next page", "aage ki list"],
     "PlayGhazalIntent": ["play {ghazal}", "{ghazal} sunao", "sunao {ghazal}", "{ghazal} wali ghazal", "the ghazal {ghazal}", "ghazal {ghazal}",
-                         "recite {ghazal}", "{ghazal}", "search {ghazal}", "find {ghazal}", "woh ghazal {ghazal}"],
+                         "recite {ghazal}", "{ghazal}", "woh ghazal {ghazal}"],
     "NumberIntent": ["number {num}", "{num} number", "ghazal number {num}", "nambar {num}", "play number {num}", "{num}"],
     "SherOfDayIntent": ["sher of the day", "today's sher", "aaj ka sher", "aaj ka sher sunao"],
     "RadioIntent": ["shayar radio", "play shayar radio", "radio", "play non stop", "non stop", "lagatar sunao", "{theme} radio"],
     "PoetIntent": ["play {poet}", "a sher by {poet}", "something by {poet}", "{poet} ka sunao", "{poet} ka sher"],
-    "ThemeIntent": ["something on {theme}", "a sher about {theme}", "{theme} pe kuch", "{theme} par sher", "{theme} wala sher"],
+    "MoodIntent": ["i am {mood}", "i'm {mood}", "i am feeling {mood}", "i feel {mood}", "feeling {mood}", "i am in a {mood} mood", "{mood} mood",
+                   "mood {mood} hai", "mera mood {mood} hai", "main {mood} hoon", "aaj main {mood} hoon", "aaj {mood} hoon", "dil {mood} hai", "mera dil {mood} hai",
+                   "something {mood}", "kuch {mood} sunao", "{mood} sher", "{mood} wala sher", "a {mood} sher", "play something {mood}"],
+    "SearchIntent": ["search {q}", "search for {q}", "find {q}", "look for {q}", "dhoondo {q}", "khojo {q}", "something about {q}", "something on {q}",
+                     "a sher about {q}", "a sher on {q}", "sher on {q}", "{q} pe sher", "{q} par sher", "{q} pe kuch sunao", "{q} par kuch sunao",
+                     "wo sher jisme {q}", "the sher with {q}", "sher with the words {q}"],
 }
 HI = {
     "NextSherIntent": ["अगला", "अगला शेर", "अगला वाला", "आगे", "आगे बढ़ो", "एक और", "एक और शेर", "और सुनाओ", "कुछ और सुनाओ", "शेर सुनाओ", "next", "agla"],
@@ -46,17 +51,20 @@ HI = {
     "ListGhazalsIntent": ["लिस्ट", "ग़ज़लों की लिस्ट", "गजलों की लिस्ट", "कौन कौन सी ग़ज़ल है", "कौन कौन सी ग़ज़लें हैं", "सारी ग़ज़लें", "सब ग़ज़लें बताओ",
                           "क्या क्या है", "क्या क्या सुना सकते हो", "मेन्यू", "list"],
     "MoreIntent": ["और", "और बताओ", "और नाम", "आगे की लिस्ट", "more"],
-    "PlayGhazalIntent": ["{ghazal} सुनाओ", "सुनाओ {ghazal}", "{ghazal} वाली ग़ज़ल", "ग़ज़ल {ghazal}", "{ghazal}", "{ghazal} चलाओ", "वो ग़ज़ल {ghazal}", "{ghazal} ढूँढो"],
+    "PlayGhazalIntent": ["{ghazal} सुनाओ", "सुनाओ {ghazal}", "{ghazal} वाली ग़ज़ल", "ग़ज़ल {ghazal}", "{ghazal}", "{ghazal} चलाओ", "वो ग़ज़ल {ghazal}"],
     "NumberIntent": ["नंबर {num}", "{num} नंबर", "ग़ज़ल नंबर {num}", "{num} नंबर वाली", "{num}"],
     "SherOfDayIntent": ["आज का शेर", "आज का शेर सुनाओ", "आज का शेर क्या है"],
     "RadioIntent": ["शायर रेडियो", "शायर रेडियो चलाओ", "रेडियो चलाओ", "लगातार सुनाओ", "नॉन स्टॉप", "{theme} रेडियो", "{theme} रेडियो चलाओ"],
     "PoetIntent": ["{poet} का सुनाओ", "{poet} का शेर", "{poet} का शेर सुनाओ", "{poet} की ग़ज़ल"],
-    "ThemeIntent": ["{theme} पे कुछ", "{theme} पर कुछ", "{theme} पर शेर", "{theme} वाला शेर", "{theme} का शेर", "कुछ {theme} पर"],
+    "MoodIntent": ["मैं {mood} हूँ", "आज मैं {mood} हूँ", "आज {mood} हूँ", "मूड {mood} है", "मेरा मूड {mood} है", "दिल {mood} है", "मेरा दिल {mood} है",
+                   "कुछ {mood} सुनाओ", "{mood} शेर", "{mood} वाला शेर", "कोई {mood} शेर", "{mood} मूड", "i am {mood}"],
+    "SearchIntent": ["ढूँढो {q}", "खोजो {q}", "{q} ढूँढो", "{q} पर शेर", "{q} पे शेर", "{q} पर कुछ सुनाओ", "{q} पे कुछ सुनाओ", "वो शेर जिसमें {q}",
+                     "{q} के बारे में", "search {q}"],
 }
 NO_EXTRA = {"en": ["no", "nahi", "nahin", "na", "rehne do", "nahi chahiye", "no thanks", "not now", "abhi nahi"],
             "hi": ["नहीं", "ना", "रहने दो", "नहीं चाहिए", "अभी नहीं", "no"]}
 SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "RadioIntent": [("theme", "THEME")],
-         "PoetIntent": [("poet", "POET")], "ThemeIntent": [("theme", "THEME")]}
+         "PoetIntent": [("poet", "POET")], "MoodIntent": [("mood", "MOOD")], "SearchIntent": [("q", "AMAZON.SearchQuery")]}
 BUILTIN = ["AMAZON.CancelIntent", "AMAZON.HelpIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.FallbackIntent",
            "AMAZON.PauseIntent", "AMAZON.ResumeIntent", "AMAZON.RepeatIntent", "AMAZON.NextIntent", "AMAZON.PreviousIntent",
            "AMAZON.YesIntent", "AMAZON.LoopOffIntent", "AMAZON.LoopOnIntent", "AMAZON.ShuffleOffIntent", "AMAZON.ShuffleOnIntent", "AMAZON.StartOverIntent"]
@@ -64,6 +72,19 @@ THEME = [("ishq", "इश्क़", ["इश्क", "मोहब्बत", "
          ("sufi", "सूफ़ी", ["ख़ुदा", "खुदा", "रूहानी", "sufi", "god", "spiritual"]), ("dilli", "दिल्ली", ["देहली", "delhi", "dilli"]),
          ("sharab", "शराब", ["मय", "साक़ी", "wine", "sharab", "saqi"]), ("zindagi", "ज़िंदगी", ["जिंदगी", "हयात", "life", "zindagi"]),
          ("intezar", "इंतज़ार", ["इंतजार", "waiting", "intezaar"]), ("umeed", "उम्मीद", ["आस", "hope", "umeed"]), ("mazah", "मज़ाक़", ["मज़ेदार", "हँसी", "funny", "humour", "witty"])]
+MOOD = [
+    ("dard", "sad", ["udaas", "udas", "dukhi", "upset", "low", "down", "depressed", "gham mein", "उदास", "दुखी", "ग़मगीन", "परेशान", "sad sad"]),
+    ("bewafai", "heartbroken", ["dil toota", "toota hua", "dhokha khaya", "betrayed", "cheated", "bewafai", "दिल टूटा", "टूटा हुआ", "धोखा खाया", "बेवफ़ाई"]),
+    ("ishq", "romantic", ["in love", "pyaar mein", "ishq mein", "loving", "romance", "प्यार में", "इश्क़ में", "रोमांटिक", "आशिक़ाना"]),
+    ("yaad", "missing someone", ["nostalgic", "yaad aa rahi", "kisi ki yaad mein", "याद में", "किसी की याद"]),
+    ("tanhai", "lonely", ["alone", "akela", "akeli", "tanha", "अकेला", "अकेली", "तन्हा"]),
+    ("umeed", "hopeful", ["motivated", "inspired", "positive", "हौसले में", "उम्मीद में", "मोटिवेटेड"]),
+    ("mazah", "happy", ["khush", "cheerful", "mast", "funny", "witty", "good mood", "ख़ुश", "खुश", "मस्त", "मज़ेदार"]),
+    ("sharab", "party", ["drunk", "nashe mein", "partying", "sharabi", "पार्टी", "नशे में"]),
+    ("sufi", "spiritual", ["peaceful", "sukoon", "calm", "ruhani", "रूहानी", "सुकून में", "शांत"]),
+    ("zindagi", "philosophical", ["thoughtful", "deep", "soch mein", "सोच में", "गहरा"]),
+    ("intezar", "waiting", ["impatient", "intezaar mein", "इंतज़ार में"]),
+]
 POET = [("ghalib", "ग़ालिब", ["गालिब", "मिर्ज़ा ग़ालिब", "असद", "Ghalib", "Mirza Ghalib"]), ("mir", "मीर", ["मीर तक़ी मीर", "Mir", "Meer", "Mir Taqi Mir"])]
 
 
@@ -80,7 +101,7 @@ def model(lang, invocation, phrases, ghazal_values):
     def vals(rows):
         return [{"id": i, "name": {"value": v, "synonyms": syn}} for i, v, syn in rows]
     return {"interactionModel": {"languageModel": {"invocationName": invocation, "intents": intents, "types": [
-        {"name": "GHAZAL", "values": ghazal_values}, {"name": "THEME", "values": vals(THEME)}, {"name": "POET", "values": vals(POET)}]}}}
+        {"name": "GHAZAL", "values": ghazal_values}, {"name": "THEME", "values": vals(THEME)}, {"name": "POET", "values": vals(POET)}, {"name": "MOOD", "values": vals(MOOD)}]}}}
 
 
 def main(slots, out):

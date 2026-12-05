@@ -167,8 +167,7 @@
             "ग़ज़ल {ghazal}",
             "{ghazal}",
             "{ghazal} चलाओ",
-            "वो ग़ज़ल {ghazal}",
-            "{ghazal} ढूँढो"
+            "वो ग़ज़ल {ghazal}"
           ],
           "slots": [
             {
@@ -235,19 +234,47 @@
           ]
         },
         {
-          "name": "ThemeIntent",
+          "name": "MoodIntent",
           "samples": [
-            "{theme} पे कुछ",
-            "{theme} पर कुछ",
-            "{theme} पर शेर",
-            "{theme} वाला शेर",
-            "{theme} का शेर",
-            "कुछ {theme} पर"
+            "मैं {mood} हूँ",
+            "आज मैं {mood} हूँ",
+            "आज {mood} हूँ",
+            "मूड {mood} है",
+            "मेरा मूड {mood} है",
+            "दिल {mood} है",
+            "मेरा दिल {mood} है",
+            "कुछ {mood} सुनाओ",
+            "{mood} शेर",
+            "{mood} वाला शेर",
+            "कोई {mood} शेर",
+            "{mood} मूड",
+            "i am {mood}"
           ],
           "slots": [
             {
-              "name": "theme",
-              "type": "THEME"
+              "name": "mood",
+              "type": "MOOD"
+            }
+          ]
+        },
+        {
+          "name": "SearchIntent",
+          "samples": [
+            "ढूँढो {q}",
+            "खोजो {q}",
+            "{q} ढूँढो",
+            "{q} पर शेर",
+            "{q} पे शेर",
+            "{q} पर कुछ सुनाओ",
+            "{q} पे कुछ सुनाओ",
+            "वो शेर जिसमें {q}",
+            "{q} के बारे में",
+            "search {q}"
+          ],
+          "slots": [
+            {
+              "name": "q",
+              "type": "AMAZON.SearchQuery"
             }
           ]
         },
@@ -828,6 +855,180 @@
                   "Mir",
                   "Meer",
                   "Mir Taqi Mir"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "MOOD",
+          "values": [
+            {
+              "id": "dard",
+              "name": {
+                "value": "sad",
+                "synonyms": [
+                  "udaas",
+                  "udas",
+                  "dukhi",
+                  "upset",
+                  "low",
+                  "down",
+                  "depressed",
+                  "gham mein",
+                  "उदास",
+                  "दुखी",
+                  "ग़मगीन",
+                  "परेशान",
+                  "sad sad"
+                ]
+              }
+            },
+            {
+              "id": "bewafai",
+              "name": {
+                "value": "heartbroken",
+                "synonyms": [
+                  "dil toota",
+                  "toota hua",
+                  "dhokha khaya",
+                  "betrayed",
+                  "cheated",
+                  "bewafai",
+                  "दिल टूटा",
+                  "टूटा हुआ",
+                  "धोखा खाया",
+                  "बेवफ़ाई"
+                ]
+              }
+            },
+            {
+              "id": "ishq",
+              "name": {
+                "value": "romantic",
+                "synonyms": [
+                  "in love",
+                  "pyaar mein",
+                  "ishq mein",
+                  "loving",
+                  "romance",
+                  "प्यार में",
+                  "इश्क़ में",
+                  "रोमांटिक",
+                  "आशिक़ाना"
+                ]
+              }
+            },
+            {
+              "id": "yaad",
+              "name": {
+                "value": "missing someone",
+                "synonyms": [
+                  "nostalgic",
+                  "yaad aa rahi",
+                  "kisi ki yaad mein",
+                  "याद में",
+                  "किसी की याद"
+                ]
+              }
+            },
+            {
+              "id": "tanhai",
+              "name": {
+                "value": "lonely",
+                "synonyms": [
+                  "alone",
+                  "akela",
+                  "akeli",
+                  "tanha",
+                  "अकेला",
+                  "अकेली",
+                  "तन्हा"
+                ]
+              }
+            },
+            {
+              "id": "umeed",
+              "name": {
+                "value": "hopeful",
+                "synonyms": [
+                  "motivated",
+                  "inspired",
+                  "positive",
+                  "हौसले में",
+                  "उम्मीद में",
+                  "मोटिवेटेड"
+                ]
+              }
+            },
+            {
+              "id": "mazah",
+              "name": {
+                "value": "happy",
+                "synonyms": [
+                  "khush",
+                  "cheerful",
+                  "mast",
+                  "funny",
+                  "witty",
+                  "good mood",
+                  "ख़ुश",
+                  "खुश",
+                  "मस्त",
+                  "मज़ेदार"
+                ]
+              }
+            },
+            {
+              "id": "sharab",
+              "name": {
+                "value": "party",
+                "synonyms": [
+                  "drunk",
+                  "nashe mein",
+                  "partying",
+                  "sharabi",
+                  "पार्टी",
+                  "नशे में"
+                ]
+              }
+            },
+            {
+              "id": "sufi",
+              "name": {
+                "value": "spiritual",
+                "synonyms": [
+                  "peaceful",
+                  "sukoon",
+                  "calm",
+                  "ruhani",
+                  "रूहानी",
+                  "सुकून में",
+                  "शांत"
+                ]
+              }
+            },
+            {
+              "id": "zindagi",
+              "name": {
+                "value": "philosophical",
+                "synonyms": [
+                  "thoughtful",
+                  "deep",
+                  "soch mein",
+                  "सोच में",
+                  "गहरा"
+                ]
+              }
+            },
+            {
+              "id": "intezar",
+              "name": {
+                "value": "waiting",
+                "synonyms": [
+                  "impatient",
+                  "intezaar mein",
+                  "इंतज़ार में"
                 ]
               }
             }

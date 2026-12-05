@@ -86,6 +86,40 @@ function findGhazal(c, query) {
   return bestScore >= 0.5 ? best : null;
 }
 
+// Moods and topics: what a listener might say, mapped to the themes the shers are tagged with.
+const MOODS = {
+  dard: ["sad", "sadness", "udaas", "udas", "dukhi", "dukh", "upset", "low", "down", "depressed", "gham", "dard", "pain", "hurt", "rona", "crying", "tears", "aansu",
+    "उदास", "दुखी", "दुख", "ग़म", "गम", "दर्द", "रोना", "आँसू", "परेशान"],
+  bewafai: ["heartbreak", "heartbroken", "breakup", "dil toota", "toota", "dhokha", "cheated", "betrayal", "bewafa", "bewafai", "wafa", "धोखा", "बेवफ़ा", "बेवफा", "टूटा", "बेवफ़ाई"],
+  ishq: ["love", "romantic", "romance", "pyaar", "pyar", "ishq", "mohabbat", "crush", "beloved", "mehboob", "प्यार", "इश्क़", "इश्क", "मोहब्बत", "महबूब", "रोमांटिक"],
+  yaad: ["missing", "miss", "yaad", "memories", "nostalgic", "याद", "यादें"],
+  tanhai: ["lonely", "alone", "akela", "akeli", "tanha", "tanhai", "अकेला", "अकेली", "तन्हा", "तन्हाई"],
+  intezar: ["waiting", "wait", "intezaar", "intezar", "इंतज़ार", "इंतजार"],
+  umeed: ["hope", "hopeful", "motivated", "motivation", "umeed", "ummeed", "inspire", "inspiring", "हौसला", "उम्मीद", "उम्मेद"],
+  mazah: ["happy", "khush", "cheerful", "funny", "witty", "fun", "mast", "mazedaar", "joke", "laugh", "ख़ुश", "खुश", "मज़ेदार", "मजेदार", "हँसी", "मस्त"],
+  sharab: ["wine", "drink", "drunk", "sharab", "sharaab", "party", "saqi", "mai", "peena", "शराब", "साक़ी", "पार्टी"],
+  sufi: ["spiritual", "god", "khuda", "allah", "peace", "sukoon", "sukun", "ruhani", "sufi", "prayer", "dua", "ख़ुदा", "खुदा", "सुकून", "रूहानी", "सूफ़ी", "दुआ"],
+  zindagi: ["life", "zindagi", "philosophical", "deep", "thoughtful", "duniya", "world", "ज़िंदगी", "जिंदगी", "दुनिया"],
+  maut: ["death", "dying", "maut", "मौत"],
+  dilli: ["delhi", "dilli", "दिल्ली"],
+};
+function themeOf(text) {
+  const t = " " + String(text || "").toLowerCase().normalize("NFC") + " ";
+  for (const [theme, ws] of Object.entries(MOODS)) for (const w of ws) if (t.includes(" " + w.toLowerCase() + " ") || t.includes(" " + w.toLowerCase() + "़") ) return theme;
+  for (const [theme, ws] of Object.entries(MOODS)) for (const w of ws) if (w.length > 3 && t.includes(w.toLowerCase())) return theme;
+  return null;
+}
+// Free search: a ghazal by name, a sher by any of its words, or a sher for the mood or topic asked for.
+function search(c, st, text) {
+  const g = findGhazal(c, text); if (g) return { ghazal: g };
+  const s = findSher(c, text); if (s) return { sher: s };
+  const theme = themeOf(text); if (theme) return { theme, sher: pick(c, st, { theme }) };
+  const q = words(text); let best = null, bestHit = 0;
+  for (const x of c.shers) { const f = words(x.text + " " + (x.roman || "")); let hit = 0; for (const w of q) if (w.length > 1 && f.includes(w)) hit += 1; if (hit > bestHit) { best = x; bestHit = hit; } }
+  if (best && bestHit >= 1) return { sher: best, loose: true };
+  return null;
+}
+
 // A line the listener remembers from anywhere in a ghazal: find that sher.
 function findSher(c, query) {
   const q = words(query); if (q.length < 2) return null;
@@ -101,4 +135,4 @@ function findSher(c, query) {
   return bestScore >= 0.6 ? best : null;
 }
 
-module.exports = { findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };
+module.exports = { search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };

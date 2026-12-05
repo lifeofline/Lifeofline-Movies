@@ -7,6 +7,8 @@ for a ghazal by its opening words.
 Usage: python3 build_catalog.py <clips_root> <catalog-parts.json> <out_catalog.json> <out_slots.json>
 """
 import json, os, subprocess, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from themes import tag
 
 V = {"अ": "a", "आ": "aa", "इ": "i", "ई": "ee", "उ": "u", "ऊ": "oo", "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au", "ऋ": "ri"}
 M = {"ा": "aa", "ि": "i", "ी": "ee", "ु": "u", "ू": "oo", "े": "e", "ै": "ai", "ो": "o", "ौ": "au", "ृ": "ri", "ॅ": "e", "ॉ": "o"}
@@ -59,6 +61,7 @@ def main(root, parts, out_cat, out_slots):
         by.setdefault(s["ghazalId"], []).append(s)
     for s in shers:
         s["roman"] = " / ".join(roman(l) for l in s["text"].split("\n"))
+        s["themes"] = tag(s["text"])
     ghazals = []
     for gid, ss in by.items():
         ss.sort(key=lambda s: s["n"])
