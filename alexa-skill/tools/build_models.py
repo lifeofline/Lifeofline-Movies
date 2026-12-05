@@ -149,7 +149,7 @@ def model(lang, invocation, phrases, ghazal_values, chapters):
 def main(slots, out):
     s = json.load(open(slots))
     json.dump(model("en", "ghalib zinda hai", EN, s["en"], CHAPTER_EN), open(f"{out}/en-IN.json", "w"), ensure_ascii=False, indent=2)
-    json.dump(model("hi", "ग़ालिब ज़िंदा है", HI, s["hi"], CHAPTER_HI), open(f"{out}/hi-IN.json", "w"), ensure_ascii=False, indent=2)
+    json.dump(model("hi", "गालिब जिंदा है", HI, s["hi"], CHAPTER_HI), open(f"{out}/hi-IN.json", "w"), ensure_ascii=False, indent=2)
     print("written")
 
 
