@@ -41,7 +41,7 @@ function meta(h, c, pos) {
     // the sher alone on screen: first misra on the first line, second on the second
     title = lines[0] || ""; sub = pos.p === "m" ? `${say(h, "मतलब", "Meaning")} · ${lines[1] || ""}` : (lines[1] || ""); }
   // Ghalib's portrait with movies.lifeofline.com and the episode (or chapter) number
-  const ART = "https://movies.lifeofline.com/shayar/art3/";
+  const ART = "https://movies.lifeofline.com/shayar/art4/";
   const artName = pos.p === "c" ? (pos.c === "finale" ? "main.jpg" : `ch${pos.c}.jpg`) : g && g.ep ? `ep${g.ep}.jpg` : "main.jpg";
   // Ghalib's portrait in the small picture slot (instead of the default music icon); the painting stays behind
   const m = { title, subtitle: sub, art: { sources: [{ url: ART + artName }] } };
