@@ -21,12 +21,14 @@ const isIntent = (h, ...names) => type(h) === "IntentRequest" && names.includes(
 const slotRaw = (h, n) => { try { return Alexa.getSlotValue(h.requestEnvelope, n) || null; } catch (e) { return null; } };
 const slotId = (h, n) => { try { const s = Alexa.getSlot(h.requestEnvelope, n); const r = s?.resolutions?.resolutionsPerAuthority?.[0]; return r?.status?.code === "ER_SUCCESS_MATCH" ? r.values[0].value.id : null; } catch (e) { return null; } };
 
+// Out-of-session requests (e.g. "Alexa, next" after the session closed) have no session attributes: use the saved ones.
+const inSession = (h) => !!h.requestEnvelope.session;
 async function state(h) {
-  const am = h.attributesManager; let st = am.getSessionAttributes() || {};
-  if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } am.setSessionAttributes(st); }
+  const am = h.attributesManager; let st = inSession(h) ? (am.getSessionAttributes() || {}) : {};
+  if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } if (inSession(h)) am.setSessionAttributes(st); }
   return st;
 }
-async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ptracks, pnext, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
+async function save(h, st) { const am = h.attributesManager; if (inSession(h)) am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
 
 // ---- playing ----
 const chName = (h, ch) => (ch ? (hi(h) ? ch.hi : ch.en) : "");
@@ -70,12 +72,12 @@ async function speakThenPlay(h, text, pos, fresh) {
   if (fresh) off = 0;
   if (playerMode(h)) {
     // Echo Show: stay inside the skill's own player screen. Nothing new to play → just speak and carry on.
-    if (!fresh && st.ptracks && st.ptracks.length) { if (text) h.responseBuilder.speak(text); return playerControl(h, "play", text).getResponse(); }
+    if (!fresh && st.ptracks && st.ptracks.length && st.screen === "player") { if (text) h.responseBuilder.speak(text); return playerControl(h, "play", text).getResponse(); }
     return playerDoc(h, c, st, pos, text);
   }
   st.resume = { pos, off }; await save(h, st);
   if (text) h.responseBuilder.speak(text);
-  return play(h, c, pos, "REPLACE_ALL", off).withShouldEndSession(true).getResponse();
+  const r = play(h, c, pos, "REPLACE_ALL", off); return (inSession(h) ? r.withShouldEndSession(true) : r).getResponse();
 }
 const chapterIntro = (h, ch) => say(h, `अध्याय ${ch.n}: ${ch.hi}, ${ch.yrs.replace("–", " से ")}। ${pause(300)} ${ch.textHi} ${pause(500)}`, `Chapter ${ch.n}: ${ch.en}, ${ch.yrs.replace("–", " to ")}. ${pause(300)} ${ch.textEn} ${pause(500)}`);
 
@@ -112,6 +114,7 @@ const Buttons = { canHandle: (h) => type(h).startsWith("PlaybackController."),
 
 // ---- steering by voice ----
 const Next = { canHandle: (h) => isIntent(h, "AMAZON.NextIntent", "NextSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.nextSher(c, (await current(h)) || startPos(c)), true); } };
+const NextG = { canHandle: (h) => isIntent(h, "NextGhazalIntent"), async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextGhazal(c, p), true); } };
 const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.prevSher(c, (await current(h)) || startPos(c)), true); } };
 const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { if (playerMode(h)) return playerControl(h, "pause").getResponse(); const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
 const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
@@ -119,7 +122,7 @@ const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.Cancel
     return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
 const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
 // ---- the Echo Show player (session stays open: the listener can say "Alexa, chapter two" without the skill's name) ----
-const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
+const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return inSession(h) && hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
 const speechMs = (text) => Math.min(70000, 700 + 80 * String(text || "").replace(/<[^>]*>/g, "").length);
 // The clips from pos to the end of its ghazal (with the chapter opening before it, and the finale after the last one).
 function trackList(c, pos) {
@@ -136,19 +139,23 @@ function trackList(c, pos) {
   return { tracks: out, next: S.nextPos(c, p) };
 }
 function trackText(h, c, pos) {
-  if (pos.p === "c" || pos.p === "i") { const m = meta(h, c, pos); return { l1: m.title, l2: m.subtitle, tag: pos.p === "i" ? say(h, "शुरुआत", "Opening") : "" }; }
+  if (pos.p === "c" || pos.p === "i") { const m = meta(h, c, pos); const g = c.gById.get(pos.g);
+    return { l1: m.title, l2: pos.p === "i" ? (hi(h) ? "" : (g && g.title) || "") : m.subtitle, tag: pos.p === "i" ? say(h, "शुरुआत", "Opening") : "" }; }
   const sh = S.sherAt(c, pos); const lines = String(sh.text || "").split("\n");
   return { l1: lines[0] || "", l2: lines[1] || "", tag: pos.p === "m" ? say(h, "मतलब", "Meaning") : say(h, `शेर ${sh.n}`, `Sher ${sh.n}`) };
 }
 async function playerDoc(h, c, st, pos, text) {
   const { tracks, next } = trackList(c, pos);
   const gid = (tracks.find((t) => t.pos.p !== "c") || tracks[0]).pos.g; const g = c.gById.get(gid); const ch = S.chapterOf(c, gid);
-  st.ptracks = tracks.map((t) => t.pos); st.pnext = next; st.resume = { pos: tracks[0].pos, off: 0 }; await save(h, st);
+  st.ptracks = tracks.map((t) => t.pos); st.pnext = next; st.screen = "player"; st.resume = { pos: tracks[0].pos, off: 0 }; await save(h, st);
   if (text) h.responseBuilder.speak(text);
   const head = `${say(h, "एपिसोड", "Episode")} ${g.ep} · ${say(h, "अध्याय", "Chapter")} ${ch.n}: ${hi(h) ? ch.hi : ch.en}${g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   const art = `https://movies.lifeofline.com/shayar/art4/ep${g.ep}.jpg`;
-  playerScreen(h, { tracks: tracks.map((t) => ({ url: t.url, ...trackText(h, c, t.pos) })), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
-  return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+  const vis = (t) => String(t || "").replace(/[\u0900-\u0903\u093A-\u094F\u0951-\u0957\u0962\u0963]/g, "").length; // letters you see
+  const fit = (x) => { const L = Math.max(vis(x.l1), vis(x.l2), 1); return `${Math.max(4, Math.min(8.5, 175 / L)).toFixed(1)}vh`; }; // each misra on one line
+  playerScreen(h, { tracks: tracks.map((t) => { const x = trackText(h, c, t.pos); return { url: t.url, ...x, fs: fit(x) }; }), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
+  // no AudioPlayer directive here: it would close the session, and then "Alexa, next" would go to Alexa instead of us
+  return h.responseBuilder.getResponse();
 }
 function playerControl(h, command, text) {
   return h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.ExecuteCommands", token: "player", commands: [{ type: "ControlMedia", componentId: "player", command, delay: text ? speechMs(text) : 0 }] });
@@ -156,31 +163,35 @@ function playerControl(h, command, text) {
 // The player screen: Ghalib's portrait (episode number on it), the sher in large letters, and buttons to touch.
 function playerScreen(h, d, delay) {
   const btn = (label, cmds, wide) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: "#ffffff22", borderRadius: "1.2vh", paddingLeft: wide ? "2vw" : "1.6vw", paddingRight: wide ? "2vw" : "1.6vw", paddingTop: "1.2vh", paddingBottom: "1.2vh",
-    item: { type: "Text", text: label, color: CREAM, fontSize: "3.6vh", fontWeight: "700", textAlign: "center" } } });
+    item: { type: "Text", text: label, color: CREAM, fontSize: wide ? "5vh" : "3.6vh", fontWeight: "700", textAlign: "center" } } });
   const media = (cmd) => [{ type: "ControlMedia", componentId: "player", command: cmd }];
-  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { payload: d },
+  const big = (icon, cmds, z = 15, bg = GOLD, fg = INK) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: bg, borderRadius: `${z / 2}vh`, width: `${z}vh`, height: `${z}vh`, justifyContent: "center",
+    item: { type: "Text", text: icon, color: fg, fontSize: `${(z * 0.5).toFixed(1)}vh`, fontWeight: "700", textAlign: "center", textAlignVertical: "center", width: `${z}vh`, height: `${z}vh` } } });
+  const side = (icon, ev) => big(icon, [{ type: "SendEvent", arguments: [ev] }], 12, "#ffffff33", CREAM);
+  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { gz: d },
     document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
       onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
-      mainTemplate: { parameters: ["payload"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }], items: [
-        { type: "Image", position: "absolute", source: "${payload.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
+      mainTemplate: { parameters: ["gz"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }, { name: "paused", value: true }], items: [
+        { type: "Image", position: "absolute", source: "${gz.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
         { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bd0" },
         { type: "Video", id: "player", width: "1px", height: "1px", audioTrack: "foreground", autoplay: false, source: d.tracks.map((t) => ({ url: t.url })),
           onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
-          onEnd: [{ type: "SendEvent", arguments: ["ended"] }] },
-        { type: "Container", direction: "row", width: "100vw", height: "80vh", paddingLeft: "4vw", paddingRight: "4vw", paddingTop: "5vh", items: [
-          { type: "Image", source: "${payload.art}", width: "36vw", height: "36vw", scale: "best-fit", borderRadius: "2vh" },
-          { type: "Container", grow: 1, shrink: 1, paddingLeft: "4vw", justifyContent: "center", items: [
-            { type: "Text", text: "${payload.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
-            { type: "Text", text: "${payload.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
-            { type: "Text", text: "${payload.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
-            { type: "Text", text: "${payload.tracks[idx].l1}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1.5vh" },
-            { type: "Text", text: "${payload.tracks[idx].l2}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1vh" } ] } ] },
-        { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
-          btn("⏮", [{ type: "SendEvent", arguments: ["prev"] }]), { type: "Frame", width: "1.5vw" },
-          btn("⏸", media("pause")), { type: "Frame", width: "1.5vw" }, btn("▶", media("play")), { type: "Frame", width: "1.5vw" },
-          btn("⏭", [{ type: "SendEvent", arguments: ["next"] }]), { type: "Frame", width: "3vw" },
-          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true), { type: "Frame", width: "1.5vw" },
-          btn(say(h, "✕ बंद", "✕ Exit"), [{ type: "SendEvent", arguments: ["exit"] }], true) ] } ] }] } } });
+          onEnd: [{ type: "SendEvent", arguments: ["ended"] }],
+          onPlay: [{ type: "SetValue", componentId: "root", property: "paused", value: false }], onPause: [{ type: "SetValue", componentId: "root", property: "paused", value: true }] },
+        { type: "Container", direction: "row", width: "100vw", height: "78vh", paddingLeft: "3vw", paddingRight: "3vw", paddingTop: "4vh", alignItems: "center", items: [
+          { type: "Image", source: "${gz.art}", width: "30vw", height: "30vw", scale: "best-fit", borderRadius: "2vh" },
+          { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", justifyContent: "center", items: [
+            { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.6vh", fontWeight: "700" },
+            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "2vh", maxLines: 2 },
+            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 } ] } ] },
+        { type: "Container", direction: "row", width: "100vw", height: "22vh", paddingLeft: "3vw", alignItems: "center", items: [
+          side("◀◀", "prevG"), { type: "Frame", width: "2.5vw" },
+          big("${paused ? '▶' : '⏸'}", [{ type: "ControlMedia", componentId: "player", command: "${paused ? 'play' : 'pause'}" }]), { type: "Frame", width: "2.5vw" },
+          side("▶▶", "nextG"), { type: "Frame", width: "4vw" },
+          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true),
+          { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", paddingRight: "3vw", items: [
+            { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700", textAlign: "right", maxLines: 1 },
+            { type: "Text", text: "${gz.name}", color: DIM, fontSize: "2.8vh", textAlign: "right", maxLines: 1, paddingTop: "0.6vh" } ] } ] } ] }] } } });
 }
 const StartOver = { canHandle: (h) => isIntent(h, "AMAZON.StartOverIntent", "FullGhazalIntent"),
   async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const g = c.gById.get(p.g);
@@ -213,7 +224,7 @@ const Times = { canHandle: (h) => isIntent(h, "TimesIntent"),
 
 // ---- browsing: chapters, ghazals, search, moods ----
 async function listChapters(h) {
-  const c = await cat(), st = await state(h); st.listing = "chapters"; await save(h, st);
+  const c = await cat(), st = await state(h); st.listing = "chapters"; st.screen = "browse"; await save(h, st);
   const items = c.chapters.map((x) => say(h, `${x.n}, ${x.hi}, ${x.yrs.replace("–", " से ")}`, `${x.n}, ${x.en}, ${x.yrs.replace("–", " to ")}`)).join(`${pause(350)} `);
   const q = say(h, "कौन सा अध्याय सुनेंगे? नंबर या नाम बोलिए, या स्क्रीन पर छूकर चुनिए।", "Which chapter would you like? Say its number or name, or tap one on the screen.");
   chaptersScreen(h, c);
@@ -230,7 +241,7 @@ async function listGhazals(h, more, chN) {
   if (!ch) return listChapters(h);
   if (!more) { st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; }
   const ids = st.listIds || ch.ghazals, from = st.listAt || 0, page = ids.slice(from, from + 5).map((id) => c.gById.get(id));
-  st.listing = "ghazals"; st.listAt = from + page.length; await save(h, st);
+  st.listing = "ghazals"; st.listAt = from + page.length; st.screen = "browse"; await save(h, st);
   const items = page.map((g, i) => `${from + i + 1}. ${hi(h) ? g.nameHi : g.title}`).join(`${pause(350)} `);
   const head = more ? "" : say(h, `अध्याय ${ch.n}, ${ch.hi}, में ${ids.length} ग़ज़लें हैं। `, `Chapter ${ch.n}, ${ch.en}, has ${ids.length} ghazals. `);
   const q = say(h, `नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}, या स्क्रीन पर छूकर चुनिए।`, `Say a number or a name${st.listAt < ids.length ? ", or 'more'" : ""}, or tap one on the screen.`);
@@ -273,17 +284,21 @@ const ChapterGhazals = { canHandle: (h) => isIntent(h, "ChapterGhazalsIntent"), 
 const Touch = { canHandle: (h) => type(h) === "Alexa.Presentation.APL.UserEvent",
   async handle(h) { const c = await cat(); const [what, arg] = h.requestEnvelope.request.arguments || [];
     if (what === "chapter") { const ch = c.chapters.find((x) => x.n === +arg); if (!ch) return listChapters(h);
-      const st = await state(h); st.listing = "ghazals"; st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; await save(h, st);
+      const st = await state(h); st.listing = "ghazals"; st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; st.screen = "browse"; await save(h, st);
       chapterScreen(h, c, ch);
       return h.responseBuilder.speak(say(h, `अध्याय ${ch.n}, ${ch.hi}: ${ch.ghazals.length} ग़ज़लें। किसी को छूकर चलाइए।`, `Chapter ${ch.n}, ${ch.en}: ${ch.ghazals.length} ghazals. Tap one to play it.`)).getResponse(); }
     if (what === "playChapter") return playChapter(h, +arg);
+    if (what === "resume") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", p, true); }
     if (what === "track") { const st = await state(h); const p = st.ptracks && st.ptracks[+arg]; if (p) { st.resume = { pos: p, off: 0 }; await save(h, st); } return h.responseBuilder.getResponse(); }
     if (what === "ended") { const st = await state(h); return speakThenPlay(h, "", st.pnext || startPos(c), true); }
+    if (what === "nextG") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextGhazal(c, p), true); }
+    if (what === "prevG") { const p = (await current(h)) || startPos(c); const gi = c.ghazals.findIndex((x) => x.id === p.g);
+      const g = c.ghazals[(Math.max(gi, 0) - 1 + c.ghazals.length) % c.ghazals.length]; return speakThenPlay(h, "", S.openingOf(c, g.id, { m: "full", t: null }), true); }
     if (what === "next") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextSher(c, p), true); }
     if (what === "prev") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.prevSher(c, p), true); }
     if (what === "exit") return h.responseBuilder.speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse();
     if (what === "ghazal") { const g = c.gById.get(arg); if (g) return playGhazal(h, g, say(h, `एपिसोड ${g.ep}: '${g.nameHi}'।`, `Episode ${g.ep}: ${g.title}.`)); }
-    if (what === "chapters") { chaptersScreen(h, c); const st = await state(h); st.listing = "chapters"; await save(h, st);
+    if (what === "chapters") { chaptersScreen(h, c); const st = await state(h); st.listing = "chapters"; st.screen = "browse"; await save(h, st);
       return h.responseBuilder.speak(say(h, "सात अध्याय। किसी को छूकर खोलिए।", "Seven chapters. Tap one to open it.")).getResponse(); }
     return listChapters(h); } };
 const More = { canHandle: (h) => isIntent(h, "MoreIntent"), async handle(h) { const st = await state(h); return st.listing === "ghazals" ? listGhazals(h, true) : speakThenPlay(h, ""); } };
@@ -318,17 +333,21 @@ const GOLD = "#f4ad3d", INK = "#140f0b", CREAM = "#fdf6e8", DIM = "#a89a86";
 const backdrop = (img) => [{ type: "Image", position: "absolute", source: img, width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.22 },
   { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bd9" }];
 const pressed = (args) => [{ type: "SendEvent", arguments: args }];
+// On every browse screen: go back to exactly where the listener was.
+const backBtn = (h) => ({ type: "TouchWrapper", onPress: pressed(["resume"]), item: { type: "Frame", backgroundColor: GOLD, borderRadius: "1vh", paddingLeft: "2vw", paddingRight: "2vw", paddingTop: "1vh", paddingBottom: "1vh",
+  item: { type: "Text", text: say(h, "◀ जहाँ थे वहीं से सुनें", "◀ Back to where I was"), color: INK, fontSize: "3.2vh", fontWeight: "700" } } });
 // All seven chapters as cards to touch (scroll sideways on small screens).
 function chaptersScreen(h, c) {
   if (!hasScreen(h)) return;
-  const cards = c.chapters.map((x) => ({ type: "TouchWrapper", onPress: pressed(["chapter", x.n]), item: { type: "Container", width: "30vw", height: "62vh", paddingRight: "2vw", items: [
+  const cards = c.chapters.map((x) => ({ type: "TouchWrapper", onPress: pressed(["chapter", x.n]), item: { type: "Container", width: "30vw", height: "52vh", paddingRight: "2vw", items: [
     { type: "Image", source: x.img, width: "28vw", height: "34vh", scale: "best-fill", borderRadius: "1.5vh" },
     { type: "Text", text: `${x.n} · ${hi(h) ? x.hi : x.en}`, color: CREAM, fontSize: "3.6vh", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 },
     { type: "Text", text: `${x.yrs} · ${x.ghazals.length} ${say(h, "ग़ज़लें", x.ghazals.length === 1 ? "ghazal" : "ghazals")}`, color: GOLD, fontSize: "3vh", paddingTop: "0.8vh" } ] } }));
   render(h, "chapters", [...backdrop(c.chapters[0].img), { type: "Container", width: "100vw", height: "100vh", paddingLeft: "5vw", paddingTop: "5vh", items: [
+    backBtn(h), { type: "Frame", height: "2vh" },
     { type: "Text", text: say(h, "ग़ालिब ज़िंदा है · ज़िंदगी के सात अध्याय", "Ghalib Zinda Hai · seven chapters of his life"), color: GOLD, fontSize: "4.6vh", fontWeight: "700" },
     { type: "Text", text: say(h, "किसी अध्याय को छूकर उसकी ग़ज़लें देखिए", "Tap a chapter to see its ghazals"), color: DIM, fontSize: "3vh", paddingTop: "0.6vh", paddingBottom: "3vh" },
-    { type: "Sequence", scrollDirection: "horizontal", width: "95vw", height: "64vh", items: cards } ] }]);
+    { type: "Sequence", scrollDirection: "horizontal", width: "95vw", height: "56vh", items: cards } ] }]);
 }
 // One chapter: its ghazals in order, each with its episode number, plus "Play chapter" and "Chapters" buttons.
 function chapterScreen(h, c, ch) {
@@ -339,7 +358,7 @@ function chapterScreen(h, c, ch) {
     { type: "Frame", backgroundColor: GOLD, borderRadius: "0.8vh", width: "11vw", item: { type: "Text", text: `Ep ${g.ep}`, color: INK, fontSize: "3vh", fontWeight: "700", textAlign: "center" } },
     { type: "Text", text: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, color: CREAM, fontSize: "3.6vh", paddingLeft: "2vw", maxLines: 1, grow: 1, shrink: 1 } ] } }));
   render(h, "chapter", [...backdrop(ch.img), { type: "Container", width: "100vw", height: "100vh", paddingLeft: "5vw", paddingRight: "5vw", paddingTop: "4vh", items: [
-    { type: "Container", direction: "row", alignItems: "center", items: [ btn(say(h, "← अध्याय", "← Chapters"), ["chapters"]), { type: "Frame", width: "2vw" }, btn(say(h, "▶ पूरा अध्याय चलाओ", "▶ Play chapter"), ["playChapter", ch.n], true) ] },
+    { type: "Container", direction: "row", alignItems: "center", items: [ backBtn(h), { type: "Frame", width: "2vw" }, btn(say(h, "← अध्याय", "← Chapters"), ["chapters"]), { type: "Frame", width: "2vw" }, btn(say(h, "▶ पूरा अध्याय चलाओ", "▶ Play chapter"), ["playChapter", ch.n], true) ] },
     { type: "Text", text: `${say(h, "अध्याय", "Chapter")} ${ch.n} · ${hi(h) ? ch.hi : ch.en} · ${ch.yrs}`, color: GOLD, fontSize: "4.4vh", fontWeight: "700", paddingTop: "2.5vh" },
     { type: "Text", text: `${ch.ghazals.length} ${say(h, "ग़ज़लें · किसी को छूकर चलाइए", "ghazals · tap one to play")}`, color: DIM, fontSize: "3vh", paddingBottom: "1.5vh" },
     { type: "Sequence", width: "90vw", grow: 1, items: rows } ] }]);
@@ -362,7 +381,9 @@ function screen(h, title, text, foot) {
 }
 
 let b = Alexa.SkillBuilders.custom().addRequestHandlers(Touch, ChapterName, ChapterGhazals, Launch, NearlyFinished, Started, Stopped, Failed, OtherAudio, Buttons,
-  Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
+  NextG, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
   PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
-exports.handler = b.lambda();
+const inner = b.lambda();
+// one log line per request, so a device test can be followed in CloudWatch
+exports.handler = (...a) => { try { const e = a[0] || {}, r = e.request || {}; console.log("REQ", r.type, r.intent ? r.intent.name : "", (r.arguments || []).join(" "), e.session ? (e.session.new ? "new" : "open") : "nosession", r.reason || ""); } catch (x) {} return inner(...a); };
