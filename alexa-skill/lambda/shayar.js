@@ -200,4 +200,14 @@ function pathOf(c, pos) {
   const s = sherAt(c, pos); return pos.p === "m" && s.m ? s.m : s.r;
 }
 
-module.exports = { sherAt, firstOf, openingOf, nextGhazal, nextSher, nextPos, prevSher, chapterOf, pathOf, search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };
+
+// A chapter named in the listener's words ("calcutta", "1857", "zafar ka darbar"), for search.
+const CHAPTER_WORDS = { 1: ["agra", "आगरा", "bachpan", "बचपन"], 2: ["bedil", "बेदिल"], 3: ["calcutta", "kolkata", "kalkatta", "कलकत्ता", "कलकत्ते", "कोलकाता"],
+  4: ["qaid", "prison", "jail", "क़ैद", "कैद", "जेल", "qarz", "karz", "debts", "क़र्ज़", "कर्ज़"], 5: ["zafar", "ज़फ़र", "जफर", "darbar", "दरबार"],
+  6: ["1857", "ghadar", "gadar", "mutiny", "ग़दर", "गदर", "सत्तावन"], 7: ["last years", "old age", "aakhri baras", "आख़िरी बरस", "बुढ़ापा"] };
+function findChapter(c, text) {
+  const t = String(text || "").toLowerCase(); if (!t || t.split(/\s+/).length > 4) return null;
+  for (const [n, ws] of Object.entries(CHAPTER_WORDS)) if (ws.some((w) => t.includes(w))) return c.chapters.find((x) => x.n === +n) || null;
+  return null;
+}
+module.exports = { findChapter, sherAt, firstOf, openingOf, nextGhazal, nextSher, nextPos, prevSher, chapterOf, pathOf, search, themeOf, MOODS, findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };

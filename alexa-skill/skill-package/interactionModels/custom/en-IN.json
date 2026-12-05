@@ -266,7 +266,70 @@
             "chapter list",
             "kya kya hai",
             "what do you have",
-            "menu"
+            "menu",
+            "browse",
+            "browse chapters",
+            "show me the chapters",
+            "show all chapters",
+            "chapters dikhao",
+            "adhyay dikhao",
+            "home",
+            "main menu",
+            "all chapters"
+          ]
+        },
+        {
+          "name": "ChapterNameIntent",
+          "samples": [
+            "chapter {chname}",
+            "{chname} chapter",
+            "the {chname} chapter",
+            "go to {chname}",
+            "take me to {chname}",
+            "open {chname}",
+            "play the chapter {chname}",
+            "{chname} wala chapter",
+            "{chname} wala adhyay",
+            "adhyay {chname}",
+            "{chname} ka adhyay",
+            "start {chname}"
+          ],
+          "slots": [
+            {
+              "name": "chname",
+              "type": "CHAPTER"
+            }
+          ]
+        },
+        {
+          "name": "ChapterGhazalsIntent",
+          "samples": [
+            "ghazals of chapter {num}",
+            "ghazals in chapter {num}",
+            "show chapter {num}",
+            "list chapter {num}",
+            "what is in chapter {num}",
+            "chapter {num} ki ghazalein",
+            "chapter {num} ki list",
+            "adhyay {num} ki ghazalein",
+            "browse chapter {num}",
+            "ghazals of {chname}",
+            "ghazals in {chname}",
+            "show {chname}",
+            "list {chname}",
+            "what is in {chname}",
+            "{chname} ki ghazalein",
+            "browse {chname}"
+          ],
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "chname",
+              "type": "CHAPTER"
+            }
           ]
         },
         {
@@ -2476,6 +2539,113 @@
                   "impatient",
                   "intezaar mein",
                   "इंतज़ार में"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "CHAPTER",
+          "values": [
+            {
+              "id": "1",
+              "name": {
+                "value": "agra to delhi",
+                "synonyms": [
+                  "agra",
+                  "agra se dilli",
+                  "childhood",
+                  "early years",
+                  "bachpan",
+                  "the first chapter"
+                ]
+              }
+            },
+            {
+              "id": "2",
+              "name": {
+                "value": "bedil's shadow",
+                "synonyms": [
+                  "bedil",
+                  "bedil ka saya",
+                  "bedil ka saaya",
+                  "young ghalib"
+                ]
+              }
+            },
+            {
+              "id": "3",
+              "name": {
+                "value": "the calcutta journey",
+                "synonyms": [
+                  "calcutta",
+                  "kolkata",
+                  "calcutta journey",
+                  "calcutta ka safar",
+                  "kalkatta",
+                  "the journey"
+                ]
+              }
+            },
+            {
+              "id": "4",
+              "name": {
+                "value": "debts losses prison",
+                "synonyms": [
+                  "debts",
+                  "prison",
+                  "jail",
+                  "qaid",
+                  "qarz",
+                  "karz",
+                  "losses",
+                  "debts losses and prison",
+                  "the prison years"
+                ]
+              }
+            },
+            {
+              "id": "5",
+              "name": {
+                "value": "zafar's court",
+                "synonyms": [
+                  "zafar",
+                  "bahadur shah zafar",
+                  "darbar",
+                  "the court",
+                  "zafar ka darbar",
+                  "the mughal court",
+                  "red fort"
+                ]
+              }
+            },
+            {
+              "id": "6",
+              "name": {
+                "value": "eighteen fifty seven",
+                "synonyms": [
+                  "1857",
+                  "the mutiny",
+                  "ghadar",
+                  "gadar",
+                  "the revolt",
+                  "the uprising",
+                  "eighteen fifty-seven"
+                ]
+              }
+            },
+            {
+              "id": "7",
+              "name": {
+                "value": "the last years",
+                "synonyms": [
+                  "last years",
+                  "old age",
+                  "the end",
+                  "aakhri baras",
+                  "akhri saal",
+                  "final years",
+                  "the last chapter"
                 ]
               }
             }

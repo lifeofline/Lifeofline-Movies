@@ -30,7 +30,13 @@ EN = {
     "NumberIntent": ["number {num}", "{num} number", "ghazal number {num}", "nambar {num}", "play number {num}", "{num}"],
     "SherOfDayIntent": ["sher of the day", "today's sher", "aaj ka sher", "aaj ka sher sunao"],
     "ListChaptersIntent": ["chapters", "which chapters", "what chapters", "list the chapters", "show chapters", "his life", "tell me the chapters",
-                           "adhyay", "kaun se adhyay hain", "adhyay batao", "chapter list", "kya kya hai", "what do you have", "menu"],
+                           "adhyay", "kaun se adhyay hain", "adhyay batao", "chapter list", "kya kya hai", "what do you have", "menu",
+                           "browse", "browse chapters", "show me the chapters", "show all chapters", "chapters dikhao", "adhyay dikhao", "home", "main menu", "all chapters"],
+    "ChapterNameIntent": ["chapter {chname}", "{chname} chapter", "the {chname} chapter", "go to {chname}", "take me to {chname}", "open {chname}",
+                          "play the chapter {chname}", "{chname} wala chapter", "{chname} wala adhyay", "adhyay {chname}", "{chname} ka adhyay", "start {chname}"],
+    "ChapterGhazalsIntent": ["ghazals of chapter {num}", "ghazals in chapter {num}", "show chapter {num}", "list chapter {num}", "what is in chapter {num}",
+                             "chapter {num} ki ghazalein", "chapter {num} ki list", "adhyay {num} ki ghazalein", "browse chapter {num}",
+                             "ghazals of {chname}", "ghazals in {chname}", "show {chname}", "list {chname}", "what is in {chname}", "{chname} ki ghazalein", "browse {chname}"],
     "ChapterIntent": ["chapter {num}", "play chapter {num}", "go to chapter {num}", "adhyay {num}", "{num} adhyay", "chapter number {num}"],
     "ReciteOnlyIntent": ["ghazal only", "only the ghazal", "just the ghazal", "just ghazals", "no meanings", "without meaning", "skip the meaning",
                          "sirf ghazal", "bina matlab", "bina matlab ke", "matlab mat batao", "sirf sher"],
@@ -60,7 +66,10 @@ HI = {
     "PlayGhazalIntent": ["{ghazal} सुनाओ", "सुनाओ {ghazal}", "{ghazal} वाली ग़ज़ल", "ग़ज़ल {ghazal}", "{ghazal}", "{ghazal} चलाओ", "वो ग़ज़ल {ghazal}"],
     "NumberIntent": ["नंबर {num}", "{num} नंबर", "ग़ज़ल नंबर {num}", "{num} नंबर वाली", "{num}"],
     "SherOfDayIntent": ["आज का शेर", "आज का शेर सुनाओ", "आज का शेर क्या है"],
-    "ListChaptersIntent": ["अध्याय", "कौन से अध्याय हैं", "अध्याय बताओ", "अध्यायों की लिस्ट", "ग़ालिब की ज़िंदगी", "क्या क्या है", "मेन्यू", "chapters"],
+    "ListChaptersIntent": ["अध्याय", "कौन से अध्याय हैं", "अध्याय बताओ", "अध्यायों की लिस्ट", "ग़ालिब की ज़िंदगी", "क्या क्या है", "मेन्यू", "chapters", "अध्याय दिखाओ", "सारे अध्याय", "सब अध्याय दिखाओ", "browse"],
+    "ChapterNameIntent": ["अध्याय {chname}", "{chname} वाला अध्याय", "{chname} का अध्याय", "{chname} चलाओ", "{chname} पर चलो", "{chname} सुनाओ", "chapter {chname}"],
+    "ChapterGhazalsIntent": ["अध्याय {num} की ग़ज़लें", "अध्याय {num} दिखाओ", "अध्याय {num} की लिस्ट", "अध्याय {num} में क्या है",
+                             "{chname} की ग़ज़लें", "{chname} दिखाओ", "{chname} में क्या है", "{chname} की लिस्ट"],
     "ChapterIntent": ["अध्याय {num}", "{num} अध्याय", "अध्याय नंबर {num}", "अध्याय {num} चलाओ", "chapter {num}"],
     "ReciteOnlyIntent": ["सिर्फ़ ग़ज़ल", "सिर्फ ग़ज़ल", "बिना मतलब", "बिना मतलब के", "मतलब मत बताओ", "सिर्फ़ शेर", "ghazal only"],
     "WithMeaningIntent": ["मतलब के साथ", "मतलब भी बताओ", "हर शेर का मतलब", "with meanings"],
@@ -72,7 +81,7 @@ HI = {
 }
 NO_EXTRA = {"en": ["no", "nahi", "nahin", "na", "rehne do", "nahi chahiye", "no thanks", "not now", "abhi nahi"],
             "hi": ["नहीं", "ना", "रहने दो", "नहीं चाहिए", "अभी नहीं", "no"]}
-SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "ChapterIntent": [("num", "AMAZON.NUMBER")], 
+SLOTS = {"ChapterNameIntent": [("chname", "CHAPTER")], "ChapterGhazalsIntent": [("num", "AMAZON.NUMBER"), ("chname", "CHAPTER")], "PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "ChapterIntent": [("num", "AMAZON.NUMBER")], 
          "MoodIntent": [("mood", "MOOD")], "SearchIntent": [("q", "AMAZON.SearchQuery")]}
 BUILTIN = ["AMAZON.CancelIntent", "AMAZON.HelpIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.FallbackIntent",
            "AMAZON.PauseIntent", "AMAZON.ResumeIntent", "AMAZON.RepeatIntent", "AMAZON.NextIntent", "AMAZON.PreviousIntent",
@@ -94,10 +103,24 @@ MOOD = [
     ("zindagi", "philosophical", ["thoughtful", "deep", "soch mein", "सोच में", "गहरा"]),
     ("intezar", "waiting", ["impatient", "intezaar mein", "इंतज़ार में"]),
 ]
+CHAPTER_EN = [("1", "agra to delhi", ["agra", "agra se dilli", "childhood", "early years", "bachpan", "the first chapter"]),
+    ("2", "bedil's shadow", ["bedil", "bedil ka saya", "bedil ka saaya", "young ghalib"]),
+    ("3", "the calcutta journey", ["calcutta", "kolkata", "calcutta journey", "calcutta ka safar", "kalkatta", "the journey"]),
+    ("4", "debts losses prison", ["debts", "prison", "jail", "qaid", "qarz", "karz", "losses", "debts losses and prison", "the prison years"]),
+    ("5", "zafar's court", ["zafar", "bahadur shah zafar", "darbar", "the court", "zafar ka darbar", "the mughal court", "red fort"]),
+    ("6", "eighteen fifty seven", ["1857", "the mutiny", "ghadar", "gadar", "the revolt", "the uprising", "eighteen fifty-seven"]),
+    ("7", "the last years", ["last years", "old age", "the end", "aakhri baras", "akhri saal", "final years", "the last chapter"])]
+CHAPTER_HI = [("1", "आगरा से दिल्ली", ["आगरा", "बचपन", "शुरुआत", "पहला अध्याय", "agra"]),
+    ("2", "बेदिल का साया", ["बेदिल", "जवानी", "bedil"]),
+    ("3", "कलकत्ते का सफ़र", ["कलकत्ता", "कोलकाता", "कलकत्ते", "सफ़र", "calcutta"]),
+    ("4", "क़र्ज़ ग़म और क़ैद", ["क़ैद", "कैद", "जेल", "क़र्ज़", "कर्ज़", "कर्ज", "prison"]),
+    ("5", "ज़फ़र का दरबार", ["ज़फ़र", "जफर", "बहादुर शाह ज़फ़र", "दरबार", "लाल क़िला", "zafar"]),
+    ("6", "अठारह सौ सत्तावन", ["1857", "ग़दर", "गदर", "सत्तावन", "बग़ावत"]),
+    ("7", "आख़िरी बरस", ["आख़िरी साल", "आखिरी बरस", "बुढ़ापा", "आख़िरी अध्याय", "अंत"])]
 POET = [("ghalib", "ग़ालिब", ["गालिब", "मिर्ज़ा ग़ालिब", "असद", "Ghalib", "Mirza Ghalib"]), ("mir", "मीर", ["मीर तक़ी मीर", "Mir", "Meer", "Mir Taqi Mir"])]
 
 
-def model(lang, invocation, phrases, ghazal_values):
+def model(lang, invocation, phrases, ghazal_values, chapters):
     intents = []
     # a phrase belongs to one intent only (the first that lists it); a name to one ghazal only
     used = set()
@@ -120,13 +143,13 @@ def model(lang, invocation, phrases, ghazal_values):
     def vals(rows):
         return [{"id": i, "name": {"value": v, "synonyms": syn}} for i, v, syn in rows]
     return {"interactionModel": {"languageModel": {"invocationName": invocation, "intents": intents, "types": [
-        {"name": "GHAZAL", "values": ghazal_values}, {"name": "THEME", "values": vals(THEME)}, {"name": "POET", "values": vals(POET)}, {"name": "MOOD", "values": vals(MOOD)}]}}}
+        {"name": "GHAZAL", "values": ghazal_values}, {"name": "THEME", "values": vals(THEME)}, {"name": "POET", "values": vals(POET)}, {"name": "MOOD", "values": vals(MOOD)}, {"name": "CHAPTER", "values": vals(chapters)}]}}}
 
 
 def main(slots, out):
     s = json.load(open(slots))
-    json.dump(model("en", "ghalib zinda hai", EN, s["en"]), open(f"{out}/en-IN.json", "w"), ensure_ascii=False, indent=2)
-    json.dump(model("hi", "ग़ालिब ज़िंदा है", HI, s["hi"]), open(f"{out}/hi-IN.json", "w"), ensure_ascii=False, indent=2)
+    json.dump(model("en", "ghalib zinda hai", EN, s["en"], CHAPTER_EN), open(f"{out}/en-IN.json", "w"), ensure_ascii=False, indent=2)
+    json.dump(model("hi", "ग़ालिब ज़िंदा है", HI, s["hi"], CHAPTER_HI), open(f"{out}/hi-IN.json", "w"), ensure_ascii=False, indent=2)
     print("written")
 
 
