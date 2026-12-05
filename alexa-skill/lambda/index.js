@@ -136,7 +136,8 @@ function trackList(c, pos) {
   return { tracks: out, next: S.nextPos(c, p) };
 }
 function trackText(h, c, pos) {
-  if (pos.p === "c" || pos.p === "i") { const m = meta(h, c, pos); return { l1: m.title, l2: m.subtitle, tag: pos.p === "i" ? say(h, "शुरुआत", "Opening") : "" }; }
+  if (pos.p === "c" || pos.p === "i") { const m = meta(h, c, pos); const g = c.gById.get(pos.g);
+    return { l1: m.title, l2: pos.p === "i" ? (hi(h) ? "" : (g && g.title) || "") : m.subtitle, tag: pos.p === "i" ? say(h, "शुरुआत", "Opening") : "" }; }
   const sh = S.sherAt(c, pos); const lines = String(sh.text || "").split("\n");
   return { l1: lines[0] || "", l2: lines[1] || "", tag: pos.p === "m" ? say(h, "मतलब", "Meaning") : say(h, `शेर ${sh.n}`, `Sher ${sh.n}`) };
 }
@@ -148,7 +149,7 @@ async function playerDoc(h, c, st, pos, text) {
   const head = `${say(h, "एपिसोड", "Episode")} ${g.ep} · ${say(h, "अध्याय", "Chapter")} ${ch.n}: ${hi(h) ? ch.hi : ch.en}${g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   const art = `https://movies.lifeofline.com/shayar/art4/ep${g.ep}.jpg`;
   const vis = (t) => String(t || "").replace(/[\u0900-\u0903\u093A-\u094F\u0951-\u0957\u0962\u0963]/g, "").length; // letters you see
-  const fit = (x) => { const L = Math.max(vis(x.l1), vis(x.l2), 1); return `${Math.max(3.2, Math.min(6.2, 150 / L)).toFixed(1)}vh`; }; // each misra on one line
+  const fit = (x) => { const L = Math.max(vis(x.l1), vis(x.l2), 1); return `${Math.max(4, Math.min(8.5, 175 / L)).toFixed(1)}vh`; }; // each misra on one line
   playerScreen(h, { tracks: tracks.map((t) => { const x = trackText(h, c, t.pos); return { url: t.url, ...x, fs: fit(x) }; }), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
   return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
 }
@@ -171,17 +172,18 @@ function playerScreen(h, d, delay) {
         { type: "Video", id: "player", width: "1px", height: "1px", audioTrack: "foreground", autoplay: false, source: d.tracks.map((t) => ({ url: t.url })),
           onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
           onEnd: [{ type: "SendEvent", arguments: ["ended"] }] },
-        { type: "Container", direction: "row", width: "100vw", height: "80vh", paddingLeft: "4vw", paddingRight: "4vw", paddingTop: "5vh", items: [
-          { type: "Image", source: "${gz.art}", width: "36vw", height: "36vw", scale: "best-fit", borderRadius: "2vh" },
-          { type: "Container", grow: 1, shrink: 1, paddingLeft: "4vw", justifyContent: "center", items: [
-            { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
-            { type: "Text", text: "${gz.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
-            { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
-            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 },
-            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1vh", maxLines: 2 } ] } ] },
-        { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
+        { type: "Container", direction: "row", width: "100vw", height: "78vh", paddingLeft: "3vw", paddingRight: "3vw", paddingTop: "4vh", alignItems: "center", items: [
+          { type: "Image", source: "${gz.art}", width: "30vw", height: "30vw", scale: "best-fit", borderRadius: "2vh" },
+          { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", justifyContent: "center", items: [
+            { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.6vh", fontWeight: "700" },
+            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "2vh", maxLines: 2 },
+            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 } ] } ] },
+        { type: "Container", direction: "row", width: "100vw", height: "22vh", paddingLeft: "3vw", alignItems: "center", items: [
           big("⏸", media("pause")), { type: "Frame", width: "2.5vw" }, big("▶", media("play")), { type: "Frame", width: "4vw" },
-          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true) ] } ] }] } } });
+          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true),
+          { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", paddingRight: "3vw", items: [
+            { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700", textAlign: "right", maxLines: 1 },
+            { type: "Text", text: "${gz.name}", color: DIM, fontSize: "2.8vh", textAlign: "right", maxLines: 1, paddingTop: "0.6vh" } ] } ] } ] }] } } });
 }
 const StartOver = { canHandle: (h) => isIntent(h, "AMAZON.StartOverIntent", "FullGhazalIntent"),
   async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const g = c.gById.get(p.g);
