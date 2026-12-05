@@ -1,324 +1,324 @@
 {
- "interactionModel": {
-  "languageModel": {
-   "invocationName": "lifeofline shayar",
-   "intents": [
-    {
-     "name": "NextSherIntent",
-     "slots": [],
-     "samples": [
-      "next sher",
-      "another",
-      "another one",
-      "tell me a sher",
-      "say a sher",
-      "one more",
-      "agla",
-      "agla sher",
-      "ek aur"
-     ]
-    },
-    {
-     "name": "RepeatSherIntent",
-     "slots": [],
-     "samples": [
-      "repeat that",
-      "once more",
-      "say it again",
-      "play it again",
-      "dobara",
-      "phir se"
-     ]
-    },
-    {
-     "name": "MeaningIntent",
-     "slots": [],
-     "samples": [
-      "what does it mean",
-      "explain",
-      "explain it",
-      "meaning",
-      "the meaning",
-      "matlab",
-      "matlab batao"
-     ]
-    },
-    {
-     "name": "WhoIntent",
-     "slots": [],
-     "samples": [
-      "who wrote it",
-      "whose is it",
-      "which ghazal",
-      "which ghazal is it from",
-      "kiska hai"
-     ]
-    },
-    {
-     "name": "PoetIntent",
-     "slots": [
-      {
-       "name": "poet",
-       "type": "POET"
-      }
-     ],
-     "samples": [
-      "play {poet}",
-      "{poet}",
-      "a sher by {poet}",
-      "something by {poet}",
-      "{poet} ka sunao"
-     ]
-    },
-    {
-     "name": "ThemeIntent",
-     "slots": [
-      {
-       "name": "theme",
-       "type": "THEME"
-      }
-     ],
-     "samples": [
-      "something on {theme}",
-      "a sher about {theme}",
-      "{theme}",
-      "something {theme}",
-      "{theme} pe kuch"
-     ]
-    },
-    {
-     "name": "FullGhazalIntent",
-     "slots": [],
-     "samples": [
-      "the whole ghazal",
-      "play the full ghazal",
-      "full ghazal",
-      "poori ghazal"
-     ]
-    },
-    {
-     "name": "SherOfDayIntent",
-     "slots": [],
-     "samples": [
-      "sher of the day",
-      "today's sher",
-      "aaj ka sher"
-     ]
-    },
-    {
-     "name": "RadioIntent",
-     "slots": [
-      {
-       "name": "theme",
-       "type": "THEME"
-      }
-     ],
-     "samples": [
-      "shayar radio",
-      "play shayar radio",
-      "radio",
-      "play non stop",
-      "{theme} radio"
-     ]
-    },
-    {
-     "name": "AMAZON.CancelIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.HelpIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.StopIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.NavigateHomeIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.FallbackIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.PauseIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.ResumeIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.RepeatIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.NextIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.YesIntent",
-     "samples": []
-    },
-    {
-     "name": "AMAZON.NoIntent",
-     "samples": []
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "ghalib zinda hai",
+      "intents": [
+        {
+          "name": "NextSherIntent",
+          "slots": [],
+          "samples": [
+            "next sher",
+            "another",
+            "another one",
+            "tell me a sher",
+            "say a sher",
+            "one more",
+            "agla",
+            "agla sher",
+            "ek aur"
+          ]
+        },
+        {
+          "name": "RepeatSherIntent",
+          "slots": [],
+          "samples": [
+            "repeat that",
+            "once more",
+            "say it again",
+            "play it again",
+            "dobara",
+            "phir se"
+          ]
+        },
+        {
+          "name": "MeaningIntent",
+          "slots": [],
+          "samples": [
+            "what does it mean",
+            "explain",
+            "explain it",
+            "meaning",
+            "the meaning",
+            "matlab",
+            "matlab batao"
+          ]
+        },
+        {
+          "name": "WhoIntent",
+          "slots": [],
+          "samples": [
+            "who wrote it",
+            "whose is it",
+            "which ghazal",
+            "which ghazal is it from",
+            "kiska hai"
+          ]
+        },
+        {
+          "name": "PoetIntent",
+          "slots": [
+            {
+              "name": "poet",
+              "type": "POET"
+            }
+          ],
+          "samples": [
+            "play {poet}",
+            "{poet}",
+            "a sher by {poet}",
+            "something by {poet}",
+            "{poet} ka sunao"
+          ]
+        },
+        {
+          "name": "ThemeIntent",
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
+          ],
+          "samples": [
+            "something on {theme}",
+            "a sher about {theme}",
+            "{theme}",
+            "something {theme}",
+            "{theme} pe kuch"
+          ]
+        },
+        {
+          "name": "FullGhazalIntent",
+          "slots": [],
+          "samples": [
+            "the whole ghazal",
+            "play the full ghazal",
+            "full ghazal",
+            "poori ghazal"
+          ]
+        },
+        {
+          "name": "SherOfDayIntent",
+          "slots": [],
+          "samples": [
+            "sher of the day",
+            "today's sher",
+            "aaj ka sher"
+          ]
+        },
+        {
+          "name": "RadioIntent",
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
+          ],
+          "samples": [
+            "shayar radio",
+            "play shayar radio",
+            "radio",
+            "play non stop",
+            "{theme} radio"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "THEME",
+          "values": [
+            {
+              "id": "ishq",
+              "name": {
+                "value": "इश्क़",
+                "synonyms": [
+                  "इश्क",
+                  "मोहब्बत",
+                  "प्यार",
+                  "love",
+                  "romance",
+                  "ishq",
+                  "mohabbat"
+                ]
+              }
+            },
+            {
+              "id": "dard",
+              "name": {
+                "value": "दर्द",
+                "synonyms": [
+                  "ग़म",
+                  "गम",
+                  "उदासी",
+                  "sad",
+                  "sorrow",
+                  "pain",
+                  "dard",
+                  "gham"
+                ]
+              }
+            },
+            {
+              "id": "sufi",
+              "name": {
+                "value": "सूफ़ी",
+                "synonyms": [
+                  "ख़ुदा",
+                  "खुदा",
+                  "रूहानी",
+                  "sufi",
+                  "god",
+                  "spiritual"
+                ]
+              }
+            },
+            {
+              "id": "dilli",
+              "name": {
+                "value": "दिल्ली",
+                "synonyms": [
+                  "देहली",
+                  "delhi",
+                  "dilli"
+                ]
+              }
+            },
+            {
+              "id": "sharab",
+              "name": {
+                "value": "शराब",
+                "synonyms": [
+                  "मय",
+                  "साक़ी",
+                  "wine",
+                  "sharab",
+                  "saqi"
+                ]
+              }
+            },
+            {
+              "id": "zindagi",
+              "name": {
+                "value": "ज़िंदगी",
+                "synonyms": [
+                  "जिंदगी",
+                  "हयात",
+                  "life",
+                  "zindagi"
+                ]
+              }
+            },
+            {
+              "id": "intezar",
+              "name": {
+                "value": "इंतज़ार",
+                "synonyms": [
+                  "इंतजार",
+                  "waiting",
+                  "intezaar"
+                ]
+              }
+            },
+            {
+              "id": "umeed",
+              "name": {
+                "value": "उम्मीद",
+                "synonyms": [
+                  "आस",
+                  "hope",
+                  "umeed"
+                ]
+              }
+            },
+            {
+              "id": "mazah",
+              "name": {
+                "value": "मज़ाक़",
+                "synonyms": [
+                  "मज़ेदार",
+                  "हँसी",
+                  "funny",
+                  "humour",
+                  "witty"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "POET",
+          "values": [
+            {
+              "id": "ghalib",
+              "name": {
+                "value": "ग़ालिब",
+                "synonyms": [
+                  "गालिब",
+                  "मिर्ज़ा ग़ालिब",
+                  "असद",
+                  "Ghalib",
+                  "Mirza Ghalib"
+                ]
+              }
+            },
+            {
+              "id": "mir",
+              "name": {
+                "value": "मीर",
+                "synonyms": [
+                  "मीर तक़ी मीर",
+                  "Mir",
+                  "Meer",
+                  "Mir Taqi Mir"
+                ]
+              }
+            }
+          ]
+        }
+      ]
     }
-   ],
-   "types": [
-    {
-     "name": "THEME",
-     "values": [
-      {
-       "id": "ishq",
-       "name": {
-        "value": "इश्क़",
-        "synonyms": [
-         "इश्क",
-         "मोहब्बत",
-         "प्यार",
-         "love",
-         "romance",
-         "ishq",
-         "mohabbat"
-        ]
-       }
-      },
-      {
-       "id": "dard",
-       "name": {
-        "value": "दर्द",
-        "synonyms": [
-         "ग़म",
-         "गम",
-         "उदासी",
-         "sad",
-         "sorrow",
-         "pain",
-         "dard",
-         "gham"
-        ]
-       }
-      },
-      {
-       "id": "sufi",
-       "name": {
-        "value": "सूफ़ी",
-        "synonyms": [
-         "ख़ुदा",
-         "खुदा",
-         "रूहानी",
-         "sufi",
-         "god",
-         "spiritual"
-        ]
-       }
-      },
-      {
-       "id": "dilli",
-       "name": {
-        "value": "दिल्ली",
-        "synonyms": [
-         "देहली",
-         "delhi",
-         "dilli"
-        ]
-       }
-      },
-      {
-       "id": "sharab",
-       "name": {
-        "value": "शराब",
-        "synonyms": [
-         "मय",
-         "साक़ी",
-         "wine",
-         "sharab",
-         "saqi"
-        ]
-       }
-      },
-      {
-       "id": "zindagi",
-       "name": {
-        "value": "ज़िंदगी",
-        "synonyms": [
-         "जिंदगी",
-         "हयात",
-         "life",
-         "zindagi"
-        ]
-       }
-      },
-      {
-       "id": "intezar",
-       "name": {
-        "value": "इंतज़ार",
-        "synonyms": [
-         "इंतजार",
-         "waiting",
-         "intezaar"
-        ]
-       }
-      },
-      {
-       "id": "umeed",
-       "name": {
-        "value": "उम्मीद",
-        "synonyms": [
-         "आस",
-         "hope",
-         "umeed"
-        ]
-       }
-      },
-      {
-       "id": "mazah",
-       "name": {
-        "value": "मज़ाक़",
-        "synonyms": [
-         "मज़ेदार",
-         "हँसी",
-         "funny",
-         "humour",
-         "witty"
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "name": "POET",
-     "values": [
-      {
-       "id": "ghalib",
-       "name": {
-        "value": "ग़ालिब",
-        "synonyms": [
-         "गालिब",
-         "मिर्ज़ा ग़ालिब",
-         "असद",
-         "Ghalib",
-         "Mirza Ghalib"
-        ]
-       }
-      },
-      {
-       "id": "mir",
-       "name": {
-        "value": "मीर",
-        "synonyms": [
-         "मीर तक़ी मीर",
-         "Mir",
-         "Meer",
-         "Mir Taqi Mir"
-        ]
-       }
-      }
-     ]
-    }
-   ]
   }
- }
 }

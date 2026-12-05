@@ -32,7 +32,7 @@ async function playSher(h, opts = {}, intro = "") {
 
 const Launch = { canHandle: (h) => Alexa.getRequestType(h.requestEnvelope) === "LaunchRequest",
   async handle(h) { const st = await state(h); const back = (st.count || 0) > 0;
-    return playSher(h, {}, say(h, back ? "आदाब, फिर से ख़ुश-आमदीद। सुनिए। " : "आदाब। ये है लाइफ़ऑफ़लाइन शायर। ग़ालिब ख़ुद अपना शेर सुनाएँगे। सुनिए। ", back ? "Welcome back. Listen. " : "Aadaab. This is Lifeofline Shayar, with Ghalib reciting his own verse. Listen. ")); } };
+    return playSher(h, {}, say(h, back ? "आदाब, फिर से ख़ुश-आमदीद। सुनिए। " : "आदाब। ग़ालिब ज़िंदा है, लाइफ़ऑफ़लाइन की पेशकश। ग़ालिब ख़ुद अपना शेर सुनाएँगे। सुनिए। ", back ? "Welcome back. Listen. " : "Aadaab. Ghalib Zinda Hai, from Lifeofline. Ghalib recites his own verse. Listen. ")); } };
 const Next = { canHandle: (h) => Alexa.getRequestType(h.requestEnvelope) === "IntentRequest" && ["NextSherIntent", "AMAZON.NextIntent", "AMAZON.YesIntent"].includes(Alexa.getIntentName(h.requestEnvelope)), handle: (h) => playSher(h) };
 const Repeat = { canHandle: (h) => Alexa.getRequestType(h.requestEnvelope) === "IntentRequest" && ["AMAZON.RepeatIntent", "RepeatSherIntent"].includes(Alexa.getIntentName(h.requestEnvelope)),
   async handle(h) { const c = await S.catalog(fetchJson), st = await state(h), s = c.byId.get(st.last); if (!s) return playSher(h);
