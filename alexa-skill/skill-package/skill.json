@@ -1,0 +1,79 @@
+{
+ "manifest": {
+  "publishingInformation": {
+   "locales": {
+    "hi-IN": {
+     "name": "लाइफ़ऑफ़लाइन शायर",
+     "summary": "ग़ालिब की आवाज़ में उनके शेर, हर शेर का मतलब, और नॉन-स्टॉप शायर रेडियो।",
+     "description": "मिर्ज़ा ग़ालिब ख़ुद अपना शेर सुनाते हैं। कहिए 'अगला' और अगला शेर, 'मतलब बताओ' और उस शेर का मतलब, 'किसका है' और ग़ज़ल का नाम। 'आज का शेर', 'पूरी ग़ज़ल' और 'शायर रेडियो' भी। जल्द ही मीर और दूसरे शायर। movies.lifeofline.com की पेशकश।",
+     "examplePhrases": [
+      "Alexa, लाइफ़ऑफ़लाइन शायर खोलो",
+      "Alexa, लाइफ़ऑफ़लाइन शायर से आज का शेर सुनाओ",
+      "Alexa, लाइफ़ऑफ़लाइन शायर से शायर रेडियो चलाओ"
+     ],
+     "keywords": [
+      "शायरी",
+      "ग़ज़ल",
+      "ग़ालिब",
+      "शेर",
+      "उर्दू शायरी"
+     ],
+     "smallIconUri": "https://movies.lifeofline.com/shayar/icon-108.png",
+     "largeIconUri": "https://movies.lifeofline.com/shayar/icon-512.png"
+    },
+    "en-IN": {
+     "name": "Lifeofline Shayar",
+     "summary": "Ghalib's shers in his own voice, the meaning of each, and non-stop Shayar Radio.",
+     "description": "Mirza Ghalib recites his own verse. Say 'next' for another sher, 'what does it mean' for its meaning, 'who wrote it' for the ghazal. Also 'sher of the day', 'the whole ghazal' and 'Shayar radio'. Mir and more poets coming soon. From movies.lifeofline.com.",
+     "examplePhrases": [
+      "Alexa, open lifeofline shayar",
+      "Alexa, ask lifeofline shayar for the sher of the day",
+      "Alexa, ask lifeofline shayar to play shayar radio"
+     ],
+     "keywords": [
+      "shayari",
+      "ghazal",
+      "Ghalib",
+      "Urdu poetry",
+      "sher"
+     ],
+     "smallIconUri": "https://movies.lifeofline.com/shayar/icon-108.png",
+     "largeIconUri": "https://movies.lifeofline.com/shayar/icon-512.png"
+    }
+   },
+   "isAvailableWorldwide": false,
+   "distributionCountries": [
+    "IN"
+   ],
+   "testingInstructions": "Open the skill, say 'next' a few times, then 'what does it mean', 'who wrote it', 'the whole ghazal', 'sher of the day' and 'shayar radio'. Pause and resume work during the ghazal and radio.",
+   "distributionMode": "PUBLIC"
+  },
+  "apis": {
+   "custom": {
+    "interfaces": [
+     {
+      "type": "AUDIO_PLAYER"
+     }
+    ]
+   }
+  },
+  "manifestVersion": "1.0",
+  "privacyAndCompliance": {
+   "allowsPurchases": false,
+   "usesPersonalInfo": false,
+   "isChildDirected": false,
+   "isExportCompliant": true,
+   "containsAds": false,
+   "locales": {
+    "hi-IN": {
+     "privacyPolicyUrl": "https://movies.lifeofline.com/privacy.html",
+     "termsOfUseUrl": "https://movies.lifeofline.com/terms.html"
+    },
+    "en-IN": {
+     "privacyPolicyUrl": "https://movies.lifeofline.com/privacy.html",
+     "termsOfUseUrl": "https://movies.lifeofline.com/terms.html"
+    }
+   }
+  }
+ }
+}
