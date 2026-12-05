@@ -1,5 +1,7 @@
-// Ghalib Zinda Hai (Lifeofline): an Alexa skill where Ghalib recites his own shers and talks with the listener
-// the way a mushaira does: "wah wah", "mukarrar", "irshaad", "agla", "pichla", "poori ghazal".
+// Ghalib Zinda Hai (Lifeofline) on Alexa. Ghalib recites his ghazals in his own voice, each sher followed by its meaning,
+// ghazal after ghazal through the seven chapters of his life, without stopping to ask. The listener steers only when
+// they want to: "Alexa, next / back / pause", or "Alexa, ask Ghalib Zinda Hai for chapter three / which chapters /
+// the whole ghazal only / I am sad / play koi ummeed / what's playing / tell me about his times".
 const Alexa = require("ask-sdk-core");
 const https = require("https");
 const S = require("./shayar");
@@ -9,241 +11,211 @@ try { const { DynamoDbPersistenceAdapter } = require("ask-sdk-dynamodb-persisten
 } catch (e) { Persistence = null; }
 
 const fetchJson = (u) => new Promise((ok, no) => https.get(u, (r) => { let d = ""; r.on("data", (c) => (d += c)); r.on("end", () => { try { ok(JSON.parse(d)); } catch (e) { no(e); } }); }).on("error", no));
+const cat = () => S.catalog(fetchJson);
 const hi = (h) => (Alexa.getLocale(h.requestEnvelope) || "").startsWith("hi");
 const say = (h, hiText, enText) => (hi(h) ? hiText : enText);
 const any = (a) => a[Math.floor(Math.random() * a.length)];
-const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const audio = (c, path) => `<audio src="${esc(S.url(c, path))}"/>`;
 const pause = (ms = 400) => `<break time="${ms}ms"/>`;
-const isType = (h, t) => Alexa.getRequestType(h.requestEnvelope) === t;
-const isIntent = (h, ...names) => isType(h, "IntentRequest") && names.includes(Alexa.getIntentName(h.requestEnvelope));
+const type = (h) => Alexa.getRequestType(h.requestEnvelope);
+const isIntent = (h, ...names) => type(h) === "IntentRequest" && names.includes(Alexa.getIntentName(h.requestEnvelope));
+const slotRaw = (h, n) => { try { return Alexa.getSlotValue(h.requestEnvelope, n) || null; } catch (e) { return null; } };
+const slotId = (h, n) => { try { const s = Alexa.getSlot(h.requestEnvelope, n); const r = s?.resolutions?.resolutionsPerAuthority?.[0]; return r?.status?.code === "ER_SUCCESS_MATCH" ? r.values[0].value.id : null; } catch (e) { return null; } };
 
 async function state(h) {
-  const am = h.attributesManager; let st = am.getSessionAttributes();
+  const am = h.attributesManager; let st = am.getSessionAttributes() || {};
   if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } am.setSessionAttributes(st); }
   return st;
 }
-async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, offer, listAt, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
-const slotRaw = (h, name) => { try { return Alexa.getSlotValue(h.requestEnvelope, name) || null; } catch (e) { return null; } };
-const slotId = (h, name) => { try { const s = Alexa.getSlot(h.requestEnvelope, name); const r = s?.resolutions?.resolutionsPerAuthority?.[0]; return r?.status?.code === "ER_SUCCESS_MATCH" ? r.values[0].value.id : null; } catch (e) { return null; } };
+async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
 
-// What Ghalib offers after each sher; the listener answers "haan / irshaad / zaroor" or "nahi".
-const OFFER = {
-  meaning: ["इसका मतलब सुनाऊँ?", "Shall I tell you what it means?"],
-  ghazal: ["पूरी ग़ज़ल सुनाऊँ?", "Shall I recite the whole ghazal?"],
-  next: ["अगला शेर सुनाऊँ?", "Shall I recite another?"],
-  repeat: ["मुकर्रर?", "Mukarrar? Shall I say it again?"],
-  more: ["और नाम सुनेंगे?", "Shall I read more names?"],
-  list: ["ग़ज़लों की लिस्ट सुनाऊँ?", "Shall I list the ghazals I have?"],
-};
-const ask = (h, st, kind) => { st.offer = kind; return say(h, OFFER[kind][0], OFFER[kind][1]); };
-const HINT = (h) => say(h, "आप कह सकते हैं: हाँ, नहीं, अगला, पिछला, मतलब, पूरी ग़ज़ल, या ग़ज़लों की लिस्ट।", "You can say yes, no, next, back, meaning, the whole ghazal, or list the ghazals.");
+// ---- playing ----
+const chName = (h, ch) => (ch ? (hi(h) ? ch.hi : ch.en) : "");
+function meta(h, c, pos) {
+  const s = S.sherAt(c, pos), g = c.gById.get(pos.g), ch = S.chapterOf(c, pos.g);
+  const lines = String(s.text || "").split("\n");
+  const title = pos.p === "m" ? `${say(h, "मतलब", "Meaning")} · ${lines[0]}` : lines.join(" / ");
+  const sub = `${g ? (hi(h) ? g.nameHi : g.title) : ""} · ${say(h, "एपिसोड", "Episode")} ${g ? g.ep : ""} · ${say(h, "अध्याय", "Chapter")} ${ch ? ch.n : ""}: ${chName(h, ch)}`;
+  const m = { title, subtitle: sub };
+  if (g && g.pic) m.art = { sources: [{ url: g.pic }] };
+  if (ch && ch.img) m.backgroundImage = { sources: [{ url: ch.img }] };
+  return m;
+}
+function play(h, c, pos, behavior = "REPLACE_ALL", offset = 0, prevToken = null) {
+  const s = S.sherAt(c, pos); const path = pos.p === "m" && s.m ? s.m : s.r; pos = { ...pos, g: s.ghazalId, n: s.n, p: pos.p === "m" && s.m ? "m" : "r" };
+  return h.responseBuilder.addAudioPlayerPlayDirective(behavior, S.url(c, path), JSON.stringify(pos), offset, behavior === "ENQUEUE" ? prevToken : null, meta(h, c, pos));
+}
+const ctxPos = (h) => { try { return JSON.parse(h.requestEnvelope.context.AudioPlayer.token); } catch (e) { return null; } };
+const ctxOff = (h) => h.requestEnvelope.context?.AudioPlayer?.offsetInMilliseconds || 0;
+async function current(h) { const st = await state(h); return ctxPos(h) || (st.resume && st.resume.pos) || null; }
+const startPos = (c) => S.firstOf(c, (c.chapters[0] && c.chapters[0].ghazals[0]) || c.ghazals[0].id, { m: "full", t: null });
+// Say something, then carry on playing from where the listener was (or from a new position).
+async function speakThenPlay(h, text, pos, fresh) {
+  const c = await cat(); const st = await state(h);
+  let off = 0; if (!pos) { pos = ctxPos(h) || (st.resume && st.resume.pos); off = ctxOff(h) || (st.resume && st.resume.off) || 0; }
+  if (!pos) pos = startPos(c);
+  if (fresh) off = 0;
+  st.resume = { pos, off }; await save(h, st);
+  if (text) h.responseBuilder.speak(text);
+  return play(h, c, pos, "REPLACE_ALL", off).withShouldEndSession(true).getResponse();
+}
+const chapterIntro = (h, ch) => say(h, `अध्याय ${ch.n}: ${ch.hi}, ${ch.yrs.replace("–", " से ")}। ${pause(300)} ${ch.textHi} ${pause(500)}`, `Chapter ${ch.n}: ${ch.en}, ${ch.yrs.replace("–", " to ")}. ${pause(300)} ${ch.textEn} ${pause(500)}`);
 
-// On an Echo Show: what is playing (ghazal, sher n of N, episode), the sher itself, what Ghalib is asking,
-// and buttons to tap: back, mukarrar, meaning, whole ghazal, next.
-function screen(h, c, s, text, ask, g) {
-  const ifs = h.requestEnvelope.context?.System?.device?.supportedInterfaces || {};
-  if (!ifs["Alexa.Presentation.APL"]) return;
-  const H = hi(h); g = g || (s && c.gById.get(s.ghazalId));
-  const now = g ? `${H ? "अभी" : "Now"}: ${g.nameHi}${s ? ` · ${H ? "शेर" : "sher"} ${s.n}/${g.shers}` : ""}${g.ep ? ` · ${H ? "एपिसोड" : "Episode"} ${g.ep}` : ""}` : (H ? "ग़ालिब ज़िंदा है" : "Ghalib Zinda Hai");
-  const btn = (label, arg) => ({ type: "TouchWrapper", onPress: { type: "SendEvent", arguments: [arg] }, item: { type: "Frame", backgroundColor: "#2a2018", borderRadius: "1.5vh", borderColor: "#d8b46a", borderWidth: 1, marginRight: "1.6vw",
-    item: { type: "Text", text: label, color: "#fdf6e8", fontSize: "3.6vh", paddingLeft: "2vw", paddingRight: "2vw", paddingTop: "1.4vh", paddingBottom: "1.4vh" } } });
-  const B = H ? [["◀ पिछला", "prev"], ["मुकर्रर", "repeat"], ["मतलब", "meaning"], ["पूरी ग़ज़ल", "ghazal"], ["अगला ▶", "next"]]
-    : [["◀ Back", "prev"], ["Mukarrar", "repeat"], ["Meaning", "meaning"], ["Whole ghazal", "ghazal"], ["Next ▶", "next"]];
-  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "sher", document: {
-    type: "APL", version: "2023.2", mainTemplate: { parameters: ["d"], items: [{ type: "Container", width: "100vw", height: "100vh", items: [
-      { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0b" },
-      { type: "Image", position: "absolute", source: "https://movies.lifeofline.com/shayar/icon-512.png", width: "24vh", height: "24vh", top: "4vh", right: "3vw", opacity: 0.85 },
-      { type: "Container", paddingLeft: "5vw", paddingRight: "30vh", paddingTop: "5vh", items: [
-        { type: "Text", text: "${d.now}", color: "#d8b46a", fontSize: "3.6vh", maxLines: 1 },
-        { type: "Text", text: "${d.text}", color: "#fdf6e8", fontSize: "6.4vh", lineHeight: 1.3, paddingTop: "3vh", maxLines: 6 },
-        { type: "Text", text: "${d.ask}", color: "#a89a86", fontSize: "3.4vh", paddingTop: "2.5vh", maxLines: 1 },
-      ] },
-      { type: "Container", position: "absolute", bottom: "4vh", left: "5vw", direction: "row", items: B.map(([l, a]) => btn(l, a)) },
-    ] }] } },
-    datasources: { d: { now, text: String(text || "").replace(/\n/g, "<br>"), ask: ask || "" } } });
-}
-const ghazalTitle = (c, s) => { const g = c.gById.get(s.ghazalId); return g ? g.nameHi : s.ghazal; };
+const Launch = { canHandle: (h) => type(h) === "LaunchRequest",
+  async handle(h) { const c = await cat(), st = await state(h); const back = st.resume && st.resume.pos && c.gById.get(st.resume.pos.g);
+    if (back) { const g = c.gById.get(st.resume.pos.g); const pos = { ...st.resume.pos, p: "r", t: null };
+      return speakThenPlay(h, say(h, `आदाब, फिर से ख़ुश-आमदीद। वहीं से शुरू करते हैं: '${g.nameHi}'।`, `Aadaab, welcome back. Picking up where you left off: ${g.title}.`), pos, true); }
+    const ch = c.chapters[0];
+    const intro = say(h, `आदाब। ग़ालिब ज़िंदा है, लाइफ़ऑफ़लाइन की पेशकश। मिर्ज़ा ग़ालिब, सत्रह सौ सत्तानवे से अठारह सौ उनहत्तर, अपनी ग़ज़लें ख़ुद सुनाएँगे, हर शेर के बाद उसका मतलब, उनकी ज़िंदगी के सात अध्यायों में, एक के बाद एक। ${pause(300)} बीच में कभी भी कहिए: अलेक्सा अगला, अलेक्सा पिछला, या अलेक्सा रुको। अध्याय, ग़ज़लों की लिस्ट, या अपने मूड का शेर चाहिए, तो कहिए: अलेक्सा, ग़ालिब ज़िंदा है से पूछो, अध्याय कौन से हैं। ${pause(500)} शुरू करते हैं। `,
+      `Aadaab. Ghalib Zinda Hai, from Lifeofline. Mirza Ghalib, 1797 to 1869, recites his own ghazals, each sher followed by its meaning, through the seven chapters of his life. ${pause(300)} Any time, say: Alexa, next. Alexa, back. Or Alexa, pause. For chapters, a list of ghazals, or a sher for your mood, say: Alexa, ask Ghalib Zinda Hai which chapters. ${pause(500)} Let us begin. `);
+    return speakThenPlay(h, intro + chapterIntro(h, ch), startPos(c), true); } };
 
-// Recite a sher, then offer the next thing: its meaning, the whole ghazal, or another sher.
-function recite(h, c, st, s, intro = "", kind) {
-  st.turn = (st.turn || 0) + 1;
-  const offer = kind || (st.turn % 3 === 0 ? "ghazal" : s.m ? "meaning" : "next");
-  const q = ask(h, st, offer);
-  screen(h, c, s, s.text, `${q}  ·  ${say(h, "वाह वाह कहिए, या कोई मूड बताइए", "Say wah wah, or tell me your mood")}`);
-  return h.responseBuilder.speak(`${intro}${audio(c, s.r)}${pause(500)} ${q}`).reprompt(`${q} ${HINT(h)}`).getResponse();
-}
-async function doNext(h, intro = "", opts) {
-  const c = await S.catalog(fetchJson), st = await state(h);
-  if (opts) { if (opts.poet !== undefined) st.poet = opts.poet; if (opts.theme !== undefined) st.theme = opts.theme; }
-  const s = S.next(c, st, { poet: st.poet, theme: st.theme }); const out = recite(h, c, st, s, intro); await save(h, st); return out;
-}
-async function doMeaning(h) {
-  const c = await S.catalog(fetchJson), st = await state(h), s = c.byId.get(st.last);
-  if (!s) return doNext(h, say(h, "पहले एक शेर सुनिए। ", "First, a sher. "));
-  if (!s.m) { const q = ask(h, st, "next"); await save(h, st); return h.responseBuilder.speak(say(h, `इस शेर का मतलब अभी तैयार नहीं है। ${q}`, `The meaning of this one isn't ready yet. ${q}`)).reprompt(q).getResponse(); }
-  const q = ask(h, st, (st.turn || 0) % 2 ? "ghazal" : "next"); await save(h, st);
-  screen(h, c, s, s.text, `${say(h, "मतलब", "Meaning")}  ·  ${q}`);
-  return h.responseBuilder.speak(`${audio(c, s.m)}${pause(400)} ${q}`).reprompt(`${q} ${HINT(h)}`).getResponse();
-}
-async function doRepeat(h) {
-  const c = await S.catalog(fetchJson), st = await state(h), s = c.byId.get(st.last);
-  if (!s) return doNext(h);
-  const out = recite(h, c, st, s, say(h, "मुकर्रर अर्ज़ है। ", "Once more. "), s.m ? "meaning" : "next"); await save(h, st); return out;
-}
-async function doPrev(h) {
-  const c = await S.catalog(fetchJson), st = await state(h), s = S.prev(c, st);
-  if (!s) { const q = ask(h, st, "next"); await save(h, st); return h.responseBuilder.speak(say(h, `ये तो पहला शेर था। ${q}`, `That was the first one. ${q}`)).reprompt(q).getResponse(); }
-  const out = recite(h, c, st, s, say(h, "पिछला शेर। ", "The one before. ")); await save(h, st); return out;
-}
-// The whole ghazal, inside the conversation (one clip of every sher back to back), then talk resumes.
-async function doGhazal(h, g, intro) {
-  const c = await S.catalog(fetchJson), st = await state(h);
-  if (!g) { const s = c.byId.get(st.last); g = s ? c.gById.get(s.ghazalId) : c.ghazals[0]; }
-  if (!g) return doNext(h);
-  const first = c.shers.find((x) => x.ghazalId === g.id && x.n === 1); if (first) { st.last = first.id; }
-  if (!g.full || g.fullDur > 235) { // too long for one reply: hand over to the audio player
-    const list = S.ghazalOf(c, first).map((y) => ({ s: y, part: "r" }));
-    await save(h, st); return playList(h, c, list, say(h, `पूरी ग़ज़ल: ${g.nameHi}`, `The whole ghazal: ${g.name}`));
-  }
-  const q = ask(h, st, "next"); await save(h, st);
-  screen(h, c, null, S.ghazalOf(c, first || { ghazalId: g.id }).map((x) => x.text.split("\n")[0]).slice(0, 5).join("\n") + "\n…", `${say(h, `पूरी ग़ज़ल · ${g.shers} शेर`, `The whole ghazal · ${g.shers} shers`)}  ·  ${q}`, g);
-  return h.responseBuilder.speak(`${intro || say(h, "अर्ज़ किया है। ", "Arz kiya hai. ")}${audio(c, g.full)}${pause(500)} ${say(h, "वाह! ", "")}${q}`).reprompt(`${q} ${HINT(h)}`).getResponse();
-}
-// Read out the ghazals five at a time; the listener can pick by number or by name.
-async function doList(h, more) {
-  const c = await S.catalog(fetchJson), st = await state(h), all = c.ghazals;
-  const from = more ? st.listAt || 0 : 0, page = all.slice(from, from + 5);
-  if (!page.length) { const q = ask(h, st, "next"); await save(h, st); return h.responseBuilder.speak(say(h, `बस इतनी ही हैं। ${q}`, `That's all of them. ${q}`)).reprompt(q).getResponse(); }
-  st.listAt = from + page.length;
-  const items = page.map((g, i) => `${from + i + 1}. ${hi(h) ? g.nameHi : g.name}`).join(`${pause(350)} `);
-  const head = from ? "" : say(h, `मेरे पास अभी ${all.length} ग़ज़लें हैं। `, `I have ${all.length} ghazals for you right now. `);
-  const tail = say(h, "कोई नंबर या ग़ज़ल का नाम बोलिए।", "Say a number, or the name of a ghazal.");
-  const q = st.listAt < all.length ? ask(h, st, "more") : (st.offer = "pickghazal", "");
-  screen(h, c, null, page.map((g, i) => `${from + i + 1}. ${g.nameHi}`).join("\n"), tail);
-  await save(h, st);
-  return h.responseBuilder.speak(`${head}${items}.${pause(400)} ${tail} ${q}`).reprompt(`${tail} ${q}`).getResponse();
-}
+// ---- the audio player's own events ----
+const NearlyFinished = { canHandle: (h) => type(h) === "AudioPlayer.PlaybackNearlyFinished",
+  async handle(h) { const c = await cat(); let pos; try { pos = JSON.parse(h.requestEnvelope.request.token); } catch (e) { return h.responseBuilder.getResponse(); }
+    return play(h, c, S.nextPos(c, pos), "ENQUEUE", 0, h.requestEnvelope.request.token).getResponse(); } };
+const Started = { canHandle: (h) => type(h) === "AudioPlayer.PlaybackStarted",
+  async handle(h) { const st = await state(h); try { st.resume = { pos: JSON.parse(h.requestEnvelope.request.token), off: 0 }; await save(h, st); } catch (e) {} return h.responseBuilder.getResponse(); } };
+const Stopped = { canHandle: (h) => type(h) === "AudioPlayer.PlaybackStopped",
+  async handle(h) { const st = await state(h); try { st.resume = { pos: JSON.parse(h.requestEnvelope.request.token), off: h.requestEnvelope.request.offsetInMilliseconds || 0 }; await save(h, st); } catch (e) {} return h.responseBuilder.getResponse(); } };
+const Failed = { canHandle: (h) => type(h) === "AudioPlayer.PlaybackFailed",
+  async handle(h) { console.log("playback failed", JSON.stringify(h.requestEnvelope.request.error || {}), h.requestEnvelope.request.token);
+    const c = await cat(); let pos; try { pos = JSON.parse(h.requestEnvelope.request.token); } catch (e) { return h.responseBuilder.getResponse(); }
+    return play(h, c, S.nextSher(c, pos)).getResponse(); } };
+const OtherAudio = { canHandle: (h) => type(h).startsWith("AudioPlayer."), handle: (h) => h.responseBuilder.getResponse() };
+// Buttons on the Echo Show screen / remote.
+const Buttons = { canHandle: (h) => type(h).startsWith("PlaybackController."),
+  async handle(h) { const c = await cat(), t = type(h); const pos = ctxPos(h) || (await current(h)) || startPos(c);
+    if (t.endsWith("NextCommandIssued")) return play(h, c, S.nextSher(c, pos)).getResponse();
+    if (t.endsWith("PreviousCommandIssued")) return play(h, c, S.prevSher(c, pos)).getResponse();
+    if (t.endsWith("PauseCommandIssued")) return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+    if (t.endsWith("PlayCommandIssued")) return play(h, c, pos, "REPLACE_ALL", ctxOff(h)).getResponse();
+    return h.responseBuilder.getResponse(); } };
 
+// ---- steering by voice ----
+const Next = { canHandle: (h) => isIntent(h, "AMAZON.NextIntent", "NextSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.nextSher(c, (await current(h)) || startPos(c)), true); } };
+const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.prevSher(c, (await current(h)) || startPos(c)), true); } };
+const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
+const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
+  async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); }
+    return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
+const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
+const StartOver = { canHandle: (h) => isIntent(h, "AMAZON.StartOverIntent", "FullGhazalIntent"),
+  async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const g = c.gById.get(p.g);
+    return speakThenPlay(h, say(h, `पूरी ग़ज़ल, शुरू से: '${g.nameHi}'।`, `The whole ghazal from the start: ${g.title}.`), S.firstOf(c, p.g, { ...p, t: null }), true); } };
+const Repeat = { canHandle: (h) => isIntent(h, "AMAZON.RepeatIntent", "RepeatSherIntent"),
+  async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); return speakThenPlay(h, say(h, "मुकर्रर अर्ज़ है।", "Once more."), { ...p, p: "r" }, true); } };
 const PRAISE_HI = ["शुक्रिया, शुक्रिया! आपकी दाद ही शायर की दौलत है।", "आदाब! करम है आपका।", "नवाज़िश! दाद देने वाले अब कम मिलते हैं।", "शुक्रिया हुज़ूर।"];
 const PRAISE_EN = ["Shukriya, shukriya! Your praise is a poet's only wealth.", "Aadaab! You are too kind.", "Nawazish! Few still know how to praise a verse.", "Shukriya, huzoor."];
-
-const Launch = { canHandle: (h) => isType(h, "LaunchRequest"),
-  async handle(h) { const st = await state(h); const back = (st.count || 0) > 0; st.ptr = undefined; st.trail = []; st.theme = null; st.poet = null;
-    return doNext(h, back ? say(h, `आदाब, फिर से ख़ुश-आमदीद। ${pause()}`, `Aadaab, welcome back. ${pause()}`)
-      : say(h, `आदाब। ग़ालिब ज़िंदा है, लाइफ़ऑफ़लाइन की पेशकश। ग़ालिब ख़ुद अपना शेर सुनाएँगे। पसंद आए तो वाह वाह कहिए। अर्ज़ किया है। ${pause(600)}`,
-        `Aadaab. Ghalib Zinda Hai, from Lifeofline. Ghalib recites his own verse. If you like it, say wah wah. Arz kiya hai. ${pause(600)}`)); } };
-const Next = { canHandle: (h) => isIntent(h, "NextSherIntent", "AMAZON.NextIntent"), handle: (h) => doNext(h) };
-const Prev = { canHandle: (h) => isIntent(h, "PreviousSherIntent", "AMAZON.PreviousIntent"), handle: (h) => doPrev(h) };
-const Repeat = { canHandle: (h) => isIntent(h, "RepeatSherIntent", "AMAZON.RepeatIntent"), handle: (h) => doRepeat(h) };
-const Meaning = { canHandle: (h) => isIntent(h, "MeaningIntent"), handle: (h) => doMeaning(h) };
 const Praise = { canHandle: (h) => isIntent(h, "PraiseIntent"),
-  async handle(h) { const st = await state(h); const q = ask(h, st, "repeat"); await save(h, st);
-    return h.responseBuilder.speak(`${say(h, any(PRAISE_HI), any(PRAISE_EN))} ${q}`).reprompt(`${q} ${HINT(h)}`).getResponse(); } };
-const Yes = { canHandle: (h) => isIntent(h, "AMAZON.YesIntent", "IrshadIntent"),
-  async handle(h) { const st = await state(h);
-    switch (st.offer) { case "meaning": return doMeaning(h); case "ghazal": return doGhazal(h); case "repeat": return doRepeat(h);
-      case "more": return doList(h, true); case "list": return doList(h, false); default: return doNext(h); } } };
-const No = { canHandle: (h) => isIntent(h, "AMAZON.NoIntent"),
-  async handle(h) { const st = await state(h);
-    if (st.offer === "next" || st.offer === "more" || st.offer === "list") { st.offer = "next"; await save(h, st);
-      return h.responseBuilder.speak(say(h, "ठीक है। जब जी चाहे 'अगला' कहिए, या 'ग़ज़लों की लिस्ट'।", "Alright. Say 'next' whenever you like, or 'list the ghazals'.")).reprompt(HINT(h)).getResponse(); }
-    return doNext(h, say(h, "कोई बात नहीं, ये सुनिए। ", "No matter, listen to this one. ")); } };
-const More = { canHandle: (h) => isIntent(h, "MoreIntent"),
-  async handle(h) { const st = await state(h); return st.offer === "more" ? doList(h, true) : doNext(h); } };
-const Who = { canHandle: (h) => isIntent(h, "WhoIntent"),
-  async handle(h) { const c = await S.catalog(fetchJson), st = await state(h), s = c.byId.get(st.last);
-    if (!s) return doNext(h); const g = c.gById.get(s.ghazalId); const q = ask(h, st, "ghazal"); await save(h, st);
-    const t = say(h, `ये ${s.poetHi || "ग़ालिब"} की ग़ज़ल '${g ? g.nameHi : s.ghazal}' का शेर था${g ? `, जिसमें ${g.shers} शेर हैं` : ""}। ${q}`,
-      `That was ${s.poetEn || "Ghalib"}, from the ghazal ${s.ghazal}${g ? `, which has ${g.shers} shers` : ""}. ${q}`);
-    return h.responseBuilder.speak(t).reprompt(q).getResponse(); } };
-const FullGhazal = { canHandle: (h) => isIntent(h, "FullGhazalIntent"), handle: (h) => doGhazal(h) };
-const List = { canHandle: (h) => isIntent(h, "ListGhazalsIntent"), handle: (h) => doList(h, false) };
-const PlayGhazal = { canHandle: (h) => isIntent(h, "PlayGhazalIntent"),
-  async handle(h) { const c = await S.catalog(fetchJson), st = await state(h);
-    const id = slotId(h, "ghazal"), raw = slotRaw(h, "ghazal"); const g = (id && c.gById.get(id)) || S.findGhazal(c, raw);
-    if (g) return doGhazal(h, g, say(h, `'${g.nameHi}'। अर्ज़ किया है। `, `${g.name}. Arz kiya hai. `));
-    const sh = S.findSher(c, raw);
-    if (sh) { S.push(st, sh); const gg = c.gById.get(sh.ghazalId); const out = recite(h, c, st, sh, say(h, `'${gg ? gg.nameHi : sh.ghazal}' से, ये शेर। `, `From ${sh.ghazal}, this sher. `), "ghazal"); await save(h, st); return out; }
-    return doSearch(h, raw); } };
-const Pick = { canHandle: (h) => isIntent(h, "NumberIntent"),
-  async handle(h) { const c = await S.catalog(fetchJson), st = await state(h), n = parseInt(slotRaw(h, "num"), 10);
-    const g = c.ghazals[n - 1]; if (g) return doGhazal(h, g, say(h, `${n} नंबर, '${g.nameHi}'। `, `Number ${n}, ${g.name}. `));
-    const q = ask(h, st, "list"); await save(h, st);
-    return h.responseBuilder.speak(say(h, `${n || "ये"} नंबर की ग़ज़ल नहीं है। ${q}`, `There's no ghazal number ${n || ""}. ${q}`)).reprompt(q).getResponse(); } };
-const Poet = { canHandle: (h) => isIntent(h, "PoetIntent"), handle: (h) => { const p = slotId(h, "poet") || S.poetKey(slotRaw(h, "poet")); return doNext(h, "", { poet: p, theme: null }); } };
+  async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); return speakThenPlay(h, say(h, `${any(PRAISE_HI)} मुकर्रर!`, `${any(PRAISE_EN)} Mukarrar!`), { ...p, p: "r" }, true); } };
+const Meaning = { canHandle: (h) => isIntent(h, "MeaningIntent", "WithMeaningIntent"),
+  async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const s = S.sherAt(c, p);
+    const pos = { ...p, m: "full", p: s && s.m ? "m" : "r" };
+    return speakThenPlay(h, isIntent(h, "WithMeaningIntent") ? say(h, "ठीक है, अब हर शेर के साथ उसका मतलब भी।", "Alright, each sher with its meaning again.") : "", pos, true); } };
+const ReciteOnly = { canHandle: (h) => isIntent(h, "ReciteOnlyIntent"),
+  async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c);
+    return speakThenPlay(h, say(h, "ठीक है, अब सिर्फ़ ग़ज़ल, बिना मतलब के। मतलब फिर चाहिए तो कहिए: मतलब के साथ।", "Alright, just the ghazals now, no meanings. Say 'with meanings' to bring them back."), { ...p, m: "recite", p: "r" }, p.p === "r"); } };
+
+// What's playing, and the times it comes from.
+const NowPlaying = { canHandle: (h) => isIntent(h, "WhoIntent"),
+  async handle(h) { const c = await cat(); const p = await current(h); if (!p) return speakThenPlay(h, "");
+    const g = c.gById.get(p.g), ch = S.chapterOf(c, p.g), s = S.sherAt(c, p);
+    const t = say(h, `ये ग़ालिब की ग़ज़ल '${g.nameHi}' है, शेर ${s.n} में से ${g.shers}। एपिसोड ${g.ep}, अध्याय ${ch.n}, ${ch.hi}${g.year ? `, सन ${g.year} के आसपास` : ""}।`,
+      `This is Ghalib's ghazal ${g.title}, sher ${s.n} of ${g.shers}. Episode ${g.ep}, chapter ${ch.n}, ${ch.en}${g.year ? `, around ${g.year}` : ""}.`);
+    return speakThenPlay(h, t); } };
+const Times = { canHandle: (h) => isIntent(h, "TimesIntent"),
+  async handle(h) { const c = await cat(); const p = await current(h); const ch = p ? S.chapterOf(c, p.g) : c.chapters[0];
+    const life = (ch.life || []).slice(0, 4).map((x) => `${x.y}: ${hi(h) ? x.hi || x.en : x.en}`).join(` ${pause(300)} `);
+    return speakThenPlay(h, `${chapterIntro(h, ch)} ${life} ${pause(500)}`, p ? null : S.firstOf(c, ch.ghazals[0], { m: "full", t: null }), !p); } };
+
+// ---- browsing: chapters, ghazals, search, moods ----
+async function listChapters(h) {
+  const c = await cat(), st = await state(h); st.listing = "chapters"; await save(h, st);
+  const items = c.chapters.map((x) => say(h, `${x.n}, ${x.hi}, ${x.yrs.replace("–", " से ")}`, `${x.n}, ${x.en}, ${x.yrs.replace("–", " to ")}`)).join(`${pause(350)} `);
+  const q = say(h, "कौन सा अध्याय सुनेंगे? नंबर बोलिए।", "Which chapter would you like? Say its number.");
+  screen(h, say(h, "ग़ालिब की ज़िंदगी, सात अध्याय", "Ghalib's life in seven chapters"), c.chapters.map((x) => `${x.n}. ${hi(h) ? x.hi : x.en}  ·  ${x.yrs}`).join("\n"), q);
+  return h.responseBuilder.speak(say(h, `ग़ालिब की ज़िंदगी सात अध्यायों में है, और इनमें ${c.ghazals.length} ग़ज़लें। ${items}। ${pause(400)} ${q}`, `Ghalib's life is told in seven chapters, with ${c.ghazals.length} ghazals. ${items}. ${pause(400)} ${q}`)).reprompt(q).getResponse();
+}
+async function playChapter(h, n) {
+  const c = await cat(); const ch = c.chapters.find((x) => x.n === n);
+  if (!ch || !ch.ghazals.length) return listChapters(h);
+  return speakThenPlay(h, chapterIntro(h, ch), S.firstOf(c, ch.ghazals[0], { m: "full", t: null }), true);
+}
+async function listGhazals(h, more) {
+  const c = await cat(), st = await state(h); const p = await current(h); const ch = p ? S.chapterOf(c, p.g) : c.chapters[0];
+  if (!more) { st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; }
+  const ids = st.listIds || ch.ghazals, from = st.listAt || 0, page = ids.slice(from, from + 5).map((id) => c.gById.get(id));
+  st.listing = "ghazals"; st.listAt = from + page.length; await save(h, st);
+  const items = page.map((g, i) => `${from + i + 1}. ${hi(h) ? g.nameHi : g.title}`).join(`${pause(350)} `);
+  const head = more ? "" : say(h, `अध्याय ${ch.n}, ${ch.hi}, में ${ids.length} ग़ज़लें हैं। `, `Chapter ${ch.n}, ${ch.en}, has ${ids.length} ghazals. `);
+  const q = say(h, `नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}।`, `Say a number or a name${st.listAt < ids.length ? ", or 'more'" : ""}.`);
+  screen(h, say(h, `अध्याय ${ch.n}: ${ch.hi}`, `Chapter ${ch.n}: ${ch.en}`), page.map((g, i) => `${from + i + 1}. ${g.nameHi}`).join("\n"), q);
+  return h.responseBuilder.speak(`${head}${items}. ${pause(400)} ${q}`).reprompt(q).getResponse();
+}
+async function playGhazal(h, g, intro) { const c = await cat(); return speakThenPlay(h, intro || say(h, `'${g.nameHi}'। अर्ज़ किया है।`, `${g.title}. Arz kiya hai.`), S.firstOf(c, g.id, { m: "full", t: null }), true); }
 const MOOD_LINE = {
-  dard: ["उदास हैं? ग़ालिब भी थे। सुनिए। ", "Feeling low? So was Ghalib. Listen. "],
-  bewafai: ["दिल टूटा है? ये ग़ालिब से बेहतर कौन समझेगा। ", "Heartbroken? Nobody knew it better than Ghalib. "],
-  ishq: ["इश्क़ की बात है, तो सुनिए। ", "Ah, love. Listen. "],
-  yaad: ["किसी की याद आ रही है? ये सुनिए। ", "Missing someone? Listen. "],
-  tanhai: ["तन्हाई में ग़ालिब आपके साथ हैं। ", "Alone? Ghalib keeps you company. "],
-  intezar: ["इंतज़ार... ग़ालिब ने भी बहुत किया। ", "Waiting? Ghalib knew all about it. "],
-  umeed: ["हौसला रखिए, और ये सुनिए। ", "Keep your hopes up, and listen. "],
-  mazah: ["मूड अच्छा है? ग़ालिब की शोख़ी सुनिए। ", "In a good mood? Here's Ghalib being witty. "],
-  sharab: ["साक़ी, जाम भरो! ", "Saqi, fill the cup! "],
-  sufi: ["रूहानी बात, ग़ालिब की ज़बानी। ", "Something for the soul. "],
-  zindagi: ["ज़िंदगी पर ग़ालिब कहते हैं... ", "On life, Ghalib says... "],
-  maut: ["ग़ालिब मौत से भी मज़ाक़ करते थे। सुनिए। ", "Ghalib even joked with death. Listen. "],
-  dilli: ["दिल्ली, ग़ालिब की दिल्ली। ", "Delhi, Ghalib's Delhi. "],
+  dard: ["उदास हैं? ग़ालिब भी थे। सुनिए।", "Feeling low? So was Ghalib. Listen."], bewafai: ["दिल टूटा है? ये ग़ालिब से बेहतर कौन समझेगा।", "Heartbroken? Nobody knew it better than Ghalib."],
+  ishq: ["इश्क़ की बात है, तो सुनिए।", "Ah, love. Listen."], yaad: ["किसी की याद आ रही है? ये सुनिए।", "Missing someone? Listen."], tanhai: ["तन्हाई में ग़ालिब आपके साथ हैं।", "Alone? Ghalib keeps you company."],
+  intezar: ["इंतज़ार... ग़ालिब ने भी बहुत किया।", "Waiting? Ghalib knew all about it."], umeed: ["हौसला रखिए, और ये सुनिए।", "Keep your hopes up, and listen."], mazah: ["मूड अच्छा है? ग़ालिब की शोख़ी सुनिए।", "In a good mood? Here's Ghalib being witty."],
+  sharab: ["साक़ी, जाम भरो!", "Saqi, fill the cup!"], sufi: ["रूहानी बात, ग़ालिब की ज़बानी।", "Something for the soul."], zindagi: ["ज़िंदगी पर ग़ालिब कहते हैं...", "On life, Ghalib says..."],
+  maut: ["ग़ालिब मौत से भी मज़ाक़ करते थे। सुनिए।", "Ghalib even joked with death. Listen."], dilli: ["दिल्ली, ग़ालिब की दिल्ली।", "Delhi, Ghalib's Delhi."],
 };
-async function doMood(h, theme) {
-  const c = await S.catalog(fetchJson), st = await state(h); st.theme = theme;
-  const s = S.pick(c, st, { theme }); S.push(st, s);
-  const line = MOOD_LINE[theme] || ["", ""]; const out = recite(h, c, st, s, say(h, line[0], line[1])); await save(h, st); return out;
-}
+const moodLine = (h, th) => { const l = MOOD_LINE[th] || ["", ""]; return say(h, l[0], l[1]) + say(h, " इसी मूड के शेर चलते रहेंगे; पूरी ज़िंदगी पर लौटने के लिए कहिए: अध्याय एक।", " More shers in this mood will follow; say 'chapter one' to go back to his life story."); };
+async function playMood(h, theme) { const c = await cat(); const s = S.pick(c, { heard: [] }, { theme }); return speakThenPlay(h, moodLine(h, theme), { g: s.ghazalId, n: s.n, p: "r", m: "full", t: theme }, true); }
 async function doSearch(h, text) {
-  const c = await S.catalog(fetchJson), st = await state(h);
-  if (!text) { const q = ask(h, st, "list"); await save(h, st); return h.responseBuilder.speak(say(h, `क्या ढूँढूँ? किसी ग़ज़ल का नाम, कोई लफ़्ज़, या अपना मूड बताइए। ${q}`, `What shall I look for? Say a ghazal's name, a word, or your mood. ${q}`)).reprompt(q).getResponse(); }
-  const r = S.search(c, st, text);
-  if (r && r.ghazal) return doGhazal(h, r.ghazal, say(h, `'${r.ghazal.nameHi}'। अर्ज़ किया है। `, `${r.ghazal.name}. Arz kiya hai. `));
-  if (r && r.theme) { st.theme = r.theme; S.push(st, r.sher); const line = MOOD_LINE[r.theme] || ["", ""]; const out = recite(h, c, st, r.sher, say(h, line[0], line[1])); await save(h, st); return out; }
-  if (r && r.sher) { S.push(st, r.sher); const g = c.gById.get(r.sher.ghazalId); const out = recite(h, c, st, r.sher, say(h, `'${g ? g.nameHi : r.sher.ghazal}' से। `, `From ${r.sher.ghazal}. `), "ghazal"); await save(h, st); return out; }
-  return doNext(h, say(h, `'${text}' पर कुछ नहीं मिला, पर ये सुनिए। `, `I found nothing on '${text}', but listen to this. `));
+  const c = await cat();
+  if (!text) return listChapters(h);
+  const r = S.search(c, { heard: [] }, text);
+  if (r && r.ghazal) return playGhazal(h, r.ghazal);
+  if (r && r.theme) return playMood(h, r.theme);
+  if (r && r.sher) { const g = c.gById.get(r.sher.ghazalId); return speakThenPlay(h, say(h, `'${g.nameHi}' से।`, `From ${g.title}.`), { g: g.id, n: r.sher.n, p: "r", m: "full", t: null }, true); }
+  return speakThenPlay(h, say(h, `'${text}' पर कुछ नहीं मिला, तो जहाँ थे वहीं से सुनिए।`, `I found nothing on '${text}', so let's carry on where you were.`));
 }
-const Mood = { canHandle: (h) => isIntent(h, "MoodIntent"),
-  handle: (h) => { const id = slotId(h, "mood"); const raw = slotRaw(h, "mood"); const th = id || S.themeOf(raw); return th ? doMood(h, th) : doSearch(h, raw); } };
+const Chapters = { canHandle: (h) => isIntent(h, "ListChaptersIntent"), handle: (h) => listChapters(h) };
+const Chapter = { canHandle: (h) => isIntent(h, "ChapterIntent"), handle: (h) => playChapter(h, parseInt(slotRaw(h, "num"), 10)) };
+const List = { canHandle: (h) => isIntent(h, "ListGhazalsIntent"), handle: (h) => listGhazals(h, false) };
+const More = { canHandle: (h) => isIntent(h, "MoreIntent"), async handle(h) { const st = await state(h); return st.listing === "ghazals" ? listGhazals(h, true) : speakThenPlay(h, ""); } };
+const Pick = { canHandle: (h) => isIntent(h, "NumberIntent"),
+  async handle(h) { const c = await cat(), st = await state(h), n = parseInt(slotRaw(h, "num"), 10);
+    if (st.listing === "chapters") return playChapter(h, n);
+    if (st.listing === "ghazals" && st.listIds && st.listIds[n - 1]) return playGhazal(h, c.gById.get(st.listIds[n - 1]));
+    const g = c.ghazals.find((x) => x.ep === n); if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
+    return listChapters(h); } };
+const PlayGhazal = { canHandle: (h) => isIntent(h, "PlayGhazalIntent"),
+  async handle(h) { const c = await cat(); const id = slotId(h, "ghazal"); const g = id && c.gById.get(id); return g ? playGhazal(h, g) : doSearch(h, slotRaw(h, "ghazal")); } };
 const Search = { canHandle: (h) => isIntent(h, "SearchIntent"), handle: (h) => doSearch(h, slotRaw(h, "q")) };
-// Taps on the Echo Show buttons.
-const Tap = { canHandle: (h) => isType(h, "Alexa.Presentation.APL.UserEvent"),
-  handle: (h) => { const a = (h.requestEnvelope.request.arguments || [])[0];
-    return a === "prev" ? doPrev(h) : a === "repeat" ? doRepeat(h) : a === "meaning" ? doMeaning(h) : a === "ghazal" ? doGhazal(h) : doNext(h); } };
+const Mood = { canHandle: (h) => isIntent(h, "MoodIntent"), handle: (h) => { const th = slotId(h, "mood") || S.themeOf(slotRaw(h, "mood")); return th ? playMood(h, th) : doSearch(h, slotRaw(h, "mood")); } };
 const Today = { canHandle: (h) => isIntent(h, "SherOfDayIntent"),
-  async handle(h) { const c = await S.catalog(fetchJson), st = await state(h), s = S.sherOfDay(c); S.push(st, s);
-    const out = recite(h, c, st, s, say(h, `आज का शेर। ${pause()}`, `Today's sher. ${pause()}`)); await save(h, st); return out; } };
-
-// Shayar Radio: sher and meaning, one after another, through the audio player (pause, resume work).
-function playList(h, c, list, firstSpeech) {
-  const x = list[0]; const tok = JSON.stringify({ i: 0, q: list.map((y) => `${y.s.id}|${y.part}`) });
-  const rb = h.responseBuilder; if (firstSpeech) rb.speak(firstSpeech);
-  return rb.addAudioPlayerPlayDirective("REPLACE_ALL", S.url(c, x.s[x.part]), tok, 0, null, { title: x.s.ghazal, subtitle: x.s.poetEn || "Ghalib" }).withShouldEndSession(true).getResponse();
-}
-const Radio = { canHandle: (h) => isIntent(h, "RadioIntent"),
-  async handle(h) { const c = await S.catalog(fetchJson), st = await state(h), list = S.radioQueue(c, st, { poet: st.poet, theme: slotId(h, "theme") || st.theme }); await save(h, st);
-    return playList(h, c, list, say(h, "शायर रेडियो।", "Shayar Radio.")); } };
-const NearlyFinished = { canHandle: (h) => isType(h, "AudioPlayer.PlaybackNearlyFinished"),
-  async handle(h) { const c = await S.catalog(fetchJson), r = h.requestEnvelope.request; let t; try { t = JSON.parse(r.token); } catch (e) { return h.responseBuilder.getResponse(); }
-    let i = t.i + 1;
-    if (i >= t.q.length) { t.q = S.radioQueue(c, {}, {}).map((y) => `${y.s.id}|${y.part}`); i = 0; }
-    const [id, part] = t.q[i].split("|"), s = c.byId.get(id); if (!s) return h.responseBuilder.getResponse();
-    return h.responseBuilder.addAudioPlayerPlayDirective("ENQUEUE", S.url(c, s[part]), JSON.stringify({ i, q: t.q }), 0, r.token, { title: s.ghazal, subtitle: s.poetEn || "Ghalib" }).getResponse(); } };
-const AudioEvents = { canHandle: (h) => Alexa.getRequestType(h.requestEnvelope).startsWith("AudioPlayer.") || Alexa.getRequestType(h.requestEnvelope).startsWith("PlaybackController."), handle: (h) => h.responseBuilder.getResponse() };
-const Stop = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent", "AMAZON.StopIntent", "AMAZON.CancelIntent"),
-  handle: (h) => h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़, फिर मिलेंगे शेर के साथ।", "Shukriya. Khuda hafiz, until the next sher.")).withShouldEndSession(true).getResponse() };
-const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"),
-  async handle(h) { const ap = h.requestEnvelope.context.AudioPlayer || {}; const c = await S.catalog(fetchJson); let t; try { t = JSON.parse(ap.token); } catch (e) { return doNext(h); }
-    const [id, part] = t.q[t.i].split("|"), s = c.byId.get(id); if (!s) return doNext(h);
-    return h.responseBuilder.addAudioPlayerPlayDirective("REPLACE_ALL", S.url(c, s[part]), ap.token, ap.offsetInMilliseconds || 0, null).withShouldEndSession(true).getResponse(); } };
+  async handle(h) { const c = await cat(); const s = S.sherOfDay(c); return speakThenPlay(h, say(h, "आज का शेर।", "Today's sher."), { g: s.ghazalId, n: s.n, p: "r", m: "full", t: null }, true); } };
+const Yes = { canHandle: (h) => isIntent(h, "AMAZON.YesIntent", "IrshadIntent"), async handle(h) { const st = await state(h); return st.listing === "chapters" ? playChapter(h, 1) : speakThenPlay(h, ""); } };
+const No = { canHandle: (h) => isIntent(h, "AMAZON.NoIntent"), handle: (h) => h.responseBuilder.speak(say(h, "ठीक है। ख़ुदा हाफ़िज़।", "Alright. Khuda hafiz.")).withShouldEndSession(true).getResponse() };
 const Help = { canHandle: (h) => isIntent(h, "AMAZON.HelpIntent"),
-  async handle(h) { const st = await state(h); const q = ask(h, st, "next"); await save(h, st);
-    return h.responseBuilder.speak(say(h, `ये मुशायरा है, और शायर ख़ुद ग़ालिब। शेर पसंद आए तो 'वाह वाह' कहिए, दोबारा सुनना हो तो 'मुकर्रर'। 'अगला' या 'पिछला' कहिए, 'मतलब' पूछिए, 'पूरी ग़ज़ल' सुनिए, 'ग़ज़लों की लिस्ट' माँगिए, किसी ग़ज़ल का नाम लीजिए, या अपना मूड बताइए, जैसे 'मैं उदास हूँ' या 'कुछ रोमांटिक सुनाओ'। ${q}`,
-      `This is a mushaira, and the poet is Ghalib himself. Say 'wah wah' when you like a sher, and 'mukarrar' to hear it again. Say 'next' or 'back', ask for the 'meaning', 'the whole ghazal', or 'list the ghazals', ask for one by name, or tell me your mood, like 'I am sad' or 'something romantic'. ${q}`)).reprompt(q).getResponse(); } };
+  handle: (h) => speakThenPlay(h, say(h, `ग़ालिब ज़िंदा है में ग़ालिब अपनी ग़ज़लें ख़ुद सुनाते हैं, हर शेर के बाद उसका मतलब, ज़िंदगी के सात अध्यायों में। चलते चलते कहिए: अलेक्सा अगला, अलेक्सा पिछला, अलेक्सा रुको, या अलेक्सा फिर से चलाओ। और कुछ चाहिए तो 'अलेक्सा, ग़ालिब ज़िंदा है से पूछो' और फिर: अध्याय कौन से हैं, अध्याय तीन, ग़ज़लों की लिस्ट, कोई उम्मीद सुनाओ, मैं उदास हूँ, सिर्फ़ ग़ज़ल, मतलब के साथ, क्या चल रहा है, या ग़ालिब का ज़माना। ${pause(500)} अब जारी रखते हैं।`,
+    `In Ghalib Zinda Hai, Ghalib recites his ghazals himself, each sher followed by its meaning, through seven chapters of his life. While it plays, say: Alexa, next. Alexa, back. Alexa, pause. Or Alexa, resume. For anything else, say 'Alexa, ask Ghalib Zinda Hai', then: which chapters, chapter three, list the ghazals, play koi ummeed, I am sad, ghazal only, with meanings, what's playing, or tell me about his times. ${pause(500)} Now, let's carry on.`)) };
 const Fallback = { canHandle: (h) => isIntent(h, "AMAZON.FallbackIntent"),
-  async handle(h) { const st = await state(h); const q = st.offer ? say(h, OFFER[st.offer][0], OFFER[st.offer][1]) : ask(h, st, "next");
-    return h.responseBuilder.speak(say(h, `माफ़ कीजिए, समझ नहीं पाया। ${q}`, `Sorry, I didn't catch that. ${q}`)).reprompt(HINT(h)).getResponse(); } };
-const Ended = { canHandle: (h) => isType(h, "SessionEndedRequest"), handle: (h) => h.responseBuilder.getResponse() };
-const Errors = { canHandle: () => true, handle: (h, e) => { console.log("error", e && e.stack); return h.responseBuilder.speak(say(h, "माफ़ कीजिए, अभी कुछ गड़बड़ हुई। थोड़ी देर में फिर कोशिश कीजिए।", "Sorry, something went wrong. Please try again in a little while.")).getResponse(); } };
+  handle: (h) => speakThenPlay(h, say(h, "माफ़ कीजिए, समझ नहीं पाया। अध्याय, ग़ज़ल का नाम, या अपना मूड बताइए। अभी जारी रखते हैं।", "Sorry, I didn't catch that. Ask for a chapter, a ghazal by name, or your mood. For now, let's carry on.")) };
+const NoopAudioIntents = { canHandle: (h) => isIntent(h, "AMAZON.LoopOnIntent", "AMAZON.LoopOffIntent", "AMAZON.ShuffleOnIntent", "AMAZON.ShuffleOffIntent", "AMAZON.NavigateHomeIntent"),
+  handle: (h) => speakThenPlay(h, say(h, "ये अभी नहीं होता, पर ग़ज़लें चलती रहेंगी।", "That isn't available, but the ghazals play on.")) };
+const Ended = { canHandle: (h) => type(h) === "SessionEndedRequest", handle: (h) => h.responseBuilder.getResponse() };
+const Errors = { canHandle: () => true, handle: (h, e) => { console.log("error", e && e.stack); const t = type(h);
+  if (t.startsWith("AudioPlayer.") || t.startsWith("PlaybackController.")) return h.responseBuilder.getResponse();
+  return h.responseBuilder.speak(say(h, "माफ़ कीजिए, अभी कुछ गड़बड़ हुई। थोड़ी देर में फिर कोशिश कीजिए।", "Sorry, something went wrong. Please try again in a little while.")).getResponse(); } };
 
-let b = Alexa.SkillBuilders.custom().addRequestHandlers(Launch, Next, Prev, Repeat, Meaning, Praise, Yes, No, More, Who, FullGhazal, List, PlayGhazal, Pick, Poet, Mood, Search, Tap, Today, Radio, NearlyFinished, AudioEvents, Stop, Resume, Help, Fallback, Ended).addErrorHandlers(Errors);
+// Lists on an Echo Show screen (while audio plays, the screen shows the player with the sher and its picture).
+function screen(h, title, text, foot) {
+  const ifs = h.requestEnvelope.context?.System?.device?.supportedInterfaces || {}; if (!ifs["Alexa.Presentation.APL"]) return;
+  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "list", document: { type: "APL", version: "2023.2", mainTemplate: { parameters: ["d"], items: [{ type: "Container", width: "100vw", height: "100vh", items: [
+    { type: "Image", position: "absolute", source: "https://movies.lifeofline.com/series/ghalib/ch5.jpg", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
+    { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bcc" },
+    { type: "Container", paddingLeft: "6vw", paddingRight: "6vw", paddingTop: "6vh", items: [
+      { type: "Text", text: "${d.title}", color: "#d8b46a", fontSize: "5vh" },
+      { type: "Text", text: "${d.text}", color: "#fdf6e8", fontSize: "4.6vh", lineHeight: 1.45, paddingTop: "3vh" },
+      { type: "Text", text: "${d.foot}", color: "#a89a86", fontSize: "3.4vh", paddingTop: "3vh" } ] } ] }] } },
+    datasources: { d: { title, text: String(text).replace(/\n/g, "<br>"), foot: foot || "" } } });
+}
+
+let b = Alexa.SkillBuilders.custom().addRequestHandlers(Launch, NearlyFinished, Started, Stopped, Failed, OtherAudio, Buttons,
+  Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
+  PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
 exports.handler = b.lambda();
