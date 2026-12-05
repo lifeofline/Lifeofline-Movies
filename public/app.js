@@ -64,6 +64,10 @@ const SHOW_CONCEPTS = false;
 // [SHER_OF_DAY] opt-in: a rotating "Sher of the day" card on the home screen. Set to false to switch off.
 const SHER_OF_DAY = true;
 // [/SHER_OF_DAY]
+// [SHAYAR_MODE] opt-in: "Shayar mode" on the Ghalib Zinda Hai page: listen to Ghalib like the Alexa skill (sher, then meaning,
+// through his life), playing on with the screen off. All of it lives in shayar-mode.js. Set to false to switch it off.
+const SHAYAR_MODE = true;
+// [/SHAYAR_MODE]
 // Reels (short dramas) and Movies are switched off for viewers for now: the titles stay in the system (and in Admin),
 // but no tab, row, search result or "Coming soon" card shows them. Remove a kind from this list to bring it back.
 const HIDDEN_KINDS = new Set(["short", "movie"]);
@@ -1218,6 +1222,7 @@ async function route() {
   if (r === "play" && arg && sub) { const at = Math.max(0, Number(h.split("/")[3]) || 0); location.replace("#t/" + encodeURIComponent(arg)); setTimeout(() => play(arg, sub, false, false, at), 400); return; }
   if (r === "help" || r === "help-live") { location.replace("#home"); setTimeout(() => (r === "help-live" && S.user ? help.goLive() : help.open()), 300); return; }
   let html = "", tab = r;
+  /* [SHAYAR_MODE] */ if (SHAYAR_MODE && r === "shayar") { location.replace("#t/" + GHALIB_HERO); import("./shayar-mode.js").then((m) => m.openShayarMode({ premium: () => !!S.premium, hi: S.rlang === "hi" })); return; } /* [/SHAYAR_MODE] */
   if (r === "t") { html = await vTitle(arg, sub); tab = ""; }
   else if (r === "reels" || r === "movies") { location.replace("#home"); return; } // switched off for now (see HIDDEN_KINDS)
   else if (r === "series") html = vGrid(r);
@@ -1256,6 +1261,7 @@ async function route() {
   if (S.toChaps) { S.toChaps = false; $("#episodes")?.scrollIntoView({ block: "start" }); }
   if (S.tv) setTimeout(() => { const f = $("#app [data-nav]:not(input):not(textarea)"); if (f && !document.activeElement?.closest("#app")) f.focus({ preventScroll: true }); }, 30);
   if (r === "t") fillThumbs(arg);
+  /* [SHAYAR_MODE] */ if (SHAYAR_MODE && r === "t" && arg === GHALIB_HERO) $(".dact")?.insertAdjacentHTML("beforeend", `<a class="btn ghost" href="#shayar" data-nav>🎧 ${tr("Shayar mode", "शायर मोड")}</a>`); /* [/SHAYAR_MODE] */
   if (r === "signin" && S.tv && !S.user) tvPair(); else tvPairStop();
   backPill(r);
   mountFlips(); fillContNames(); if (tab === "home") fillGhalibEps();
