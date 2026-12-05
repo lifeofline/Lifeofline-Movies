@@ -1,4 +1,4 @@
-// Ghalib Zinda Hai (Lifeofline) on Alexa. Ghalib recites his ghazals in his own voice, each sher followed by its meaning,
+// Ghalib Zinda Hai on Alexa, by Vijender Dalal. Ghalib recites his ghazals in his own voice, each sher followed by its meaning,
 // ghazal after ghazal through the seven chapters of his life, without stopping to ask. The listener steers only when
 // they want to: "Alexa, next / back / pause", or "Alexa, ask Ghalib Zinda Hai for chapter three / which chapters /
 // the whole ghazal only / I am sad / play koi ummeed / what's playing / tell me about his times".
@@ -34,13 +34,14 @@ function meta(h, c, pos) {
   const g = c.gById.get(pos.g), ch = pos.p === "c" ? (c.chapters.find((x) => x.n === pos.c) || S.chapterOf(c, pos.g)) : S.chapterOf(c, pos.g);
   const where = `${say(h, "एपिसोड", "Episode")} ${g ? g.ep : ""} · ${say(h, "अध्याय", "Chapter")} ${ch ? ch.n : ""}: ${chName(h, ch)}${g && g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   let title, sub;
-  if (pos.p === "c" && pos.c === "finale") { title = say(h, "आख़िरी बात: 1869", "Finale: 1869"); sub = say(h, "ग़ालिब ज़िंदा है", "Ghalib Zinda Hai"); }
+  if (pos.p === "c" && pos.c === "finale") { title = say(h, "आख़िरी बात: 1869", "Finale: 1869"); sub = say(h, "ग़ालिब ज़िंदा है · विजेंदर दलाल की पेशकश", "Ghalib Zinda Hai · By Vijender Dalal"); }
   else if (pos.p === "c") { title = say(h, `अध्याय ${ch.n}: ${ch.hi}`, `Chapter ${ch.n}: ${ch.en}`); sub = ch.yrs; }
   else if (pos.p === "i") { title = g ? g.nameHi : ""; sub = where; }
   else { const s = S.sherAt(c, pos); const lines = String(s.text || "").split("\n");
     // the sher alone on screen: first misra on the first line, second on the second
     title = lines[0] || ""; sub = pos.p === "m" ? `${say(h, "मतलब", "Meaning")} · ${lines[1] || ""}` : (lines[1] || ""); }
-  const m = { title, subtitle: sub };
+  // Ghalib's portrait in the small picture slot (instead of the default music icon); the painting stays behind
+  const m = { title, subtitle: sub, art: { sources: [{ url: "https://movies.lifeofline.com/shayar/ghalib-art.jpg" }] } };
   // picture only in the background, so the text has the full width
   const bg = pos.p === "c" ? ch && ch.img : (g && g.pic) || (ch && ch.img);
   if (bg) m.backgroundImage = { sources: [{ url: bg }] };
@@ -75,8 +76,8 @@ const Launch = { canHandle: (h) => type(h) === "LaunchRequest",
     if (back) { const g = c.gById.get(st.resume.pos.g); const pos = { ...st.resume.pos, p: "r", t: null };
       return speakThenPlay(h, say(h, `आदाब, फिर से ख़ुश-आमदीद। वहीं से शुरू करते हैं: '${g.nameHi}'।`, `Aadaab, welcome back. Picking up where you left off: ${g.title}.`), pos, true); }
     const ch = c.chapters[0];
-    const intro = say(h, `आदाब। ग़ालिब ज़िंदा है, लाइफ़ऑफ़लाइन की पेशकश। मिर्ज़ा ग़ालिब, सत्रह सौ सत्तानवे से अठारह सौ उनहत्तर, अपनी ग़ज़लें ख़ुद सुनाएँगे, हर शेर के बाद उसका मतलब, उनकी ज़िंदगी के सात अध्यायों में, एक के बाद एक। ${pause(300)} बीच में कभी भी कहिए: अलेक्सा अगला, अलेक्सा पिछला, या अलेक्सा रुको। अध्याय, ग़ज़लों की लिस्ट, या अपने मूड का शेर चाहिए, तो कहिए: अलेक्सा, ग़ालिब ज़िंदा है से पूछो, अध्याय कौन से हैं। ${pause(500)} शुरू करते हैं। `,
-      `Aadaab. Ghalib Zinda Hai, from Lifeofline. Mirza Ghalib, 1797 to 1869, recites his own ghazals, each sher followed by its meaning, through the seven chapters of his life. ${pause(300)} Any time, say: Alexa, next. Alexa, back. Or Alexa, pause. For chapters, a list of ghazals, or a sher for your mood, say: Alexa, ask Ghalib Zinda Hai which chapters. ${pause(500)} Let us begin. `);
+    const intro = say(h, `आदाब। ग़ालिब ज़िंदा है, विजेंदर दलाल की पेशकश। मिर्ज़ा ग़ालिब, सत्रह सौ सत्तानवे से अठारह सौ उनहत्तर, अपनी ग़ज़लें ख़ुद सुनाएँगे, हर शेर के बाद उसका मतलब, उनकी ज़िंदगी के सात अध्यायों में, एक के बाद एक। ${pause(300)} बीच में कभी भी कहिए: अलेक्सा अगला, अलेक्सा पिछला, या अलेक्सा रुको। अध्याय, ग़ज़लों की लिस्ट, या अपने मूड का शेर चाहिए, तो कहिए: अलेक्सा, ग़ालिब ज़िंदा है से पूछो, अध्याय कौन से हैं। ${pause(500)} शुरू करते हैं। `,
+      `Aadaab. Ghalib Zinda Hai, by Vijender Dalal. Mirza Ghalib, 1797 to 1869, recites his own ghazals, each sher followed by its meaning, through the seven chapters of his life. ${pause(300)} Any time, say: Alexa, next. Alexa, back. Or Alexa, pause. For chapters, a list of ghazals, or a sher for your mood, say: Alexa, ask Ghalib Zinda Hai which chapters. ${pause(500)} Let us begin. `);
     return speakThenPlay(h, intro + say(h, `अध्याय एक: ${ch.hi}, ${ch.yrs.replace("–", " से ")}।`, `Chapter one: ${ch.en}, ${ch.yrs.replace("–", " to ")}.`), chapterStart(c, ch), true); } };
 
 // ---- the audio player's own events ----
