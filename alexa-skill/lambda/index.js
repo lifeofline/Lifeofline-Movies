@@ -34,14 +34,17 @@ function meta(h, c, pos) {
   const g = c.gById.get(pos.g), ch = pos.p === "c" ? (c.chapters.find((x) => x.n === pos.c) || S.chapterOf(c, pos.g)) : S.chapterOf(c, pos.g);
   const where = `${say(h, "एपिसोड", "Episode")} ${g ? g.ep : ""} · ${say(h, "अध्याय", "Chapter")} ${ch ? ch.n : ""}: ${chName(h, ch)}${g && g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   let title, sub;
-  if (pos.p === "c" && pos.c === "finale") { title = say(h, "आख़िरी बात: 1869", "Finale: 1869"); sub = say(h, "ग़ालिब ज़िंदा है · विजेंदर दलाल की पेशकश", "Ghalib Zinda Hai · By Vijender Dalal"); }
+  if (pos.p === "c" && pos.c === "finale") { title = say(h, "आख़िरी बात: 1869", "Finale: 1869"); sub = say(h, "ग़ालिब ज़िंदा है · विजेंदर दलाल की पेशकश", "Ghalib Zinda Hai by Vijender Dalal"); }
   else if (pos.p === "c") { title = say(h, `अध्याय ${ch.n}: ${ch.hi}`, `Chapter ${ch.n}: ${ch.en}`); sub = ch.yrs; }
   else if (pos.p === "i") { title = g ? g.nameHi : ""; sub = where; }
   else { const s = S.sherAt(c, pos); const lines = String(s.text || "").split("\n");
     // the sher alone on screen: first misra on the first line, second on the second
     title = lines[0] || ""; sub = pos.p === "m" ? `${say(h, "मतलब", "Meaning")} · ${lines[1] || ""}` : (lines[1] || ""); }
+  // Ghalib's portrait with movies.lifeofline.com and the episode (or chapter) number
+  const ART = "https://movies.lifeofline.com/shayar/art3/";
+  const artName = pos.p === "c" ? (pos.c === "finale" ? "main.jpg" : `ch${pos.c}.jpg`) : g && g.ep ? `ep${g.ep}.jpg` : "main.jpg";
   // Ghalib's portrait in the small picture slot (instead of the default music icon); the painting stays behind
-  const m = { title, subtitle: sub, art: { sources: [{ url: "https://movies.lifeofline.com/shayar/ghalib-art-v2.jpg" }] } };
+  const m = { title, subtitle: sub, art: { sources: [{ url: ART + artName }] } };
   // picture only in the background, so the text has the full width
   const bg = pos.p === "c" ? ch && ch.img : (g && g.pic) || (ch && ch.img);
   if (bg) m.backgroundImage = { sources: [{ url: bg }] };
