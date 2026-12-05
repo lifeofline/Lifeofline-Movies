@@ -213,8 +213,6 @@
             "ghazal {ghazal}",
             "recite {ghazal}",
             "{ghazal}",
-            "search {ghazal}",
-            "find {ghazal}",
             "woh ghazal {ghazal}"
           ],
           "slots": [
@@ -285,18 +283,62 @@
           ]
         },
         {
-          "name": "ThemeIntent",
+          "name": "MoodIntent",
           "samples": [
-            "something on {theme}",
-            "a sher about {theme}",
-            "{theme} pe kuch",
-            "{theme} par sher",
-            "{theme} wala sher"
+            "i am {mood}",
+            "i'm {mood}",
+            "i am feeling {mood}",
+            "i feel {mood}",
+            "feeling {mood}",
+            "i am in a {mood} mood",
+            "{mood} mood",
+            "mood {mood} hai",
+            "mera mood {mood} hai",
+            "main {mood} hoon",
+            "aaj main {mood} hoon",
+            "aaj {mood} hoon",
+            "dil {mood} hai",
+            "mera dil {mood} hai",
+            "something {mood}",
+            "kuch {mood} sunao",
+            "{mood} sher",
+            "{mood} wala sher",
+            "a {mood} sher",
+            "play something {mood}"
           ],
           "slots": [
             {
-              "name": "theme",
-              "type": "THEME"
+              "name": "mood",
+              "type": "MOOD"
+            }
+          ]
+        },
+        {
+          "name": "SearchIntent",
+          "samples": [
+            "search {q}",
+            "search for {q}",
+            "find {q}",
+            "look for {q}",
+            "dhoondo {q}",
+            "khojo {q}",
+            "something about {q}",
+            "something on {q}",
+            "a sher about {q}",
+            "a sher on {q}",
+            "sher on {q}",
+            "{q} pe sher",
+            "{q} par sher",
+            "{q} pe kuch sunao",
+            "{q} par kuch sunao",
+            "wo sher jisme {q}",
+            "the sher with {q}",
+            "sher with the words {q}"
+          ],
+          "slots": [
+            {
+              "name": "q",
+              "type": "AMAZON.SearchQuery"
             }
           ]
         },
@@ -845,6 +887,180 @@
                   "Mir",
                   "Meer",
                   "Mir Taqi Mir"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "MOOD",
+          "values": [
+            {
+              "id": "dard",
+              "name": {
+                "value": "sad",
+                "synonyms": [
+                  "udaas",
+                  "udas",
+                  "dukhi",
+                  "upset",
+                  "low",
+                  "down",
+                  "depressed",
+                  "gham mein",
+                  "उदास",
+                  "दुखी",
+                  "ग़मगीन",
+                  "परेशान",
+                  "sad sad"
+                ]
+              }
+            },
+            {
+              "id": "bewafai",
+              "name": {
+                "value": "heartbroken",
+                "synonyms": [
+                  "dil toota",
+                  "toota hua",
+                  "dhokha khaya",
+                  "betrayed",
+                  "cheated",
+                  "bewafai",
+                  "दिल टूटा",
+                  "टूटा हुआ",
+                  "धोखा खाया",
+                  "बेवफ़ाई"
+                ]
+              }
+            },
+            {
+              "id": "ishq",
+              "name": {
+                "value": "romantic",
+                "synonyms": [
+                  "in love",
+                  "pyaar mein",
+                  "ishq mein",
+                  "loving",
+                  "romance",
+                  "प्यार में",
+                  "इश्क़ में",
+                  "रोमांटिक",
+                  "आशिक़ाना"
+                ]
+              }
+            },
+            {
+              "id": "yaad",
+              "name": {
+                "value": "missing someone",
+                "synonyms": [
+                  "nostalgic",
+                  "yaad aa rahi",
+                  "kisi ki yaad mein",
+                  "याद में",
+                  "किसी की याद"
+                ]
+              }
+            },
+            {
+              "id": "tanhai",
+              "name": {
+                "value": "lonely",
+                "synonyms": [
+                  "alone",
+                  "akela",
+                  "akeli",
+                  "tanha",
+                  "अकेला",
+                  "अकेली",
+                  "तन्हा"
+                ]
+              }
+            },
+            {
+              "id": "umeed",
+              "name": {
+                "value": "hopeful",
+                "synonyms": [
+                  "motivated",
+                  "inspired",
+                  "positive",
+                  "हौसले में",
+                  "उम्मीद में",
+                  "मोटिवेटेड"
+                ]
+              }
+            },
+            {
+              "id": "mazah",
+              "name": {
+                "value": "happy",
+                "synonyms": [
+                  "khush",
+                  "cheerful",
+                  "mast",
+                  "funny",
+                  "witty",
+                  "good mood",
+                  "ख़ुश",
+                  "खुश",
+                  "मस्त",
+                  "मज़ेदार"
+                ]
+              }
+            },
+            {
+              "id": "sharab",
+              "name": {
+                "value": "party",
+                "synonyms": [
+                  "drunk",
+                  "nashe mein",
+                  "partying",
+                  "sharabi",
+                  "पार्टी",
+                  "नशे में"
+                ]
+              }
+            },
+            {
+              "id": "sufi",
+              "name": {
+                "value": "spiritual",
+                "synonyms": [
+                  "peaceful",
+                  "sukoon",
+                  "calm",
+                  "ruhani",
+                  "रूहानी",
+                  "सुकून में",
+                  "शांत"
+                ]
+              }
+            },
+            {
+              "id": "zindagi",
+              "name": {
+                "value": "philosophical",
+                "synonyms": [
+                  "thoughtful",
+                  "deep",
+                  "soch mein",
+                  "सोच में",
+                  "गहरा"
+                ]
+              }
+            },
+            {
+              "id": "intezar",
+              "name": {
+                "value": "waiting",
+                "synonyms": [
+                  "impatient",
+                  "intezaar mein",
+                  "इंतज़ार में"
                 ]
               }
             }
