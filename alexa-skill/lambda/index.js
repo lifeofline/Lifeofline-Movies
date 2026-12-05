@@ -147,7 +147,8 @@ async function playerDoc(h, c, st, pos, text) {
   if (text) h.responseBuilder.speak(text);
   const head = `${say(h, "एपिसोड", "Episode")} ${g.ep} · ${say(h, "अध्याय", "Chapter")} ${ch.n}: ${hi(h) ? ch.hi : ch.en}${g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   const art = `https://movies.lifeofline.com/shayar/art4/ep${g.ep}.jpg`;
-  const fit = (x) => { const L = Math.max(String(x.l1 || "").length, String(x.l2 || "").length, 1); return `${Math.max(3.2, Math.min(6.2, 150 / L)).toFixed(1)}vh`; }; // each misra on one line
+  const vis = (t) => String(t || "").replace(/[\u0900-\u0903\u093A-\u094F\u0951-\u0957\u0962\u0963]/g, "").length; // letters you see
+  const fit = (x) => { const L = Math.max(vis(x.l1), vis(x.l2), 1); return `${Math.max(3.2, Math.min(6.2, 150 / L)).toFixed(1)}vh`; }; // each misra on one line
   playerScreen(h, { tracks: tracks.map((t) => { const x = trackText(h, c, t.pos); return { url: t.url, ...x, fs: fit(x) }; }), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
   return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
 }
