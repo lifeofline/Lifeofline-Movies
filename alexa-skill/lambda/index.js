@@ -147,7 +147,8 @@ async function playerDoc(h, c, st, pos, text) {
   if (text) h.responseBuilder.speak(text);
   const head = `${say(h, "एपिसोड", "Episode")} ${g.ep} · ${say(h, "अध्याय", "Chapter")} ${ch.n}: ${hi(h) ? ch.hi : ch.en}${g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
   const art = `https://movies.lifeofline.com/shayar/art4/ep${g.ep}.jpg`;
-  playerScreen(h, { tracks: tracks.map((t) => ({ url: t.url, ...trackText(h, c, t.pos) })), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
+  const fit = (x) => { const L = Math.max(String(x.l1 || "").length, String(x.l2 || "").length, 1); return `${Math.max(3.2, Math.min(6.2, 150 / L)).toFixed(1)}vh`; }; // each misra on one line
+  playerScreen(h, { tracks: tracks.map((t) => { const x = trackText(h, c, t.pos); return { url: t.url, ...x, fs: fit(x) }; }), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
   return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
 }
 function playerControl(h, command, text) {
@@ -173,8 +174,8 @@ function playerScreen(h, d, delay) {
             { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
             { type: "Text", text: "${gz.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
             { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
-            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1.5vh" },
-            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1vh" } ] } ] },
+            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 },
+            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1vh", maxLines: 2 } ] } ] },
         { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
           btn("⏮", [{ type: "SendEvent", arguments: ["prev"] }]), { type: "Frame", width: "1.5vw" },
           btn("⏸", media("pause")), { type: "Frame", width: "1.5vw" }, btn("▶", media("play")), { type: "Frame", width: "1.5vw" },
