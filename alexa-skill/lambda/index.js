@@ -26,7 +26,7 @@ async function state(h) {
   if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } am.setSessionAttributes(st); }
   return st;
 }
-async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
+async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ptracks, pnext, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
 
 // ---- playing ----
 const chName = (h, ch) => (ch ? (hi(h) ? ch.hi : ch.en) : "");
@@ -58,7 +58,7 @@ function play(h, c, pos, behavior = "REPLACE_ALL", offset = 0, prevToken = null)
 }
 const ctxPos = (h) => { try { return JSON.parse(h.requestEnvelope.context.AudioPlayer.token); } catch (e) { return null; } };
 const ctxOff = (h) => h.requestEnvelope.context?.AudioPlayer?.offsetInMilliseconds || 0;
-async function current(h) { const st = await state(h); return ctxPos(h) || (st.resume && st.resume.pos) || null; }
+async function current(h) { const st = await state(h); if (playerMode(h)) return (st.resume && st.resume.pos) || null; return ctxPos(h) || (st.resume && st.resume.pos) || null; }
 const startPos = (c) => S.openingOf(c, (c.chapters[0] && c.chapters[0].ghazals[0]) || c.ghazals[0].id, { m: "full", t: null });
 // A chapter starts with Ghalib's own chapter opening (when we have it), then its first ghazal's episode opening.
 const chapterStart = (c, ch) => (ch.open ? { g: ch.ghazals[0], n: 1, p: "c", c: ch.n, m: "full", t: null } : S.openingOf(c, ch.ghazals[0], { m: "full", t: null }));
@@ -68,6 +68,11 @@ async function speakThenPlay(h, text, pos, fresh) {
   let off = 0; if (!pos) { pos = ctxPos(h) || (st.resume && st.resume.pos); off = ctxOff(h) || (st.resume && st.resume.off) || 0; }
   if (!pos) pos = startPos(c);
   if (fresh) off = 0;
+  if (playerMode(h)) {
+    // Echo Show: stay inside the skill's own player screen. Nothing new to play → just speak and carry on.
+    if (!fresh && st.ptracks && st.ptracks.length) { if (text) h.responseBuilder.speak(text); return playerControl(h, "play", text).getResponse(); }
+    return playerDoc(h, c, st, pos, text);
+  }
   st.resume = { pos, off }; await save(h, st);
   if (text) h.responseBuilder.speak(text);
   return play(h, c, pos, "REPLACE_ALL", off).withShouldEndSession(true).getResponse();
@@ -108,11 +113,75 @@ const Buttons = { canHandle: (h) => type(h).startsWith("PlaybackController."),
 // ---- steering by voice ----
 const Next = { canHandle: (h) => isIntent(h, "AMAZON.NextIntent", "NextSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.nextSher(c, (await current(h)) || startPos(c)), true); } };
 const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.prevSher(c, (await current(h)) || startPos(c)), true); } };
-const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
+const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { if (playerMode(h)) return playerControl(h, "pause").getResponse(); const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
 const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
   async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); }
     return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
 const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
+// ---- the Echo Show player (session stays open: the listener can say "Alexa, chapter two" without the skill's name) ----
+const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
+const speechMs = (text) => Math.min(70000, 700 + 80 * String(text || "").replace(/<[^>]*>/g, "").length);
+// The clips from pos to the end of its ghazal (with the chapter opening before it, and the finale after the last one).
+function trackList(c, pos) {
+  const out = []; let p = pos;
+  for (let i = 0; i < 90; i++) {
+    let path = S.pathOf(c, p); if (!path) { p = S.firstOf(c, p.g, p); path = S.pathOf(c, p); }
+    if (p.p === "r" || p.p === "m") { const sh = S.sherAt(c, p); p = { ...p, g: sh.ghazalId, n: sh.n, p: p.p === "m" && sh.m ? "m" : "r" }; }
+    out.push({ pos: p, url: S.url(c, path) });
+    const nx = S.nextPos(c, p);
+    if (p.t) { if (out.length >= 12) return { tracks: out, next: nx }; p = nx; continue; }
+    if ((nx.p === "c" && nx.c !== "finale") || (nx.g !== p.g && nx.c !== "finale")) return { tracks: out, next: nx };
+    p = nx;
+  }
+  return { tracks: out, next: S.nextPos(c, p) };
+}
+function trackText(h, c, pos) {
+  if (pos.p === "c" || pos.p === "i") { const m = meta(h, c, pos); return { l1: m.title, l2: m.subtitle, tag: pos.p === "i" ? say(h, "शुरुआत", "Opening") : "" }; }
+  const sh = S.sherAt(c, pos); const lines = String(sh.text || "").split("\n");
+  return { l1: lines[0] || "", l2: lines[1] || "", tag: pos.p === "m" ? say(h, "मतलब", "Meaning") : say(h, `शेर ${sh.n}`, `Sher ${sh.n}`) };
+}
+async function playerDoc(h, c, st, pos, text) {
+  const { tracks, next } = trackList(c, pos);
+  const gid = (tracks.find((t) => t.pos.p !== "c") || tracks[0]).pos.g; const g = c.gById.get(gid); const ch = S.chapterOf(c, gid);
+  st.ptracks = tracks.map((t) => t.pos); st.pnext = next; st.resume = { pos: tracks[0].pos, off: 0 }; await save(h, st);
+  if (text) h.responseBuilder.speak(text);
+  const head = `${say(h, "एपिसोड", "Episode")} ${g.ep} · ${say(h, "अध्याय", "Chapter")} ${ch.n}: ${hi(h) ? ch.hi : ch.en}${g.year ? ` · ${say(h, "सन", "c.")} ${g.year}` : ""}`;
+  const art = `https://movies.lifeofline.com/shayar/art4/ep${g.ep}.jpg`;
+  playerScreen(h, { tracks: tracks.map((t) => ({ url: t.url, ...trackText(h, c, t.pos) })), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
+  return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+}
+function playerControl(h, command, text) {
+  return h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.ExecuteCommands", token: "player", commands: [{ type: "ControlMedia", componentId: "player", command, delay: text ? speechMs(text) : 0 }] });
+}
+// The player screen: Ghalib's portrait (episode number on it), the sher in large letters, and buttons to touch.
+function playerScreen(h, d, delay) {
+  const btn = (label, cmds, wide) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: "#ffffff22", borderRadius: "1.2vh", paddingLeft: wide ? "2vw" : "1.6vw", paddingRight: wide ? "2vw" : "1.6vw", paddingTop: "1.2vh", paddingBottom: "1.2vh",
+    item: { type: "Text", text: label, color: CREAM, fontSize: "3.6vh", fontWeight: "700", textAlign: "center" } } });
+  const media = (cmd) => [{ type: "ControlMedia", componentId: "player", command: cmd }];
+  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { payload: d },
+    document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
+      onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
+      mainTemplate: { parameters: ["payload"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }], items: [
+        { type: "Image", position: "absolute", source: "${payload.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
+        { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bd0" },
+        { type: "Video", id: "player", width: "1px", height: "1px", audioTrack: "foreground", autoplay: false, source: d.tracks.map((t) => ({ url: t.url })),
+          onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
+          onEnd: [{ type: "SendEvent", arguments: ["ended"] }] },
+        { type: "Container", direction: "row", width: "100vw", height: "80vh", paddingLeft: "4vw", paddingRight: "4vw", paddingTop: "5vh", items: [
+          { type: "Image", source: "${payload.art}", width: "36vw", height: "36vw", scale: "best-fit", borderRadius: "2vh" },
+          { type: "Container", grow: 1, shrink: 1, paddingLeft: "4vw", justifyContent: "center", items: [
+            { type: "Text", text: "${payload.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
+            { type: "Text", text: "${payload.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
+            { type: "Text", text: "${payload.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
+            { type: "Text", text: "${payload.tracks[idx].l1}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1.5vh" },
+            { type: "Text", text: "${payload.tracks[idx].l2}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1vh" } ] } ] },
+        { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
+          btn("⏮", [{ type: "SendEvent", arguments: ["prev"] }]), { type: "Frame", width: "1.5vw" },
+          btn("⏸", media("pause")), { type: "Frame", width: "1.5vw" }, btn("▶", media("play")), { type: "Frame", width: "1.5vw" },
+          btn("⏭", [{ type: "SendEvent", arguments: ["next"] }]), { type: "Frame", width: "3vw" },
+          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true), { type: "Frame", width: "1.5vw" },
+          btn(say(h, "✕ बंद", "✕ Exit"), [{ type: "SendEvent", arguments: ["exit"] }], true) ] } ] }] } } });
+}
 const StartOver = { canHandle: (h) => isIntent(h, "AMAZON.StartOverIntent", "FullGhazalIntent"),
   async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const g = c.gById.get(p.g);
     return speakThenPlay(h, say(h, `पूरी ग़ज़ल, शुरू से: '${g.nameHi}'।`, `The whole ghazal from the start: ${g.title}.`), S.openingOf(c, p.g, { ...p, t: null }), true); } };
@@ -208,6 +277,11 @@ const Touch = { canHandle: (h) => type(h) === "Alexa.Presentation.APL.UserEvent"
       chapterScreen(h, c, ch);
       return h.responseBuilder.speak(say(h, `अध्याय ${ch.n}, ${ch.hi}: ${ch.ghazals.length} ग़ज़लें। किसी को छूकर चलाइए।`, `Chapter ${ch.n}, ${ch.en}: ${ch.ghazals.length} ghazals. Tap one to play it.`)).getResponse(); }
     if (what === "playChapter") return playChapter(h, +arg);
+    if (what === "track") { const st = await state(h); const p = st.ptracks && st.ptracks[+arg]; if (p) { st.resume = { pos: p, off: 0 }; await save(h, st); } return h.responseBuilder.getResponse(); }
+    if (what === "ended") { const st = await state(h); return speakThenPlay(h, "", st.pnext || startPos(c), true); }
+    if (what === "next") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextSher(c, p), true); }
+    if (what === "prev") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.prevSher(c, p), true); }
+    if (what === "exit") return h.responseBuilder.speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse();
     if (what === "ghazal") { const g = c.gById.get(arg); if (g) return playGhazal(h, g, say(h, `एपिसोड ${g.ep}: '${g.nameHi}'।`, `Episode ${g.ep}: ${g.title}.`)); }
     if (what === "chapters") { chaptersScreen(h, c); const st = await state(h); st.listing = "chapters"; await save(h, st);
       return h.responseBuilder.speak(say(h, "सात अध्याय। किसी को छूकर खोलिए।", "Seven chapters. Tap one to open it.")).getResponse(); }
