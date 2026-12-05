@@ -98,7 +98,6 @@ MOOD = [
     ("tanhai", "lonely", ["alone", "akela", "akeli", "tanha", "अकेला", "अकेली", "तन्हा"]),
     ("umeed", "hopeful", ["motivated", "inspired", "positive", "हौसले में", "उम्मीद में", "मोटिवेटेड"]),
     ("mazah", "happy", ["khush", "cheerful", "mast", "funny", "witty", "good mood", "ख़ुश", "खुश", "मस्त", "मज़ेदार"]),
-    ("sharab", "party", ["drunk", "nashe mein", "partying", "sharabi", "पार्टी", "नशे में"]),
     ("sufi", "spiritual", ["peaceful", "sukoon", "calm", "ruhani", "रूहानी", "सुकून में", "शांत"]),
     ("zindagi", "philosophical", ["thoughtful", "deep", "soch mein", "सोच में", "गहरा"]),
     ("intezar", "waiting", ["impatient", "intezaar mein", "इंतज़ार में"]),

@@ -2573,20 +2573,6 @@
               }
             },
             {
-              "id": "sharab",
-              "name": {
-                "value": "party",
-                "synonyms": [
-                  "drunk",
-                  "nashe mein",
-                  "partying",
-                  "sharabi",
-                  "पार्टी",
-                  "नशे में"
-                ]
-              }
-            },
-            {
               "id": "sufi",
               "name": {
                 "value": "spiritual",
