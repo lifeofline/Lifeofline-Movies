@@ -1,0 +1,331 @@
+{
+ "interactionModel": {
+  "languageModel": {
+   "invocationName": "लाइफ़ऑफ़लाइन शायर",
+   "intents": [
+    {
+     "name": "NextSherIntent",
+     "slots": [],
+     "samples": [
+      "अगला",
+      "अगला शेर",
+      "एक और",
+      "और सुनाओ",
+      "एक शेर सुनाओ",
+      "शेर सुनाओ",
+      "कोई शेर सुनाओ",
+      "next",
+      "next sher",
+      "agla"
+     ]
+    },
+    {
+     "name": "RepeatSherIntent",
+     "slots": [],
+     "samples": [
+      "दोबारा",
+      "फिर से",
+      "फिर से सुनाओ",
+      "एक बार और",
+      "दोबारा सुनाओ"
+     ]
+    },
+    {
+     "name": "MeaningIntent",
+     "slots": [],
+     "samples": [
+      "मतलब",
+      "इसका मतलब",
+      "मतलब बताओ",
+      "इसका मतलब क्या है",
+      "समझाओ",
+      "इसे समझाओ",
+      "matlab",
+      "meaning"
+     ]
+    },
+    {
+     "name": "WhoIntent",
+     "slots": [],
+     "samples": [
+      "किसका है",
+      "ये किसका है",
+      "किसका शेर है",
+      "किस ग़ज़ल से है",
+      "किसने लिखा",
+      "किसने लिखा है"
+     ]
+    },
+    {
+     "name": "PoetIntent",
+     "slots": [
+      {
+       "name": "poet",
+       "type": "POET"
+      }
+     ],
+     "samples": [
+      "{poet} का सुनाओ",
+      "{poet} का शेर",
+      "{poet} का शेर सुनाओ",
+      "{poet} सुनाओ",
+      "{poet} की ग़ज़ल",
+      "{poet}"
+     ]
+    },
+    {
+     "name": "ThemeIntent",
+     "slots": [
+      {
+       "name": "theme",
+       "type": "THEME"
+      }
+     ],
+     "samples": [
+      "{theme} पे कुछ",
+      "{theme} पर कुछ",
+      "{theme} पर शेर",
+      "{theme} वाला",
+      "{theme} वाला शेर",
+      "{theme} का शेर",
+      "कुछ {theme} पर"
+     ]
+    },
+    {
+     "name": "FullGhazalIntent",
+     "slots": [],
+     "samples": [
+      "पूरी ग़ज़ल",
+      "पूरी ग़ज़ल सुनाओ",
+      "पूरी गजल सुनाओ",
+      "ये पूरी ग़ज़ल",
+      "पूरा सुनाओ"
+     ]
+    },
+    {
+     "name": "SherOfDayIntent",
+     "slots": [],
+     "samples": [
+      "आज का शेर",
+      "आज का शेर सुनाओ",
+      "आज का शेर क्या है"
+     ]
+    },
+    {
+     "name": "RadioIntent",
+     "slots": [
+      {
+       "name": "theme",
+       "type": "THEME"
+      }
+     ],
+     "samples": [
+      "शायर रेडियो",
+      "शायर रेडियो चलाओ",
+      "रेडियो चलाओ",
+      "लगातार सुनाओ",
+      "{theme} रेडियो",
+      "{theme} रेडियो चलाओ"
+     ]
+    },
+    {
+     "name": "AMAZON.CancelIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.HelpIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.StopIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.NavigateHomeIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.FallbackIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.PauseIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.ResumeIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.RepeatIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.NextIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.YesIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.NoIntent",
+     "samples": []
+    }
+   ],
+   "types": [
+    {
+     "name": "THEME",
+     "values": [
+      {
+       "id": "ishq",
+       "name": {
+        "value": "इश्क़",
+        "synonyms": [
+         "इश्क",
+         "मोहब्बत",
+         "प्यार",
+         "love",
+         "romance",
+         "ishq",
+         "mohabbat"
+        ]
+       }
+      },
+      {
+       "id": "dard",
+       "name": {
+        "value": "दर्द",
+        "synonyms": [
+         "ग़म",
+         "गम",
+         "उदासी",
+         "sad",
+         "sorrow",
+         "pain",
+         "dard",
+         "gham"
+        ]
+       }
+      },
+      {
+       "id": "sufi",
+       "name": {
+        "value": "सूफ़ी",
+        "synonyms": [
+         "ख़ुदा",
+         "खुदा",
+         "रूहानी",
+         "sufi",
+         "god",
+         "spiritual"
+        ]
+       }
+      },
+      {
+       "id": "dilli",
+       "name": {
+        "value": "दिल्ली",
+        "synonyms": [
+         "देहली",
+         "delhi",
+         "dilli"
+        ]
+       }
+      },
+      {
+       "id": "sharab",
+       "name": {
+        "value": "शराब",
+        "synonyms": [
+         "मय",
+         "साक़ी",
+         "wine",
+         "sharab",
+         "saqi"
+        ]
+       }
+      },
+      {
+       "id": "zindagi",
+       "name": {
+        "value": "ज़िंदगी",
+        "synonyms": [
+         "जिंदगी",
+         "हयात",
+         "life",
+         "zindagi"
+        ]
+       }
+      },
+      {
+       "id": "intezar",
+       "name": {
+        "value": "इंतज़ार",
+        "synonyms": [
+         "इंतजार",
+         "waiting",
+         "intezaar"
+        ]
+       }
+      },
+      {
+       "id": "umeed",
+       "name": {
+        "value": "उम्मीद",
+        "synonyms": [
+         "आस",
+         "hope",
+         "umeed"
+        ]
+       }
+      },
+      {
+       "id": "mazah",
+       "name": {
+        "value": "मज़ाक़",
+        "synonyms": [
+         "मज़ेदार",
+         "हँसी",
+         "funny",
+         "humour",
+         "witty"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "POET",
+     "values": [
+      {
+       "id": "ghalib",
+       "name": {
+        "value": "ग़ालिब",
+        "synonyms": [
+         "गालिब",
+         "मिर्ज़ा ग़ालिब",
+         "असद",
+         "Ghalib",
+         "Mirza Ghalib"
+        ]
+       }
+      },
+      {
+       "id": "mir",
+       "name": {
+        "value": "मीर",
+        "synonyms": [
+         "मीर तक़ी मीर",
+         "Mir",
+         "Meer",
+         "Mir Taqi Mir"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
