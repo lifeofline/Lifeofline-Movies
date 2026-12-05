@@ -158,23 +158,23 @@ function playerScreen(h, d, delay) {
   const btn = (label, cmds, wide) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: "#ffffff22", borderRadius: "1.2vh", paddingLeft: wide ? "2vw" : "1.6vw", paddingRight: wide ? "2vw" : "1.6vw", paddingTop: "1.2vh", paddingBottom: "1.2vh",
     item: { type: "Text", text: label, color: CREAM, fontSize: "3.6vh", fontWeight: "700", textAlign: "center" } } });
   const media = (cmd) => [{ type: "ControlMedia", componentId: "player", command: cmd }];
-  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { payload: d },
+  h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { gz: d },
     document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
       onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
-      mainTemplate: { parameters: ["payload"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }], items: [
-        { type: "Image", position: "absolute", source: "${payload.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
+      mainTemplate: { parameters: ["gz"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }], items: [
+        { type: "Image", position: "absolute", source: "${gz.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
         { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bd0" },
         { type: "Video", id: "player", width: "1px", height: "1px", audioTrack: "foreground", autoplay: false, source: d.tracks.map((t) => ({ url: t.url })),
           onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
           onEnd: [{ type: "SendEvent", arguments: ["ended"] }] },
         { type: "Container", direction: "row", width: "100vw", height: "80vh", paddingLeft: "4vw", paddingRight: "4vw", paddingTop: "5vh", items: [
-          { type: "Image", source: "${payload.art}", width: "36vw", height: "36vw", scale: "best-fit", borderRadius: "2vh" },
+          { type: "Image", source: "${gz.art}", width: "36vw", height: "36vw", scale: "best-fit", borderRadius: "2vh" },
           { type: "Container", grow: 1, shrink: 1, paddingLeft: "4vw", justifyContent: "center", items: [
-            { type: "Text", text: "${payload.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
-            { type: "Text", text: "${payload.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
-            { type: "Text", text: "${payload.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
-            { type: "Text", text: "${payload.tracks[idx].l1}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1.5vh" },
-            { type: "Text", text: "${payload.tracks[idx].l2}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1vh" } ] } ] },
+            { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700" },
+            { type: "Text", text: "${gz.name}", color: DIM, fontSize: "3.2vh", paddingTop: "1vh", maxLines: 1 },
+            { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.2vh", paddingTop: "4vh" },
+            { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1.5vh" },
+            { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "6.2vh", fontWeight: "700", paddingTop: "1vh" } ] } ] },
         { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
           btn("⏮", [{ type: "SendEvent", arguments: ["prev"] }]), { type: "Frame", width: "1.5vw" },
           btn("⏸", media("pause")), { type: "Frame", width: "1.5vw" }, btn("▶", media("play")), { type: "Frame", width: "1.5vw" },
