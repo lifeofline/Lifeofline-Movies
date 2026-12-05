@@ -5,120 +5,299 @@
       "intents": [
         {
           "name": "NextSherIntent",
-          "slots": [],
           "samples": [
+            "next",
             "next sher",
+            "next one",
             "another",
             "another one",
+            "another sher",
+            "one more",
             "tell me a sher",
             "say a sher",
-            "one more",
             "agla",
             "agla sher",
-            "ek aur"
+            "agla wala",
+            "aage",
+            "aage badho",
+            "ek aur",
+            "ek aur sher",
+            "aur sunao",
+            "kuch aur sunao",
+            "sher sunao"
+          ]
+        },
+        {
+          "name": "PreviousSherIntent",
+          "samples": [
+            "back",
+            "go back",
+            "previous",
+            "previous sher",
+            "the last one",
+            "the one before",
+            "pichla",
+            "pichhla",
+            "pichla sher",
+            "pichla wala",
+            "peeche",
+            "peechhe",
+            "wapas",
+            "wapas jao",
+            "pehle wala"
           ]
         },
         {
           "name": "RepeatSherIntent",
-          "slots": [],
           "samples": [
+            "repeat",
             "repeat that",
             "once more",
             "say it again",
-            "play it again",
+            "again",
+            "mukarrar",
+            "mukarrar irshad",
+            "mukarrar mukarrar",
             "dobara",
-            "phir se"
+            "dobara sunao",
+            "phir se",
+            "phir se sunao",
+            "ek baar aur",
+            "ek baar phir"
+          ]
+        },
+        {
+          "name": "PraiseIntent",
+          "samples": [
+            "wah",
+            "wah wah",
+            "waah",
+            "waah waah",
+            "wah wah wah",
+            "wah kya baat hai",
+            "kya baat hai",
+            "kya baat",
+            "kya baat kya baat",
+            "bahut khoob",
+            "bahut khub",
+            "khoob",
+            "subhan allah",
+            "subhanallah",
+            "mashallah",
+            "kamaal hai",
+            "kamaal",
+            "zabardast",
+            "bahut badhiya",
+            "beautiful",
+            "lovely",
+            "amazing",
+            "wonderful",
+            "wow",
+            "kya kehne",
+            "kya kehne hain"
+          ]
+        },
+        {
+          "name": "IrshadIntent",
+          "samples": [
+            "irshad",
+            "irshaad",
+            "irshad irshad",
+            "haan",
+            "haan ji",
+            "ji haan",
+            "ji",
+            "zaroor",
+            "zarur",
+            "sunaiye",
+            "haan sunao",
+            "bilkul",
+            "haan bilkul",
+            "go ahead",
+            "please go on",
+            "sure",
+            "of course",
+            "arz kijiye",
+            "farmaiye"
           ]
         },
         {
           "name": "MeaningIntent",
-          "slots": [],
           "samples": [
-            "what does it mean",
-            "explain",
-            "explain it",
             "meaning",
             "the meaning",
+            "what does it mean",
+            "what does that mean",
+            "explain",
+            "explain it",
             "matlab",
-            "matlab batao"
+            "matlab batao",
+            "iska matlab",
+            "iska matlab kya hai",
+            "samjhao",
+            "samjhaiye",
+            "tashreeh"
           ]
         },
         {
           "name": "WhoIntent",
-          "slots": [],
           "samples": [
             "who wrote it",
             "whose is it",
             "which ghazal",
             "which ghazal is it from",
-            "kiska hai"
-          ]
-        },
-        {
-          "name": "PoetIntent",
-          "slots": [
-            {
-              "name": "poet",
-              "type": "POET"
-            }
-          ],
-          "samples": [
-            "play {poet}",
-            "{poet}",
-            "a sher by {poet}",
-            "something by {poet}",
-            "{poet} ka sunao"
-          ]
-        },
-        {
-          "name": "ThemeIntent",
-          "slots": [
-            {
-              "name": "theme",
-              "type": "THEME"
-            }
-          ],
-          "samples": [
-            "something on {theme}",
-            "a sher about {theme}",
-            "{theme}",
-            "something {theme}",
-            "{theme} pe kuch"
+            "kiska hai",
+            "kiska sher hai",
+            "kis ghazal ka hai",
+            "kisne likha"
           ]
         },
         {
           "name": "FullGhazalIntent",
-          "slots": [],
           "samples": [
             "the whole ghazal",
-            "play the full ghazal",
+            "the full ghazal",
             "full ghazal",
-            "poori ghazal"
+            "play the full ghazal",
+            "play this ghazal",
+            "play the ghazal",
+            "recite the whole ghazal",
+            "poori ghazal",
+            "puri ghazal",
+            "poori ghazal sunao",
+            "ye ghazal sunao",
+            "ghazal sunao"
+          ]
+        },
+        {
+          "name": "ListGhazalsIntent",
+          "samples": [
+            "list",
+            "list the ghazals",
+            "list ghazals",
+            "which ghazals do you have",
+            "what ghazals do you have",
+            "what do you have",
+            "ghazal list",
+            "ghazalon ki list",
+            "kaun kaun si ghazal hai",
+            "kaun kaun si ghazalein hain",
+            "saari ghazalein",
+            "sab ghazalen batao",
+            "kya kya hai",
+            "menu",
+            "what can i hear"
+          ]
+        },
+        {
+          "name": "MoreIntent",
+          "samples": [
+            "aur",
+            "aur batao",
+            "aur naam",
+            "more",
+            "tell me more",
+            "more names",
+            "next page",
+            "aage ki list"
+          ]
+        },
+        {
+          "name": "PlayGhazalIntent",
+          "samples": [
+            "play {ghazal}",
+            "{ghazal} sunao",
+            "sunao {ghazal}",
+            "{ghazal} wali ghazal",
+            "the ghazal {ghazal}",
+            "ghazal {ghazal}",
+            "recite {ghazal}",
+            "{ghazal}",
+            "search {ghazal}",
+            "find {ghazal}",
+            "woh ghazal {ghazal}"
+          ],
+          "slots": [
+            {
+              "name": "ghazal",
+              "type": "GHAZAL"
+            }
+          ]
+        },
+        {
+          "name": "NumberIntent",
+          "samples": [
+            "number {num}",
+            "{num} number",
+            "ghazal number {num}",
+            "nambar {num}",
+            "play number {num}",
+            "{num}"
+          ],
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
           ]
         },
         {
           "name": "SherOfDayIntent",
-          "slots": [],
           "samples": [
             "sher of the day",
             "today's sher",
-            "aaj ka sher"
+            "aaj ka sher",
+            "aaj ka sher sunao"
           ]
         },
         {
           "name": "RadioIntent",
-          "slots": [
-            {
-              "name": "theme",
-              "type": "THEME"
-            }
-          ],
           "samples": [
             "shayar radio",
             "play shayar radio",
             "radio",
             "play non stop",
+            "non stop",
+            "lagatar sunao",
             "{theme} radio"
+          ],
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
+          ]
+        },
+        {
+          "name": "PoetIntent",
+          "samples": [
+            "play {poet}",
+            "a sher by {poet}",
+            "something by {poet}",
+            "{poet} ka sunao",
+            "{poet} ka sher"
+          ],
+          "slots": [
+            {
+              "name": "poet",
+              "type": "POET"
+            }
+          ]
+        },
+        {
+          "name": "ThemeIntent",
+          "samples": [
+            "something on {theme}",
+            "a sher about {theme}",
+            "{theme} pe kuch",
+            "{theme} par sher",
+            "{theme} wala sher"
+          ],
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
           ]
         },
         {
@@ -158,15 +337,71 @@
           "samples": []
         },
         {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
           "name": "AMAZON.YesIntent",
           "samples": []
         },
         {
-          "name": "AMAZON.NoIntent",
+          "name": "AMAZON.LoopOffIntent",
           "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": [
+            "nahi",
+            "nahin",
+            "na",
+            "rehne do",
+            "nahi chahiye",
+            "no thanks",
+            "not now",
+            "abhi nahi"
+          ]
         }
       ],
       "types": [
+        {
+          "name": "GHAZAL",
+          "values": [
+            {
+              "id": "ghalib-E01",
+              "name": {
+                "value": "Dil e Nadan",
+                "synonyms": [
+                  "dil e nadan tujhe hua kya hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E003",
+              "name": {
+                "value": "Ba Naala Haasil e Dil Bastagi",
+                "synonyms": [
+                  "b nala hasil e dil bastagi faraham kar"
+                ]
+              }
+            }
+          ]
+        },
         {
           "name": "THEME",
           "values": [
