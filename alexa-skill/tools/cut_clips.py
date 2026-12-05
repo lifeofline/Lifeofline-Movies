@@ -55,7 +55,9 @@ def main(epdir, tdir, plan, out, only):
             cut(wav, a, b, os.path.join(od, f's{i + 1}-r')); rec['r'] = f'ghalib/{key}/s{i + 1}-r'; rec['rDur'] = round(b - a, 1)
             if c - b > 3: cut(wav, b, c, os.path.join(od, f's{i + 1}-m')); rec['m'] = f'ghalib/{key}/s{i + 1}-m'; rec['mDur'] = round(c - b, 1)
             cat.append(rec)
-        os.remove(wav); print(key, len(shers), 'shers')
-    json.dump(cat, open(os.path.join(out, 'catalog-parts.json'), 'w'), ensure_ascii=False)
+        os.remove(wav); print(key, len(shers), 'shers', flush=True)
+        # one parts file per episode, so batches can run separately and be merged later
+        os.makedirs(os.path.join(out, 'parts'), exist_ok=True)
+        json.dump([r for r in cat if r['ghazalId'] == f'ghalib-{key}'], open(os.path.join(out, 'parts', f'{key}.json'), 'w'), ensure_ascii=False)
 
 if __name__ == '__main__': main(*sys.argv[1:5], set(sys.argv[5:]))
