@@ -1222,7 +1222,7 @@ async function route() {
   if (r === "play" && arg && sub) { const at = Math.max(0, Number(h.split("/")[3]) || 0); location.replace("#t/" + encodeURIComponent(arg)); setTimeout(() => play(arg, sub, false, false, at), 400); return; }
   if (r === "help" || r === "help-live") { location.replace("#home"); setTimeout(() => (r === "help-live" && S.user ? help.goLive() : help.open()), 300); return; }
   let html = "", tab = r;
-  /* [SHAYAR_MODE] */ if (SHAYAR_MODE && r === "shayar") { location.replace("#t/" + GHALIB_HERO); import("./shayar-mode.js").then((m) => m.openShayarMode({ premium: () => !!S.premium, hi: S.rlang === "hi" })); return; } /* [/SHAYAR_MODE] */
+  /* [SHAYAR_MODE] */ if (SHAYAR_MODE && r === "shayar") { location.replace("#t/" + GHALIB_HERO); import("./shayar-mode.js").then((m) => m.openShayarMode({ premium: () => !!(S.premium || S.admin), hi: S.rlang === "hi" })); return; } /* [/SHAYAR_MODE] */
   if (r === "t") { html = await vTitle(arg, sub); tab = ""; }
   else if (r === "reels" || r === "movies") { location.replace("#home"); return; } // switched off for now (see HIDDEN_KINDS)
   else if (r === "series") html = vGrid(r);
