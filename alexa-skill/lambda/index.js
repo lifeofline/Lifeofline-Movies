@@ -167,12 +167,13 @@ function playerScreen(h, d, delay) {
   h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { gz: d },
     document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
       onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
-      mainTemplate: { parameters: ["gz"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }], items: [
+      mainTemplate: { parameters: ["gz"], items: [{ type: "Container", id: "root", width: "100vw", height: "100vh", bind: [{ name: "idx", value: 0 }, { name: "paused", value: true }], items: [
         { type: "Image", position: "absolute", source: "${gz.bg}", width: "100vw", height: "100vh", scale: "best-fill", opacity: 0.25 },
         { type: "Frame", position: "absolute", width: "100vw", height: "100vh", backgroundColor: "#140f0bd0" },
         { type: "Video", id: "player", width: "1px", height: "1px", audioTrack: "foreground", autoplay: false, source: d.tracks.map((t) => ({ url: t.url })),
           onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
-          onEnd: [{ type: "SendEvent", arguments: ["ended"] }] },
+          onEnd: [{ type: "SendEvent", arguments: ["ended"] }],
+          onPlay: [{ type: "SetValue", componentId: "root", property: "paused", value: false }], onPause: [{ type: "SetValue", componentId: "root", property: "paused", value: true }] },
         { type: "Container", direction: "row", width: "100vw", height: "78vh", paddingLeft: "3vw", paddingRight: "3vw", paddingTop: "4vh", alignItems: "center", items: [
           { type: "Image", source: "${gz.art}", width: "30vw", height: "30vw", scale: "best-fit", borderRadius: "2vh" },
           { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", justifyContent: "center", items: [
@@ -180,7 +181,7 @@ function playerScreen(h, d, delay) {
             { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "2vh", maxLines: 2 },
             { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 } ] } ] },
         { type: "Container", direction: "row", width: "100vw", height: "22vh", paddingLeft: "3vw", alignItems: "center", items: [
-          big("⏸", media("pause")), { type: "Frame", width: "2.5vw" }, big("▶", media("play")), { type: "Frame", width: "4vw" },
+          big("${paused ? '▶' : '⏸'}", [{ type: "ControlMedia", componentId: "player", command: "${paused ? 'play' : 'pause'}" }]), { type: "Frame", width: "4vw" },
           btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true),
           { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", paddingRight: "3vw", items: [
             { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700", textAlign: "right", maxLines: 1 },
