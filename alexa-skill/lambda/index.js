@@ -40,7 +40,8 @@ function meta(h, c, pos) {
   else { const s = S.sherAt(c, pos); const lines = String(s.text || "").split("\n");
     // the sher alone on screen: first misra on the first line, second on the second
     title = lines[0] || ""; sub = pos.p === "m" ? `${say(h, "मतलब", "Meaning")} · ${lines[1] || ""}` : (lines[1] || ""); }
-  const m = { title, subtitle: sub };
+  // Ghalib's portrait in the small picture slot (instead of the default music icon); the painting stays behind
+  const m = { title, subtitle: sub, art: { sources: [{ url: "https://movies.lifeofline.com/shayar/ghalib-art.jpg" }] } };
   // picture only in the background, so the text has the full width
   const bg = pos.p === "c" ? ch && ch.img : (g && g.pic) || (ch && ch.img);
   if (bg) m.backgroundImage = { sources: [{ url: bg }] };
