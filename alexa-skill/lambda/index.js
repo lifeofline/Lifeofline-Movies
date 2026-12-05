@@ -151,7 +151,8 @@ async function playerDoc(h, c, st, pos, text) {
   const vis = (t) => String(t || "").replace(/[\u0900-\u0903\u093A-\u094F\u0951-\u0957\u0962\u0963]/g, "").length; // letters you see
   const fit = (x) => { const L = Math.max(vis(x.l1), vis(x.l2), 1); return `${Math.max(4, Math.min(8.5, 175 / L)).toFixed(1)}vh`; }; // each misra on one line
   playerScreen(h, { tracks: tracks.map((t) => { const x = trackText(h, c, t.pos); return { url: t.url, ...x, fs: fit(x) }; }), head, name: hi(h) ? g.nameHi : `${g.nameHi}  ·  ${g.title}`, art, bg: g.pic || ch.img }, text ? speechMs(text) : 400);
-  return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+  // no AudioPlayer directive here: it would close the session, and then "Alexa, next" would go to Alexa instead of us
+  return h.responseBuilder.getResponse();
 }
 function playerControl(h, command, text) {
   return h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.ExecuteCommands", token: "player", commands: [{ type: "ControlMedia", componentId: "player", command, delay: text ? speechMs(text) : 0 }] });
@@ -373,4 +374,6 @@ let b = Alexa.SkillBuilders.custom().addRequestHandlers(Touch, ChapterName, Chap
   Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
   PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
-exports.handler = b.lambda();
+const inner = b.lambda();
+// one log line per request, so a device test can be followed in CloudWatch
+exports.handler = (...a) => { try { const e = a[0] || {}, r = e.request || {}; console.log("REQ", r.type, r.intent ? r.intent.name : "", (r.arguments || []).join(" "), e.session ? (e.session.new ? "new" : "open") : "nosession", r.reason || ""); } catch (x) {} return inner(...a); };
