@@ -1,0 +1,94 @@
+"""Write the English (India) and Hindi voice models for Ghalib Zinda Hai.
+Ghazal names come from the catalogue (slots.json from build_catalog.py), so rerun after adding ghazals.
+Usage: python3 build_models.py <slots.json> <out_dir>
+"""
+import json, sys
+
+EN = {
+    "NextSherIntent": ["next", "next sher", "next one", "another", "another one", "another sher", "one more", "tell me a sher", "say a sher",
+                       "agla", "agla sher", "agla wala", "aage", "aage badho", "ek aur", "ek aur sher", "aur sunao", "kuch aur sunao", "sher sunao"],
+    "PreviousSherIntent": ["back", "go back", "previous", "previous sher", "the last one", "the one before", "pichla", "pichhla", "pichla sher",
+                           "pichla wala", "peeche", "peechhe", "wapas", "wapas jao", "pehle wala"],
+    "RepeatSherIntent": ["repeat", "repeat that", "once more", "say it again", "again", "mukarrar", "mukarrar irshad", "mukarrar mukarrar",
+                         "dobara", "dobara sunao", "phir se", "phir se sunao", "ek baar aur", "ek baar phir"],
+    "PraiseIntent": ["wah", "wah wah", "waah", "waah waah", "wah wah wah", "wah kya baat hai", "kya baat hai", "kya baat", "kya baat kya baat",
+                     "bahut khoob", "bahut khub", "khoob", "subhan allah", "subhanallah", "mashallah", "kamaal hai", "kamaal", "zabardast",
+                     "bahut badhiya", "beautiful", "lovely", "amazing", "wonderful", "wow", "kya kehne", "kya kehne hain"],
+    "IrshadIntent": ["irshad", "irshaad", "irshad irshad", "haan", "haan ji", "ji haan", "ji", "zaroor", "zarur", "sunaiye", "haan sunao",
+                     "bilkul", "haan bilkul", "go ahead", "please go on", "sure", "of course", "arz kijiye", "farmaiye"],
+    "MeaningIntent": ["meaning", "the meaning", "what does it mean", "what does that mean", "explain", "explain it", "matlab", "matlab batao",
+                      "iska matlab", "iska matlab kya hai", "samjhao", "samjhaiye", "tashreeh"],
+    "WhoIntent": ["who wrote it", "whose is it", "which ghazal", "which ghazal is it from", "kiska hai", "kiska sher hai", "kis ghazal ka hai", "kisne likha"],
+    "FullGhazalIntent": ["the whole ghazal", "the full ghazal", "full ghazal", "play the full ghazal", "play this ghazal", "play the ghazal",
+                         "recite the whole ghazal", "poori ghazal", "puri ghazal", "poori ghazal sunao", "ye ghazal sunao", "ghazal sunao"],
+    "ListGhazalsIntent": ["list", "list the ghazals", "list ghazals", "which ghazals do you have", "what ghazals do you have", "what do you have",
+                          "ghazal list", "ghazalon ki list", "kaun kaun si ghazal hai", "kaun kaun si ghazalein hain", "saari ghazalein",
+                          "sab ghazalen batao", "kya kya hai", "menu", "what can i hear"],
+    "MoreIntent": ["aur", "aur batao", "aur naam", "more", "tell me more", "more names", "next page", "aage ki list"],
+    "PlayGhazalIntent": ["play {ghazal}", "{ghazal} sunao", "sunao {ghazal}", "{ghazal} wali ghazal", "the ghazal {ghazal}", "ghazal {ghazal}",
+                         "recite {ghazal}", "{ghazal}", "search {ghazal}", "find {ghazal}", "woh ghazal {ghazal}"],
+    "NumberIntent": ["number {num}", "{num} number", "ghazal number {num}", "nambar {num}", "play number {num}", "{num}"],
+    "SherOfDayIntent": ["sher of the day", "today's sher", "aaj ka sher", "aaj ka sher sunao"],
+    "RadioIntent": ["shayar radio", "play shayar radio", "radio", "play non stop", "non stop", "lagatar sunao", "{theme} radio"],
+    "PoetIntent": ["play {poet}", "a sher by {poet}", "something by {poet}", "{poet} ka sunao", "{poet} ka sher"],
+    "ThemeIntent": ["something on {theme}", "a sher about {theme}", "{theme} pe kuch", "{theme} par sher", "{theme} wala sher"],
+}
+HI = {
+    "NextSherIntent": ["अगला", "अगला शेर", "अगला वाला", "आगे", "आगे बढ़ो", "एक और", "एक और शेर", "और सुनाओ", "कुछ और सुनाओ", "शेर सुनाओ", "next", "agla"],
+    "PreviousSherIntent": ["पिछला", "पिछला शेर", "पिछला वाला", "पीछे", "वापस", "वापस जाओ", "पहले वाला", "back", "pichla"],
+    "RepeatSherIntent": ["मुकर्रर", "मुकर्रर इरशाद", "मुकर्रर मुकर्रर", "दोबारा", "दोबारा सुनाओ", "फिर से", "फिर से सुनाओ", "एक बार और", "एक बार फिर", "repeat"],
+    "PraiseIntent": ["वाह", "वाह वाह", "वाह वाह वाह", "वाह क्या बात है", "क्या बात है", "क्या बात", "क्या बात क्या बात", "बहुत ख़ूब", "बहुत खूब", "ख़ूब",
+                     "सुभान अल्लाह", "माशा अल्लाह", "कमाल है", "कमाल", "ज़बरदस्त", "बहुत बढ़िया", "क्या कहने", "wah wah", "kya baat hai"],
+    "IrshadIntent": ["इरशाद", "इरशाद इरशाद", "हाँ", "हाँ जी", "जी हाँ", "जी", "ज़रूर", "सुनाइए", "हाँ सुनाओ", "बिल्कुल", "हाँ बिल्कुल", "अर्ज़ कीजिए", "फ़रमाइए", "irshad"],
+    "MeaningIntent": ["मतलब", "इसका मतलब", "मतलब बताओ", "इसका मतलब क्या है", "समझाओ", "समझाइए", "इसे समझाओ", "तशरीह", "meaning", "matlab"],
+    "WhoIntent": ["किसका है", "ये किसका है", "किसका शेर है", "किस ग़ज़ल का है", "किस ग़ज़ल से है", "किसने लिखा", "किसने लिखा है"],
+    "FullGhazalIntent": ["पूरी ग़ज़ल", "पूरी गजल", "पूरी ग़ज़ल सुनाओ", "पूरी गजल सुनाओ", "ये ग़ज़ल सुनाओ", "ग़ज़ल सुनाओ", "पूरा सुनाओ", "full ghazal"],
+    "ListGhazalsIntent": ["लिस्ट", "ग़ज़लों की लिस्ट", "गजलों की लिस्ट", "कौन कौन सी ग़ज़ल है", "कौन कौन सी ग़ज़लें हैं", "सारी ग़ज़लें", "सब ग़ज़लें बताओ",
+                          "क्या क्या है", "क्या क्या सुना सकते हो", "मेन्यू", "list"],
+    "MoreIntent": ["और", "और बताओ", "और नाम", "आगे की लिस्ट", "more"],
+    "PlayGhazalIntent": ["{ghazal} सुनाओ", "सुनाओ {ghazal}", "{ghazal} वाली ग़ज़ल", "ग़ज़ल {ghazal}", "{ghazal}", "{ghazal} चलाओ", "वो ग़ज़ल {ghazal}", "{ghazal} ढूँढो"],
+    "NumberIntent": ["नंबर {num}", "{num} नंबर", "ग़ज़ल नंबर {num}", "{num} नंबर वाली", "{num}"],
+    "SherOfDayIntent": ["आज का शेर", "आज का शेर सुनाओ", "आज का शेर क्या है"],
+    "RadioIntent": ["शायर रेडियो", "शायर रेडियो चलाओ", "रेडियो चलाओ", "लगातार सुनाओ", "नॉन स्टॉप", "{theme} रेडियो", "{theme} रेडियो चलाओ"],
+    "PoetIntent": ["{poet} का सुनाओ", "{poet} का शेर", "{poet} का शेर सुनाओ", "{poet} की ग़ज़ल"],
+    "ThemeIntent": ["{theme} पे कुछ", "{theme} पर कुछ", "{theme} पर शेर", "{theme} वाला शेर", "{theme} का शेर", "कुछ {theme} पर"],
+}
+NO_EXTRA = {"en": ["no", "nahi", "nahin", "na", "rehne do", "nahi chahiye", "no thanks", "not now", "abhi nahi"],
+            "hi": ["नहीं", "ना", "रहने दो", "नहीं चाहिए", "अभी नहीं", "no"]}
+SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "RadioIntent": [("theme", "THEME")],
+         "PoetIntent": [("poet", "POET")], "ThemeIntent": [("theme", "THEME")]}
+BUILTIN = ["AMAZON.CancelIntent", "AMAZON.HelpIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.FallbackIntent",
+           "AMAZON.PauseIntent", "AMAZON.ResumeIntent", "AMAZON.RepeatIntent", "AMAZON.NextIntent", "AMAZON.PreviousIntent",
+           "AMAZON.YesIntent", "AMAZON.LoopOffIntent", "AMAZON.LoopOnIntent", "AMAZON.ShuffleOffIntent", "AMAZON.ShuffleOnIntent", "AMAZON.StartOverIntent"]
+THEME = [("ishq", "इश्क़", ["इश्क", "मोहब्बत", "प्यार", "love", "romance", "ishq", "mohabbat"]), ("dard", "दर्द", ["ग़म", "गम", "उदासी", "sad", "sorrow", "pain", "dard", "gham"]),
+         ("sufi", "सूफ़ी", ["ख़ुदा", "खुदा", "रूहानी", "sufi", "god", "spiritual"]), ("dilli", "दिल्ली", ["देहली", "delhi", "dilli"]),
+         ("sharab", "शराब", ["मय", "साक़ी", "wine", "sharab", "saqi"]), ("zindagi", "ज़िंदगी", ["जिंदगी", "हयात", "life", "zindagi"]),
+         ("intezar", "इंतज़ार", ["इंतजार", "waiting", "intezaar"]), ("umeed", "उम्मीद", ["आस", "hope", "umeed"]), ("mazah", "मज़ाक़", ["मज़ेदार", "हँसी", "funny", "humour", "witty"])]
+POET = [("ghalib", "ग़ालिब", ["गालिब", "मिर्ज़ा ग़ालिब", "असद", "Ghalib", "Mirza Ghalib"]), ("mir", "मीर", ["मीर तक़ी मीर", "Mir", "Meer", "Mir Taqi Mir"])]
+
+
+def model(lang, invocation, phrases, ghazal_values):
+    intents = []
+    for name, samples in phrases.items():
+        it = {"name": name, "samples": samples}
+        if name in SLOTS:
+            it["slots"] = [{"name": n, "type": t} for n, t in SLOTS[name]]
+        intents.append(it)
+    for b in BUILTIN:
+        intents.append({"name": b, "samples": []})
+    intents.append({"name": "AMAZON.NoIntent", "samples": [s for s in NO_EXTRA[lang] if s not in ("no",)]})
+    def vals(rows):
+        return [{"id": i, "name": {"value": v, "synonyms": syn}} for i, v, syn in rows]
+    return {"interactionModel": {"languageModel": {"invocationName": invocation, "intents": intents, "types": [
+        {"name": "GHAZAL", "values": ghazal_values}, {"name": "THEME", "values": vals(THEME)}, {"name": "POET", "values": vals(POET)}]}}}
+
+
+def main(slots, out):
+    s = json.load(open(slots))
+    json.dump(model("en", "ghalib zinda hai", EN, s["en"]), open(f"{out}/en-IN.json", "w"), ensure_ascii=False, indent=2)
+    json.dump(model("hi", "ग़ालिब ज़िंदा है", HI, s["hi"]), open(f"{out}/hi-IN.json", "w"), ensure_ascii=False, indent=2)
+    print("written")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])

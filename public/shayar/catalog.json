@@ -1,6 +1,32 @@
 {
  "base": "https://movies.lifeofline.com/shayar/clips/",
- "version": "pilot-2026-12-05",
+ "version": "2",
+ "ghazals": [
+  {
+   "id": "ghalib-E01",
+   "poet": "ghalib",
+   "name": "Dil-e-Nadan",
+   "nameHi": "दिल-ए-नादाँ तुझे हुआ क्या है",
+   "roman": "dil e nadan tujhe hua kya hai",
+   "ep": 1,
+   "famous": true,
+   "shers": 11,
+   "full": "ghalib/E01/full.alexa.mp3",
+   "fullDur": 81.9
+  },
+  {
+   "id": "ghalib-E003",
+   "poet": "ghalib",
+   "name": "Ba-Naala Haasil-e-Dil-Bastagi",
+   "nameHi": "ब-नाला हासिल-ए-दिल-बस्तगी फ़राहम कर",
+   "roman": "b nala hasil e dil bastagi faraham kar",
+   "ep": 3,
+   "famous": false,
+   "shers": 6,
+   "full": "ghalib/E003/full.alexa.mp3",
+   "fullDur": 59.6
+  }
+ ],
  "shers": [
   {
    "id": "ghalib-E01-s1",
@@ -17,7 +43,8 @@
    "r": "ghalib/E01/s1-r.alexa.mp3",
    "rDur": 6.4,
    "m": "ghalib/E01/s1-m.alexa.mp3",
-   "mDur": 10.3
+   "mDur": 10.3,
+   "roman": "dil e nadan tujhe hua kya hai / akhir is dard ki dava kya hai"
   },
   {
    "id": "ghalib-E01-s2",
@@ -34,7 +61,8 @@
    "r": "ghalib/E01/s2-r.alexa.mp3",
    "rDur": 6.3,
    "m": "ghalib/E01/s2-m.alexa.mp3",
-   "mDur": 10.7
+   "mDur": 10.7,
+   "roman": "ham hain mushtaq aur vo be zar / ya ilahi ye majara kya hai"
   },
   {
    "id": "ghalib-E01-s3",
@@ -51,7 +79,8 @@
    "r": "ghalib/E01/s3-r.alexa.mp3",
    "rDur": 5.5,
    "m": "ghalib/E01/s3-m.alexa.mp3",
-   "mDur": 8.9
+   "mDur": 8.9,
+   "roman": "main bhi munh men zaban rakhata hun / kash puchho ki muddaa kya hai"
   },
   {
    "id": "ghalib-E01-s4",
@@ -68,7 +97,8 @@
    "r": "ghalib/E01/s4-r.alexa.mp3",
    "rDur": 5.9,
    "m": "ghalib/E01/s4-m.alexa.mp3",
-   "mDur": 8.9
+   "mDur": 8.9,
+   "roman": "jab ki tujh bin nahin koi maujud / phir ye hangama ai khuda kya hai"
   },
   {
    "id": "ghalib-E01-s5",
@@ -85,7 +115,8 @@
    "r": "ghalib/E01/s5-r.alexa.mp3",
    "rDur": 6.1,
    "m": "ghalib/E01/s5-m.alexa.mp3",
-   "mDur": 9.9
+   "mDur": 9.9,
+   "roman": "ye pari chehara log kaise hain / ghamza o ishva o ada kya hai"
   },
   {
    "id": "ghalib-E01-s6",
@@ -102,7 +133,8 @@
    "r": "ghalib/E01/s6-r.alexa.mp3",
    "rDur": 5.8,
    "m": "ghalib/E01/s6-m.alexa.mp3",
-   "mDur": 9.1
+   "mDur": 9.1,
+   "roman": "shikan e zulf e anbarin kyun hai / nigah e chashm e surama sa kya hai"
   },
   {
    "id": "ghalib-E01-s7",
@@ -119,7 +151,8 @@
    "r": "ghalib/E01/s7-r.alexa.mp3",
    "rDur": 6.0,
    "m": "ghalib/E01/s7-m.alexa.mp3",
-   "mDur": 12.4
+   "mDur": 12.4,
+   "roman": "sabza o gul kahan se ae hain / abr kya chiz hai hava kya hai"
   },
   {
    "id": "ghalib-E01-s8",
@@ -136,7 +169,8 @@
    "r": "ghalib/E01/s8-r.alexa.mp3",
    "rDur": 7.8,
    "m": "ghalib/E01/s8-m.alexa.mp3",
-   "mDur": 11.8
+   "mDur": 11.8,
+   "roman": "ham ko un se vafa ki hai ummid / jo nahin janate vafa kya hai"
   },
   {
    "id": "ghalib-E01-s9",
@@ -153,7 +187,8 @@
    "r": "ghalib/E01/s9-r.alexa.mp3",
    "rDur": 7.0,
    "m": "ghalib/E01/s9-m.alexa.mp3",
-   "mDur": 12.3
+   "mDur": 12.3,
+   "roman": "han bhala kar tira bhala hoga / aur daravesh ki sada kya hai"
   },
   {
    "id": "ghalib-E01-s10",
@@ -170,7 +205,8 @@
    "r": "ghalib/E01/s10-r.alexa.mp3",
    "rDur": 6.9,
    "m": "ghalib/E01/s10-m.alexa.mp3",
-   "mDur": 10.8
+   "mDur": 10.8,
+   "roman": "jan tum par nisar karata hun / main nahin janata dua kya hai"
   },
   {
    "id": "ghalib-E01-s11",
@@ -187,7 +223,8 @@
    "r": "ghalib/E01/s11-r.alexa.mp3",
    "rDur": 7.3,
    "m": "ghalib/E01/s11-m.alexa.mp3",
-   "mDur": 9.6
+   "mDur": 9.6,
+   "roman": "main ne mana ki kuchh nahin ghalib / muft hath ae to bura kya hai"
   },
   {
    "id": "ghalib-E003-s1",
@@ -204,7 +241,8 @@
    "r": "ghalib/E003/s1-r.alexa.mp3",
    "rDur": 11.7,
    "m": "ghalib/E003/s1-m.alexa.mp3",
-   "mDur": 22.6
+   "mDur": 22.6,
+   "roman": "b nala hasil e dil bastagi faraham kar / mata e khana e zanjir juz sada malum"
   },
   {
    "id": "ghalib-E003-s2",
@@ -221,7 +259,8 @@
    "r": "ghalib/E003/s2-r.alexa.mp3",
    "rDur": 8.7,
    "m": "ghalib/E003/s2-m.alexa.mp3",
-   "mDur": 20.2
+   "mDur": 20.2,
+   "roman": "b qadr e hausala e ishq jalva rezi hai / vagarna khana e aina ki faza malum"
   },
   {
    "id": "ghalib-E003-s3",
@@ -238,7 +277,8 @@
    "r": "ghalib/E003/s3-r.alexa.mp3",
    "rDur": 8.9,
    "m": "ghalib/E003/s3-m.alexa.mp3",
-   "mDur": 85.1
+   "mDur": 85.1,
+   "roman": "bahar dar girau e ghuncha shahar e jaulan hai / tilism e naz b juz tangi e qaba malum"
   },
   {
    "id": "ghalib-E003-s4",
@@ -255,7 +295,8 @@
    "r": "ghalib/E003/s4-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E003/s4-m.alexa.mp3",
-   "mDur": 21.4
+   "mDur": 21.4,
+   "roman": "tilism e khak kamin gah e yak jahan sauda / b marg takiya e asaish e fana malum"
   },
   {
    "id": "ghalib-E003-s5",
@@ -272,7 +313,8 @@
    "r": "ghalib/E003/s5-r.alexa.mp3",
    "rDur": 8.1,
    "m": "ghalib/E003/s5-m.alexa.mp3",
-   "mDur": 18.4
+   "mDur": 18.4,
+   "roman": "takalluf aina e do jahan madara hai / suragh e yak n gah e qahar ashna malum"
   },
   {
    "id": "ghalib-E003-s6",
@@ -289,7 +331,8 @@
    "r": "ghalib/E003/s6-r.alexa.mp3",
    "rDur": 8.0,
    "m": "ghalib/E003/s6-m.alexa.mp3",
-   "mDur": 18.2
+   "mDur": 18.2,
+   "roman": "asad farephta e intikhab e tarz e jafa / vagarna dilabari e vada e vafa malum"
   }
  ]
 }

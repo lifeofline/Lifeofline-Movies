@@ -1,20 +1,27 @@
 // The Shayar logic, kept free of Alexa so it can be tested on its own.
-// The catalogue lists every sher with its recitation clip (r) and meaning clip (m).
+// The catalogue lists every ghazal (with a full-recitation clip) and every sher (recitation r, meaning m).
 const CATALOG_URL = process.env.SHAYAR_CATALOG || "https://movies.lifeofline.com/shayar/catalog.json";
 let cache = null, cacheAt = 0;
 
-async function catalog(fetchJson) {
-  if (cache && Date.now() - cacheAt < 6 * 3600e3) return cache;
-  const c = await fetchJson(CATALOG_URL);
+function index(c) {
   c.byId = new Map(c.shers.map((s) => [s.id, s]));
-  cache = c; cacheAt = Date.now(); return c;
+  if (!c.ghazals || !c.ghazals.length) { // older catalogue: work the ghazals out from the shers
+    const m = new Map();
+    for (const s of c.shers) { if (!m.has(s.ghazalId)) m.set(s.ghazalId, { id: s.ghazalId, poet: s.poet, name: s.ghazal, nameHi: String(s.text).split("\n")[0], roman: "", ep: s.ep, famous: !!s.famous, shers: 0 }); m.get(s.ghazalId).shers += 1; }
+    c.ghazals = [...m.values()].sort((a, b) => (b.famous - a.famous) || a.ep - b.ep);
+  }
+  c.gById = new Map(c.ghazals.map((g) => [g.id, g]));
+  return c;
+}
+async function catalog(fetchJson) {
+  if (cache && Date.now() - cacheAt < 30 * 60e3) return cache;
+  cache = index(await fetchJson(CATALOG_URL)); cacheAt = Date.now(); return cache;
 }
 const url = (c, path) => (/^https:/.test(path) ? path : c.base.replace(/\/?$/, "/") + path);
 const POETS = { ghalib: ["ghalib", "galib", "ग़ालिब", "गालिब", "mirza ghalib", "मिर्ज़ा ग़ालिब", "asad", "असद"], mir: ["mir", "meer", "मीर", "mir taqi mir", "मीर तक़ी मीर"] };
 function poetKey(word) { const w = String(word || "").toLowerCase().trim(); for (const [k, v] of Object.entries(POETS)) if (v.includes(w)) return k; return null; }
 
-// Pick the next sher for a listener: not heard in their recent list, famous first for new listeners,
-// within the chosen poet and theme.
+// Pick a sher the listener hasn't heard lately: famous ones first for new listeners, within poet/theme.
 function pick(c, st, { poet, theme } = {}) {
   const heard = new Set(st.heard || []);
   let pool = c.shers.filter((s) => (!poet || s.poet === poet) && (!theme || (s.themes || []).includes(theme)));
@@ -25,20 +32,73 @@ function pick(c, st, { poet, theme } = {}) {
   const from = newbie && famous.length ? famous : fresh;
   return from[Math.floor(Math.random() * from.length)];
 }
-function remember(st, s) {
-  st.last = s.id; st.count = (st.count || 0) + 1;
-  st.heard = [...(st.heard || []), s.id].slice(-1500);
+function remember(st, s) { st.last = s.id; st.count = (st.count || 0) + 1; st.heard = [...(st.heard || []), s.id].slice(-1500); }
+
+// The listener's trail, so "back" (pichla) and "next" (agla) walk through what they've heard.
+function push(st, s) {
+  st.trail = st.trail || []; if (st.ptr === undefined) st.ptr = st.trail.length - 1;
+  st.trail = st.trail.slice(0, st.ptr + 1); st.trail.push(s.id);
+  if (st.trail.length > 50) st.trail = st.trail.slice(-50);
+  st.ptr = st.trail.length - 1; remember(st, s);
 }
+function next(c, st, opts) {
+  st.trail = st.trail || [];
+  if (st.ptr !== undefined && st.ptr < st.trail.length - 1) { st.ptr += 1; const s = c.byId.get(st.trail[st.ptr]); if (s) { st.last = s.id; return s; } }
+  const s = pick(c, st, opts); push(st, s); return s;
+}
+function prev(c, st) {
+  if (!st.trail || !st.ptr) return null;
+  st.ptr -= 1; const s = c.byId.get(st.trail[st.ptr]); if (s) st.last = s.id; return s || null;
+}
+
 function sherOfDay(c, date = new Date()) {
   const ist = new Date(date.getTime() + 5.5 * 3600e3), day = Math.floor(ist.getTime() / 864e5);
   const pool = c.shers.filter((s) => s.famous); const p = pool.length ? pool : c.shers;
   return p[(day * 7919) % p.length];
 }
 function ghazalOf(c, s) { return c.shers.filter((x) => x.ghazalId === s.ghazalId).sort((a, b) => a.n - b.n); }
-// A radio queue: recitation then meaning, sher after sher.
 function radioQueue(c, st, opts, n = 10) {
   const out = [];
   for (let i = 0; i < n; i++) { const s = pick(c, st, opts); remember(st, s); out.push({ s, part: "r" }, { s, part: "m" }); }
   return out.filter((x) => x.s[x.part]);
 }
-module.exports = { catalog, url, poetKey, pick, remember, sherOfDay, ghazalOf, radioQueue };
+
+// Find a ghazal from whatever the listener said: its name, its opening words (Roman or Devanagari),
+// even half-remembered. Words are reduced to consonants so "nadan", "naadaan" and "नादाँ" all meet.
+const DEV = { "क": "k", "ख": "k", "ग": "g", "घ": "g", "च": "c", "छ": "c", "ज": "j", "झ": "j", "ट": "t", "ठ": "t", "ड": "d", "ढ": "d", "ण": "n", "त": "t", "थ": "t", "द": "d", "ध": "d", "न": "n", "प": "p", "फ": "f", "ब": "b", "भ": "b", "म": "m", "य": "", "र": "r", "ल": "l", "व": "v", "श": "s", "ष": "s", "स": "s", "ह": "", "ं": "n", "ँ": "n" };
+function skel(word) {
+  let w = String(word).toLowerCase().normalize("NFD").replace(/़/g, "");
+  if (/[ऀ-ॿ]/.test(w)) return [...w].map((ch) => (ch in DEV ? DEV[ch] : "")).join("");
+  return w.replace(/ph/g, "f").replace(/kh/g, "k").replace(/gh/g, "g").replace(/ch/g, "c").replace(/sh/g, "s").replace(/w/g, "v").replace(/q/g, "k").replace(/z/g, "j").replace(/[^a-z]/g, "").replace(/[aeiouyh]/g, "");
+}
+const words = (t) => String(t || "").split(/[\s\-,.'"!?।]+/).map(skel).filter((x) => x.length > 0);
+function findGhazal(c, query) {
+  const q = words(query); if (!q.length) return null;
+  let best = null, bestScore = 0;
+  for (const g of c.ghazals) {
+    for (const field of [g.name, g.roman, g.nameHi]) {
+      const f = words(field); if (!f.length) continue;
+      let hit = 0; for (const w of q) if (f.includes(w)) hit += 1;
+      const score = hit / q.length + (hit / f.length) * 0.5;
+      if (hit && score > bestScore) { best = g; bestScore = score; }
+    }
+  }
+  return bestScore >= 0.5 ? best : null;
+}
+
+// A line the listener remembers from anywhere in a ghazal: find that sher.
+function findSher(c, query) {
+  const q = words(query); if (q.length < 2) return null;
+  let best = null, bestScore = 0;
+  for (const s of c.shers) {
+    for (const line of String(s.text || "").split("\n").concat([s.roman || ""])) {
+      const f = words(line); if (!f.length) continue;
+      let hit = 0; for (const w of q) if (f.includes(w)) hit += 1;
+      const score = hit / q.length;
+      if (hit >= 2 && score > bestScore) { best = s; bestScore = score; }
+    }
+  }
+  return bestScore >= 0.6 ? best : null;
+}
+
+module.exports = { findSher, catalog, index, url, poetKey, pick, remember, push, next, prev, sherOfDay, ghazalOf, radioQueue, findGhazal, skel };

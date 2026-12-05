@@ -5,106 +5,196 @@
       "intents": [
         {
           "name": "NextSherIntent",
-          "slots": [],
           "samples": [
             "अगला",
             "अगला शेर",
+            "अगला वाला",
+            "आगे",
+            "आगे बढ़ो",
             "एक और",
+            "एक और शेर",
             "और सुनाओ",
-            "एक शेर सुनाओ",
+            "कुछ और सुनाओ",
             "शेर सुनाओ",
-            "कोई शेर सुनाओ",
             "next",
-            "next sher",
             "agla"
           ]
         },
         {
-          "name": "RepeatSherIntent",
-          "slots": [],
+          "name": "PreviousSherIntent",
           "samples": [
+            "पिछला",
+            "पिछला शेर",
+            "पिछला वाला",
+            "पीछे",
+            "वापस",
+            "वापस जाओ",
+            "पहले वाला",
+            "back",
+            "pichla"
+          ]
+        },
+        {
+          "name": "RepeatSherIntent",
+          "samples": [
+            "मुकर्रर",
+            "मुकर्रर इरशाद",
+            "मुकर्रर मुकर्रर",
             "दोबारा",
+            "दोबारा सुनाओ",
             "फिर से",
             "फिर से सुनाओ",
             "एक बार और",
-            "दोबारा सुनाओ"
+            "एक बार फिर",
+            "repeat"
+          ]
+        },
+        {
+          "name": "PraiseIntent",
+          "samples": [
+            "वाह",
+            "वाह वाह",
+            "वाह वाह वाह",
+            "वाह क्या बात है",
+            "क्या बात है",
+            "क्या बात",
+            "क्या बात क्या बात",
+            "बहुत ख़ूब",
+            "बहुत खूब",
+            "ख़ूब",
+            "सुभान अल्लाह",
+            "माशा अल्लाह",
+            "कमाल है",
+            "कमाल",
+            "ज़बरदस्त",
+            "बहुत बढ़िया",
+            "क्या कहने",
+            "wah wah",
+            "kya baat hai"
+          ]
+        },
+        {
+          "name": "IrshadIntent",
+          "samples": [
+            "इरशाद",
+            "इरशाद इरशाद",
+            "हाँ",
+            "हाँ जी",
+            "जी हाँ",
+            "जी",
+            "ज़रूर",
+            "सुनाइए",
+            "हाँ सुनाओ",
+            "बिल्कुल",
+            "हाँ बिल्कुल",
+            "अर्ज़ कीजिए",
+            "फ़रमाइए",
+            "irshad"
           ]
         },
         {
           "name": "MeaningIntent",
-          "slots": [],
           "samples": [
             "मतलब",
             "इसका मतलब",
             "मतलब बताओ",
             "इसका मतलब क्या है",
             "समझाओ",
+            "समझाइए",
             "इसे समझाओ",
-            "matlab",
-            "meaning"
+            "तशरीह",
+            "meaning",
+            "matlab"
           ]
         },
         {
           "name": "WhoIntent",
-          "slots": [],
           "samples": [
             "किसका है",
             "ये किसका है",
             "किसका शेर है",
+            "किस ग़ज़ल का है",
             "किस ग़ज़ल से है",
             "किसने लिखा",
             "किसने लिखा है"
           ]
         },
         {
-          "name": "PoetIntent",
-          "slots": [
-            {
-              "name": "poet",
-              "type": "POET"
-            }
-          ],
-          "samples": [
-            "{poet} का सुनाओ",
-            "{poet} का शेर",
-            "{poet} का शेर सुनाओ",
-            "{poet} सुनाओ",
-            "{poet} की ग़ज़ल",
-            "{poet}"
-          ]
-        },
-        {
-          "name": "ThemeIntent",
-          "slots": [
-            {
-              "name": "theme",
-              "type": "THEME"
-            }
-          ],
-          "samples": [
-            "{theme} पे कुछ",
-            "{theme} पर कुछ",
-            "{theme} पर शेर",
-            "{theme} वाला",
-            "{theme} वाला शेर",
-            "{theme} का शेर",
-            "कुछ {theme} पर"
-          ]
-        },
-        {
           "name": "FullGhazalIntent",
-          "slots": [],
           "samples": [
             "पूरी ग़ज़ल",
+            "पूरी गजल",
             "पूरी ग़ज़ल सुनाओ",
             "पूरी गजल सुनाओ",
-            "ये पूरी ग़ज़ल",
-            "पूरा सुनाओ"
+            "ये ग़ज़ल सुनाओ",
+            "ग़ज़ल सुनाओ",
+            "पूरा सुनाओ",
+            "full ghazal"
+          ]
+        },
+        {
+          "name": "ListGhazalsIntent",
+          "samples": [
+            "लिस्ट",
+            "ग़ज़लों की लिस्ट",
+            "गजलों की लिस्ट",
+            "कौन कौन सी ग़ज़ल है",
+            "कौन कौन सी ग़ज़लें हैं",
+            "सारी ग़ज़लें",
+            "सब ग़ज़लें बताओ",
+            "क्या क्या है",
+            "क्या क्या सुना सकते हो",
+            "मेन्यू",
+            "list"
+          ]
+        },
+        {
+          "name": "MoreIntent",
+          "samples": [
+            "और",
+            "और बताओ",
+            "और नाम",
+            "आगे की लिस्ट",
+            "more"
+          ]
+        },
+        {
+          "name": "PlayGhazalIntent",
+          "samples": [
+            "{ghazal} सुनाओ",
+            "सुनाओ {ghazal}",
+            "{ghazal} वाली ग़ज़ल",
+            "ग़ज़ल {ghazal}",
+            "{ghazal}",
+            "{ghazal} चलाओ",
+            "वो ग़ज़ल {ghazal}",
+            "{ghazal} ढूँढो"
+          ],
+          "slots": [
+            {
+              "name": "ghazal",
+              "type": "GHAZAL"
+            }
+          ]
+        },
+        {
+          "name": "NumberIntent",
+          "samples": [
+            "नंबर {num}",
+            "{num} नंबर",
+            "ग़ज़ल नंबर {num}",
+            "{num} नंबर वाली",
+            "{num}"
+          ],
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
           ]
         },
         {
           "name": "SherOfDayIntent",
-          "slots": [],
           "samples": [
             "आज का शेर",
             "आज का शेर सुनाओ",
@@ -113,19 +203,52 @@
         },
         {
           "name": "RadioIntent",
-          "slots": [
-            {
-              "name": "theme",
-              "type": "THEME"
-            }
-          ],
           "samples": [
             "शायर रेडियो",
             "शायर रेडियो चलाओ",
             "रेडियो चलाओ",
             "लगातार सुनाओ",
+            "नॉन स्टॉप",
             "{theme} रेडियो",
             "{theme} रेडियो चलाओ"
+          ],
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
+          ]
+        },
+        {
+          "name": "PoetIntent",
+          "samples": [
+            "{poet} का सुनाओ",
+            "{poet} का शेर",
+            "{poet} का शेर सुनाओ",
+            "{poet} की ग़ज़ल"
+          ],
+          "slots": [
+            {
+              "name": "poet",
+              "type": "POET"
+            }
+          ]
+        },
+        {
+          "name": "ThemeIntent",
+          "samples": [
+            "{theme} पे कुछ",
+            "{theme} पर कुछ",
+            "{theme} पर शेर",
+            "{theme} वाला शेर",
+            "{theme} का शेर",
+            "कुछ {theme} पर"
+          ],
+          "slots": [
+            {
+              "name": "theme",
+              "type": "THEME"
+            }
           ]
         },
         {
@@ -165,15 +288,70 @@
           "samples": []
         },
         {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
           "name": "AMAZON.YesIntent",
           "samples": []
         },
         {
-          "name": "AMAZON.NoIntent",
+          "name": "AMAZON.LoopOffIntent",
           "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": [
+            "नहीं",
+            "ना",
+            "रहने दो",
+            "नहीं चाहिए",
+            "अभी नहीं"
+          ]
         }
       ],
       "types": [
+        {
+          "name": "GHAZAL",
+          "values": [
+            {
+              "id": "ghalib-E01",
+              "name": {
+                "value": "दिल ए नादाँ तुझे हुआ क्या है",
+                "synonyms": [
+                  "Dil e Nadan",
+                  "dil e nadan tujhe hua kya hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E003",
+              "name": {
+                "value": "ब नाला हासिल ए दिल बस्तगी फ़राहम कर",
+                "synonyms": [
+                  "Ba Naala Haasil e Dil Bastagi",
+                  "b nala hasil e dil bastagi faraham kar"
+                ]
+              }
+            }
+          ]
+        },
         {
           "name": "THEME",
           "values": [
