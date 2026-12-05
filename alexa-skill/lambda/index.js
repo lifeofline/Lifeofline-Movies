@@ -158,8 +158,10 @@ function playerControl(h, command, text) {
 // The player screen: Ghalib's portrait (episode number on it), the sher in large letters, and buttons to touch.
 function playerScreen(h, d, delay) {
   const btn = (label, cmds, wide) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: "#ffffff22", borderRadius: "1.2vh", paddingLeft: wide ? "2vw" : "1.6vw", paddingRight: wide ? "2vw" : "1.6vw", paddingTop: "1.2vh", paddingBottom: "1.2vh",
-    item: { type: "Text", text: label, color: CREAM, fontSize: "3.6vh", fontWeight: "700", textAlign: "center" } } });
+    item: { type: "Text", text: label, color: CREAM, fontSize: wide ? "5vh" : "3.6vh", fontWeight: "700", textAlign: "center" } } });
   const media = (cmd) => [{ type: "ControlMedia", componentId: "player", command: cmd }];
+  const big = (icon, cmds) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: GOLD, borderRadius: "8vh", width: "15vh", height: "15vh", justifyContent: "center",
+    item: { type: "Text", text: icon, color: INK, fontSize: "8vh", fontWeight: "700", textAlign: "center", textAlignVertical: "center", width: "15vh", height: "15vh" } } });
   h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { gz: d },
     document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
       onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
@@ -178,11 +180,8 @@ function playerScreen(h, d, delay) {
             { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 },
             { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1vh", maxLines: 2 } ] } ] },
         { type: "Container", direction: "row", width: "100vw", height: "20vh", paddingLeft: "4vw", alignItems: "center", items: [
-          btn("⏮", [{ type: "SendEvent", arguments: ["prev"] }]), { type: "Frame", width: "1.5vw" },
-          btn("⏸", media("pause")), { type: "Frame", width: "1.5vw" }, btn("▶", media("play")), { type: "Frame", width: "1.5vw" },
-          btn("⏭", [{ type: "SendEvent", arguments: ["next"] }]), { type: "Frame", width: "3vw" },
-          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true), { type: "Frame", width: "1.5vw" },
-          btn(say(h, "✕ बंद", "✕ Exit"), [{ type: "SendEvent", arguments: ["exit"] }], true) ] } ] }] } } });
+          big("⏸", media("pause")), { type: "Frame", width: "2.5vw" }, big("▶", media("play")), { type: "Frame", width: "4vw" },
+          btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true) ] } ] }] } } });
 }
 const StartOver = { canHandle: (h) => isIntent(h, "AMAZON.StartOverIntent", "FullGhazalIntent"),
   async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); const g = c.gById.get(p.g);
