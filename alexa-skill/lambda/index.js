@@ -21,12 +21,14 @@ const isIntent = (h, ...names) => type(h) === "IntentRequest" && names.includes(
 const slotRaw = (h, n) => { try { return Alexa.getSlotValue(h.requestEnvelope, n) || null; } catch (e) { return null; } };
 const slotId = (h, n) => { try { const s = Alexa.getSlot(h.requestEnvelope, n); const r = s?.resolutions?.resolutionsPerAuthority?.[0]; return r?.status?.code === "ER_SUCCESS_MATCH" ? r.values[0].value.id : null; } catch (e) { return null; } };
 
+// Out-of-session requests (e.g. "Alexa, next" after the session closed) have no session attributes: use the saved ones.
+const inSession = (h) => !!h.requestEnvelope.session;
 async function state(h) {
-  const am = h.attributesManager; let st = am.getSessionAttributes() || {};
-  if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } am.setSessionAttributes(st); }
+  const am = h.attributesManager; let st = inSession(h) ? (am.getSessionAttributes() || {}) : {};
+  if (!st.loaded) { try { st = { ...(await am.getPersistentAttributes()), ...st, loaded: true }; } catch (e) { st.loaded = true; } if (inSession(h)) am.setSessionAttributes(st); }
   return st;
 }
-async function save(h, st) { const am = h.attributesManager; am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ptracks, pnext, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
+async function save(h, st) { const am = h.attributesManager; if (inSession(h)) am.setSessionAttributes(st); try { const { loaded, listing, listIds, listAt, ...keep } = st; am.setPersistentAttributes(keep); await am.savePersistentAttributes(); } catch (e) {} }
 
 // ---- playing ----
 const chName = (h, ch) => (ch ? (hi(h) ? ch.hi : ch.en) : "");
@@ -75,7 +77,7 @@ async function speakThenPlay(h, text, pos, fresh) {
   }
   st.resume = { pos, off }; await save(h, st);
   if (text) h.responseBuilder.speak(text);
-  return play(h, c, pos, "REPLACE_ALL", off).withShouldEndSession(true).getResponse();
+  const r = play(h, c, pos, "REPLACE_ALL", off); return (inSession(h) ? r.withShouldEndSession(true) : r).getResponse();
 }
 const chapterIntro = (h, ch) => say(h, `अध्याय ${ch.n}: ${ch.hi}, ${ch.yrs.replace("–", " से ")}। ${pause(300)} ${ch.textHi} ${pause(500)}`, `Chapter ${ch.n}: ${ch.en}, ${ch.yrs.replace("–", " to ")}. ${pause(300)} ${ch.textEn} ${pause(500)}`);
 
@@ -112,6 +114,7 @@ const Buttons = { canHandle: (h) => type(h).startsWith("PlaybackController."),
 
 // ---- steering by voice ----
 const Next = { canHandle: (h) => isIntent(h, "AMAZON.NextIntent", "NextSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.nextSher(c, (await current(h)) || startPos(c)), true); } };
+const NextG = { canHandle: (h) => isIntent(h, "NextGhazalIntent"), async handle(h) { const c = await cat(); const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextGhazal(c, p), true); } };
 const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousSherIntent"), async handle(h) { const c = await cat(); return speakThenPlay(h, "", S.prevSher(c, (await current(h)) || startPos(c)), true); } };
 const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { if (playerMode(h)) return playerControl(h, "pause").getResponse(); const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
 const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
@@ -119,7 +122,7 @@ const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.Cancel
     return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
 const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
 // ---- the Echo Show player (session stays open: the listener can say "Alexa, chapter two" without the skill's name) ----
-const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
+const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return inSession(h) && hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
 const speechMs = (text) => Math.min(70000, 700 + 80 * String(text || "").replace(/<[^>]*>/g, "").length);
 // The clips from pos to the end of its ghazal (with the chapter opening before it, and the finale after the last one).
 function trackList(c, pos) {
@@ -372,7 +375,7 @@ function screen(h, title, text, foot) {
 }
 
 let b = Alexa.SkillBuilders.custom().addRequestHandlers(Touch, ChapterName, ChapterGhazals, Launch, NearlyFinished, Started, Stopped, Failed, OtherAudio, Buttons,
-  Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
+  NextG, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
   PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
 const inner = b.lambda();

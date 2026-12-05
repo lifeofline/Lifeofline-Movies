@@ -28,6 +28,24 @@
           ]
         },
         {
+          "name": "NextGhazalIntent",
+          "slots": [],
+          "samples": [
+            "next ghazal",
+            "play the next ghazal",
+            "the next ghazal",
+            "skip this ghazal",
+            "skip ghazal",
+            "skip to the next ghazal",
+            "next song",
+            "next episode",
+            "agli ghazal",
+            "agli ghazal sunao",
+            "doosri ghazal",
+            "ghazal badlo"
+          ]
+        },
+        {
           "name": "PreviousSherIntent",
           "samples": [
             "back",

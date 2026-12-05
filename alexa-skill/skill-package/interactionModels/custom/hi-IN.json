@@ -21,6 +21,20 @@
           ]
         },
         {
+          "name": "NextGhazalIntent",
+          "slots": [],
+          "samples": [
+            "अगली ग़ज़ल",
+            "अगली गज़ल",
+            "अगली ग़ज़ल सुनाओ",
+            "दूसरी ग़ज़ल",
+            "ग़ज़ल बदलो",
+            "अगला एपिसोड",
+            "next ghazal",
+            "agli ghazal"
+          ]
+        },
+        {
           "name": "PreviousSherIntent",
           "samples": [
             "पिछला",

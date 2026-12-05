@@ -7,6 +7,7 @@ import json, sys
 EN = {
     "NextSherIntent": ["next", "next sher", "next one", "another", "another one", "another sher", "one more", "tell me a sher", "say a sher",
                        "agla", "agla sher", "agla wala", "aage", "aage badho", "ek aur", "ek aur sher", "aur sunao", "kuch aur sunao", "sher sunao"],
+    "NextGhazalIntent": ["next ghazal", "play the next ghazal", "the next ghazal", "skip this ghazal", "skip ghazal", "skip to the next ghazal", "next song", "next episode", "agli ghazal", "agli ghazal sunao", "doosri ghazal", "ghazal badlo"],
     "PreviousSherIntent": ["back", "go back", "previous", "previous sher", "the last one", "the one before", "pichla", "pichhla", "pichla sher",
                            "pichla wala", "peeche", "peechhe", "wapas", "wapas jao", "pehle wala"],
     "RepeatSherIntent": ["repeat", "repeat that", "once more", "say it again", "again", "mukarrar", "mukarrar irshad", "mukarrar mukarrar",
@@ -52,6 +53,7 @@ EN = {
 }
 HI = {
     "NextSherIntent": ["अगला", "अगला शेर", "अगला वाला", "आगे", "आगे बढ़ो", "एक और", "एक और शेर", "और सुनाओ", "कुछ और सुनाओ", "शेर सुनाओ", "next", "agla"],
+    "NextGhazalIntent": ["अगली ग़ज़ल", "अगली गज़ल", "अगली ग़ज़ल सुनाओ", "दूसरी ग़ज़ल", "ग़ज़ल बदलो", "अगला एपिसोड", "next ghazal", "agli ghazal"],
     "PreviousSherIntent": ["पिछला", "पिछला शेर", "पिछला वाला", "पीछे", "वापस", "वापस जाओ", "पहले वाला", "back", "pichla"],
     "RepeatSherIntent": ["मुकर्रर", "मुकर्रर इरशाद", "मुकर्रर मुकर्रर", "दोबारा", "दोबारा सुनाओ", "फिर से", "फिर से सुनाओ", "एक बार और", "एक बार फिर", "repeat"],
     "PraiseIntent": ["वाह", "वाह वाह", "वाह वाह वाह", "वाह क्या बात है", "क्या बात है", "क्या बात", "क्या बात क्या बात", "बहुत ख़ूब", "बहुत खूब", "ख़ूब",
