@@ -162,14 +162,18 @@ const MOOD_LINE = {
 };
 const moodLine = (h, th) => { const l = MOOD_LINE[th] || ["", ""]; return say(h, l[0], l[1]) + say(h, " इसी मूड के शेर चलते रहेंगे; पूरी ज़िंदगी पर लौटने के लिए कहिए: अध्याय एक।", " More shers in this mood will follow; say 'chapter one' to go back to his life story."); };
 async function playMood(h, theme) { const c = await cat(); const s = S.pick(c, { heard: [] }, { theme }); return speakThenPlay(h, moodLine(h, theme), { g: s.ghazalId, n: s.n, p: "r", m: "full", t: theme }, true); }
+// Search: whatever the listener said, play the closest ghazal or sher, and say first what was found.
 async function doSearch(h, text) {
   const c = await cat();
   if (!text) return listChapters(h);
   const r = S.search(c, { heard: [] }, text);
-  if (r && r.ghazal) return playGhazal(h, r.ghazal);
+  if (r && r.ghazal) return playGhazal(h, r.ghazal, r.loose ? say(h, `आपने कहा '${text}'। सबसे क़रीब ये ग़ज़ल मिली: '${r.ghazal.nameHi}'।`, `You said '${text}'. The closest is the ghazal ${r.ghazal.title}.`) : say(h, `ये मिला: ग़ज़ल '${r.ghazal.nameHi}'। अर्ज़ किया है।`, `Found it: the ghazal ${r.ghazal.title}. Arz kiya hai.`));
   if (r && r.theme) return playMood(h, r.theme);
-  if (r && r.sher) { const g = c.gById.get(r.sher.ghazalId); return speakThenPlay(h, say(h, `'${g.nameHi}' से।`, `From ${g.title}.`), { g: g.id, n: r.sher.n, p: "r", m: "full", t: null }, true); }
-  return speakThenPlay(h, say(h, `'${text}' पर कुछ नहीं मिला, तो जहाँ थे वहीं से सुनिए।`, `I found nothing on '${text}', so let's carry on where you were.`));
+  if (r && r.sher) { const g = c.gById.get(r.sher.ghazalId);
+    const t = r.loose ? say(h, `आपने कहा '${text}'। सबसे क़रीब ये शेर मिला, ग़ज़ल '${g.nameHi}' से। पूरी ग़ज़ल यहीं से चलेगी।`, `You said '${text}'. The closest I found is this sher, from ${g.title}. The ghazal carries on from here.`)
+      : say(h, `ये मिला: ग़ज़ल '${g.nameHi}' का शेर ${r.sher.n}। पूरी ग़ज़ल यहीं से चलेगी।`, `Found it: sher ${r.sher.n} of ${g.title}. The ghazal carries on from here.`);
+    return speakThenPlay(h, t, { g: g.id, n: r.sher.n, p: "r", m: "full", t: null }, true); }
+  return speakThenPlay(h, say(h, `'${text}' से मिलता कुछ नहीं मिला, तो जहाँ थे वहीं से सुनिए। किसी शेर के कुछ लफ़्ज़ बोलिए, या ग़ज़ल का नाम।`, `I couldn't find anything like '${text}', so let's carry on where you were. Try a few words of a sher, or the ghazal's name.`));
 }
 const Chapters = { canHandle: (h) => isIntent(h, "ListChaptersIntent"), handle: (h) => listChapters(h) };
 const Chapter = { canHandle: (h) => isIntent(h, "ChapterIntent"), handle: (h) => playChapter(h, parseInt(slotRaw(h, "num"), 10)) };
@@ -182,7 +186,7 @@ const Pick = { canHandle: (h) => isIntent(h, "NumberIntent"),
     const g = c.ghazals.find((x) => x.ep === n); if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
     return listChapters(h); } };
 const PlayGhazal = { canHandle: (h) => isIntent(h, "PlayGhazalIntent"),
-  async handle(h) { const c = await cat(); const id = slotId(h, "ghazal"); const g = id && c.gById.get(id); return g ? playGhazal(h, g) : doSearch(h, slotRaw(h, "ghazal")); } };
+  async handle(h) { const c = await cat(); const id = slotId(h, "ghazal"); const g = id && c.gById.get(id); return g ? playGhazal(h, g, say(h, `ये मिला: ग़ज़ल '${g.nameHi}'। अर्ज़ किया है।`, `Found it: the ghazal ${g.title}. Arz kiya hai.`)) : doSearch(h, slotRaw(h, "ghazal")); } };
 const Search = { canHandle: (h) => isIntent(h, "SearchIntent"), handle: (h) => doSearch(h, slotRaw(h, "q")) };
 const Mood = { canHandle: (h) => isIntent(h, "MoodIntent"), handle: (h) => { const th = slotId(h, "mood") || S.themeOf(slotRaw(h, "mood")); return th ? playMood(h, th) : doSearch(h, slotRaw(h, "mood")); } };
 const Today = { canHandle: (h) => isIntent(h, "SherOfDayIntent"),
