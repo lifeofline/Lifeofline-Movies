@@ -72,7 +72,7 @@ HI = {
 }
 NO_EXTRA = {"en": ["no", "nahi", "nahin", "na", "rehne do", "nahi chahiye", "no thanks", "not now", "abhi nahi"],
             "hi": ["नहीं", "ना", "रहने दो", "नहीं चाहिए", "अभी नहीं", "no"]}
-SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], 
+SLOTS = {"PlayGhazalIntent": [("ghazal", "GHAZAL")], "NumberIntent": [("num", "AMAZON.NUMBER")], "ChapterIntent": [("num", "AMAZON.NUMBER")], 
          "MoodIntent": [("mood", "MOOD")], "SearchIntent": [("q", "AMAZON.SearchQuery")]}
 BUILTIN = ["AMAZON.CancelIntent", "AMAZON.HelpIntent", "AMAZON.StopIntent", "AMAZON.NavigateHomeIntent", "AMAZON.FallbackIntent",
            "AMAZON.PauseIntent", "AMAZON.ResumeIntent", "AMAZON.RepeatIntent", "AMAZON.NextIntent", "AMAZON.PreviousIntent",

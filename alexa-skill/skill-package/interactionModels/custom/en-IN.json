@@ -278,6 +278,12 @@
             "adhyay {num}",
             "{num} adhyay",
             "chapter number {num}"
+          ],
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
           ]
         },
         {

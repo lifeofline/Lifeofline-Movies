@@ -222,6 +222,12 @@
             "अध्याय नंबर {num}",
             "अध्याय {num} चलाओ",
             "chapter {num}"
+          ],
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
           ]
         },
         {
