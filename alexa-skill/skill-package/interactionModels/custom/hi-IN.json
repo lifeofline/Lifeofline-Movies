@@ -341,6 +341,336 @@
               }
             },
             {
+              "id": "ghalib-E02",
+              "name": {
+                "value": "हज़ारों ख़्वाहिशें ऐसी कि हर ख़्वाहिश पे दम निकले",
+                "synonyms": [
+                  "Hazaron Khwahishen",
+                  "hazaron khvahishen aisi ki har khvahish pe dam nikale"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E03",
+              "name": {
+                "value": "कोई उम्मीद बर नहीं आती",
+                "synonyms": [
+                  "Koi Ummeed",
+                  "koi ummid bar nahin ati"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E04",
+              "name": {
+                "value": "बाज़ीचा ए अतफ़ाल है दुनिया मिरे आगे",
+                "synonyms": [
+                  "Bazicha e Atfal",
+                  "bazicha e atafal hai duniya mire age"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E05",
+              "name": {
+                "value": "आह को चाहिए इक उम्र असर होते तक",
+                "synonyms": [
+                  "Aah Ko Chahiye",
+                  "ah ko chahie ik umr asar hote tak"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E06",
+              "name": {
+                "value": "दिल ही तो है न संग ओ ख़िश्त दर्द से भर न आए क्यूँ",
+                "synonyms": [
+                  "Dil Hi To Hai",
+                  "dil hi to hai n sang o khisht dard se bhar n ae kyun"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E07",
+              "name": {
+                "value": "न था कुछ तो ख़ुदा था कुछ न होता तो ख़ुदा होता",
+                "synonyms": [
+                  "Na Tha Kuchh To Khuda Tha",
+                  "n tha kuchh to khuda tha kuchh n hota to khuda hota"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E08",
+              "name": {
+                "value": "ये न थी हमारी क़िस्मत कि विसाल ए यार होता",
+                "synonyms": [
+                  "Ye Na Thi Hamari Qismat",
+                  "ye n thi hamari qismat ki visal e yar hota"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E09",
+              "name": {
+                "value": "हुस्न ए मह गरचे ब हंगाम ए कमाल अच्छा है",
+                "synonyms": [
+                  "Hum Ko Maloom Hai",
+                  "husn e mah garache b hangam e kamal achchha hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E10",
+              "name": {
+                "value": "हर एक बात पे कहते हो तुम कि तू क्या है",
+                "synonyms": [
+                  "Har Ek Baat Pe",
+                  "har ek bat pe kahate ho tum ki tu kya hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E11",
+              "name": {
+                "value": "बस कि दुश्वार है हर काम का आसाँ होना",
+                "synonyms": [
+                  "Bas Ki Dushwar Hai",
+                  "bas ki dushvar hai har kam ka asan hona"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E12",
+              "name": {
+                "value": "इब्न ए मरियम हुआ करे कोई",
+                "synonyms": [
+                  "Ibn e Maryam Hua Kare Koi",
+                  "ibn e mariyam hua kare koi"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E13",
+              "name": {
+                "value": "नुक्ता चीं है ग़म ए दिल उस को सुनाए न बने",
+                "synonyms": [
+                  "Nukta Cheen Hai Gham e Dil",
+                  "nukta chin hai gham e dil us ko sunae n bane"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E14",
+              "name": {
+                "value": "फिर मुझे दीदा ए तर याद आया",
+                "synonyms": [
+                  "Phir Mujhe Deeda e Tar Yaad Aaya",
+                  "phir mujhe dida e tar yad aya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E15",
+              "name": {
+                "value": "किसी को दे के दिल कोई नवा संज ए फ़ुग़ाँ क्यूँ हो",
+                "synonyms": [
+                  "Kisi Ko De Ke Dil Koi",
+                  "kisi ko de ke dil koi nava sanj e fughan kyun ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E16",
+              "name": {
+                "value": "गई वो बात कि हो गुफ़्तुगू तो क्यूँकर हो",
+                "synonyms": [
+                  "Gayi Wo Baat",
+                  "gai vo bat ki ho guftugu to kyunkar ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E17",
+              "name": {
+                "value": "दर्द मिन्नत कश ए दवा न हुआ",
+                "synonyms": [
+                  "Dard Minnat Kash e Dawa Na Hua",
+                  "dard minnat kash e dava n hua"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E18",
+              "name": {
+                "value": "वो फ़िराक़ और वो विसाल कहाँ",
+                "synonyms": [
+                  "Wo Firaq Aur Wo Visal Kahan",
+                  "vo firaq aur vo visal kahan"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E19",
+              "name": {
+                "value": "मेहरबाँ हो के बुला लो मुझे चाहो जिस वक़्त",
+                "synonyms": [
+                  "Meherban Ho Ke Bula Lo",
+                  "meharaban ho ke bula lo mujhe chaho jis vaqt"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E20",
+              "name": {
+                "value": "रहिए अब ऐसी जगह चल कर जहाँ कोई न हो",
+                "synonyms": [
+                  "Rahiye Ab Aisi Jagah",
+                  "rahie ab aisi jagah chal kar jahan koi n ho"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E21",
+              "name": {
+                "value": "ज़िंदगी अपनी जब इस शक्ल से गुज़री 'ग़ालिब'",
+                "synonyms": [
+                  "Zindagi Apni Jab Is Shakl Se Guzri",
+                  "zindagi apani jab is shakl se guzari ghalib"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E22",
+              "name": {
+                "value": "दीवानगी से दोश पे ज़ुन्नार भी नहीं",
+                "synonyms": [
+                  "Is Sadgi Pe Kaun Na Mar Jaye",
+                  "divanagi se dosh pe zunnar bhi nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E23",
+              "name": {
+                "value": "सादगी पर उस की मर जाने की हसरत दिल में है",
+                "synonyms": [
+                  "Sadgi Par Us Ki Mar Jaane Ki Hasrat",
+                  "sadagi par us ki mar jane ki hasarat dil men hai"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E24",
+              "name": {
+                "value": "हम से खुल जाओ ब वक़्त ए मय परस्ती एक दिन",
+                "synonyms": [
+                  "Qarz Ki Peete The Mai",
+                  "ham se khul jao b vaqt e may parasti ek din"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E25",
+              "name": {
+                "value": "चाहिए अच्छों को जितना चाहिए",
+                "synonyms": [
+                  "Chahiye Achchhon Ko",
+                  "chahie achchhon ko jitana chahie"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E26",
+              "name": {
+                "value": "इशरत ए क़तरा है दरिया में फ़ना हो जाना",
+                "synonyms": [
+                  "Ishrat e Qatra Hai Dariya Mein Fana",
+                  "isharat e qatara hai dariya men fana ho jana"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E27",
+              "name": {
+                "value": "इश्क़ तासीर से नौमेद नहीं",
+                "synonyms": [
+                  "Kehte Hain Jeete Hain Ummeed Pe Log",
+                  "ishq tasir se naumed nahin"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E28",
+              "name": {
+                "value": "हैराँ हूँ दिल को रोऊँ कि पीटूँ जिगर को मैं",
+                "synonyms": [
+                  "Hairan Hoon Dil Ko Roun",
+                  "hairan hun dil ko ruon ki pitun jigar ko main"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E29",
+              "name": {
+                "value": "जौर से बाज़ आए पर बाज़ आएँ क्या",
+                "synonyms": [
+                  "Jaur Se Baaz Aaye",
+                  "jaur se baz ae par baz aen kya"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E30",
+              "name": {
+                "value": "दर ख़ुर ए क़हर ओ ग़ज़ब जब कोई हम सा न हुआ",
+                "synonyms": [
+                  "Dar Khur e Qahr o Ghazab",
+                  "dar khur e qahar o ghazab jab koi ham sa n hua"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E31",
+              "name": {
+                "value": "की वफ़ा हम से तो ग़ैर इस को जफ़ा कहते हैं",
+                "synonyms": [
+                  "Ki Wafa Hum Se",
+                  "ki vafa ham se to ghair is ko jafa kahate hain"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E32",
+              "name": {
+                "value": "ग़ैर लें महफ़िल में बोसे जाम के",
+                "synonyms": [
+                  "Ishq Ne Ghalib Nikamma Kar Diya",
+                  "ghair len mahafil men bose jam ke"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E33",
+              "name": {
+                "value": "है बस कि हर इक उन के इशारे में निशाँ और",
+                "synonyms": [
+                  "Hain Aur Bhi Duniya Mein Sukhanwar",
+                  "hai bas ki har ik un ke ishare men nishan aur"
+                ]
+              }
+            },
+            {
+              "id": "ghalib-E34",
+              "name": {
+                "value": "आईना देख अपना सा मुँह ले के रह गए",
+                "synonyms": [
+                  "Aaina Dekh Apna Sa Munh Le Ke",
+                  "aina dekh apana sa munh le ke rah gae"
+                ]
+              }
+            },
+            {
               "id": "ghalib-E003",
               "name": {
                 "value": "ब नाला हासिल ए दिल बस्तगी फ़राहम कर",
