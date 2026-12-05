@@ -165,8 +165,9 @@ function playerScreen(h, d, delay) {
   const btn = (label, cmds, wide) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: "#ffffff22", borderRadius: "1.2vh", paddingLeft: wide ? "2vw" : "1.6vw", paddingRight: wide ? "2vw" : "1.6vw", paddingTop: "1.2vh", paddingBottom: "1.2vh",
     item: { type: "Text", text: label, color: CREAM, fontSize: wide ? "5vh" : "3.6vh", fontWeight: "700", textAlign: "center" } } });
   const media = (cmd) => [{ type: "ControlMedia", componentId: "player", command: cmd }];
-  const big = (icon, cmds) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: GOLD, borderRadius: "8vh", width: "15vh", height: "15vh", justifyContent: "center",
-    item: { type: "Text", text: icon, color: INK, fontSize: "8vh", fontWeight: "700", textAlign: "center", textAlignVertical: "center", width: "15vh", height: "15vh" } } });
+  const big = (icon, cmds, z = 15, bg = GOLD, fg = INK) => ({ type: "TouchWrapper", onPress: cmds, item: { type: "Frame", backgroundColor: bg, borderRadius: `${z / 2}vh`, width: `${z}vh`, height: `${z}vh`, justifyContent: "center",
+    item: { type: "Text", text: icon, color: fg, fontSize: `${(z * 0.5).toFixed(1)}vh`, fontWeight: "700", textAlign: "center", textAlignVertical: "center", width: `${z}vh`, height: `${z}vh` } } });
+  const side = (icon, ev) => big(icon, [{ type: "SendEvent", arguments: [ev] }], 12, "#ffffff33", CREAM);
   h.responseBuilder.addDirective({ type: "Alexa.Presentation.APL.RenderDocument", token: "player", datasources: { gz: d },
     document: { type: "APL", version: "2023.2", theme: "dark", settings: { idleTimeout: 3600000 },
       onMount: [{ type: "ControlMedia", componentId: "player", command: "play", delay }],
@@ -184,7 +185,9 @@ function playerScreen(h, d, delay) {
             { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "2vh", maxLines: 2 },
             { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 } ] } ] },
         { type: "Container", direction: "row", width: "100vw", height: "22vh", paddingLeft: "3vw", alignItems: "center", items: [
-          big("${paused ? '▶' : '⏸'}", [{ type: "ControlMedia", componentId: "player", command: "${paused ? 'play' : 'pause'}" }]), { type: "Frame", width: "4vw" },
+          side("◀◀", "prevG"), { type: "Frame", width: "2.5vw" },
+          big("${paused ? '▶' : '⏸'}", [{ type: "ControlMedia", componentId: "player", command: "${paused ? 'play' : 'pause'}" }]), { type: "Frame", width: "2.5vw" },
+          side("▶▶", "nextG"), { type: "Frame", width: "4vw" },
           btn(say(h, "☰ अध्याय", "☰ Chapters"), [{ type: "SendEvent", arguments: ["chapters"] }], true),
           { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", paddingRight: "3vw", items: [
             { type: "Text", text: "${gz.head}", color: GOLD, fontSize: "3vh", fontWeight: "700", textAlign: "right", maxLines: 1 },
@@ -288,6 +291,9 @@ const Touch = { canHandle: (h) => type(h) === "Alexa.Presentation.APL.UserEvent"
     if (what === "resume") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", p, true); }
     if (what === "track") { const st = await state(h); const p = st.ptracks && st.ptracks[+arg]; if (p) { st.resume = { pos: p, off: 0 }; await save(h, st); } return h.responseBuilder.getResponse(); }
     if (what === "ended") { const st = await state(h); return speakThenPlay(h, "", st.pnext || startPos(c), true); }
+    if (what === "nextG") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextGhazal(c, p), true); }
+    if (what === "prevG") { const p = (await current(h)) || startPos(c); const gi = c.ghazals.findIndex((x) => x.id === p.g);
+      const g = c.ghazals[(Math.max(gi, 0) - 1 + c.ghazals.length) % c.ghazals.length]; return speakThenPlay(h, "", S.openingOf(c, g.id, { m: "full", t: null }), true); }
     if (what === "next") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.nextSher(c, p), true); }
     if (what === "prev") { const p = (await current(h)) || startPos(c); return speakThenPlay(h, "", S.prevSher(c, p), true); }
     if (what === "exit") return h.responseBuilder.speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse();
