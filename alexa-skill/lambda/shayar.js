@@ -72,17 +72,24 @@ function radioQueue(c, st, opts, n = 10) {
 const DEV = { "क": "k", "ख": "k", "ग": "g", "घ": "g", "च": "c", "छ": "c", "ज": "j", "झ": "j", "ट": "t", "ठ": "t", "ड": "d", "ढ": "d", "ण": "n", "त": "t", "थ": "t", "द": "d", "ध": "d", "न": "n", "प": "p", "फ": "f", "ब": "b", "भ": "b", "म": "m", "य": "", "र": "r", "ल": "l", "व": "v", "श": "s", "ष": "s", "स": "s", "ह": "", "ं": "n", "ँ": "n" };
 function skel(word) {
   let w = String(word).toLowerCase().normalize("NFD").replace(/़/g, "");
-  if (/[ऀ-ॿ]/.test(w)) return [...w].map((ch) => (ch in DEV ? DEV[ch] : "")).join("");
-  return w.replace(/ph/g, "f").replace(/kh/g, "k").replace(/gh/g, "g").replace(/ch/g, "c").replace(/sh/g, "s").replace(/w/g, "v").replace(/q/g, "k").replace(/z/g, "j").replace(/[^a-z]/g, "").replace(/[aeiouyh]/g, "");
+  // nasal endings come and go in spelling (nahi / nahin / नहीं), and so do doubled letters (ummeed / umid)
+  if (/[ऀ-ॿ]/.test(w)) return [...w.replace(/[ँं]$/, "")].map((ch) => (ch in DEV ? DEV[ch] : "")).join("").replace(/(.)\1+/g, "$1");
+  w = w.replace(/([aeiou])n$/, "$1");
+  return w.replace(/ph/g, "f").replace(/kh/g, "k").replace(/gh/g, "g").replace(/ch/g, "c").replace(/sh/g, "s").replace(/w/g, "v").replace(/q/g, "k").replace(/z/g, "j").replace(/[^a-z]/g, "").replace(/[aeiouyh]/g, "").replace(/(.)\1+/g, "$1");
 }
 const words = (t) => String(t || "").split(/[\s\-,.'"!?।]+/).map(skel).filter((x) => x.length > 0);
+// two words match if their consonants are the same, or differ by one sound ("vafa"/"wafa", "ummeed"/"umid", "naadaan"/"nadan")
+function lev(a, b) { if (Math.abs(a.length - b.length) > 1) return 2; const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+const near = (a, b) => a === b || (a.length >= 3 && b.length >= 3 && lev(a, b) <= 1);
+function hits(q, f) { let h = 0; for (const w of q) if (f.some((x) => near(w, x))) h += 1; return h; }
 function findGhazal(c, query) {
   const q = words(query); if (!q.length) return null;
   let best = null, bestScore = 0;
   for (const g of c.ghazals) {
     for (const field of [g.name, g.roman, g.nameHi]) {
       const f = words(field); if (!f.length) continue;
-      let hit = 0; for (const w of q) if (f.includes(w)) hit += 1;
+      const hit = hits(q, f);
       const score = hit / q.length + (hit / f.length) * 0.5;
       if (hit && score > bestScore) { best = g; bestScore = score; }
     }
@@ -113,15 +120,25 @@ function themeOf(text) {
   for (const [theme, ws] of Object.entries(MOODS)) for (const w of ws) if (w.length > 3 && t.includes(w.toLowerCase())) return theme;
   return null;
 }
-// Free search: a ghazal by name, a sher by any of its words, or a sher for the mood or topic asked for.
+// Free search: score every ghazal name and every line of every sher against what the listener said (word by word,
+// forgiving one-sound slips), take the best. A sher line wins over a name when it fits as well, since it is more exact.
 function search(c, st, text) {
-  const g = findGhazal(c, text); if (g) return { ghazal: g };
-  const s = findSher(c, text); if (s) return { sher: s };
-  const theme = themeOf(text); if (theme) return { theme, sher: pick(c, st, { theme }) };
-  const q = words(text); let best = null, bestHit = 0;
-  for (const x of c.shers) { const f = words(x.text + " " + (x.roman || "")); let hit = 0; for (const w of q) if (w.length > 1 && f.includes(w)) hit += 1; if (hit > bestHit) { best = x; bestHit = hit; } }
-  if (best && bestHit >= 1) return { sher: best, loose: true };
-  return null;
+  const q = words(text); if (!q.length) return null;
+  let best = null, bestS = null;
+  const consider = (kind, item, field) => { const f = words(field); if (!f.length) return; const hit = hits(q, f); if (!hit) return;
+    const exact = q.filter((w) => f.includes(w)).length;
+    const score = hit / q.length + 0.3 * (hit / f.length) + 0.25 * (exact / q.length) + (kind === "s" ? 0.01 : 0) + (item.famous ? 0.005 : 0);
+    const cand = { kind, item, score, cover: hit / q.length };
+    if (!best || score > best.score) best = cand;
+    if (kind === "s" && (!bestS || score > bestS.score)) bestS = cand; };
+  for (const g of c.ghazals) for (const f of [g.title, g.name, g.roman, g.nameHi]) consider("g", g, f);
+  for (const x of c.shers) for (const f of String(x.text || "").split("\n").concat(String(x.roman || "").split(" / "))) consider("s", x, f);
+  const theme = themeOf(text);
+  if (theme && (!best || best.cover < 0.6 || q.length <= 2)) return { theme, sher: pick(c, st, { theme }) };
+  if (!best) return null;
+  if (best.kind === "g" && bestS && bestS.cover >= best.cover && bestS.score >= best.score - 0.15) best = bestS;
+  if (best.kind === "g") return { ghazal: best.item, loose: best.cover < 0.75 };
+  return { sher: best.item, loose: best.cover < 0.75 };
 }
 
 // A line the listener remembers from anywhere in a ghazal: find that sher.
@@ -131,7 +148,7 @@ function findSher(c, query) {
   for (const s of c.shers) {
     for (const line of String(s.text || "").split("\n").concat([s.roman || ""])) {
       const f = words(line); if (!f.length) continue;
-      let hit = 0; for (const w of q) if (f.includes(w)) hit += 1;
+      const hit = hits(q, f);
       const score = hit / q.length;
       if (hit >= 2 && score > bestScore) { best = s; bestScore = score; }
     }
