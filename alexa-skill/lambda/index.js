@@ -242,9 +242,9 @@ async function listGhazals(h, more, chN) {
   if (!more) { st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; }
   const ids = st.listIds || ch.ghazals, from = st.listAt || 0, page = ids.slice(from, from + 5).map((id) => c.gById.get(id));
   st.listing = "ghazals"; st.listAt = from + page.length; st.screen = "browse"; await save(h, st);
-  const items = page.map((g, i) => `${from + i + 1}. ${hi(h) ? g.nameHi : g.title}`).join(`${pause(350)} `);
+  const items = page.map((g) => say(h, `एपिसोड ${g.ep}, ${g.nameHi}`, `Episode ${g.ep}, ${g.title}`)).join(`${pause(350)} `);
   const head = more ? "" : say(h, `अध्याय ${ch.n}, ${ch.hi}, में ${ids.length} ग़ज़लें हैं। `, `Chapter ${ch.n}, ${ch.en}, has ${ids.length} ghazals. `);
-  const q = say(h, `नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}, या स्क्रीन पर छूकर चुनिए।`, `Say a number or a name${st.listAt < ids.length ? ", or 'more'" : ""}, or tap one on the screen.`);
+  const q = say(h, `एपिसोड नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}, या स्क्रीन पर छूकर चुनिए।`, `Say the episode number or a name${st.listAt < ids.length ? ", or 'more'" : ""}, or tap one on the screen.`);
   chapterScreen(h, c, ch);
   return h.responseBuilder.speak(`${head}${items}. ${pause(400)} ${q}`).reprompt(q).getResponse();
 }
@@ -275,6 +275,19 @@ async function doSearch(h, text) {
 }
 const Chapters = { canHandle: (h) => isIntent(h, "ListChaptersIntent"), handle: (h) => listChapters(h) };
 const Chapter = { canHandle: (h) => isIntent(h, "ChapterIntent"), handle: (h) => playChapter(h, parseInt(slotRaw(h, "num"), 10)) };
+// "Episode 150": the episode numbers are the series' own (1 is the first episode of chapter 1), never a position in a list.
+const Episode = { canHandle: (h) => isIntent(h, "EpisodeIntent"), async handle(h) { const c = await cat(), n = parseInt(slotRaw(h, "num"), 10);
+  const g = c.ghazals.find((x) => x.ep === n);
+  if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
+  const near = c.ghazals.map((x) => x.ep).filter((e) => e > n).sort((a, b) => a - b)[0];
+  const t = say(h, `एपिसोड ${n} अभी Alexa पर नहीं है।${near ? ` अगला है एपिसोड ${near}।` : ""} कोई दूसरा नंबर बोलिए।`, `Episode ${n} isn't on Alexa yet.${near ? ` The next one is episode ${near}.` : ""} Say another number.`);
+  return h.responseBuilder.speak(t).reprompt(t).getResponse(); } };
+const NextChapter = { canHandle: (h) => isIntent(h, "NextChapterIntent", "PreviousChapterIntent"), async handle(h) { const c = await cat(), p = (await current(h)) || startPos(c);
+  const cur = S.chapterOf(c, p.g) || c.chapters[0], d = isIntent(h, "NextChapterIntent") ? 1 : -1;
+  const ch = c.chapters[(c.chapters.indexOf(cur) + d + c.chapters.length) % c.chapters.length]; return playChapter(h, ch.n); } };
+const PrevGhazal = { canHandle: (h) => isIntent(h, "PreviousGhazalIntent"), async handle(h) { const c = await cat(), p = (await current(h)) || startPos(c);
+  const gi = c.ghazals.findIndex((x) => x.id === p.g); const g = c.ghazals[(Math.max(gi, 0) - 1 + c.ghazals.length) % c.ghazals.length];
+  return playGhazal(h, g, say(h, `एपिसोड ${g.ep}: '${g.nameHi}'।`, `Episode ${g.ep}: ${g.title}.`)); } };
 const List = { canHandle: (h) => isIntent(h, "ListGhazalsIntent"), handle: (h) => listGhazals(h, false) };
 const chapterFromSlots = async (h) => { const c = await cat(); const id = slotId(h, "chname"); const n = parseInt(slotRaw(h, "num"), 10);
   return (id && c.chapters.find((x) => x.n === +id)) || (n && c.chapters.find((x) => x.n === n)) || S.findChapter(c, slotRaw(h, "chname")); };
@@ -305,8 +318,8 @@ const More = { canHandle: (h) => isIntent(h, "MoreIntent"), async handle(h) { co
 const Pick = { canHandle: (h) => isIntent(h, "NumberIntent"),
   async handle(h) { const c = await cat(), st = await state(h), n = parseInt(slotRaw(h, "num"), 10);
     if (st.listing === "chapters") return playChapter(h, n);
-    if (st.listing === "ghazals" && st.listIds && st.listIds[n - 1]) return playGhazal(h, c.gById.get(st.listIds[n - 1]));
     const g = c.ghazals.find((x) => x.ep === n); if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
+    if (st.listing === "ghazals" && st.listIds && st.listIds[n - 1]) return playGhazal(h, c.gById.get(st.listIds[n - 1]));
     return listChapters(h); } };
 const PlayGhazal = { canHandle: (h) => isIntent(h, "PlayGhazalIntent"),
   async handle(h) { const c = await cat(); const id = slotId(h, "ghazal"); const g = id && c.gById.get(id); return g ? playGhazal(h, g, say(h, `ये मिला: ग़ज़ल '${g.nameHi}'। अर्ज़ किया है।`, `Found it: the ghazal ${g.title}. Arz kiya hai.`)) : doSearch(h, slotRaw(h, "ghazal")); } };
@@ -381,7 +394,7 @@ function screen(h, title, text, foot) {
 }
 
 let b = Alexa.SkillBuilders.custom().addRequestHandlers(Touch, ChapterName, ChapterGhazals, Launch, NearlyFinished, Started, Stopped, Failed, OtherAudio, Buttons,
-  NextG, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
+  NextG, Episode, NextChapter, PrevGhazal, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
   PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
 const inner = b.lambda();

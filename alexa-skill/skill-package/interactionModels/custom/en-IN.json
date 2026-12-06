@@ -126,6 +126,68 @@
           ]
         },
         {
+          "name": "EpisodeIntent",
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "episode {num}",
+            "play episode {num}",
+            "episode number {num}",
+            "go to episode {num}",
+            "open episode {num}",
+            "start episode {num}",
+            "episode {num} chalao",
+            "episode {num} sunao",
+            "play the episode {num}"
+          ]
+        },
+        {
+          "name": "NextChapterIntent",
+          "slots": [],
+          "samples": [
+            "next chapter",
+            "the next chapter",
+            "play the next chapter",
+            "go to the next chapter",
+            "skip to the next chapter",
+            "agla chapter",
+            "agla adhyay",
+            "next adhyay"
+          ]
+        },
+        {
+          "name": "PreviousChapterIntent",
+          "slots": [],
+          "samples": [
+            "previous chapter",
+            "the previous chapter",
+            "last chapter",
+            "go back a chapter",
+            "pichhla chapter",
+            "pichhla adhyay"
+          ]
+        },
+        {
+          "name": "PreviousGhazalIntent",
+          "slots": [],
+          "samples": [
+            "previous ghazal",
+            "previous gazal",
+            "the previous ghazal",
+            "last ghazal",
+            "previous episode",
+            "last episode",
+            "go back a ghazal",
+            "pichhli ghazal",
+            "pichhli gazal",
+            "pichhla episode"
+          ]
+        },
+        {
           "name": "PreviousSherIntent",
           "samples": [
             "back",
