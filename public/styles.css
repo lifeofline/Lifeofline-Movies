@@ -1151,3 +1151,9 @@ a.ep.soon { color: inherit; text-decoration: none; cursor: pointer; }
 /* Light theme: picture banners stop at a clean edge instead of fading into the white page */
 .dback { -webkit-mask-image: none; mask-image: none; bottom: 0; clip-path: inset(0); }
 .chhimg { -webkit-mask-image: none; mask-image: none; }
+
+/* [ALEXA_PROMO] "Now on Alexa" strip on the Ghalib Zinda Hai page */
+.alexa-promo{display:flex;gap:12px;align-items:center;margin:14px 0 4px;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,#00caff1f,#f4ad3d1f);border:1px solid #00caff55;color:inherit;text-decoration:none;line-height:1.35}
+.alexa-promo .ap-ic{font-size:26px}
+.alexa-promo q{font-weight:700;quotes:"“" "”"}
+.alexa-promo small{display:block;opacity:.75;margin-top:3px}
