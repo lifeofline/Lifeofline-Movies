@@ -119,6 +119,10 @@ const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousS
 const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { if (playerMode(h)) return playerControl(h, "pause").getResponse(); const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
 const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
   async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); }
+    // Out of session (normal audio playing): just stop, silently.
+    if (!inSession(h)) return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+    // Echo Show player screen: the sound comes from the screen's video player, so stop that and close the screen.
+    if (playerMode(h)) return playerControl(h, "pause").speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़।", "Shukriya. Khuda hafiz.")).withShouldEndSession(true).getResponse();
     return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
 const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
 // ---- the Echo Show player (session stays open: the listener can say "Alexa, chapter two" without the skill's name) ----
