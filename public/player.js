@@ -388,7 +388,11 @@ function autoResume(P) {
   const tryIt = () => {
     const v = P.video;
     if (P.destroyed || !P.sysPaused || !v.paused || P.phase !== "play" || P.userPaused) return;
-    if (P.devChangedAt && Math.abs(P.devChangedAt - (P.pausedAt || since)) < 3000) { P.sysPaused = false; return; }
+    // A device change right at the pause usually means headphones were pulled out — stay paused (the phone may be in a
+    // pocket). But a phone call also switches the audio route AND backgrounds the page; that is not an unplug, so only
+    // give up when the page did NOT go to the background around the pause.
+    const at = P.pausedAt || since, near = (t) => t && Math.abs(t - at) < 3500;
+    if (near(P.devChangedAt) && !near(P.hidAt)) { P.sysPaused = false; return; }
     if (Date.now() - since > 30 * 60 * 1000) return;
     const back = Math.max(0, (v.currentTime || 0) - 2);
     const p = v.play();
@@ -463,7 +467,20 @@ function wire(P) {
   // Headphones pulled out also pause the sound; that pause should stay (the phone may be in a pocket).
   P.onDevices = () => { P.devChangedAt = Date.now(); };
   try { navigator.mediaDevices?.addEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
-  P.onResume = () => { if (!document.hidden && P.sysPaused && P.phase === "play" && v.paused && !P.destroyed) { P.sysPaused = false; playSafe(P); } };
+  // A phone call / app-switch sends the page to the background; pulling out headphones does not. Remember when we were
+  // last backgrounded so autoResume (and this handler) can tell a call — resume when back — from an unplug — stay paused.
+  P.onHide = () => { if (document.hidden) P.hidAt = Date.now(); };
+  document.addEventListener("visibilitychange", P.onHide);
+  P.onResume = () => {
+    if (document.hidden || P.destroyed || P.phase !== "play" || !v.paused || P.userPaused) return;
+    // Back in the app after a call (or another app) paused us: carry on — even if the device-change guard had cleared
+    // sysPaused, as long as we had just been in the background. Keep sysPaused set if the resume is refused so the
+    // retry loop keeps trying; the phone usually allows it a moment after the call ends.
+    if (!(P.sysPaused || (P.hidAt && Date.now() - P.hidAt < 60000))) return;
+    const p = v.play();
+    if (p?.then) p.then(() => { P.sysPaused = false; }).catch(() => { P.sysPaused = true; autoResume(P); });
+    else P.sysPaused = false;
+  };
   document.addEventListener("visibilitychange", P.onResume); window.addEventListener("focus", P.onResume); window.addEventListener("pageshow", P.onResume);
   v.addEventListener("playing", () => {
     ov.classList.remove("buffering", "slow");
@@ -713,7 +730,7 @@ function teardown(fromCode) {
   document.removeEventListener("visibilitychange", P.onVis);
   clearInterval(P.footT); clearTimeout(P.arT); try { navigator.mediaDevices?.removeEventListener?.("devicechange", P.onDevices); } catch { /* ignore */ }
   document.removeEventListener("visibilitychange", P.onVisVoice);
-  document.removeEventListener("visibilitychange", P.onResume); window.removeEventListener("focus", P.onResume); window.removeEventListener("pageshow", P.onResume); clearInterval(P.resumeT);
+  document.removeEventListener("visibilitychange", P.onResume); window.removeEventListener("focus", P.onResume); window.removeEventListener("pageshow", P.onResume); document.removeEventListener("visibilitychange", P.onHide); clearInterval(P.resumeT);
   if (P.voice) { P.voice.stop(); P.voice = null; }
   if (P.shake) { window.removeEventListener("devicemotion", P.shake); P.shake = null; }
   document.removeEventListener("keydown", P.onKey);
