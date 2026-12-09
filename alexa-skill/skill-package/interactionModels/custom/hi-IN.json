@@ -49,6 +49,56 @@
           ]
         },
         {
+          "name": "EpisodeIntent",
+          "slots": [
+            {
+              "name": "num",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "एपिसोड {num}",
+            "एपिसोड नंबर {num}",
+            "एपिसोड {num} चलाओ",
+            "एपिसोड {num} सुनाओ",
+            "{num} नंबर एपिसोड",
+            "episode {num}",
+            "play episode {num}"
+          ]
+        },
+        {
+          "name": "NextChapterIntent",
+          "slots": [],
+          "samples": [
+            "अगला अध्याय",
+            "अगला चैप्टर",
+            "नेक्स्ट चैप्टर",
+            "अगला अध्याय चलाओ",
+            "next chapter"
+          ]
+        },
+        {
+          "name": "PreviousChapterIntent",
+          "slots": [],
+          "samples": [
+            "पिछला अध्याय",
+            "पिछला चैप्टर",
+            "previous chapter"
+          ]
+        },
+        {
+          "name": "PreviousGhazalIntent",
+          "slots": [],
+          "samples": [
+            "पिछली ग़ज़ल",
+            "पिछली गज़ल",
+            "पिछली गजल",
+            "पिछला एपिसोड",
+            "previous ghazal",
+            "previous episode"
+          ]
+        },
+        {
           "name": "PreviousSherIntent",
           "samples": [
             "पिछला",

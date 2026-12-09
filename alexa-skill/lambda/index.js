@@ -84,10 +84,10 @@ const chapterIntro = (h, ch) => say(h, `अध्याय ${ch.n}: ${ch.hi}, ${
 const Launch = { canHandle: (h) => type(h) === "LaunchRequest",
   async handle(h) { const c = await cat(), st = await state(h); const back = st.resume && st.resume.pos && c.gById.get(st.resume.pos.g);
     if (back) { const g = c.gById.get(st.resume.pos.g); const pos = { ...st.resume.pos, p: "r", t: null };
-      return speakThenPlay(h, say(h, `आदाब। ग़ालिब ज़िंदा है, विजेंदर दलाल की पेशकश। फिर से ख़ुश-आमदीद। वहीं से शुरू करते हैं: '${g.nameHi}'।`, `Aadaab. Ghalib Zinda Hai, by Vijender Dalal. Welcome back. Picking up where you left off: ${g.title}.`), pos, true); }
+      return speakThenPlay(h, say(h, `इरशाद। ग़ालिब ज़िंदा है, विजेंदर दलाल की पेशकश। फिर से ख़ुश-आमदीद। वहीं से शुरू करते हैं: '${g.nameHi}'।`, `Irshaad. Ghalib Zinda Hai, by Vijender Dalal. Welcome back. Picking up where you left off: ${g.title}.`), pos, true); }
     const ch = c.chapters[0];
-    const intro = say(h, `आदाब। ग़ालिब ज़िंदा है, विजेंदर दलाल की पेशकश। मिर्ज़ा ग़ालिब, सत्रह सौ सत्तानवे से अठारह सौ उनहत्तर, अपनी ग़ज़लें ख़ुद सुनाएँगे, हर शेर के बाद उसका मतलब, उनकी ज़िंदगी के सात अध्यायों में, एक के बाद एक। ${pause(300)} बीच में कभी भी कहिए: अलेक्सा अगला, अलेक्सा पिछला, या अलेक्सा रुको। अध्याय, ग़ज़लों की लिस्ट, या अपने मूड का शेर चाहिए, तो कहिए: अलेक्सा, ग़ालिब ज़िंदा है से पूछो, अध्याय कौन से हैं। ${pause(500)} शुरू करते हैं। `,
-      `Aadaab. Ghalib Zinda Hai, by Vijender Dalal. Mirza Ghalib, 1797 to 1869, recites his own ghazals, each sher followed by its meaning, through the seven chapters of his life. ${pause(300)} Any time, say: Alexa, next. Alexa, back. Or Alexa, pause. For chapters, a list of ghazals, or a sher for your mood, say: Alexa, ask Ghalib Zinda Hai which chapters. ${pause(500)} Let us begin. `);
+    const intro = say(h, `इरशाद। ग़ालिब ज़िंदा है, विजेंदर दलाल की पेशकश। मिर्ज़ा ग़ालिब, सत्रह सौ सत्तानवे से अठारह सौ उनहत्तर, अपनी ग़ज़लें ख़ुद सुनाएँगे, हर शेर के बाद उसका मतलब, उनकी ज़िंदगी के सात अध्यायों में, एक के बाद एक। ${pause(300)} बीच में कभी भी कहिए: अलेक्सा अगला, अलेक्सा पिछला, या अलेक्सा रुको। अध्याय, ग़ज़लों की लिस्ट, या अपने मूड का शेर चाहिए, तो कहिए: अलेक्सा, ग़ालिब ज़िंदा है से पूछो, अध्याय कौन से हैं। ${pause(500)} शुरू करते हैं। `,
+      `Irshaad. Ghalib Zinda Hai, by Vijender Dalal. Mirza Ghalib, 1797 to 1869, recites his own ghazals, each sher followed by its meaning, through the seven chapters of his life. ${pause(300)} Any time, say: Alexa, next. Alexa, back. Or Alexa, pause. For chapters, a list of ghazals, or a sher for your mood, say: Alexa, ask Ghalib Zinda Hai which chapters. ${pause(500)} Let us begin. `);
     return speakThenPlay(h, intro + say(h, `अध्याय एक: ${ch.hi}, ${ch.yrs.replace("–", " से ")}।`, `Chapter one: ${ch.en}, ${ch.yrs.replace("–", " to ")}.`), chapterStart(c, ch), true); } };
 
 // ---- the audio player's own events ----
@@ -119,7 +119,12 @@ const Prev = { canHandle: (h) => isIntent(h, "AMAZON.PreviousIntent", "PreviousS
 const Pause = { canHandle: (h) => isIntent(h, "AMAZON.PauseIntent"), async handle(h) { if (playerMode(h)) return playerControl(h, "pause").getResponse(); const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); } return h.responseBuilder.addAudioPlayerStopDirective().getResponse(); } };
 const Stop = { canHandle: (h) => isIntent(h, "AMAZON.StopIntent", "AMAZON.CancelIntent"),
   async handle(h) { const st = await state(h); const p = ctxPos(h); if (p) { st.resume = { pos: p, off: ctxOff(h) }; await save(h, st); }
-    return h.responseBuilder.addAudioPlayerStopDirective().speak(say(h, "शुक्रिया। ख़ुदा हाफ़िज़। अगली बार वहीं से शुरू करेंगे।", "Shukriya. Khuda hafiz. Next time we'll pick up right here.")).withShouldEndSession(true).getResponse(); } };
+    // Out of session (normal audio playing): just stop, silently.
+    if (!inSession(h)) return h.responseBuilder.addAudioPlayerStopDirective().getResponse();
+    // Echo Show player screen: the sound comes from the screen's video player, so stop that and close the screen.
+    const bye = say(h, "ज़रूर। जब वापस आना हो, फिर से बोलिए: Alexa, ग़ालिब ज़िंदा है। मैं यहीं से सुनाऊँगा।", "Sure. Say Alexa, Ghalib Zinda Hai again when you want to come back, and I will play from here.");
+    if (playerMode(h)) return playerControl(h, "pause").speak(bye).withShouldEndSession(true).getResponse();
+    return h.responseBuilder.addAudioPlayerStopDirective().speak(bye).withShouldEndSession(true).getResponse(); } };
 const Resume = { canHandle: (h) => isIntent(h, "AMAZON.ResumeIntent"), handle: (h) => speakThenPlay(h, "") };
 // ---- the Echo Show player (session stays open: the listener can say "Alexa, chapter two" without the skill's name) ----
 const playerMode = (h) => { const v = h.requestEnvelope.context?.Viewport; return inSession(h) && hasScreen(h) && !!(v && v.video && v.video.codecs && v.video.codecs.length); };
@@ -178,12 +183,15 @@ function playerScreen(h, d, delay) {
           onTrackUpdate: [{ type: "SetValue", componentId: "root", property: "idx", value: "${event.source.trackIndex}" }, { type: "SendEvent", arguments: ["track", "${event.source.trackIndex}"] }],
           onEnd: [{ type: "SendEvent", arguments: ["ended"] }],
           onPlay: [{ type: "SetValue", componentId: "root", property: "paused", value: false }], onPause: [{ type: "SetValue", componentId: "root", property: "paused", value: true }] },
-        { type: "Container", direction: "row", width: "100vw", height: "78vh", paddingLeft: "3vw", paddingRight: "3vw", paddingTop: "4vh", alignItems: "center", items: [
+        { type: "Container", direction: "row", width: "100vw", height: "68vh", paddingLeft: "3vw", paddingRight: "3vw", paddingTop: "4vh", alignItems: "center", items: [
           { type: "Image", source: "${gz.art}", width: "30vw", height: "30vw", scale: "best-fit", borderRadius: "2vh" },
           { type: "Container", grow: 1, shrink: 1, paddingLeft: "3vw", justifyContent: "center", items: [
             { type: "Text", text: "${gz.tracks[idx].tag}", color: GOLD, fontSize: "3.6vh", fontWeight: "700" },
             { type: "Text", text: "${gz.tracks[idx].l1}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "2vh", maxLines: 2 },
             { type: "Text", text: "${gz.tracks[idx].l2}", color: CREAM, fontSize: "${gz.tracks[idx].fs}", fontWeight: "700", paddingTop: "1.5vh", maxLines: 2 } ] } ] },
+        { type: "Text", width: "100vw", height: "10vh", paddingLeft: "3vw", paddingRight: "3vw", color: DIM, fontSize: "2.4vh", maxLines: 2, textAlignVertical: "center",
+          text: say(h, "बोलिए:  “Alexa, next” अगला शेर  ·  “Alexa, back” पिछला शेर  ·  “Alexa, next ghazal” या “next song” अगली ग़ज़ल  ·  “Alexa, previous ghazal”  ·  “Alexa, next chapter”  ·  “Alexa, episode 150”  ·  “Alexa, pause”  ·  “Alexa, stop”",
+            "Say:  “Alexa, next” next sher  ·  “Alexa, back” last sher  ·  “Alexa, next ghazal” or “next song” next ghazal  ·  “Alexa, previous ghazal”  ·  “Alexa, next chapter”  ·  “Alexa, episode 150”  ·  “Alexa, pause”  ·  “Alexa, stop”") },
         { type: "Container", direction: "row", width: "100vw", height: "22vh", paddingLeft: "3vw", alignItems: "center", items: [
           side("◀◀", "prevG"), { type: "Frame", width: "2.5vw" },
           big("${paused ? '▶' : '⏸'}", [{ type: "ControlMedia", componentId: "player", command: "${paused ? 'play' : 'pause'}" }]), { type: "Frame", width: "2.5vw" },
@@ -242,9 +250,9 @@ async function listGhazals(h, more, chN) {
   if (!more) { st.listIds = ch.ghazals; st.listAt = 0; st.listCh = ch.n; }
   const ids = st.listIds || ch.ghazals, from = st.listAt || 0, page = ids.slice(from, from + 5).map((id) => c.gById.get(id));
   st.listing = "ghazals"; st.listAt = from + page.length; st.screen = "browse"; await save(h, st);
-  const items = page.map((g, i) => `${from + i + 1}. ${hi(h) ? g.nameHi : g.title}`).join(`${pause(350)} `);
+  const items = page.map((g) => say(h, `एपिसोड ${g.ep}, ${g.nameHi}`, `Episode ${g.ep}, ${g.title}`)).join(`${pause(350)} `);
   const head = more ? "" : say(h, `अध्याय ${ch.n}, ${ch.hi}, में ${ids.length} ग़ज़लें हैं। `, `Chapter ${ch.n}, ${ch.en}, has ${ids.length} ghazals. `);
-  const q = say(h, `नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}, या स्क्रीन पर छूकर चुनिए।`, `Say a number or a name${st.listAt < ids.length ? ", or 'more'" : ""}, or tap one on the screen.`);
+  const q = say(h, `एपिसोड नंबर या नाम बोलिए${st.listAt < ids.length ? ", या 'और'" : ""}, या स्क्रीन पर छूकर चुनिए।`, `Say the episode number or a name${st.listAt < ids.length ? ", or 'more'" : ""}, or tap one on the screen.`);
   chapterScreen(h, c, ch);
   return h.responseBuilder.speak(`${head}${items}. ${pause(400)} ${q}`).reprompt(q).getResponse();
 }
@@ -275,6 +283,19 @@ async function doSearch(h, text) {
 }
 const Chapters = { canHandle: (h) => isIntent(h, "ListChaptersIntent"), handle: (h) => listChapters(h) };
 const Chapter = { canHandle: (h) => isIntent(h, "ChapterIntent"), handle: (h) => playChapter(h, parseInt(slotRaw(h, "num"), 10)) };
+// "Episode 150": the episode numbers are the series' own (1 is the first episode of chapter 1), never a position in a list.
+const Episode = { canHandle: (h) => isIntent(h, "EpisodeIntent"), async handle(h) { const c = await cat(), n = parseInt(slotRaw(h, "num"), 10);
+  const g = c.ghazals.find((x) => x.ep === n);
+  if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
+  const near = c.ghazals.map((x) => x.ep).filter((e) => e > n).sort((a, b) => a - b)[0];
+  const t = say(h, `एपिसोड ${n} अभी Alexa पर नहीं है।${near ? ` अगला है एपिसोड ${near}।` : ""} कोई दूसरा नंबर बोलिए।`, `Episode ${n} isn't on Alexa yet.${near ? ` The next one is episode ${near}.` : ""} Say another number.`);
+  return h.responseBuilder.speak(t).reprompt(t).getResponse(); } };
+const NextChapter = { canHandle: (h) => isIntent(h, "NextChapterIntent", "PreviousChapterIntent"), async handle(h) { const c = await cat(), p = (await current(h)) || startPos(c);
+  const cur = S.chapterOf(c, p.g) || c.chapters[0], d = isIntent(h, "NextChapterIntent") ? 1 : -1;
+  const ch = c.chapters[(c.chapters.indexOf(cur) + d + c.chapters.length) % c.chapters.length]; return playChapter(h, ch.n); } };
+const PrevGhazal = { canHandle: (h) => isIntent(h, "PreviousGhazalIntent"), async handle(h) { const c = await cat(), p = (await current(h)) || startPos(c);
+  const gi = c.ghazals.findIndex((x) => x.id === p.g); const g = c.ghazals[(Math.max(gi, 0) - 1 + c.ghazals.length) % c.ghazals.length];
+  return playGhazal(h, g, say(h, `एपिसोड ${g.ep}: '${g.nameHi}'।`, `Episode ${g.ep}: ${g.title}.`)); } };
 const List = { canHandle: (h) => isIntent(h, "ListGhazalsIntent"), handle: (h) => listGhazals(h, false) };
 const chapterFromSlots = async (h) => { const c = await cat(); const id = slotId(h, "chname"); const n = parseInt(slotRaw(h, "num"), 10);
   return (id && c.chapters.find((x) => x.n === +id)) || (n && c.chapters.find((x) => x.n === n)) || S.findChapter(c, slotRaw(h, "chname")); };
@@ -305,8 +326,8 @@ const More = { canHandle: (h) => isIntent(h, "MoreIntent"), async handle(h) { co
 const Pick = { canHandle: (h) => isIntent(h, "NumberIntent"),
   async handle(h) { const c = await cat(), st = await state(h), n = parseInt(slotRaw(h, "num"), 10);
     if (st.listing === "chapters") return playChapter(h, n);
-    if (st.listing === "ghazals" && st.listIds && st.listIds[n - 1]) return playGhazal(h, c.gById.get(st.listIds[n - 1]));
     const g = c.ghazals.find((x) => x.ep === n); if (g) return playGhazal(h, g, say(h, `एपिसोड ${n}: '${g.nameHi}'।`, `Episode ${n}: ${g.title}.`));
+    if (st.listing === "ghazals" && st.listIds && st.listIds[n - 1]) return playGhazal(h, c.gById.get(st.listIds[n - 1]));
     return listChapters(h); } };
 const PlayGhazal = { canHandle: (h) => isIntent(h, "PlayGhazalIntent"),
   async handle(h) { const c = await cat(); const id = slotId(h, "ghazal"); const g = id && c.gById.get(id); return g ? playGhazal(h, g, say(h, `ये मिला: ग़ज़ल '${g.nameHi}'। अर्ज़ किया है।`, `Found it: the ghazal ${g.title}. Arz kiya hai.`)) : doSearch(h, slotRaw(h, "ghazal")); } };
@@ -381,7 +402,7 @@ function screen(h, title, text, foot) {
 }
 
 let b = Alexa.SkillBuilders.custom().addRequestHandlers(Touch, ChapterName, ChapterGhazals, Launch, NearlyFinished, Started, Stopped, Failed, OtherAudio, Buttons,
-  NextG, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
+  NextG, Episode, NextChapter, PrevGhazal, Next, Prev, Pause, Stop, Resume, StartOver, Repeat, Praise, Meaning, ReciteOnly, NowPlaying, Times, Chapters, Chapter, List, More, Pick,
   PlayGhazal, Search, Mood, Today, Yes, No, Help, Fallback, NoopAudioIntents, Ended).addErrorHandlers(Errors);
 if (Persistence) b = b.withPersistenceAdapter(Persistence);
 const inner = b.lambda();
