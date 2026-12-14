@@ -1,6 +1,6 @@
 {
  "base": "https://movies.lifeofline.com/shayar/clips/",
- "version": "11",
+ "version": "12",
  "ghazals": [
   {
    "id": "ghalib-E001",
@@ -2711,15 +2711,13 @@
    "poet": "ghalib",
    "name": "Zikr Mera Ba-Badi Bhi",
    "nameHi": "ज़िक्र मेरा ब-बदी भी उसे मंज़ूर नहीं",
-   "roman": "zikr mera b badi bhi use manzur nahin",
+   "roman": "zikr mera ba-badi bhi use manzur nahin",
    "ep": 155,
    "famous": false,
    "shers": 10,
-   "full": "ghalib/E155/full.alexa.mp3",
-   "fullDur": 94.4,
    "key": "E155",
    "ch": 3,
-   "year": 1827,
+   "year": 1826,
    "title": "Zikr Mera Ba-Badi Bhi",
    "pic": "https://movies.lifeofline.com/series/ghalib/ch3.jpg",
    "intro": "ghalib/E155/intro.alexa.mp3"
@@ -31374,11 +31372,11 @@
    "famous": false,
    "text": "ज़िक्र मेरा ब-बदी भी उसे मंज़ूर नहीं\nग़ैर की बात बिगड़ जाए तो कुछ दूर नहीं",
    "themes": [],
+   "roman": "zikr mera ba-badi bhi use manzur nahin / ghair ki baat bigad jaaye to kuchh duur nahin",
    "r": "ghalib/E155/s1-r.alexa.mp3",
-   "rDur": 8.6,
+   "rDur": 8.5,
    "m": "ghalib/E155/s1-m.alexa.mp3",
-   "mDur": 20.1,
-   "roman": "zikr mera b badi bhi use manzur nahin / ghair ki bat bigad jae to kuchh dur nahin"
+   "mDur": 20.1
   },
   {
    "id": "ghalib-E155-s2",
@@ -31391,15 +31389,12 @@
    "n": 2,
    "famous": false,
    "text": "वादा-ए-सैर-ए-गुलिस्ताँ है ख़ुशा ताले-ए-शौक़\nमुज़्दा-ए-क़त्ल मुक़द्दर है जो मज़कूर नहीं",
-   "themes": [
-    "ishq",
-    "intezar"
-   ],
+   "themes": [],
+   "roman": "vada-e-sair-e-gulistan hai khusha tale-e-shauq / muzhda-e-qatl muqaddar hai jo mazkur nahin",
    "r": "ghalib/E155/s2-r.alexa.mp3",
    "rDur": 9.0,
    "m": "ghalib/E155/s2-m.alexa.mp3",
-   "mDur": 19.8,
-   "roman": "vada e sair e gulistan hai khusha tale e shauq / muzda e qatl muqaddar hai jo mazakur nahin"
+   "mDur": 19.8
   },
   {
    "id": "ghalib-E155-s3",
@@ -31412,14 +31407,12 @@
    "n": 3,
    "famous": false,
    "text": "शाहिद-ए-हस्ती-ए-मुतलक़ की कमर है आलम\nलोग कहते हैं कि है पर हमें मंज़ूर नहीं",
-   "themes": [
-    "zindagi"
-   ],
+   "themes": [],
+   "roman": "shahid-e-hasti-e-mutlaq ki kamar hai aalam / log kahte hain ki hai par hamen manzur nahin",
    "r": "ghalib/E155/s3-r.alexa.mp3",
    "rDur": 7.5,
    "m": "ghalib/E155/s3-m.alexa.mp3",
-   "mDur": 23.2,
-   "roman": "shahid e hasti e mutalaq ki kamar hai alam / log kahate hain ki hai par hamen manzur nahin"
+   "mDur": 23.1
   },
   {
    "id": "ghalib-E155-s4",
@@ -31432,14 +31425,12 @@
    "n": 4,
    "famous": false,
    "text": "क़तरा अपना भी हक़ीक़त में है दरिया लेकिन\nहम को तक़लीद-ए-तुनुक-ज़र्फ़ी-ए-मंसूर नहीं",
-   "themes": [
-    "mazah"
-   ],
+   "themes": [],
+   "roman": "qatra apna bhi haqiqat men hai dariya lekin / ham ko taqlid-e-tunuk-zarfi-e-mansur nahin",
    "r": "ghalib/E155/s4-r.alexa.mp3",
-   "rDur": 7.7,
+   "rDur": 7.6,
    "m": "ghalib/E155/s4-m.alexa.mp3",
-   "mDur": 23.0,
-   "roman": "qatara apana bhi haqiqat men hai dariya lekin / ham ko taqalid e tunuk zarfi e mansur nahin"
+   "mDur": 22.9
   },
   {
    "id": "ghalib-E155-s5",
@@ -31452,15 +31443,12 @@
    "n": 5,
    "famous": false,
    "text": "हसरत ऐ ज़ौक़-ए-ख़राबी कि वो ताक़त न रही\nइश्क़-ए-पुर-अरबदा की गूँ तन-ए-रंजूर नहीं",
-   "themes": [
-    "ishq",
-    "umeed"
-   ],
+   "themes": [],
+   "roman": "hasrat ai zauq-e-kharabi ki vo taqat na rahi / ishq-e-pur-arbada ki guun tan-e-ranjur nahin",
    "r": "ghalib/E155/s5-r.alexa.mp3",
-   "rDur": 8.6,
+   "rDur": 8.5,
    "m": "ghalib/E155/s5-m.alexa.mp3",
-   "mDur": 23.5,
-   "roman": "hasarat ai zauq e kharabi ki vo taqat n rahi / ishq e pur arabada ki gun tan e ranjur nahin"
+   "mDur": 23.4
   },
   {
    "id": "ghalib-E155-s6",
@@ -31473,14 +31461,12 @@
    "n": 6,
    "famous": false,
    "text": "मैं जो कहता हूँ कि हम लेंगे क़यामत में तुम्हें\nकिस रऊनत से वो कहते हैं कि हम हूर नहीं",
-   "themes": [
-    "sufi"
-   ],
+   "themes": [],
+   "roman": "main jo kahta huun ki ham lenge qayamat men tumhen / kis raunat se vo kahte hain ki ham huur nahin",
    "r": "ghalib/E155/s6-r.alexa.mp3",
-   "rDur": 9.4,
+   "rDur": 9.3,
    "m": "ghalib/E155/s6-m.alexa.mp3",
-   "mDur": 25.4,
-   "roman": "main jo kahata hun ki ham lenge qayamat men tumhen / kis raunat se vo kahate hain ki ham hur nahin"
+   "mDur": 25.3
   },
   {
    "id": "ghalib-E155-s7",
@@ -31493,14 +31479,12 @@
    "n": 7,
    "famous": false,
    "text": "ज़ुल्म कर ज़ुल्म अगर लुत्फ़ दरेग़ आता हो\nतू तग़ाफ़ुल में किसी रंग से मअज़ूर नहीं",
-   "themes": [
-    "bewafai"
-   ],
+   "themes": [],
+   "roman": "zulm kar zulm agar lutf daregh aata ho / tu taghaful men kisi rang se maazur nahin",
    "r": "ghalib/E155/s7-r.alexa.mp3",
-   "rDur": 8.3,
+   "rDur": 8.2,
    "m": "ghalib/E155/s7-m.alexa.mp3",
-   "mDur": 18.3,
-   "roman": "zulm kar zulm agar lutf daregh ata ho / tu taghaful men kisi rang se mazur nahin"
+   "mDur": 18.3
   },
   {
    "id": "ghalib-E155-s8",
@@ -31513,14 +31497,12 @@
    "n": 8,
    "famous": false,
    "text": "साफ़ दुर्दी-कश-ए-पैमाना-ए-जम हैं हम लोग\nवाए वो बादा कि अफ़्शुर्दा-ए-अंगूर नहीं",
-   "themes": [
-    "sharab"
-   ],
+   "themes": [],
+   "roman": "saaf durdi-kash-e-paimana-e-jam hain ham log / vaaye vo baada ki afsharda-e-angur nahin",
    "r": "ghalib/E155/s8-r.alexa.mp3",
-   "rDur": 9.0,
+   "rDur": 8.9,
    "m": "ghalib/E155/s8-m.alexa.mp3",
-   "mDur": 23.1,
-   "roman": "saf durdi kash e paimana e jam hain ham log / vae vo bada ki afshurda e angur nahin"
+   "mDur": 23.1
   },
   {
    "id": "ghalib-E155-s9",
@@ -31534,11 +31516,11 @@
    "famous": false,
    "text": "हूँ ज़ुहूरी के मुक़ाबिल में ख़िफ़ाई 'ग़ालिब'\nमेरे दावे पे ये हुज्जत है कि मशहूर नहीं",
    "themes": [],
+   "roman": "huun zuhuri ke muqabil men khifai ghalib / mere daave pe ye hujjat hai ki mashhur nahin",
    "r": "ghalib/E155/s9-r.alexa.mp3",
-   "rDur": 8.1,
+   "rDur": 8.0,
    "m": "ghalib/E155/s9-m.alexa.mp3",
-   "mDur": 22.7,
-   "roman": "hun zuhuri ke muqabil men khifai ghalib / mere dave pe ye hujjat hai ki mashahur nahin"
+   "mDur": 22.6
   },
   {
    "id": "ghalib-E155-s10",
@@ -31552,11 +31534,11 @@
    "famous": false,
    "text": "पीठ मेहराब की क़िबले की तरफ़ रहती है\nमहव-ए-निस्बत हैं तकल्लुफ़ हमें मंज़ूर नहीं",
    "themes": [],
+   "roman": "piith mehrab ki qible ki taraf rahti hai / mahv-e-nisbat hain takalluf hamen manzur nahin",
    "r": "ghalib/E155/s10-r.alexa.mp3",
-   "rDur": 8.8,
+   "rDur": 8.7,
    "m": "ghalib/E155/s10-m.alexa.mp3",
-   "mDur": 24.5,
-   "roman": "pith meharab ki qibale ki taraf rahati hai / mahav e nisbat hain takalluf hamen manzur nahin"
+   "mDur": 24.4
   },
   {
    "id": "ghalib-E156-s1",
