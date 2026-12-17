@@ -6,7 +6,7 @@ for a ghazal by its opening words.
 
 Usage: python3 build_catalog.py <clips_root> <catalog-parts.json> <out_catalog.json> <out_slots.json>
 """
-import json, os, subprocess, sys, unicodedata
+import hashlib, json, os, subprocess, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from themes import tag
 
@@ -63,13 +63,18 @@ def main(root, parts, out_cat, out_slots):
         s["roman"] = " / ".join(roman(l) for l in s["text"].split("\n"))
         s["themes"] = tag(s["text"])
     ghazals = []
+    fsp = os.path.join(root, "fullsrc.json")
+    fullsrc = json.load(open(fsp)) if os.path.exists(fsp) else {}
     for gid, ss in by.items():
         ss.sort(key=lambda s: s["n"])
         first = ss[0]["text"].split("\n")[0]
         folder = os.path.dirname(ss[0]["r"])
         full = f"{folder}/full.alexa.mp3"
         dst = os.path.join(root, full)
-        if not os.path.exists(dst):
+        # rebuild the full track whenever its sher recitations change (a re-cut after a pronunciation fix),
+        # not only when it is missing: fullsrc.json keeps a fingerprint of the clips each full track was made from
+        src = hashlib.sha1(b"".join(open(os.path.join(root, s["r"]), "rb").read() for s in ss)).hexdigest()
+        if not os.path.exists(dst) or fullsrc.get(gid) not in (None, src):
             # recitations back to back with a short breath between them
             inputs, filt = [], []
             for j, s in enumerate(ss):
@@ -78,11 +83,13 @@ def main(root, parts, out_cat, out_slots):
             concat = "".join(f"[a{j}]" for j in range(len(ss))) + f"concat=n={len(ss)}:v=0:a=1[out]"
             subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(filt + [concat]),
                             "-map", "[out]", "-ac", "1", "-ar", "24000", "-b:a", "48k", dst], check=True)
+        fullsrc[gid] = src
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dst],
                                    capture_output=True, text=True).stdout.strip())
         g = ss[0]
         ghazals.append({"id": gid, "poet": g["poet"], "name": g["ghazal"], "nameHi": first, "roman": roman(first),
                         "ep": g["ep"], "famous": bool(g.get("famous")), "shers": len(ss), "full": full, "fullDur": round(dur, 1)})
+    json.dump(fullsrc, open(fsp, "w"), indent=0, sort_keys=True)
     ghazals.sort(key=lambda g: (not g["famous"], g["ep"]))
     cat = {"base": "https://movies.lifeofline.com/shayar/clips/", "version": "2", "ghazals": ghazals, "shers": shers}
     json.dump(cat, open(out_cat, "w"), ensure_ascii=False, indent=1)
